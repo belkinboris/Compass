@@ -8986,10 +8986,13 @@ def test_owner_text_sent_after_the_decision_was_taken_still_becomes_the_first_po
     правок, это возмутимо»). Первый пост берет текст владельца из решения
     прямо перед отправкой и гасит это решение."""
     import approve
-    deal = {"id": "gV1", "title": "«Логика молока» купила владельца бренда Velle", "date": "2026-10-29",
+    # Дата — сегодняшняя: зашитая «2026-10-29» через 30 дней стала несвежей, и пост
+    # засевался без отправки (тест упал 29 ноября 2026 не из-за кода, а из-за календаря).
+    day = date.today().isoformat()
+    deal = {"id": "gV1", "title": "«Логика молока» купила владельца бренда Velle", "date": day,
             "status": "Закрыта", "type": "M&A", "buyer_name": "Логика молока", "seller": "Владислав Романовский",
             "asset": "ООО «Велле Холдинг»", "ind": "Пищепром и напитки", "src": [["ТАСС", "https://tass.ru/1"]],
-            "reviewed": "2026-10-29", "post_approved": True, "accepted": "2026-10-29"}
+            "reviewed": day, "post_approved": True, "accepted": day}
     _channels_world(monkeypatch, tmp_path, [deal], realty="")
     owner = "«Логика молока» купила бренд растительных продуктов Velle\n\nПокупатель: Логика молока\nПродавцы: Владислав Романовский, Петр Жуков\nСтатус: Закрыта"
     decisions = [{"id": 1092, "deal_id": "gV1", "verdict": "approve", "edited_text": owner,
