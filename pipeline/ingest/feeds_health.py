@@ -187,12 +187,15 @@ def check(sources, mode='live', today=None, default=DEFAULT_DAYS, fetcher=None, 
         # одной сети (74.ru, НГС, E1, Ufa1) отказывают полосами по несколько
         # запросов подряд, и 27–28 ноября 2026 проверка два дня называла
         # закрытыми живые ленты. Такие перепроверяются в конце, после паузы.
-        again = [s for s in sources if s['id'] in live and str(live[s['id']][1] or '').startswith('HTTP 403')
-                 and not s.get('broken_note')]
-        for src in again:
-            if pause:
-                time.sleep(pause)
-            live[src['id']] = fetcher(src)
+        # Два круга (с 29 ноября 2026): после одного каждый день оставалась одна
+        # ложная находка, всякий раз у другого сайта той же сети.
+        for wait in (pause, pause * 3):
+            again = [s for s in sources if s['id'] in live and str(live[s['id']][1] or '').startswith('HTTP 403')
+                     and not s.get('broken_note')]
+            for src in again:
+                if wait:
+                    time.sleep(wait)
+                live[src['id']] = fetcher(src)
     for src in sources:
         if not src.get('enabled') or not src.get('feed'):
             continue

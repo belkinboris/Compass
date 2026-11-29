@@ -278809,7 +278809,8 @@
    "reread": "2026-11-02",
    "reread_hash": "2e7590052981.513e59",
    "reread_note": "статьи: 4",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-11-29"
   },
   {
    "id": "gfe5d2f94",
@@ -279070,7 +279071,8 @@
    "reread_scope": "short",
    "reread_note": "статьи: 4",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-11-29"
   },
   {
    "id": "gb5456bba",
@@ -279216,7 +279218,8 @@
    "reread": "2026-11-02",
    "reread_hash": "eecc1630ae4a.5b5513",
    "reread_note": "статьи: 1",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-11-29"
   },
   {
    "id": "g831d0fc8",
@@ -279459,7 +279462,8 @@
    "reread": "2026-11-02",
    "reread_hash": "7d2522a517c3.0be4e9",
    "reread_note": "статьи: 5",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-11-29"
   },
   {
    "id": "g39fc7468",
@@ -337043,7 +337047,8 @@
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
-   }
+   },
+   "deep_researched": "2026-11-29"
   },
   {
    "id": "g5d88c3ed",
@@ -337198,7 +337203,8 @@
      "multiple_text": "price_not_disclosed",
      "all_sums": "price_not_disclosed"
     }
-   }
+   },
+   "deep_researched": "2026-11-29"
   },
   {
    "id": "g93c93cbc",
@@ -337591,6 +337597,14 @@
     [
      "New Retail",
      "https://new-retail.ru/novosti/retail/tts_troyka_snova_smenil_sobstvennika/"
+    ],
+    [
+     "Ведомости",
+     "https://www.vedomosti.ru/realty/articles/2026/04/01/1187290-u-moskovskogo-torgovo-razvlekatelnogo-tsentra-smenilsya-sobstvennik"
+    ],
+    [
+     "Ведомости",
+     "https://www.vedomosti.ru/realty/articles/2026/05/29/1201202-kama-kapital-strukturi-ashana"
     ]
    ],
    "from_ingest": true,
@@ -337609,7 +337623,7 @@
     "struct": "Комплекс продали все его совладельцы: «Кама Капитал», ОАО «Первый хладокомбинат» под управлением «Ашана» и ООО «Ле Монлид» («Лемана Про»). По словам гендиректора «Кама Капитал» Рустема Зарипова, на переговорах собственники решили уступить «Тройку» целиком одному покупателю. О сделке стороны сообщили в начале апреля 2026 года; по выписке ЕГРН часть помещений к тому времени уже перешла к АО «Концерн „Энерготехнологии“».",
     "appr": "—",
     "adv": [],
-    "terms": "По словам представителей «Кама Капитал», спор о реконструкции закрыт продажей: иски будут отозваны, остальные вопросы стороны решают без суда."
+    "terms": "По словам представителей «Кама Капитал», спор о реконструкции закрыт продажей: иски будут отозваны, остальные вопросы стороны решают без суда. 25 мая ООО «Акварель» из холдинга «Кама Капитал» попросило Арбитражный суд Москвы утвердить мировое соглашение с «Первым хладокомбинатом» и «Ле Монлид»: по нему компания снимает с бывших совладельцев все денежные и правовые требования. В «Лемана Про» считают это соглашение формальностью."
    },
    "party_evidence": {
     "buyer": [
@@ -337644,7 +337658,9 @@
     "law.struct": [
      "64bda2f80d9c"
     ],
-    "law.terms": [],
+    "law.terms": [
+     "5e1692a8f2d5"
+    ],
     "extra": [
      "e3fc96b66098"
     ],
@@ -337739,7 +337755,8 @@
      "multiple_text": "no_target",
      "all_sums": "ok"
     }
-   }
+   },
+   "deep_researched": "2026-11-29"
   },
   {
    "id": "gd3822922",

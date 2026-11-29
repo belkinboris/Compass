@@ -402,12 +402,13 @@ def test_feeds_health_rechecks_a_403_before_calling_the_feed_closed():
 
     def fetcher(src):
         asked.append(src["id"])
-        if src["id"] == "web:city.ru" and asked.count("web:city.ru") > 1:
+        if src["id"] == "web:city.ru" and asked.count("web:city.ru") > 2:
             return [{"published": "2026-11-28"}], None
         return [], "HTTP 403"
 
     res = feeds_health.check(sources, today=today, fetcher=fetcher)
-    assert asked == ["web:city.ru", "web:shut.ru", "web:city.ru", "web:shut.ru"]
+    assert asked == ["web:city.ru", "web:shut.ru", "web:city.ru", "web:shut.ru", "web:city.ru", "web:shut.ru"], \
+        "два круга перепроверки: лента, ожившая на втором, — не находка"
     assert [s["id"] for s, _ in res["new"]] == ["web:shut.ru"]
     assert feeds_health.report_lines(res["new"]) == [
         "лента Закрытый не работает: сайт отвечает отказом и на повторные запросы"]
