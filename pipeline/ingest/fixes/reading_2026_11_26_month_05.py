@@ -261,23 +261,6 @@ FIXES = [
      'url': SPOT_APPR, 'why': WHY + ': снята устаревшая фраза о планах закрыть сделку — она закрыта'},
 
     # --- g32cfa1d4 Salmon ---
-    {'id': 'g32cfa1d4', 'field': 'src', 'old': None,
-     'new': ['Dealstreetasia.com', DSA],
-     'quote': 'The financing round comprises $90 million in financing commitments from Spice Expeditions, Washington University Investment Management Company, Moore Strategic Ventures, and other existing backers.',
-     'url': DSA, 'why': WHY + ': состав раунда'},
-    {'id': 'g32cfa1d4', 'field': 'src', 'old': None,
-     'new': ['En.antaranews.com', ANTARA],
-     'quote': 'Salmon Group, a technology-driven banking and lending platform in the Philippines, today announces that it secured additional $140 million of financing to continue its growth in the Philippines.',
-     'url': ANTARA, 'why': WHY + ': пресс-релиз компании (PRNewswire)'},
-    {'id': 'g32cfa1d4', 'field': 'law.struct', 'old': '—',
-     'new': '$90 млн — обязательства профинансировать компанию, которые дали Spice Expeditions, Washington University Investment Management Company, Moore Strategic Ventures и другие прежние инвесторы; еще $50 млн Salmon получила от публичного выпуска облигаций.',
-     'quote': 'The financing round comprises $90 million in financing commitments from Spice Expeditions, Washington University Investment Management Company, Moore Strategic Ventures, and other existing backers. '
-              'The remainder comprises a $50-million public bond issuance.',
-     'url': DSA, 'why': WHY + ': как устроен раунд и кто в нем участвовал'},
-    {'id': 'g32cfa1d4', 'field': 'eco.target_fin', 'old': '—',
-     'new': 'Выручку и прибыль компания не раскрывает. Ее приложение скачали 9 млн раз.',
-     'quote': 'Today, the companies in Salmon Group serve millions of Filipinos through its Salmon app – one of the highest rated financial services apps in the Philippines with 9 million downloads, 4.8 rating on App Store and Google Play, 99.9% uptime, and dedicated 24/7 customer support.',
-     'url': ANTARA, 'why': WHY + ': масштаб компании — в абсолютных числах, которые она называет'},
 
     # --- g7d3f5a20 «Росатом» / DP World / FESCO ---
     {'id': 'g7d3f5a20', 'field': 'src', 'old': None,
