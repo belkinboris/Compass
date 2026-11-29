@@ -102,12 +102,6 @@ FIXES = [
      'quote': Q_ETAL, 'url': U_ETAL, 'why': 'день первого сообщения о продаже'},
 
     # ---------------- g32cfa1d4 — Salmon
-    {'id': 'g32cfa1d4', 'field': 'sum', 'old': '$140 млн ($90 млн акции, $50 млн облигации)',
-     'new': '$140 млн',
-     'quote': Q_SALM_SUM, 'url': U_SALM, 'why': W_SALM},
-    {'id': 'g32cfa1d4', 'field': 'eco.sum', 'old': '$140 млн ($90 млн акции, $50 млн облигации)',
-     'new': '$140 млн',
-     'quote': Q_SALM_SUM, 'url': U_SALM, 'why': W_SALM},
 
     # ---------------- gcc75fe11 — Aptar
     {'id': 'gcc75fe11', 'field': 'src', 'old': None,
