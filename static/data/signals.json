@@ -2,6 +2,32 @@
  "updated": "2026-11-30",
  "signals": [
   {
+   "id": "s8f3ef79a9",
+   "company_id": "g163cfc8b",
+   "date": "2026-11-30",
+   "kind": "buy",
+   "summary": "Циан — присматривает новые покупки",
+   "source": [
+    "rb.ru",
+    "https://rb.ru/news/cian-sozdal-nezavisimyj-komitet-dlya-ocenki-predlozheniya-t-tehnologij-gruppa-namerena-priobresti-akcii-platformy/"
+   ],
+   "origin": "news",
+   "strength": "normal"
+  },
+  {
+   "id": "s8e60cc42c",
+   "company_id": "g65d1691b",
+   "date": "2026-11-30",
+   "kind": "buy",
+   "summary": "Группа Т-Технологии — присматривает новые покупки",
+   "source": [
+    "rb.ru",
+    "https://rb.ru/news/cian-sozdal-nezavisimyj-komitet-dlya-ocenki-predlozheniya-t-tehnologij-gruppa-namerena-priobresti-akcii-platformy/"
+   ],
+   "origin": "news",
+   "strength": "normal"
+  },
+  {
    "id": "sbe346c7d5",
    "company_id": "gcafc31dc",
    "date": "2026-11-27",

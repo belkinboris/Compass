@@ -626,13 +626,192 @@
    ]
   },
   {
-   "draft_id": "d29205138",
-   "title": "Шопинг-агенты тратят на покупки больше людей",
+   "draft_id": "d97217953",
+   "title": "В Швейцарии разрешили продавать оружие воюющим странам",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9145901"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76072882",
+   "title": "Наследники Армани могут выкупить часть подлежащих продаже акций Armani",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132284"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-11-30",
+     "title": "Переговоры",
+     "note": "Наследники Джорджо Армани рассматривают возможность покупки части 15%-ой доли дома моды Giorgio Armani, которая должна быть выставлена на продажу в соответствии с завещанием итальянского дизайнера, сообщает Reuters со ссылкой на источники.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1132284"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73705824",
+   "title": "VitrA: каждый третий россиянин покупает сантехнику онлайн",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/vitra-kazhdyy-tretiy-rossiyanin-pokupaet-santekhniku-onlayn-30-noyabrya-2026-285089/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "сантехник онлайн",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "сантехник онлайн",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d50901656",
+   "title": "Россияне стали меньше занимать на покупку жилья",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/11/30/rossiyane-stali-menshe-zanimat-na-pokupku-zhilya/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d60155127",
+   "title": "В Петербурге осудили детектива и полицейского по делу о покупке служебных данных",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/proisshestviya/28369205"
+    ]
+   ],
+   "sum": "9,6 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21392266",
+   "title": "В УрФО по проектам кураторства привлекли более 1,9 трлн рублей частных инвестиций",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28369107"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "В УрФО по проектам кураторства",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "В УрФО по проектам кураторства",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d06479772",
+   "title": "74% потребителей совершают покупки в течение всего года",
    "date": "2026-11-30",
    "src": [
     [
      "web:sostav.ru",
-     "https://www.sostav.ru/publication/shoping-agenty-tratyat-na-pokupki-bolshe-lyudej-89013.html"
+     "https://www.sostav.ru/publication/74-potrebitelej-sovershayut-pokupki-v-techenie-vsego-goda-89028.html"
     ]
    ],
    "sum": null,
@@ -655,17 +834,17 @@
    ]
   },
   {
-   "draft_id": "d87319711",
-   "title": "Japan Tobacco может объединиться с Altria для покупки Imperial Brands",
-   "date": "2026-11-29",
+   "draft_id": "d64956672",
+   "title": "Инвестиции в коммерческую недвижимость в России снизятся на 38%",
+   "date": "2026-11-30",
    "src": [
     [
-     "web:retail.ru",
-     "https://www.retail.ru/news/japan-tobacco-mozhet-obedinitsya-s-altria-dlya-pokupki-imperial-brands-29-noyabrya-2026-285054/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261130/investitsii-875666222.html"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -676,21 +855,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d75650023",
-   "title": "Россияне стали чаще использовать трейд-ин при покупке смартфонов",
+   "draft_id": "d45044176",
+   "title": "ЦБ ограничил покупку криптовалюты для нерезидентов из «недружественных» стран",
    "date": "2026-11-30",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2210576/video/rossiiane-stali-chashche-ispolzovat-treid-pri-pokupke-smartfonov"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/318781"
     ]
    ],
    "sum": null,
@@ -712,44 +890,16 @@
    ]
   },
   {
-   "draft_id": "d36860544",
-   "title": "В России поищут способ продать созданные с господдержкой товары",
+   "draft_id": "d81685458",
+   "title": "В «Четырех лапах» начали процедуру смены владельца после гибели Андрея Цыпина",
    "date": "2026-11-30",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/11/30/nado/"
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/11/30/29861305.shtml"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d12086292",
-   "title": "Здесь выступал Маяковский. Бывший театр музкомедии в Ростове продают за 71 млн рублей",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:161.ru",
-     "https://161.ru/text/gorod/2026/11/30/76799899/"
-    ]
-   ],
-   "sum": "71 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
