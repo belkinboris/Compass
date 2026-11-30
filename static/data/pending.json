@@ -261,6 +261,139 @@
    "draft_sent": true,
    "post_draft_sent": true,
    "post_preview": "<b>ЮГК собирается купить доли в нескольких компаниях через «Соврудник»</b>\n\n<b>Покупатель:</b> «Соврудник» — золотодобывающая компания из Северо-Енисейского района Красноярского края, дочернее общество ЮГК (100%).\n<b>Продавец:</b> не раскрыт\n<b>Предмет:</b> не раскрыт\n<b>Статус:</b> Обсуждается\n<b>Отрасль:</b> ГМК и добыча\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/11/30/yuzhuralzoloto-rassmotrit-pokupku-dolej-v-drugih-kompaniyah-cherez-sovrudnik/\">АБН</a>\nЕще 3 источника — в карточке сделки\n\n#промышленность #ГМК #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g18098a5d\">карточке сделки</a>\n"
+  },
+  {
+   "id": "gac585701",
+   "date": "2026-11-30",
+   "title": "«Глоракс» выкупил 18,8 млн собственных акций за 1,44 млрд рублей",
+   "ind": "Не определена",
+   "type": "IPO",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/11/30/gloraks-vykupil-188-mln-sobstvennyh-akczij-za-144-mlrd-rublej/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "1,44 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "1,44 млрд ₽",
+   "asset": "18,8 млн собственных акций",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-30",
+     "title": "Сделка завершена",
+     "note": "ПАО «Глоракс» (Glorax) приобрело 18,8 млн собственных акций на общую сумму 1,44 млрд рублей, исполнив оферту, которую компания обещала при выходе на биржу. Об этом сообщает «Интерфакс» со ссылкой на пресс-службу компании. После завершения выкупа доля акций…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/11/30/gloraks-vykupil-188-mln-sobstvennyh-akczij-za-144-mlrd-rublej/"
+     ]
+    }
+   ],
+   "themes": [
+    "IPO / SPO"
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Глоракс»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/11/30/gloraks-vykupil-188-mln-sobstvennyh-akczij-za-144-mlrd-rublej/"
+     }
+    ],
+    "target": [
+     {
+      "value": "18,8 млн собственных акций",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/11/30/gloraks-vykupil-188-mln-sobstvennyh-akczij-za-144-mlrd-rublej/"
+     }
+    ]
+   },
+   "buyer": "g545a6a28",
+   "pending_since": "2026-11-30T16:54:17+00:00"
+  },
+  {
+   "id": "g692303ee",
+   "date": "2026-11-30",
+   "title": "Комплекс бывшего больничного городка продали в ярославском поселке Борок",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261130/borok-2134972735.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Комплекс бывшего больничного городка",
+   "asset": "в ярославском поселке Борок",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-30",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Новости",
+      "https://ria.ru/20261130/borok-2134972735.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "в ярославском поселке Борок",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261130/borok-2134972735.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Комплекс бывшего больничного городка",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261130/borok-2134972735.html"
+     }
+    ]
+   },
+   "pending_since": "2026-11-30T16:54:17+00:00"
   }
  ]
 }
