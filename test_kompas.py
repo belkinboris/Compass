@@ -2380,3 +2380,20 @@ def test_deal_analysis_finds_a_preview_card_from_the_queue(monkeypatch):
                         if path.endswith("pending.json") else default)
     assert assistant.get_deal("gprev1")["title"] == "А купил Б"
     assert assistant.get_deal("gnone") is None
+
+
+def test_deal_analysis_drops_loose_phrases_and_invented_links():
+    """1 декабря 2026, «Аэромар»: модель написала «продолжает линию на собирание под собой
+    сервисных активов… готовит почву для изменения структуры акционеров» — разговорный оборот и
+    выдуманная связь двух сделок; проверка чисел такое не ловит, предложения убирает drop_loose."""
+    import deal_analysis
+    bad = [{'lead': 'Для покупателя.',
+            'text': 'Покупка 49% «Аэромара» продолжает линию на собирание под собой сервисных активов. '
+                    'На этом фоне перевозчик готовит почву для изменения структуры акционеров.'},
+           {'lead': 'Для покупателя.',
+            'text': 'В мае 2026 года «Аэрофлот» закрыл сделку по 80% «Директ Стар». '
+                    'Перевозчик одновременно докупает сервисы.'}]
+    out = deal_analysis.drop_loose(bad)
+    assert len(out) == 1
+    assert out[0]['text'] == 'В мае 2026 года «Аэрофлот» закрыл сделку по 80% «Директ Стар».'
+    assert 'буквальным деловым языком' in deal_analysis.SYSTEM
