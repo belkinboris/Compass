@@ -694,34 +694,6 @@
    ]
   },
   {
-   "draft_id": "d31682246",
-   "title": "Суд обратил в доход государства более 390 млн руб. активов экс-главы правительства Кузбасса",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/news/267019/"
-    ]
-   ],
-   "sum": "390 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71539914",
    "title": "Бывший белорусский «Макдоналдс» выйдет на российский рынок",
    "date": "2026-11-30",
@@ -807,13 +779,13 @@
    ]
   },
   {
-   "draft_id": "d10233374",
-   "title": "В Челябинске продается квартира-дворец с личным лифтом и крышей за 35 млн. Фото",
+   "draft_id": "d97217953",
+   "title": "В Швейцарии разрешили продавать оружие воюющим странам",
    "date": "2026-11-30",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053148591"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9145901"
     ]
    ],
    "sum": null,
@@ -832,6 +804,236 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d39967469",
+   "title": "Выкуп у структуры Lufthansa 49% в «Аэромаре» обошелся «Аэрофлоту» в 895 млн рублей",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132293"
+    ]
+   ],
+   "sum": "895 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76072882",
+   "title": "Наследники Армани могут выкупить часть подлежащих продаже акций Armani",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132284"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-11-30",
+     "title": "Переговоры",
+     "note": "Наследники Джорджо Армани рассматривают возможность покупки части 15%-ой доли дома моды Giorgio Armani, которая должна быть выставлена на продажу в соответствии с завещанием итальянского дизайнера, сообщает Reuters со ссылкой на источники.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1132284"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73705824",
+   "title": "VitrA: каждый третий россиянин покупает сантехнику онлайн",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/vitra-kazhdyy-tretiy-rossiyanin-pokupaet-santekhniku-onlayn-30-noyabrya-2026-285089/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "сантехник онлайн",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "сантехник онлайн",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d34312370",
+   "title": "Циан создал независимый комитет для оценки предложения «Т-Технологий» — группа намерена приобрести акции платформы",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/cian-sozdal-nezavisimyj-komitet-dlya-ocenki-predlozheniya-t-tehnologij-gruppa-namerena-priobresti-akcii-platformy/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-11-30",
+     "title": "Переговоры",
+     "note": "Совет директоров Циана создал специальный комитет из независимых директоров для экспертизы добровольного предложения «Т-Технологий» о покупке акций онлайн-платформы, сообщает пресс-служба Циана. Группа намерена приобрести от 50% до 100% ценных бумаг…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/cian-sozdal-nezavisimyj-komitet-dlya-ocenki-predlozheniya-t-tehnologij-gruppa-namerena-priobresti-akcii-platformy/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d50901656",
+   "title": "Россияне стали меньше занимать на покупку жилья",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/11/30/rossiyane-stali-menshe-zanimat-na-pokupku-zhilya/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78802399",
+   "title": "Расходы на покупку и аренду машино-места сравнили",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/11/30/rashody-na-pokupku-i-arendu-mashino-mesta-sravnili/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d04562920",
+   "title": "«Уже купил очки и солнцезащитный крем»: студент из Красноярска отправился в Антарктиду — чем он там займется",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/world/2026/11/30/76800496/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-30",
+     "title": "Сделка завершена",
+     "note": "Сессию он будет сдавать с полярной станции",
+     "source": [
+      "web:ngs24.ru",
+      "https://ngs24.ru/text/world/2026/11/30/76800496/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "очки и солнцезащитный крем»: студент из Красноярска отправился в Антарктиду — чем он там займется",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "очки и солнцезащитный крем»: студент из Красноярска отправился в Антарктиду — чем он там займется",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
