@@ -1,0 +1,698 @@
+{
+ "made": "2026-11-30",
+ "drafts": [
+  {
+   "draft_id": "d02858246",
+   "title": "Песков: новый раунд переговоров России, США и Украины может пройти до конца года",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/11/30/1416408-peskov-novii-raund-peregovorov"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90701704",
+   "title": "Фонды Газпромбанка вышли из капитала арматурного завода «Гусар»",
+   "date": "2026-11-26",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Fondy-Gazprombanka-vyshli-iz-kapitala-armaturnogo-zavoda-Gusar-87851"
+    ]
+   ],
+   "sum": "1,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d18241175",
+   "title": "Wylsacom стал совладельцем разработчика ИИ-сервисов",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Wylsacom-stal-sovladelcem-razrabotchika-II-servisov-87819"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "Wylsacom",
+   "asset": "разработчик ИИ-сервисов",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Wylsacom",
+    "asset": "разработчик ИИ-сервисов",
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
+    "похоже на уже описанную сделку g74dbc4b1 (общие слова заголовка: 4) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d88290423",
+   "title": "ВТБ сохраняет планы продажи пакета в «Пулково»",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/VTB-sohranyaet-plany-prodazhi-paketa-v-Pulkovo-87815"
+    ]
+   ],
+   "sum": "15 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-11-20",
+     "title": "Переговоры",
+     "note": "\"Позиция ВТБ по продаже пакета в \"Пулково\" была озвучена председателем правления на ВЭФ-2025, и с тех пор она не изменилась: готовность и желание продать этот пакет есть\", - заявил гендиректор \"ВТБ инфраструктурный холдинг\" Антон Новиков в кулуарах форума…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/VTB-sohranyaet-plany-prodazhi-paketa-v-Pulkovo-87815"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g67cacd7e (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d34423503",
+   "title": "Крупный акционер Совкомбанка вышел из капитала после продажи 2,1% акций",
+   "date": "2026-11-17",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Krupnyj-akcioner-Sovkombanka-vyshel-iz-kapitala-posle-prodazhi-21-akcij-87795"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43814889",
+   "title": "Марочко: ТЦК предлагают компаниям «выкупить» подлежащих мобилизации сотрудников",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/armiya-i-opk/28367633"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87406103",
+   "title": "Эксперт Гетман предупредила о фальсификации при покупке икры на маркетплейсах",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28367455"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67454538",
+   "title": "L'Oreal ведет переговоры о приобретении большей части акций Giorgio Armani",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/l-oreal-vedet-peregovory-o-priobretenii-bolshej-chasti-aktsij-giorgio-armani-89002.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-11-30",
+     "title": "Переговоры",
+     "note": "Наследники могут выкупить оставшуюся часть",
+     "source": [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/l-oreal-vedet-peregovory-o-priobretenii-bolshej-chasti-aktsij-giorgio-armani-89002.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d61168535",
+   "title": "Песков назвал возможные сроки нового раунда переговоров РФ, США и Украины",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/11/30/76799246/"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d69098493",
+   "title": "Песков назвал возможные сроки нового раунда переговоров с Украиной и США",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261130/peskov-2134797642.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01634085",
+   "title": "«Американские горки» рынка новостроек: как новые условия по «семейке» обвалили продажи в Татарстане",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/article/717025"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d06971127",
+   "title": "Стало известно, что выгоднее — покупка или аренда машино-места",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/11/27/29841913.shtml"
+    ]
+   ],
+   "sum": "2,5 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84340769",
+   "title": "Кремль раскрыл возможные сроки нового раунда переговоров по Украине",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/11/30/kreml-raskryl-vozmozhnye-sroki-novogo-raunda-peregovorov-po-ukraine/"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71743964",
+   "title": "Жительница ХМАО пойдет под суд за покупку диплома об окончании вуза",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053148491"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d30897598",
+   "title": "В Кремле назвали возможные сроки проведения нового раунда переговоров по Украине",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053148470"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d40867184",
+   "title": "Петербург вошел в тройку регионов России по продажам препаратов для похудения",
+   "date": "2026-11-29",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/spb/2026/11/29/peterburg-voshel-v-trojku-regionov-rossii-po-prodazham-preparatov-dlya-pohudeniya"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-29",
+     "title": "Сделка завершена",
+     "note": "Санкт-Петербург занял третье место в России по продажам отечественных препаратов на основе веществ, которые применяют для лечения диабета и снижения веса. За первые десять месяцев 2026 года в городе продали около 1 млн упаковок. Такие данные приводит Центр…",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/szfo/news/spb/2026/11/29/peterburg-voshel-v-trojku-regionov-rossii-po-prodazham-preparatov-dlya-pohudeniya"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Фармацевтика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d94984692",
+   "title": "Перекрестные отцы. Как дорожный клан, попавший под национализацию, зарабатывал миллиарды на Челябинской области",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:74.ru",
+     "https://74.ru/text/business/2026/11/30/76787066/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g93c93cbc (общие редкие слова: дорожн, челяби) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d57667525",
+   "title": "Из интервью основателя Gloria Jeans Владимира Мельникова изданию Forbes: о выходе из производственных активов и трансформации бизнеса. О продаже производственных активов Вопрос: Вы продали большую час",
+   "date": "2026-11-29",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7631"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-29",
+     "title": "Сделка завершена",
+     "note": "Из интервью основателя Gloria Jeans Владимира Мельникова изданию Forbes: о выходе из производственных активов и трансформации бизнеса. О продаже производственных активов Вопрос: Вы продали большую часть фабрик Gloria Jeans. Почему компания отказалась от…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7631"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "большую час",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "большую час",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d26782994",
+   "title": "Настроили, а продать не могут? Что творится на рынке недвижимости Екатеринбурга и чего ждать дальше",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/realty/2026/11/30/76779075/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19500047",
+   "title": "В первом элитном доме Екатеринбурга выставили на продажу квартиру с очень дорогим ремонтом",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/realty/2026/11/30/76799201/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12582360",
+   "title": "«Тюменцы перестали брать жилье на стадии котлованов»: смотрим, как плохо распродаются новостройки",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:72.ru",
+     "https://72.ru/text/realty/2026/11/30/76798470/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d42482058",
+   "title": "Кто быстрее купит однушку? Башкирия неожиданно обошла Татарстан",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ufa1.ru",
+     "https://ufa1.ru/text/realty/2026/11/30/76799311/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "однушку? Башкирия неожиданно обошла Татарстан",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "однушку? Башкирия неожиданно обошла Татарстан",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d21351210",
+   "title": "Продаётся книга Поля Лафарга «Литературно-критические статьи», изданная 90 лет назад",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:krasrab.ru",
+     "https://krasrab.ru/news/kultura/60749"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}
