@@ -13624,3 +13624,20 @@ def test_seizure_post_has_no_buyer_and_seller_lines(base):
     # страховка проверки перед отправкой
     bad = "<b>Завод обращен в доход государства</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Предмет:</b> Завод\n<b>Статус:</b> Закрыта"
     assert any("изъяти" in p for p in check_post.check(bad))
+
+
+def test_enrich_does_not_close_an_ipo_card_again_or_make_the_issuer_its_buyer():
+    """IPO GloraX (g6206d0f7), 30 ноября 2026: новость «„Глоракс“ выкупил 18,8 млн
+    акций в рамках обещанной при IPO оферты» предлагала карточке размещения
+    покупателем самого эмитента и этап «Сделка завершена» с датой статьи, хотя
+    размещение закрыто годом раньше."""
+    import enrich
+    comps = {"gglx": {"name": "Глоракс"}}
+    deal = {"id": "dipo1", "title": "Девелопер GloraX провел IPO на Московской бирже", "type": "IPO",
+            "kind": "ipo", "status": "Закрыта", "date": "2025-10-31", "target": "gglx", "buyer": None,
+            "src": [["Ведомости", "https://v.example/offer"]],
+            "events": [{"kind": "announced", "date": "2026-10-21", "title": "Оферта размещена"}]}
+    item = {"title": "«Глоракс» выкупил 18,8 млн акций в рамках обещанной при IPO оферты",
+            "url": "https://v.example/offer", "date": "2026-11-30", "source_id": "web:v.example"}
+    props = enrich.proposals(deal, item, {}, comps)
+    assert [p for p in props if p[0] in ("event", "buyer", "buyer_name", "party_evidence")] == [], props
