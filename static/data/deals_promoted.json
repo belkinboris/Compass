@@ -243879,11 +243879,15 @@
     [
      "Интерфакс",
      "https://www.interfax.ru/business/1078186"
+    ],
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/business/1132293"
     ]
    ],
    "from_ingest": true,
    "eco": {
-    "sum": "—",
+    "sum": "895 млн ₽",
     "share": "49% акций АО «Аэромар».",
     "val": "—",
     "target_fin": "Выручка «Аэромара» по РСБУ за 2024 год — 19,4 млрд ₽, рост на 37%. При этом компания ушла в чистый убыток более 511 млн ₽, хотя годом ранее получила прибыль 63 млн ₽. Судя по отчетности, результат ухудшили выросшая себестоимость продаж и увеличившиеся управленческие и коммерческие расходы. В штате на конец 2021 года было почти 4 тыс. человек.",
@@ -243984,12 +243988,12 @@
      "card_hash": "e8b4903b2b81"
     },
     "price": {
-     "value_rub": null,
-     "meaning": "undisclosed",
+     "value_rub": 895000000.0,
+     "meaning": "disclosed",
      "scope": "unknown",
-     "basis": "unknown",
-     "card_hash": "529698fcab44",
-     "any_rub": null
+     "basis": "rule",
+     "card_hash": "92435c5f8530",
+     "any_rub": 895000000.0
     },
     "date": {
      "value": "2026-09-01",
@@ -244023,15 +244027,15 @@
      "purchase_sums": false,
      "top_purchases": false,
      "multiple_text": false,
-     "all_sums": false
+     "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_disclosed",
-     "top_purchases": "price_not_disclosed",
-     "multiple_text": "price_not_disclosed",
-     "all_sums": "price_not_disclosed"
+     "purchase_sums": "price_not_read",
+     "top_purchases": "price_not_read",
+     "multiple_text": "price_not_verified",
+     "all_sums": "ok"
     }
    },
    "industries": [
@@ -244053,7 +244057,26 @@
    ],
    "reread": "2026-11-02",
    "reread_hash": "456cd54e4b43.1d232d",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "fact_log": [
+    {
+     "field": "sum",
+     "new": "895 млн ₽",
+     "quote": "Выкуп у структуры Lufthansa 49% в «Аэромаре» обошелся «Аэрофлоту» в 895 млн рублей",
+     "url": "https://www.interfax.ru/business/1132293",
+     "by": "card_news",
+     "date": "2026-11-30"
+    },
+    {
+     "field": "eco.sum",
+     "new": "895 млн ₽",
+     "quote": "Выкуп у структуры Lufthansa 49% в «Аэромаре» обошелся «Аэрофлоту» в 895 млн рублей",
+     "url": "https://www.interfax.ru/business/1132293",
+     "by": "card_news",
+     "date": "2026-11-30"
+    }
+   ],
+   "sum": "895 млн ₽"
   },
   {
    "id": "g0ff8c5c4",
