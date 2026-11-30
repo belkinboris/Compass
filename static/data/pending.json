@@ -48,6 +48,10 @@
     [
      "Retailer.ru",
      "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9145350"
     ]
    ],
    "from_ingest": true,
@@ -68,28 +72,29 @@
     "terms": "—"
    },
    "sum": "9,3 млрд ₽",
-   "seller": "«Парус»",
-   "asset": "пять торговых центров",
+   "seller": "ЗПИФ «ПАРУС — Место встречи»",
+   "asset": "Районные центры «Орион», «Бирюсинка», «Экран», «Прага» и «Янтарь»",
    "seller_src": "text",
    "party_evidence": {
     "target": [
      {
-      "value": "пять торговых центров",
+      "value": "Районные центры «Орион», «Бирюсинка», «Экран», «Прага» и «Янтарь»",
       "field": "asset",
-      "method": "explicit_news_title",
+      "method": "human_review",
       "url": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
      }
     ],
     "seller": [
      {
-      "value": "«Парус»",
+      "value": "ЗПИФ «ПАРУС — Место встречи»",
       "field": "seller",
-      "method": "explicit_news_title",
+      "method": "human_review",
       "url": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
      }
     ]
    },
-   "pending_since": "2026-11-30T06:23:32+00:00"
+   "pending_since": "2026-11-30T06:23:32+00:00",
+   "reviewed": "2026-11-30"
   }
  ]
 }
