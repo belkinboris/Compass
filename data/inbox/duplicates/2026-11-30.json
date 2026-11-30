@@ -42,6 +42,90 @@
     "needs_review": true
    },
    "queued": "2026-11-30"
+  },
+  {
+   "key": "https://1prime.ru/20261130/aktsii-875671317.html::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие редкие слова: 44, glorax, рублей",
+   "draft": {
+    "draft_id": "d96701339",
+    "title": "Glorax выкупил 18,8 миллиона акций на 1,44 миллиарда рублей",
+    "date": "2026-11-30",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261130/aktsii-875671317.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-30",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261130/aktsii-875671317.html"
+      ]
+     }
+    ],
+    "buyer_name": "Glorax",
+    "asset": "18,8 миллиона акций на 1,44 миллиарда рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Glorax",
+     "asset": "18,8 миллиона акций на 1,44 миллиарда рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-30"
+  },
+  {
+   "key": "https://realty.ria.ru/20261130/aktsii-2134950655.html::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие редкие слова: glorax, акции, рублей",
+   "draft": {
+    "draft_id": "d14697097",
+    "title": "Glorax выкупил акции на 1,4 млрд рублей по оферте, объявленной в рамках IPO",
+    "date": "2026-11-30",
+    "src": [
+     [
+      "web:realty.ria.ru",
+      "https://realty.ria.ru/20261130/aktsii-2134950655.html"
+     ]
+    ],
+    "sum": "1,4 млрд ₽",
+    "type": "IPO",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-30",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:realty.ria.ru",
+       "https://realty.ria.ru/20261130/aktsii-2134950655.html"
+      ]
+     }
+    ],
+    "buyer_name": "Glorax",
+    "asset": "на 1,4 млрд рублей по оферте, объявленной в рамках IPO",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Glorax",
+     "asset": "на 1,4 млрд рублей по оферте, объявленной в рамках IPO",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-30"
   }
  ]
 }
