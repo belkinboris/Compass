@@ -861,6 +861,261 @@
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
+  },
+  {
+   "draft_id": "d27525196",
+   "title": "ЦИАН сформировал комитет для оценки предложения «Т-Технологий» о выкупе акций",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9145698"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51558343",
+   "title": "Расходы американцев на онлайн-покупки в «черную пятницу» достигли нового рекорда",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132240"
+    ]
+   ],
+   "sum": "$13,1 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29205138",
+   "title": "Шопинг-агенты тратят на покупки больше людей",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/shoping-agenty-tratyat-na-pokupki-bolshe-lyudej-89013.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d42592501",
+   "title": "Суд обратил в доход государства имущество экс-премьера Кузбасса Телегина",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261130/telegin-875658622.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87319711",
+   "title": "Japan Tobacco может объединиться с Altria для покупки Imperial Brands",
+   "date": "2026-11-29",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/japan-tobacco-mozhet-obedinitsya-s-altria-dlya-pokupki-imperial-brands-29-noyabrya-2026-285054/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Пищепром и напитки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d60362452",
+   "title": "Суд обратил в доход государства семь дорожных компаний Челябинской области",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/11/30/sud-obratil-v-dohod-gosudarstva-sem-dorozhnyh-kompanij-chelyabinskoj-oblasti/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g93c93cbc (общие слова заголовка: 4) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d92660419",
+   "title": "Суд обратил в доход государства имущество экс-главы правительства Кузбасса",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261130/telegin-2134836624.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21189093",
+   "title": "Готовность россиян отказаться от покупки жилья из-за соседей оценили",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/11/30/gotovnost-rossiyan-otkazatsya-ot-pokupki-zhilya-iz-za-sosedey-otsenili/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35051759",
+   "title": "Бывший корпус детской больницы в Ярославле продают за 1,5 млн",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/yaroslavl/2026/11/30/byvshij-korpus-detskoj-bolniczy-v-yaroslavle-prodayut-za-15-mln"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
