@@ -36,6 +36,60 @@
     "title": "Александр Цыбань сократил долю в «Выборе» до 10,8%"
    },
    "hold_reason": "Похоже, это не сделка, а перераспределение долей внутри семьи. В застройщика «Выбор» (Воронеж) через увеличение уставного капитала вошло ООО «Трансмет» с 46%, доля Александра Цыбаня снизилась с 20% до 10,8%. Но «Трансмет» принадлежит ООО «Капитал», а оно — Алине Цыбань и ее же «СК „Выбор“», у которой и раньше было 80% застройщика. Стороннего покупателя нет. Берем такое в базу или снимаем?"
+  },
+  {
+   "id": "gff8d6ce7",
+   "date": "2026-11-30",
+   "title": "«Парус» продаст пять торговых центров",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Retailer.ru",
+     "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "9,3 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "9,3 млрд ₽",
+   "seller": "«Парус»",
+   "asset": "пять торговых центров",
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "пять торговых центров",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
+     }
+    ],
+    "seller": [
+     {
+      "value": "«Парус»",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/"
+     }
+    ]
+   },
+   "pending_since": "2026-11-30T06:23:32+00:00"
   }
  ]
 }
