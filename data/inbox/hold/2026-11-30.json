@@ -125,6 +125,62 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d13363296",
+   "title": "Оружие и «Лирика». В Петербурге осудили четверых за попытку продать 28 тысяч капсул",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/11/30/76801215/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d32814077",
+   "title": "Россияне рассказали, какие продукты покупают в поездках по стране",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/rossiyane-rasskazali-kakie-produkty-pokupayut-v-poezdkakh-po-strane-30-noyabrya-2026-285109/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "в поездках по стране",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "в поездках по стране",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
   }
  ]
 }
