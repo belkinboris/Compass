@@ -30,46 +30,6 @@
    ]
   },
   {
-   "draft_id": "d24609402",
-   "title": "Politico узнала о намерении инвесторов купить 80% акций TikTok в Европе",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b0d47c80388c2b3e9bad9f4"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-11-30",
-     "title": "Переговоры",
-     "note": "Инвесторы из пяти стран готовы приобрести 70&ndash;80% акций европейского бизнеса TikTok примерно за &euro;25 млрд.",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/rbcfreenews/6b0d47c80388c2b3e9bad9f4"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
    "draft_id": "d76072882",
    "title": "Наследники Армани могут выкупить часть подлежащих продаже акций Armani",
    "date": "2026-11-30",
@@ -234,6 +194,64 @@
    ]
   },
   {
+   "draft_id": "d92008324",
+   "title": "Брокеров предложили штрафовать за превращение инвестиций в азартную игру",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/brokerov-predlozhili-shtrafovat-za-prevrashhenie-investitsij-v-azartnuyu-igru/"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Рынок ценных бумаг",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d26630316",
+   "title": "CORE.XP: инвестиции в коммерческую недвижимость в 2026 году упадут на 38%",
+   "date": "2026-11-30",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261130/investitsii-2134906433.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
    "draft_id": "d73705824",
    "title": "VitrA: каждый третий россиянин покупает сантехнику онлайн",
    "date": "2026-11-30",
@@ -262,119 +280,6 @@
    ]
   },
   {
-   "draft_id": "d58198120",
-   "title": "«Южуралзолото» рассмотрит покупку долей в других компаниях через «Соврудник»",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/11/30/yuzhuralzoloto-rassmotrit-pokupku-dolej-v-drugih-kompaniyah-cherez-sovrudnik/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71539914",
-   "title": "Бывший белорусский «Макдоналдс» выйдет на российский рынок",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/11/30/byvshiy-belorusskiy-makdonalds-vyydet-na-rossiyskiy-rynok/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d32046712",
-   "title": "Дочь Ходорковского избавилась от элитного особняка в Лондоне",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/11/30/doch-hodorkovskogo-izbavilas-ot-elitnogo-osobnyaka-v-londone/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50849060",
-   "title": "Какую шапку купить на зиму 2027 — от ушанки до капора: гайд по основным видам",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/articles/1053148503"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
    "draft_id": "d50901656",
    "title": "Россияне стали меньше занимать на покупку жилья",
    "date": "2026-11-30",
@@ -400,35 +305,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d78802399",
-   "title": "Расходы на покупку и аренду машино-места сравнили",
-   "date": "2026-11-30",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/11/30/rashody-na-pokupku-i-arendu-mashino-mesta-sravnili/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
