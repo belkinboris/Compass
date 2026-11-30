@@ -127,13 +127,13 @@
    ]
   },
   {
-   "draft_id": "d13363296",
-   "title": "Оружие и «Лирика». В Петербурге осудили четверых за попытку продать 28 тысяч капсул",
+   "draft_id": "d75034130",
+   "title": "Компаниям в сфере ОПК скорректировали требования покупки ценных бумаг",
    "date": "2026-11-30",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/11/30/76801215/"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28369709"
     ]
    ],
    "sum": null,
@@ -155,13 +155,13 @@
    ]
   },
   {
-   "draft_id": "d32814077",
-   "title": "Россияне рассказали, какие продукты покупают в поездках по стране",
+   "draft_id": "d86714843",
+   "title": "ЦБ приостановит покупку криптовалюты нерезидентами через российских посредников",
    "date": "2026-11-30",
    "src": [
     [
-     "web:retail.ru",
-     "https://www.retail.ru/news/rossiyane-rasskazali-kakie-produkty-pokupayut-v-poezdkakh-po-strane-30-noyabrya-2026-285109/"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/tsb-priostanovit-pokupku-kriptovalyuty-nerezidentami-cherez-rossijskih-posrednikov/"
     ]
    ],
    "sum": null,
@@ -169,17 +169,17 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "в поездках по стране",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "в поездках по стране",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

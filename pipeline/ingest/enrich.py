@@ -405,6 +405,11 @@ def proposals(deal, item, names, comps, match_keys=None):
                         'это значение уже снимали как неверное — не восстанавливаем автоматически'))
             continue
         cid = exact_company_id(guess, comps, match_keys)
+        if cid and role == 'buyer' and cid == deal.get('target'):
+            # Заголовок «X выкупил свои акции» у карточки, где X — предмет
+            # (IPO GloraX `g6206d0f7`, исполнение оферты, 30 ноября 2026):
+            # эмитент не покупатель собственного размещения.
+            continue
         if cid:
             out.append((ref_field, cid, 'добавить', 'однозначно найден профиль компании'))
             ev = evidence_prop(role, guess, item, ref_field)
@@ -529,7 +534,16 @@ def proposals(deal, item, names, comps, match_keys=None):
             terminal_twin = next((e for e in existing_events
                                   if str(e.get('kind') or '') == event_key[0]), None)
         stepped_back, reached = later_stage_reached(deal, existing_events, event)
-        if already_known_stage:
+        # Размещение закрывается в день размещения: карточка IPO уже стоит в
+        # конечном статусе, и новость годом позже не «закрывает» ее второй
+        # раз. IPO GloraX (`g6206d0f7`, 30 ноября 2026): исполнение оферты,
+        # обещанной на размещении, предлагалось этапом «Сделка завершена» с
+        # датой статьи (known_issues/intake.md). Только для IPO: закрытой
+        # карточке M&A без `events` первая новость о закрытии этап дает.
+        already_terminal = (terminal_twin is None and event_key[0] in ('closed', 'cancelled')
+                            and (deal.get('kind') == 'ipo' or deal.get('type') == 'IPO')
+                            and deal.get('status') == EVENT_STATUS.get(event_key[0]))
+        if already_known_stage or already_terminal:
             pass
         elif stepped_back:
             if reached is not None and event_url and event_url not in {
