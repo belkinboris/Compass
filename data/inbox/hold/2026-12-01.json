@@ -900,6 +900,63 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d40665915",
+   "title": "Центробанк: при продаже акций НСПК 50% прибыли зафиксируют за акционерами",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261201/tsb-875694109.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Финтех",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d49638611",
+   "title": "Нигерийская Dangote привлекла рекордные $2 млрд в ходе IPO",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261201/dangote-875693746.html"
+    ]
+   ],
+   "sum": "$2 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Нигерийская Dangote",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Нигерийская Dangote",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
   }
  ]
 }
