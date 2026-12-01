@@ -42,6 +42,37 @@
     "needs_review": true
    },
    "queued": "2026-12-01"
+  },
+  {
+   "key": "https://ria.ru/20261201/vtb-2135125553.html::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие слова заголовка: 7",
+   "draft": {
+    "draft_id": "d73133213",
+    "title": "ВТБ вложил более 800 миллиардов рублей в развитие экономики Арктики",
+    "date": "2026-12-01",
+    "src": [
+     [
+      "web:ria.ru",
+      "https://ria.ru/20261201/vtb-2135125553.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "ВТБ",
+    "asset": "развитие экономики Арктики",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ВТБ",
+     "asset": "развитие экономики Арктики",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-01"
   }
  ]
 }
