@@ -883,6 +883,62 @@
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
+  },
+  {
+   "draft_id": "d37218085",
+   "title": "В «Этажах» рассказали о размере скидки при покупке квартиры с плохими соседями",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28370903"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d26296146",
+   "title": "Юрист Алешкин рассказал о схеме мошенников с фиктивными сайтами продажи елок",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28370893"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
