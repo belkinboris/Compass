@@ -626,17 +626,17 @@
    ]
   },
   {
-   "draft_id": "d23296638",
-   "title": "Минпромторг назвал штатной работу переданных во временное управление ритейлеров",
+   "draft_id": "d69067803",
+   "title": "Набиуллина допустила первичное размещение акций НСПК на рынке",
    "date": "2026-12-01",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1132497"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/01/1416937-razmeschenie-aktsii-nspk"
     ]
    ],
    "sum": null,
-   "type": "Временное управление",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -647,94 +647,37 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g7994f736 (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d87545053",
-   "title": "В Москве продали более 140 тыс. новых автомобилей за 10 месяцев",
-   "date": "2026-12-01",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2211198/2026-12-01/v-moskve-prodali-bolee-140-tys-novykh-avtomobilei-za-10-mesiatcev"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-01",
-     "title": "Сделка завершена",
-     "note": "В январе—октябре 2026 года в Москве зарегистрировали почти 142 тыс. новых легковых автомобилей. Это на 6,2% больше, чем за аналогичный период прошлого года. Такие данные в своем Telegram-канале 1 декабря привел директор аналитического агентства «Автостат»…",
-     "source": [
-      "web:iz.ru",
-      "https://iz.ru/2211198/2026-12-01/v-moskve-prodali-bolee-140-tys-novykh-avtomobilei-za-10-mesiatcev"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "более 140 тыс. новых автомобилей",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "более 140 тыс. новых автомобилей",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d00635572",
-   "title": "«АвтоВАЗ» начал официальные продажи кроссоверов Lada Azimut",
-   "date": "2026-12-01",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261201/avtovaz-875688356.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Финтех",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d08988367",
-   "title": "Россиянам назвали лучший момент для покупки авто зимой",
+   "draft_id": "d17649589",
+   "title": "SPO «Аэрофлота» и «Совкомфлота» запланированы на 2027 год",
    "date": "2026-12-01",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/01/rossiyanam-nazvali-luchshiy-moment-pokupki-avto-zimoy/"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132683"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-01",
+     "title": "Переговоры",
+     "note": "Продажи части госпакетов \"Аэрофлота\" и \"Совкомфлота\" в рамках SPO запланированы на следующий год, сообщил вице-премьер - министр финансов Антон Силуанова.\"Мы на следующий год планируем продать часть компаний.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1132683"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
