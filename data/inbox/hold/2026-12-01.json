@@ -626,41 +626,13 @@
    ]
   },
   {
-   "draft_id": "d44302358",
-   "title": "МСП моногородов привлекли более 824 млн рублей льготной поддержки",
+   "draft_id": "d69067803",
+   "title": "Набиуллина допустила первичное размещение акций НСПК на рынке",
    "date": "2026-12-01",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28371763"
-    ]
-   ],
-   "sum": "824 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "МСП моногородов",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "МСП моногородов",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d54885494",
-   "title": "ЦБ не исключил размещение акций НСПК на бирже",
-   "date": "2026-12-01",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28371915"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/01/1416937-razmeschenie-aktsii-nspk"
     ]
    ],
    "sum": null,
@@ -682,13 +654,13 @@
    ]
   },
   {
-   "draft_id": "d88560256",
-   "title": "Набиуллина видит интерес инвесторов к IPO",
+   "draft_id": "d55259234",
+   "title": "Набиуллина допустила возможность проведения IPO оператора карт «Мир»",
    "date": "2026-12-01",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28371899"
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/01/12/2026/6adb4a5f9a79473f2c3a3bfd"
     ]
    ],
    "sum": null,
@@ -706,18 +678,95 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d78440246",
-   "title": "ЦБ готовится к продаже части акций НСПК участникам рынка",
+   "draft_id": "d30538153",
+   "title": "«Автоваз» планирует продать в России более 30 тыс. автомобилей в декабре",
    "date": "2026-12-01",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28371897"
+     "https://tass.ru/ekonomika/28372329"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-01",
+     "title": "Переговоры",
+     "note": "Глава компании Максим Соколов отметил, что декабрь - это самый активный и предновогодний месяц",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28372329"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92500302",
+   "title": "АвтоВАЗ планирует продать более 30 тысяч машин Lada в декабре",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261201/lada-875696471.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-01",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261201/lada-875696471.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Автопром",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d42376225",
+   "title": "ЦБ готов при продаже акций НСПК направить половину прибыли акционерам",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261201/tsb-2135097472.html"
     ]
    ],
    "sum": null,
@@ -739,13 +788,71 @@
    ]
   },
   {
-   "draft_id": "d03718170",
-   "title": "Сбербанк выставил на продажу долги уральского нефтетрейдера на 2,5 млрд рублей",
+   "draft_id": "d53899347",
+   "title": "Орешкин об инвестициях в ИИ: «Не надо участвовать в безумных гонках бюджетов»",
    "date": "2026-12-01",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/01/sberbank-vystavil-na-prodazhu-dolgi-uralskogo-neftetrejdera-na-25-mlrd-rublej/"
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717132"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d74373911",
+   "title": "Орешкин призвал отказаться от слепых инвестиций в искусственный интеллект",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/1/oreshkin-vystupil-protiv-neopravdannyh-trat-na-iskusstvennyj-intellekt"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d51325892",
+   "title": "Эксперт назвал удачные и неудачные месяцы для покупки квартиры",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/1/ekspert-nazval-udachnye-i-neudachnye-mesyaczy-dlya-pokupki-kvartiry"
     ]
    ],
    "sum": null,
@@ -760,20 +867,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Банки",
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d34639863",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "draft_id": "d17498585",
+   "title": "Красивая коробка, а внутри желе и карамельки. Какие новогодние подарки продают в Тюмени и за сколько — обзор",
    "date": "2026-12-01",
    "src": [
     [
-     "web:techcrunch.com",
-     "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+     "web:72.ru",
+     "https://72.ru/text/winter/2026/12/01/76800756/"
     ]
    ],
    "sum": null,
@@ -791,8 +898,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

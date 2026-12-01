@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-01",
+ "items": [
+  {
+   "key": "https://1prime.ru/20261201/poklonka-875695777.html::gmru-vim-poklonka",
+   "candidate_id": "gmru-vim-poklonka",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d77372698",
+    "title": "ЗПИКФ «ВИМ Недвижимость» приобрел деловой квартал «Поклонка Плейс»",
+    "date": "2026-12-01",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261201/poklonka-875695777.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-01",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261201/poklonka-875695777.html"
+      ]
+     }
+    ],
+    "buyer_name": "ЗПИКФ «ВИМ Недвижимость»",
+    "asset": "деловой квартал «Поклонка Плейс»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ЗПИКФ «ВИМ Недвижимость»",
+     "asset": "деловой квартал «Поклонка Плейс»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-01"
+  }
+ ]
+}
