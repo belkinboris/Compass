@@ -2,6 +2,32 @@
  "updated": "2026-12-01",
  "signals": [
   {
+   "id": "scbcfbf97f",
+   "company_id": "g28ff15bb",
+   "date": "2026-12-01",
+   "kind": "sell",
+   "summary": "Сбербанк — готовит продажу части бизнеса",
+   "source": [
+    "abn.agency",
+    "https://abn.agency/2026/12/01/sberbank-vystavil-na-prodazhu-dolgi-uralskogo-neftetrejdera-na-25-mlrd-rublej/"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
+   "id": "s362b11d98",
+   "company_id": "gc6e1e175",
+   "date": "2026-12-01",
+   "kind": "for_sale",
+   "summary": "НСПК — компанию или долю в ней готовят к продаже",
+   "source": [
+    "tass.ru",
+    "https://tass.ru/ekonomika/28371897"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
    "id": "s8f3ef79a9",
    "company_id": "g163cfc8b",
    "date": "2026-11-30",
