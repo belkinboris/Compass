@@ -444,6 +444,178 @@
    "shown_hash": "7b50ec030264.a3cf03",
    "post_draft_sent": true,
    "post_preview": "<b>Александр Тимофеев проинвестировал в проект «Уберемонт» 33,6 млн ₽</b>\n\n<b>Инвестор:</b> Александр Тимофеев — основатель и управляющий партнер FPI Innovation Fund.\n<b>Предмет:</b> Уберемонт\n<b>Сумма:</b> 33,6 млн ₽\n<b>Статус:</b> Закрыта · ноябрь 2026\n<b>Отрасль:</b> ИТ и интернет\n\n<b>Источник:</b> <a href=\"https://t.me/rusven/7882\">Телеграм-канал: Русский Венчур</a>\nЕще 3 источника — в карточке сделки\n\n#технологии #ИТ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gde630f71\">карточке сделки</a>"
+  },
+  {
+   "id": "gbb0952e8",
+   "date": "2026-12-01",
+   "title": "ЛСР вложила 100 млн рублей в реставрацию дома Мельникова в Москве",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "РИА Недвижимость",
+     "https://realty.ria.ru/20261201/lsr-2135102519.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "100 млн ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "100 млн ₽",
+   "buyer_name": "ЛСР",
+   "asset": "реставрация дома Мельникова в Москве",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ЛСР",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261201/lsr-2135102519.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "реставрация дома Мельникова в Москве",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261201/lsr-2135102519.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-01T09:54:35+00:00"
+  },
+  {
+   "id": "g9f25d6ad",
+   "date": "2026-12-01",
+   "title": "«Альфа-Капитал» первым среди УК купил биткоин на Московской бирже",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/01/alfa-kapital-pervym-sredi-uk-kupil-bitkoin-na-moskovskoj-birzhe/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "«Альфа-Капитал» первым среди УК",
+   "asset": "биткоины на Московской бирже",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-01",
+     "title": "Сделка завершена",
+     "note": "Управляющая компания «Альфа-Капитал» провела первую сделку с криптовалютой на Московской бирже после запуска торгов цифровыми активами 1 декабря. Компания приобрела биткоин в интересах клиента — юридического лица в рамках стратегии индивидуального…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/01/alfa-kapital-pervym-sredi-uk-kupil-bitkoin-na-moskovskoj-birzhe/"
+     ]
+    }
+   ],
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Альфа-Капитал» первым среди УК",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/01/alfa-kapital-pervym-sredi-uk-kupil-bitkoin-na-moskovskoj-birzhe/"
+     }
+    ],
+    "target": [
+     {
+      "value": "биткоины на Московской бирже",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/01/alfa-kapital-pervym-sredi-uk-kupil-bitkoin-na-moskovskoj-birzhe/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-01T09:54:35+00:00"
+  },
+  {
+   "id": "gca28983f",
+   "date": "2026-12-01",
+   "title": "ВТБ инвестировал в развитие экономики Арктики более 800 миллиардов рублей",
+   "ind": "Не определена",
+   "type": "Инвестиция",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261201/vtb-875697112.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "развитие экономики Арктики более 800 миллиардов рублей",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ВТБ",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261201/vtb-875697112.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "развитие экономики Арктики более 800 миллиардов рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261201/vtb-875697112.html"
+     }
+    ]
+   },
+   "buyer": "gcafc31dc",
+   "pending_since": "2026-12-01T10:54:39+00:00"
   }
  ]
 }
