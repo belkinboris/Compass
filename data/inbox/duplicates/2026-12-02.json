@@ -73,6 +73,68 @@
     "needs_review": true
    },
    "queued": "2026-12-02"
+  },
+  {
+   "key": "https://www.interfax.ru/russia/1132907::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "по всей базе: та же сторона и редкое слово: вложил",
+   "draft": {
+    "draft_id": "d39284417",
+    "title": "Недропользователи в 2026 г. вложили в геологоразведку 400 млрд руб., государство - 28 млрд руб.",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:interfax.ru",
+      "https://www.interfax.ru/russia/1132907"
+     ]
+    ],
+    "sum": "400 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Недропользователи в 2026 г.",
+    "asset": "геологоразведка 400 млрд руб., государство - 28 млрд руб.",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Недропользователи в 2026 г.",
+     "asset": "геологоразведка 400 млрд руб., государство - 28 млрд руб.",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-02"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28377321::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: вложил, рублей",
+   "draft": {
+    "draft_id": "d31828507",
+    "title": "Частные компании вложили больше 400 млрд рублей в геологоразведку в 2026 году",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28377321"
+     ]
+    ],
+    "sum": "400 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Частные компании",
+    "asset": "геологоразведка в 2026 году",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Частные компании",
+     "asset": "геологоразведка в 2026 году",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-02"
   }
  ]
 }
