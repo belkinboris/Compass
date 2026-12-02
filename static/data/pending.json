@@ -445,59 +445,6 @@
    "shown_hash": "7b50ec030264.a3cf03",
    "post_draft_sent": true,
    "post_preview": "<b>Александр Тимофеев проинвестировал в проект «Уберемонт» 33,6 млн ₽</b>\n\n<b>Инвестор:</b> Александр Тимофеев — основатель и управляющий партнер FPI Innovation Fund.\n<b>Предмет:</b> Уберемонт\n<b>Сумма:</b> 33,6 млн ₽\n<b>Статус:</b> Закрыта · ноябрь 2026\n<b>Отрасль:</b> ИТ и интернет\n\n<b>Источник:</b> <a href=\"https://t.me/rusven/7882\">Телеграм-канал: Русский Венчур</a>\nЕще 3 источника — в карточке сделки\n\n#технологии #ИТ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gde630f71\">карточке сделки</a>"
-  },
-  {
-   "id": "gf0301bae",
-   "date": "2026-12-02",
-   "title": "«ЭФКО» вложила 9,5 млрд рублей в шоколадное производство в Тульской области",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Абирег",
-     "https://abireg.ru/newsitem/119798-efko-vlozhila-9-5-mlrd-rubley-v-shokoladnoe-proizvodstvo-v-tulskoy-oblasti/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "9,5 млрд ₽",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "9,5 млрд ₽",
-   "asset": "шоколадное производство в Тульской области",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "«ЭФКО»",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/119798-efko-vlozhila-9-5-mlrd-rubley-v-shokoladnoe-proizvodstvo-v-tulskoy-oblasti/"
-     }
-    ],
-    "target": [
-     {
-      "value": "шоколадное производство в Тульской области",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/119798-efko-vlozhila-9-5-mlrd-rubley-v-shokoladnoe-proizvodstvo-v-tulskoy-oblasti/"
-     }
-    ]
-   },
-   "buyer": "g5db3de73",
-   "pending_since": "2026-12-02T07:53:25+00:00"
   }
  ]
 }
