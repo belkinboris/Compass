@@ -7416,7 +7416,7 @@ def test_monthly_digest_tells_the_month_in_human_words_and_links_to_deals(base):
     y, m = _digest_month(base)
     st = monthly_digest.stats(base, y, m)
     text = monthly_digest.render(base, y, m)
-    assert monthly_digest.MONTHS_IN[m - 1] in text and str(y) in text
+    assert monthly_digest.MONTHS_GEN[m - 1] in text and str(y) in text
     assert str(st["total"]) in text
     assert text.count("/#/deal/") == len(st["top"]) and st["top"], text[:400]
     # Число называет свое множество — закрытые сделки (владелец, 2 ноября 2026);
@@ -7560,7 +7560,7 @@ def test_monthly_digest_actually_goes_to_the_channel_with_buttons(monkeypatch, t
 
     assert len(fake.calls) == 1, "в канал ушло не одно сообщение (сводка)"
     _url, body = fake.calls[0]
-    assert monthly_digest.MONTHS_IN[m - 1] in body["text"]
+    assert monthly_digest.MONTHS_GEN[m - 1] in body["text"]
     assert body["reply_markup"]["inline_keyboard"], "сводка ушла без кнопок"
     saved = json.loads(tmp_data.read_text(encoding="utf-8"))
     assert saved["telegram_digests"][key]["message_id"] == 555
@@ -13641,3 +13641,24 @@ def test_enrich_does_not_close_an_ipo_card_again_or_make_the_issuer_its_buyer():
             "url": "https://v.example/offer", "date": "2026-11-30", "source_id": "web:v.example"}
     props = enrich.proposals(deal, item, {}, comps)
     assert [p for p in props if p[0] in ("event", "buyer", "buyer_name", "party_evidence")] == [], props
+
+
+def test_monthly_digest_uses_deals_chosen_by_the_owner_when_none_pass_the_strict_check():
+    """2 декабря 2026, сводка за ноябрь: ни одна закрытая сделка месяца не прошла
+    строгий допуск к «крупнейшим», и сводка молча не вышла. Владелец назвал сделки
+    сам — `telegram_digests[месяц].owner_top`; допуск «Аналитики» при этом не меняется."""
+    def deal(i, rub):
+        return {"id": i, "title": "Сделка " + i, "date": "2030-05-10", "status": "Закрыта", "sum": "%d млн ₽" % (rub / 1e6),
+                "ind": "ИТ и интернет", "facts": {"admitted": {"top_purchases": False, "purchase_sums": False},
+                                                   "price": {"value_rub": rub}}}
+    deals = [deal("g%d" % k, (k + 1) * 1e8) for k in range(10)]
+    base = {"deals": deals, "companies": {}}
+    assert not monthly_digest.enough(monthly_digest.stats(base, 2030, 5))
+    base["telegram_digests"] = {"2030-05": {"owner_top": ["g9", "g3", "нет-такой"]}}
+    st = monthly_digest.stats(base, 2030, 5)
+    assert [d["id"] for d in st["top"]] == ["g9", "g3"] and monthly_digest.enough(st)
+    text = monthly_digest.render(base, 2030, 5)
+    assert text.startswith("📊 <b>Сделки мая 2030</b>") and text.count("/#/deal/") == 2
+    assert monthly_digest.admitted_price(deals[9], "top_purchases") is None
+    deals[9]["title"] = "Фонд купил долю в холдинге за 1,2 млрд ₽"
+    assert "холдинге</a> — " in monthly_digest.render(base, 2030, 5)

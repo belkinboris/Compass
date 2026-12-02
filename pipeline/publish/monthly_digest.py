@@ -64,6 +64,10 @@ MONTHS_IN = ('январе', 'феврале', 'марте', 'апреле', 'м
              'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре')
 MONTHS_NOM = ('январь', 'февраль', 'март', 'апрель', 'май', 'июнь',
               'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь')
+# Родительный — заголовок «Сделки ноября 2026» (владелец, 2 декабря 2026, образец
+# его правки октябрьской сводки).
+MONTHS_GEN = ('января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
+              'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря')
 
 TOP_DEALS = 3   # владелец, 2 ноября 2026: в его тексте сводки — три
 TOP_INDUSTRIES = 3
@@ -135,6 +139,15 @@ def stats(base, year, month):
     priced = [(v, d) for v, d in priced if v]
     tops = [(admitted_price(d, 'top_purchases'), d) for d in cur]
     tops = sorted(((v, d) for v, d in tops if v), key=lambda t: -t[0])[:TOP_DEALS]
+    # Выбор владельца (2 декабря 2026, сводка за ноябрь): ни одна сделка месяца не
+    # прошла строгий допуск к «крупнейшим», и сводка молча не вышла. Владелец сам
+    # назвал сделки для «Самых дорогих» — они записаны в состоянии сводки
+    # (`telegram_digests[месяц].owner_top`), а допуск «Аналитики» не тронут.
+    chosen = ((base.get('telegram_digests') or {}).get(month_key(year, month)) or {}).get('owner_top')
+    if chosen:
+        by_id = {d.get('id'): d for d in all_cur}
+        tops = [((((by_id[i].get('facts') or {}).get('price') or {}).get('value_rub') or 0) / 1e9, by_id[i])
+                for i in chosen if i in by_id]
     prev_year, prev_month = (year - 1, 12) if month == 1 else (year, month - 1)
     before = month_deals(deals, prev_year, prev_month)
 
@@ -206,9 +219,10 @@ def render(base, year, month):
     if not enough(st):
         return ''
     esc = format_post.esc
-    mon_in, mon_nom = MONTHS_IN[month - 1], MONTHS_NOM[month - 1]
+    mon_nom = MONTHS_NOM[month - 1]
     n = st['total']
-    lines = ['📊 <b>Рынок слияний и поглощений в %s %d</b>' % (mon_in, year), '']
+    # Заголовок — по правке владельца (2 декабря 2026): «📊 Сделки октября 2026».
+    lines = ['📊 <b>Сделки %s %d</b>' % (MONTHS_GEN[month - 1], year), '']
 
     # Владелец о первой живой сводке (2 сентября 2026): сравнение с прошлым
     # месяцем и «цену назвали в 9 из них — вместе 80 млрд» читателю не нужны
@@ -228,8 +242,12 @@ def render(base, year, month):
         lines.append('<b>Самые дорогие сделки (с раскрытой суммой)</b>')
         lines.append('')
         for i, d in enumerate(st['top'], 1):
+            # Сумма стоит после тире — «за 1,2 млрд ₽» в конце заголовка ее повторял бы
+            # («…за 1,2 млрд ₽ — 1,2 млрд ₽», сводка за ноябрь 2026).
+            title = re.sub(r'\s+за\s+[\d\s,.]+\s*(?:тыс\.|млн|млрд|трлн)?\s*(?:₽|руб\w*)$', '',
+                           d.get('title') or '')
             lines.append('%d. <a href="%s/#/deal/%s">%s</a> — %s'
-                         % (i, SITE, d['id'], esc(d.get('title') or ''), esc(d.get('sum') or '')))
+                         % (i, SITE, d['id'], esc(title), esc(d.get('sum') or '')))
             lines.append('')
 
     if st['industries']:
