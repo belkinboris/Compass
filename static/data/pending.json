@@ -445,6 +445,54 @@
    "shown_hash": "7b50ec030264.a3cf03",
    "post_draft_sent": true,
    "post_preview": "<b>Александр Тимофеев проинвестировал в проект «Уберемонт» 33,6 млн ₽</b>\n\n<b>Инвестор:</b> Александр Тимофеев — основатель и управляющий партнер FPI Innovation Fund.\n<b>Предмет:</b> Уберемонт\n<b>Сумма:</b> 33,6 млн ₽\n<b>Статус:</b> Закрыта · ноябрь 2026\n<b>Отрасль:</b> ИТ и интернет\n\n<b>Источник:</b> <a href=\"https://t.me/rusven/7882\">Телеграм-канал: Русский Венчур</a>\nЕще 3 источника — в карточке сделки\n\n#технологии #ИТ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gde630f71\">карточке сделки</a>"
+  },
+  {
+   "id": "gec4c9db6",
+   "date": "2026-12-02",
+   "title": "«Велком» приобрёл исторический особняк на Покровке | New Retail",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "New Retail",
+     "https://new-retail.ru/novosti/retail/velkom_priobryel_istoricheskiy_osobnyak_na_pokrovke/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "Компания «Велком», российский производитель мясных деликатесов, приобрела исторический особняк площадью 1 175 кв. м на улице Покровке, 10, стр. 2, в Москве.",
+     "source": [
+      "New Retail",
+      "https://new-retail.ru/novosti/retail/velkom_priobryel_istoricheskiy_osobnyak_na_pokrovke/"
+     ]
+    }
+   ],
+   "pending_since": "2026-12-02T09:06:33+00:00",
+   "from_raw": {
+    "draft_id": "d15305505",
+    "title": "«Велком» приобрёл исторический особняк на Покровке | New Retail"
+   }
   }
  ]
 }
