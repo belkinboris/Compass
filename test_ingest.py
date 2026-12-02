@@ -13676,3 +13676,13 @@ def test_a_due_digest_draft_keeps_the_publication_run_going_without_decisions(mo
     assert ship_decisions.digest_draft_rows() == ["СВОДКА      2030-04   черновик еще не отправлен в консоль"]
     monkeypatch.setattr(send_telegram, "plan_digest", lambda *a, **k: (None, None, "уже выходила", []))
     assert ship_decisions.digest_draft_rows() == []
+
+
+def test_a_news_item_like_an_addition_to_a_card_is_not_dropped_unread():
+    """2 декабря 2026: забор отсеивал новость, похожую на дополнение к карточке, как «повтор» по
+    одному заголовку — и новые факты (спецкомитет «Циана», подробности продажи НСПК) терялись."""
+    import raw_screen
+    assert raw_screen.unread_drop_refusal([], "свадьбы, не сделка") == ""
+    assert raw_screen.unread_drop_refusal([("d1", "g1")], "прочитано: нового нет — все факты уже на карточке") == ""
+    refusal = raw_screen.unread_drop_refusal([("d1", "g1")], "повтор")
+    assert refusal.startswith("ОТКАЗ") and "d1 → g1" in refusal and "--nothing-new" in refusal
