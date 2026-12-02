@@ -868,34 +868,6 @@
    ]
   },
   {
-   "draft_id": "d29342607",
-   "title": "ВТБ привлек в 2 млн россиян в ПДС со взносами на сумму 210 млрд рублей",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9148290"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d35476332",
    "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil International",
    "date": "2026-12-02",
@@ -978,34 +950,6 @@
    ]
   },
   {
-   "draft_id": "d65437408",
-   "title": "Прямые инвестиции России в Армению превысили $4 млрд",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2212327/2026-12-02/priamye-investitcii-rossii-v-armeniiu-prevysili-4-mlrd"
-    ]
-   ],
-   "sum": "$4 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Холдинги",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d01899438",
    "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil Int.",
    "date": "2026-12-02",
@@ -1044,34 +988,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d29530894",
-   "title": "Путин рассказал о прямых инвестициях России в Армению",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261202/putin-2135647770.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1154,6 +1070,130 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d25252346",
+   "title": "Bloomberg назвал главную проблему возможного слияния SpaceX и Tesla",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/02/12/2026/6b103fa486f0ec1082b2d424"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d07917819",
+   "title": "В Петербурге доцента приговорили за донаты. В пользу государства конфисковано 3 тысячи рублей",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/02/76806959/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d39192939",
+   "title": "«Циан» 7 декабря рассмотрит предложение «Т-Технологий» о выкупе акций",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/02/czian-7-dekabrya-rassmotrit-predlozhenie-t-tehnologij-o-vykupe-akczij/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35347047",
+   "title": "Ямальцы купили более полумиллиона товаров по сертификату школьника",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261202/yamal-2135668497.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261202/yamal-2135668497.html"
+     ]
+    }
+   ],
+   "buyer_name": "Ямальцы",
+   "asset": "более полумиллиона товаров по сертификату школьника",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Ямальцы",
+    "asset": "более полумиллиона товаров по сертификату школьника",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
