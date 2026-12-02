@@ -204,6 +204,111 @@
    },
    "accepted": "2026-12-02",
    "accepted_hash": "9b3190226f31.8bbb56"
+  },
+  {
+   "id": "g173b33a1",
+   "date": "2026-12-02",
+   "title": "ВТБ вложил в развитие Арктики более 800 млрд рублей",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Абирег",
+     "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "800 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "800 млрд ₽",
+   "asset": "развитие Арктики более 800 млрд рублей",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ВТБ",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
+     }
+    ],
+    "target": [
+     {
+      "value": "развитие Арктики более 800 млрд рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
+     }
+    ]
+   },
+   "buyer": "gcafc31dc",
+   "pending_since": "2026-12-02T10:13:16+00:00"
+  },
+  {
+   "id": "g663c6eae",
+   "date": "2026-12-02",
+   "title": "ЕС постепенно приобретает качество военного союза, заявил Песков",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261202/es-2135477103.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "ЕС постепенно",
+   "asset": "качество военного союза, заявил Песков",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ЕС постепенно",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261202/es-2135477103.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "качество военного союза, заявил Песков",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261202/es-2135477103.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-02T10:13:16+00:00"
   }
  ]
 }

@@ -31,6 +31,48 @@
     "needs_review": true
    },
    "queued": "2026-12-02"
+  },
+  {
+   "key": "https://mergers.ru/news/Fond-Vim-sberezheniya-priobrel-delovoj-kvartal-Poklonka-plejs-87861::gmru-vim-poklonka",
+   "candidate_id": "gmru-vim-poklonka",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d98907688",
+    "title": "Фонд «Вим недвижимость» приобрел деловой квартал «Поклонка плейс»",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Fond-Vim-sberezheniya-priobrel-delovoj-kvartal-Poklonka-plejs-87861"
+     ]
+    ],
+    "sum": "20 млрд ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-02",
+      "title": "Сделка завершена",
+      "note": "Закрытый паевой инвестиционный комбинированный фонд «Вим недвижимость» под управлением компании «Вим сбережения» приобрел деловой квартал «Поклонка плейс» общей площадью 139 000 кв. м, расположенный на Поклонной улице рядом с Кутузовским проспектом. Продавцом…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Fond-Vim-sberezheniya-priobrel-delovoj-kvartal-Poklonka-plejs-87861"
+      ]
+     }
+    ],
+    "buyer_name": "«Вим недвижимость»",
+    "asset": "деловой квартал «Поклонка плейс»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Вим недвижимость»",
+     "asset": "деловой квартал «Поклонка плейс»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-02"
   }
  ]
 }
