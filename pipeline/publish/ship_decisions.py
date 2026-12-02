@@ -191,7 +191,23 @@ def decisions_planned():
     rows = [l.strip() for l in out.splitlines()
             if l.strip().startswith(('ПУБЛИКУЕМ', 'ПРИДЕРЖАНА', 'ВЫКИНУТА', 'В РАБОТУ', 'ОТБРОШЕНА', 'ПОСТ '))]
     rows += stage_decision_rows()
+    rows += digest_draft_rows()
     return rows, out
+
+
+def digest_draft_rows():
+    """Черновик месячной сводки, который пора показать в консоли. Без этой строки
+    прогон без решений заканчивался на «Решений нет» и до send_telegram (там
+    живет сводка) не доходил: черновик уходил, только если в тот же час кто-то
+    нажал кнопку (2 декабря 2026, сводка за ноябрь)."""
+    try:
+        import send_telegram
+        with open(os.path.join(ROOT, 'static', 'data', 'deals_promoted.json'), encoding='utf-8') as f:
+            data = json.load(f)
+        action, key, why, _ = send_telegram.plan_digest(data, [], datetime.now(timezone.utc))
+    except Exception:                                        # noqa: BLE001 — не мешаем решениям
+        return []
+    return ['СВОДКА      %s   %s' % (key, why)] if action == 'draft' else []
 
 
 def stage_decision_rows():

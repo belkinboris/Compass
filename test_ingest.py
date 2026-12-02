@@ -13662,3 +13662,17 @@ def test_monthly_digest_uses_deals_chosen_by_the_owner_when_none_pass_the_strict
     assert monthly_digest.admitted_price(deals[9], "top_purchases") is None
     deals[9]["title"] = "Фонд купил долю в холдинге за 1,2 млрд ₽"
     assert "холдинге</a> — " in monthly_digest.render(base, 2030, 5)
+
+
+def test_a_due_digest_draft_keeps_the_publication_run_going_without_decisions(monkeypatch):
+    """2 декабря 2026: прогон публикации без решений заканчивался на «Решений нет» и до
+    send_telegram (там живет месячная сводка) не доходил — черновик сводки уходил в
+    консоль, только если в тот же час кто-то нажал кнопку."""
+    import importlib.util, pathlib, send_telegram
+    spec = importlib.util.spec_from_file_location("ship_decisions", pathlib.Path("pipeline/publish/ship_decisions.py"))
+    ship_decisions = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ship_decisions)
+    monkeypatch.setattr(send_telegram, "plan_digest", lambda *a, **k: ("draft", "2030-04", "черновик еще не отправлен в консоль", []))
+    assert ship_decisions.digest_draft_rows() == ["СВОДКА      2030-04   черновик еще не отправлен в консоль"]
+    monkeypatch.setattr(send_telegram, "plan_digest", lambda *a, **k: (None, None, "уже выходила", []))
+    assert ship_decisions.digest_draft_rows() == []
