@@ -626,19 +626,30 @@
    ]
   },
   {
-   "draft_id": "d99849411",
-   "title": "Италия одобрила слияние Intesa и Monte Paschi с рядом условий",
+   "draft_id": "d77145757",
+   "title": "Лут заявила о покупке в рамках интервенций порядка 0,25 млн т зерна",
    "date": "2026-12-02",
    "src": [
     [
      "web:interfax.ru",
-     "https://www.interfax.ru/business/1132877"
+     "https://www.interfax.ru/business/1132918"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "Государство в ходе зерновых интервенций к настоящему времени закупило у аграриев в госфонд 0,25 млн тонн зерна.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1132918"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -651,17 +662,17 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d96548400",
-   "title": "В ГД предложили обязать получать согласие на списание средств за невыкуп товара",
+   "draft_id": "d74677315",
+   "title": "В продаже появилась коллекция одежды с цитатами Путина для детей",
    "date": "2026-12-02",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28377151"
+     "https://tass.ru/obschestvo/28377675"
     ]
    ],
    "sum": null,
@@ -683,45 +694,17 @@
    ]
   },
   {
-   "draft_id": "d64514144",
-   "title": "В Петербурге хотят обратить в собственность государства 21 объект «Свидетелей Иеговы»*",
+   "draft_id": "d79377888",
+   "title": "Высокая стоимость кредитов сократила инвестиции в российскую недвижимость",
    "date": "2026-12-02",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/02/76806096/"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/vysokaya-stoimost-kreditov-sokratila-investitsii-v-rossijskuyu-nedvizhimost/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d11313630",
-   "title": "В Эстонии хотят запретить покупку недвижимости гражданами России и Белоруссии",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261202/estonija-875734127.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -739,13 +722,13 @@
    ]
   },
   {
-   "draft_id": "d15431226",
-   "title": "Депутаты предложили согласие покупателя на списание за невыкуп с маркетплейса",
+   "draft_id": "d40313077",
+   "title": "В ГД внесли законопроект о продаже изъятой у коррупционеров земли под застройку",
    "date": "2026-12-02",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261202/gosduma-875732569.html"
+     "web:pravo.ru",
+     "https://pravo.ru/news/267085/"
     ]
    ],
    "sum": null,
@@ -763,7 +746,92 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d53076230",
+   "title": "«АвтоВАЗ» спрогнозировал продажи машин на 2027 год и призвал не ждать чудес",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/02/avtovaz-sprognoziroval-prodazhi-mashin-na-2027-god-i-prizval-ne-zhdat-chudes/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Автопром",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d49449758",
+   "title": "Более чем 80 стартапов Кубани привлекли свыше 600 млн рублей инвестиций",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/ug/news/krasnodar/2026/12/2/bolee-chem-80-startapov-kubani-privlekli-svyshe-600-mln-rublej-investiczij"
+    ]
+   ],
+   "sum": "600 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Более чем 80 стартапов Кубани",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Более чем 80 стартапов Кубани",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g173b33a1 (общие редкие слова: более, рублей) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d57417146",
+   "title": "Производительность за чужой счет: зачем власти привлекают 1,9 млн самозанятых",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/2/proizvoditelnost-za-chuzhoj-schet-zachem-vlasti-privlekayut-19-mln-samozanyatyh"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Производительность за чужой счет: зачем власти",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Производительность за чужой счет: зачем власти",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
