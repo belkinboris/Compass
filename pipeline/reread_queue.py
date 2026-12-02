@@ -151,7 +151,7 @@ def registry_lines(card, data, fetch=None):
             continue
         try:
             info = fetch(cid)
-        except Exception as e:  # сеть недоступна — читающий ищет сам (READING_BRIEF.md, datanewton по ОГРН)
+        except Exception as e:  # сеть недоступна — читающий ищет сам (READING_BRIEF.md, fns_owners.py по ИНН/ОГРН)
             out.append('  %s %s: реестр недоступен (%s)' % (role, comps[cid].get('name'), e))
             continue
         ents = info.get('entities') or []

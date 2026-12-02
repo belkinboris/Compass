@@ -280,6 +280,135 @@
     ]
    },
    "pending_since": "2026-12-02T10:13:16+00:00"
+  },
+  {
+   "id": "g18d29251",
+   "date": "2026-12-02",
+   "title": "Страны ЕС купили российского СПГ на €10 млрд в преддверии запрета на импорт",
+   "ind": "Нефть и газ",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Известия",
+     "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "€10 млрд",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "€10 млрд",
+   "buyer_name": "Страны ЕС",
+   "asset": "российского СПГ на €10 млрд в преддверии запрета на импорт",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "Страны Евросоюза потратили больше €10 млрд на закупку российского сжиженного природного газа (СПГ) в преддверии запрета на импорт российских энергоресурсов, который вступит в силу 1 января 2027 года. Об этом 2 декабря сообщил телеканал Euronews со ссылкой на…",
+     "source": [
+      "Известия",
+      "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Страны ЕС",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
+     }
+    ],
+    "target": [
+     {
+      "value": "российского СПГ на €10 млрд в преддверии запрета на импорт",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
+     }
+    ]
+   },
+   "pending_since": "2026-12-02T12:55:06+00:00"
+  },
+  {
+   "id": "gb913cd5c",
+   "date": "2026-12-02",
+   "title": "Отца осудят в Башкирии — он купил 14-летнему сыну питбайк, на котором тот и погиб",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Ufa1.ru",
+     "https://ufa1.ru/text/transport/2026/12/02/76805920/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Отца осудят в Башкирии — он",
+   "asset": "14-летнему сыну питбайк, на котором тот и погиб",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "«Вовлечение в противоправные действия» — именно под такую статью попал отец",
+     "source": [
+      "Ufa1.ru",
+      "https://ufa1.ru/text/transport/2026/12/02/76805920/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Отца осудят в Башкирии — он",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://ufa1.ru/text/transport/2026/12/02/76805920/"
+     }
+    ],
+    "target": [
+     {
+      "value": "14-летнему сыну питбайк, на котором тот и погиб",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ufa1.ru/text/transport/2026/12/02/76805920/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-02T12:55:06+00:00"
   }
  ]
 }

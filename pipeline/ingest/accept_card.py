@@ -217,7 +217,7 @@ INVESTED_COLLOQUIAL = re.compile(r'\bвложил(?:ся|ась|ось|ись|а
 
 INN_NOT_IN_ARTICLE = re.compile(r'(?:в\s+)?(?:источник\w*|стать\w*|публикаци\w*)[^.;]{0,40}?не\s+(?:назван|указан|приведен|раскрыт)'
                                 r'|не\s+(?:назван|указан)\w*\s+в\s+(?:источник|стать|публикаци)', re.I)
-INN_SEARCHED = re.compile(r'егрюл|rusprofile|list-org|listorg|saby|checko|datanewton|реестр\w*|иностран|физлиц|лот\b', re.I)
+INN_SEARCHED = re.compile(r'егрюл|rusprofile|list-org|listorg|saby|checko|datanewton|api-?фнс|api-?fns|fns_owners|реестр\w*|иностран|физлиц|лот\b', re.I)
 
 
 def has(v, field=None):
@@ -1150,9 +1150,9 @@ WORD_SHARE_TITLE = re.compile(r'(?i)(?<![\w])(четверть|половин[а
                               r'(акций|дол[ииейю]\w*|капитала|пакета|уставного)')
 
 LEGAL_ENTITY_NAMED = re.compile(r'(?:ООО|АО|ПАО|ЗАО|ОАО|НАО)\s*«[^»]{2,60}»')
-INN_SEARCH_PLACES = re.compile(r'(?i)datanewton|датаньютон|egrul|егрюл|saby|sbis|сбис|спарк|spark|rusprofile|руспрофайл|'
+INN_SEARCH_PLACES = re.compile(r'(?i)datanewton|датаньютон|api-?фнс|api-?fns|fns_owners|egrul|егрюл|saby|sbis|сбис|спарк|spark|rusprofile|руспрофайл|'
                                r'checko|чекко|list-org|т-банк|tbank|контур|zachestny|rbc\.ru|companies\.rbc')
-REGISTRY_PLACE = re.compile(r'(?i)datanewton|датаньютон|egrul\.nalog|егрюл')
+REGISTRY_PLACE = re.compile(r'(?i)datanewton|датаньютон|egrul\.nalog|егрюл|api-?фнс|api-?fns|fns_owners')
 
 CHECKED_CODES = ('registry_owners', 'date_not_in_source', 'custody_news_day', 'sum_is_estimate', 'party_is_target',
                  'adviser_in_source', 'seller_adviser_no_seller', 'seller_known', 'status_title_done',
@@ -1869,11 +1869,11 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
                         'владеет предметом, показывает реестр страны (часто — через местную прессу, '
                         'которая его цитирует) и раскрытие покупателя (6-K/20-F, годовой отчет); '
                         'покупка 100% — это покупка у всех нынешних участников'))
-    elif seller_note and asset_is_company and not re.search(r'datanewton|истори[яи] участник', seller_note, re.I):
+    elif seller_note and asset_is_company and not re.search(r'datanewton|api-?фнс|fns_owners|истори[яи] участник', seller_note, re.I):
         out.append(('seller_registry_unchecked',
                     'предмет — юрлицо, а история участников ЕГРЮЛ не проверена: '
-                    'https://datanewton.ru/api/v2/history?ogrn=<ОГРН>&startDate=2000-01-01&attributes=OWNERS '
-                    '(rusprofile/list-org/checko отсюда закрыты — это не повод остановиться)'))
+                    'python3 pipeline/fns_owners.py <ИНН|ОГРН> (наш API-ФНС; ИНН по имени — --find "<имя>"; '
+                    'сторонние сайты для реестра не используются, владелец 2 декабря 2026)'))
     # ИСТОРИЯ УЧАСТНИКОВ — ПРИ СОЗДАНИИ КАЖДОЙ КАРТОЧКИ С РОССИЙСКИМ ООО, А НЕ ТОЛЬКО
     # КОГДА ПРОДАВЦА НЕТ (владелец, 18 ноября 2026: «реестр сразу проверяется… стандарт
     # заголовка и историю собственников нужно при создании карты проверять»). Вычитка
@@ -1889,8 +1889,8 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
             and 'registry_owners' not in checked:
         out.append(('registry_owners_unchecked',
                     'предмет — российское ООО: история участников ЕГРЮЛ проверяется у каждой новой карточки, '
-                    'даже если продавец назван в статье — https://datanewton.ru/api/v2/history?ogrn=<ОГРН>'
-                    '&startDate=2000-01-01&attributes=OWNERS; что показал реестр (кто владел, дата записи, '
+                    'даже если продавец назван в статье — python3 pipeline/fns_owners.py <ИНН|ОГРН> '
+                    '(наш API-ФНС); что показал реестр (кто владел, дата записи, '
                     'продажа доли или вход через капитал) — в checked.registry_owners'))
     if card.get('type') == 'M&A' and not (card.get('seller') or card.get('seller_id')) \
             and 'seller' not in waived:
@@ -2348,7 +2348,7 @@ def check_answer(ans, card, base):
                     if len(places) < 5 or not REGISTRY_PLACE.search(str(reason) + ' '.join(
                             map(str, (ans.get('searched') or []) + (card.get('accepted_notes', {}).get('searched') or [])))):
                         bad.append('no_profile: %s — названы юрлица (%s): профиль не откладывается, пока ИНН не '
-                                   'искали минимум в пяти местах, включая реестр (datanewton.ru/search?query=<имя>, '
+                                   'искали минимум в пяти местах, включая реестр (python3 pipeline/fns_owners.py --find "<имя>", '
                                    'egrul.nalog.ru, Saby, СПАРК, Rusprofile/Checko/List-org через веб-поиск по имени '
                                    'и адресу). Найдено мест: %d. «Слишком малые» — не причина (docs/company_data.md)'
                                    % (role, ', '.join(entities[:3]), len(places)))
@@ -2358,7 +2358,7 @@ def check_answer(ans, card, base):
                                'отчетность подтянется сама' % (role, named))
                 elif single_brand(text):
                     bad.append('no_profile: %s — компания «%s»: профиль заводится и без названного '
-                               'юрлица (группе — на головной компании), ИНН ищется по ЕГРЮЛ/datanewton; '
+                               'юрлица (группе — на головной компании), ИНН ищется по ЕГРЮЛ (fns_owners.py --find); '
                                'откладывать можно только физлицо, имущество, госорган и список сторон'
                                % (role, single_brand(text)))
                 # «Профиля в базе еще нет» — утверждение, и его никто не
@@ -2394,8 +2394,8 @@ def check_answer(ans, card, base):
             bad.append('checked: находку %r причиной не закрыть (можно: %s)' % (code, ', '.join(CHECKED_CODES)))
         elif len(str(reason or '').strip()) < 15:
             bad.append('checked: у %s нет причины — что проверено и почему это не ошибка' % code)
-        elif code == 'registry_owners' and not re.search(r'datanewton|истори[яи] участник|ЕГРЮЛ', str(reason), re.I):
-            bad.append('checked.registry_owners: назовите, что показала история участников ЕГРЮЛ (datanewton)')
+        elif code == 'registry_owners' and not re.search(r'datanewton|api-?фнс|fns_owners|истори[яи] участник|ЕГРЮЛ', str(reason), re.I):
+            bad.append('checked.registry_owners: назовите, что показала история участников ЕГРЮЛ (fns_owners.py)')
     for field, reason in (ans.get('stale_ok') or {}).items():
         if field not in STALE_STATEMENT_FIELDS:
             bad.append('stale_ok: поле %r не из %s' % (field, STALE_STATEMENT_FIELDS))
