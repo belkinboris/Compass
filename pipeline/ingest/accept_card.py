@@ -1246,6 +1246,50 @@ def _number_rx(sum_text):
                       + SUM_UNIT_WORDS[m.group(2)], re.I)
 
 
+# ПРОДАННОЕ РАВНО КУПЛЕННОМУ (владелец, 2 декабря 2026, «Циан» gd1bf6d5e: «В названии 52, а в блоке
+# как устроена сделка не бьются проценты»). Продавцы вышли из капитала полностью — значит, их доли
+# целиком перешли покупателям, и суммы в «Как устроена сделка» обязаны сойтись в одной базе. У «Циана»
+# продавцы стояли от всех акций (46,39%), заголовок — от голосующих (52%), покупатели получили на
+# 3 пункта меньше, и об этом не было ни слова. Только при полном выходе: продавец, оставивший себе
+# часть, сходиться и не должен (замер по базе 2 декабря — без этого условия 11 ложных срабатываний).
+# Разрыв объяснен в тексте («кому перешли остальные, не раскрыто») — находки нет; иначе читатель
+# объясняет в тексте или подтверждает `accepted_notes.checked.share_gap` (многоступенчатая история).
+SHARE_PCT = re.compile(r'(?<![\d,])(\d{1,3}(?:,\d{1,2})?)\s?%')
+SHARE_PCT_SKIP = re.compile(r'(?:всего|вместе|чуть более|более|около|до|свыше|менее|выше)\s*$', re.I)
+SHARE_FULL_EXIT = re.compile(r'вышл\w*\s+из\s+капитала|полностью\s+вышл', re.I)
+SHARE_SELL = re.compile(r'продав|продал|вышл\w*\s+из\s+капитала|принадлежал', re.I)
+SHARE_BUY = re.compile(r'(?:получил|купил|приобрел)\w*', re.I)
+SHARE_THRESHOLD = re.compile(r'превыша|обязан\w*\s+предложить|оферт', re.I)
+SHARE_GAP_EXPLAINED = re.compile(r'(?:кому|к\s+кому)[^.]*(?:не\s+раскры|неизвестн|не\s+назва)'
+                                 r'|разниц|не\s+сход|расход', re.I)
+
+
+def share_gap(card):
+    """(продано, куплено) в процентах, если продавцы вышли из капитала полностью, а суммы долей в
+    `law.struct` расходятся больше чем на 1 пункт без объяснения; иначе None."""
+    st = str((card.get('law') or {}).get('struct') or '')
+    if not SHARE_FULL_EXIT.search(st):
+        return None
+    sums = {'sell': [], 'buy': []}
+    for para in st.split('\n'):
+        for sent in re.split(r'(?<=[.;])\s+', para):
+            if SHARE_THRESHOLD.search(sent):
+                continue
+            if SHARE_GAP_EXPLAINED.search(sent):
+                return None
+            role = 'buy' if SHARE_BUY.search(sent) and not re.search(r'продавц', sent, re.I) \
+                else 'sell' if SHARE_SELL.search(sent) else None
+            if not role:
+                continue
+            for m in SHARE_PCT.finditer(sent):
+                if not SHARE_PCT_SKIP.search(sent[:m.start()]):
+                    sums[role].append(float(m.group(1).replace(',', '.')))
+    if not sums['sell'] or not sums['buy']:
+        return None
+    sold, bought = round(sum(sums['sell']), 2), round(sum(sums['buy']), 2)
+    return (sold, bought) if abs(sold - bought) > 1 else None
+
+
 def card_prose(card, fields=PROSE_CHECK_FIELDS):
     eco, law = card.get('eco') or {}, card.get('law') or {}
     out = []
@@ -1999,6 +2043,13 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
             and 'share_form' not in checked and 'share_missing' not in checked:
         out.append(('share_missing', 'предмет не записан долей в обществе (eco.share пуст): «100%% доли в %s»; '
                     'размер не назван — «Доля в %s»' % (named, named)))
+    gap = share_gap(card) if 'share_gap' not in checked else None
+    if gap:
+        out.append(('share_gap', '«Как устроена сделка»: продавцы вышли из капитала полностью, но им '
+                    'принадлежало %s%%, а покупатели получили %s%% — доли в одной базе (все акции или '
+                    'голосующие) обязаны сойтись; разрыв объясните в тексте («кому перешли остальные '
+                    'акции, не раскрыто») или подтвердите в accepted_notes.checked.share_gap'
+                    % (str(gap[0]).replace('.', ','), str(gap[1]).replace('.', ','))))
     # Доля записана, но не по форме, а профиля у предмета нет («51% ООО «X»» без «доли в»):
     # проверка смотрела только на профиль (m053, 12 ноября 2026: ga2e9c5b1, ga8cb5cab).
     if card.get('type') == 'M&A' and named and not tgt.get('legal_short') and has(share_v) \
