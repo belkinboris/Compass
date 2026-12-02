@@ -13715,3 +13715,30 @@ def test_shares_sold_and_bought_must_balance_when_sellers_exit_fully():
     assert "share_gap" in [c for c, _ in accept_card.findings(old, base)]
     old["accepted_notes"] = {"checked": {"share_gap": "многоступенчатая история"}}
     assert "share_gap" not in [c for c, _ in accept_card.findings(old, base)]
+
+
+def test_fns_owners_reads_history_from_our_paid_registry():
+    """Владелец, 2 декабря 2026: реестр — только через наш API-ФНС, а не datanewton.
+    История участников строится из ответа `changes` строками «дата | было | стало»;
+    перестановка тех же участников в ответе — не смена владельцев."""
+    import sys as _sys, os as _os
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "pipeline"))
+    import fns_owners
+    a = {"УчрЮЛ": {"ИНН": "7736328675", "НаимСокрЮЛ": "АО \"А\""}, "Процент": "100"}
+    a51 = dict(a, Процент="51")
+    b = {"УчрПИФ": {"ИНН": "9731111231", "НаимСокрЮЛ": "ООО \"УК\""}, "Процент": "49"}
+    data = {"egr": {"items": [{"ЮЛ": {"ИНН": "1", "ОГРН": "2", "НаимСокрЮЛ": "ООО \"Б\"", "Учредители": [b, a51]}}]},
+            "changes": {"items": [{"ЮЛ": {"Изменения": {
+                "2022-08-10": {"Учредители": [a]},
+                "2023-02-01": {"Учредители": [a]},
+                "2026-11-25": {"Учредители": [a51, b]},
+                "2026-11-26": {"СПВЗ": "Внесение сведений о недостоверности сведений о юридическом лице"},
+                "2026-12-01": {"Учредители": [b, a51]}}}}]}}
+    lines = fns_owners.history_lines(data)
+    assert lines == [
+        '2022-08-10 | было: — | стало: АО "А" (ИНН 7736328675) 100%',
+        '2026-11-25 | было: АО "А" (ИНН 7736328675) 100% | стало: '
+        'АО "А" (ИНН 7736328675) 51%; ПИФ под управлением ООО "УК" (ИНН 9731111231) 49%']
+    assert fns_owners.other_events(data) == ["2026-11-26 | Внесение сведений о недостоверности сведений о юридическом лице"]
+    inn, name, text = fns_owners.render(data)
+    assert "Участники сейчас: АО \"А\" (ИНН 7736328675) 51%; ПИФ под управлением" in text

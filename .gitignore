@@ -56,3 +56,6 @@ data/inbox/valuation/fns_reports.json
 data/inbox/ship_decisions.log
 data/inbox/ship_decisions.lock
 data/inbox/party_registry_cache.json
+
+# ответы API-ФНС для fns_owners.py: кэш сессии, в git не нужен
+data/inbox/fns_cache/
