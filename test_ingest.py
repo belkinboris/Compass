@@ -7421,7 +7421,8 @@ def test_monthly_digest_tells_the_month_in_human_words_and_links_to_deals(base):
     assert text.count("/#/deal/") == len(st["top"]) and st["top"], text[:400]
     # Число называет свое множество — закрытые сделки (владелец, 2 ноября 2026);
     # оговорку о публичных данных владелец снял своим текстом.
-    assert "закрыт" in text and "с раскрытой суммой" in text and "Особенности месяца" not in text
+    # Заголовок раздела — «с раскрытой суммой» или тот, что выбрал владелец (ноябрь 2026).
+    assert "закрыт" in text and st["top_heading"] in text and "Особенности месяца" not in text
     # Никакого нашего диалекта — сводку читают в канале, а не в репозитории.
     low = text.lower()
     for word in ("карточк", "база", "знаменател", "bulk", "json", "инвариант"):
