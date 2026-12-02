@@ -626,13 +626,13 @@
    ]
   },
   {
-   "draft_id": "d75314441",
-   "title": "«АвтоВАЗ» в 2027 году планирует сохранить продажи и производство на уровне 2026-го",
+   "draft_id": "d18291262",
+   "title": "Эстония хочет с нового года запретить россиянам покупку недвижимости",
    "date": "2026-12-02",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/119818-avtovaz-v-2027-godu-planiruet-sokhranit-prodazhi-i-proizvodstvo-na-urovne-2026-go/"
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1132857"
     ]
    ],
    "sum": null,
@@ -643,41 +643,13 @@
      "kind": "negotiations",
      "date": "2026-12-02",
      "title": "Переговоры",
-     "note": "«АвтоВАЗ» в 2027 году планирует сохранить продажи и производство на уровне 2026-го",
+     "note": "Аналогичный запрет планируется ввести и в отношении граждан Белоруссии",
      "source": [
-      "web:abireg.ru",
-      "https://abireg.ru/newsitem/119818-avtovaz-v-2027-godu-planiruet-sokhranit-prodazhi-i-proizvodstvo-na-urovne-2026-go/"
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1132857"
      ]
     }
    ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Автопром",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d94407266",
-   "title": "Петербуржцы стали меньше верить в доходность инвестиций в недвижимость",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/peterburzhci-stali-menshe-verit"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -689,32 +661,87 @@
    "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d76719735",
-   "title": "Россияне чаще ищут скидки во время распродаж, чем планируют покупки заранее | New Retail",
+   "draft_id": "d01250223",
+   "title": "Россельхознадзор изъял из продажи 6 тонн продукции в Петербурге и Ленобласти",
    "date": "2026-12-02",
    "src": [
     [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/rossiyane_chashche_ishchut_skidki_vo_vremya_rasprodazh_chem_planiruyut_pokupki_zaranee/"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/02/rosselhoznadzor-izjal-iz"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08459818",
+   "title": "Минпромторг сообщил о продажах новых автомобилей в России",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261202/minpromtorg-875728959.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95118205",
+   "title": "Итальянский антимонопольный регулятор одобрил покупку Intesa Sanpaolo MPS",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261202/reguljator-875727564.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
    "events": [
     {
-     "kind": "negotiations",
+     "kind": "approval",
      "date": "2026-12-02",
-     "title": "Переговоры",
-     "note": "57% россиян изучают предложения непосредственно во время новогодних распродаж, а 35% заранее определяются с покупкой. Ещё 8% чаще совершают спонтанные покупки.",
+     "title": "ФАС одобрила сделку",
+     "note": "",
      "source": [
-      "web:new-retail.ru",
-      "https://new-retail.ru/novosti/retail/rossiyane_chashche_ishchut_skidki_vo_vremya_rasprodazh_chem_planiruyut_pokupki_zaranee/"
+      "web:1prime.ru",
+      "https://1prime.ru/20261202/reguljator-875727564.html"
      ]
     }
    ],
@@ -729,21 +756,62 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d82814536",
-   "title": "🏦 «Слабый запас прочности и сомнительные активы»: как IPO позволило МГКЛ занять миллиарды \"С одной стороны, у нас порядка 20 тысяч эмитентов, которые могут являться теми самыми компаниями небольшой и ",
+   "draft_id": "d41768472",
+   "title": "Porsche создала новый венчурный фонд с целевым объемом €150 млн: инвестиции направят в промышленные технологии и ИИ",
    "date": "2026-12-02",
    "src": [
     [
-     "tg:dealsma",
-     "https://t.me/dealsma/7644"
+     "web:rb.ru",
+     "https://rb.ru/news/porsche-sozdala-novyj-venchurnyj-fond-s-celevym-obemom-150-mln-investicii-napravyat-v-promyshlennye-tehnologii-i-ii/"
     ]
    ],
-   "sum": null,
-   "type": "IPO",
+   "sum": "€150 млн",
+   "type": "Инвестиция",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-02",
+     "title": "Сделка завершена",
+     "note": "Porsche Ventures завершила первое закрытие фонда Porsche Ventures II с целевым объёмом €150 млн, сообщает Dealroom. Фонд будет инвестировать в технологические стартапы на ранних стадиях в Европе, США и на отдельных растущих рынках. Якорным инвестором выступит…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/porsche-sozdala-novyj-venchurnyj-fond-s-celevym-obemom-150-mln-investicii-napravyat-v-promyshlennye-tehnologii-i-ii/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d22340549",
+   "title": "Esteo обновил программу cубсидирования: покупатели могут сэкономить до 1,15 млн ₽ на покупке гибридных авто",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/esteo-obnovil-programmu-cubsidirovaniya-pokupateli-mogut-sekonomit-do-115-mln-na-pokupke-gibridnyh-avto/"
+    ]
+   ],
+   "sum": "1,15 млн ₽",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -757,8 +825,106 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84261507",
+   "title": "Итальянский регулятор разрешил Intesa Sanpaolo купить старейший банк в мире",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/02/29877871.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "ФАС одобрила сделку",
+     "note": "Итальянское антимонопольное ведомство AGCM разрешило банку Intesa Sanpaolo взять под контроль Monte dei Paschi di Siena (MPS) — старейший действующий банк мира, но выставило ряд условий, сообщает РИА Новости. \"Управление ...",
+     "source": [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/02/29877871.shtml"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Итальянский антимонопольный регулятор одобрил покупку Intesa» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d55347044",
+   "title": "Редчайшая серебряная монета ушла с молотка за семь миллионов рублей",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/02/redchayshaya-moneta-ushla-s-molotka-za-sem-millionov-rubley/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d89969550",
+   "title": "Юрист рассказал о новых подводных камнях при покупке ж/д билетов",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053149361"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
