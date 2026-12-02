@@ -123,6 +123,32 @@ def build_index():
     return idx
 
 
+def card_match(d, idx, cards):
+    """Карточка, на этап или дополнение которой похожа новость: (id, почему) или (None, ...)."""
+    found, why = best_match(d, idx)
+    if not found:
+        # Та же сверка заголовков, что у send_drafts: такая новость ждет
+        # притока ENRICH_WAIT_H часов, потом идет в консоль (30 октября 2026).
+        found, title = promote.card_same_news(d.get('title'), cards)
+        why = 'похожий заголовок: «%s»' % str(title or '')[:70] if found else why
+    return found, why
+
+
+def unread_drop_refusal(flagged, reason):
+    """Отказ отсеять новость, похожую на дополнение к карточке, без чтения статьи.
+
+    2 декабря 2026: рутина забора отсеивала такие новости как «повтор» по одному
+    заголовку, и новые факты (спецкомитет «Циана», подробности продажи НСПК) в
+    карточки не попадали — владелец заметил сам. Отсеять можно, только прочитав:
+    в причине слово «прочитано» и что именно сверено. Пусто — можно отсеивать."""
+    if not flagged or 'прочитан' in (reason or '').lower():
+        return ''
+    return ('ОТКАЗ: похоже на этап или дополнение к карточке — %s. Сначала прочитайте статью: '
+            'новое есть — --enrich <draft>=<карточка> --added --quote «…»; нового нет — '
+            '--enrich <draft>=<карточка> --nothing-new или --drop с причиной «прочитано: нового нет — …».'
+            % ', '.join('%s → %s' % (i, c) for i, c in flagged))
+
+
 def render_list(limit=None):
     state = promote.load_state()
     idx = build_index()
@@ -138,12 +164,7 @@ def render_list(limit=None):
     cards = promote.known_card_titles(promote.load_pending().get('cards') or [], data.get('deals') or [])
     waiting = state.get('enrich_wait') or {}
     for d in items:
-        found, why = best_match(d, idx)
-        if not found:
-            # Та же сверка заголовков, что у send_drafts: такая новость ждет
-            # притока ENRICH_WAIT_H часов, потом идет в консоль (30 октября 2026).
-            found, title = promote.card_same_news(d.get('title'), cards)
-            why = 'похожий заголовок: «%s»' % str(title or '')[:70] if found else why
+        found, why = card_match(d, idx, cards)
         print('draft_id=%s' % d.get('draft_id'))
         print('  заголовок: %s' % str(d.get('title'))[:200])
         print('  дата: %s | источник: %s' % (
@@ -157,7 +178,7 @@ def render_list(limit=None):
                   % (known.get('deal_id'), known.get('outcome'), known.get('reason')))
         elif found:
             print('  ПОХОЖЕ НА ЭТАП ИЛИ ДОПОЛНЕНИЕ к %s (%s) — прочитать статью: новое есть — '
-                  '--enrich; ничего нового — --drop «повтор»; другая сделка — не трогать, уйдет в консоль%s'
+                  '--enrich; ничего нового — --drop с причиной «прочитано: нового нет — …»; другая сделка — не трогать, уйдет в консоль%s'
                   % (found, why, ' (ждет с %s)' % waiting[str(d.get('draft_id'))]['since'][:16]
                      if str(d.get('draft_id')) in waiting else ''))
         print()
@@ -183,6 +204,16 @@ def apply_drop(ids, reason, write):
     if missing:
         print('ОТКАЗ: черновиков нет в hold-файлах: %s' % ', '.join(missing))
         return 1
+    if 'прочитан' not in (reason or '').lower():
+        idx = build_index()
+        data = json.load(open(DATA, encoding='utf-8'))
+        cards = promote.known_card_titles(promote.load_pending().get('cards') or [], data.get('deals') or [])
+        known = state.get('card_news') or {}
+        flagged = [(i, card_match(drafts_by_id[i], idx, cards)[0]) for i in ids if i not in known]
+        refusal = unread_drop_refusal([(i, c) for i, c in flagged if c], reason)
+        if refusal:
+            print(refusal)
+            return 1
     # ПОКАЗАННОЕ ВЛАДЕЛЬЦУ АВТООТСЕВ НЕ ТРОГАЕТ (16 ноября 2026: забор отсеял
     # новость о ТК Prisma через 8 минут после «Это сделка»). Новость, которая
     # уже ушла в консоль или по которой на сайте лежит решение, — не наша:
