@@ -654,30 +654,47 @@
    ]
   },
   {
-   "draft_id": "d17649589",
-   "title": "SPO «Аэрофлота» и «Совкомфлота» запланированы на 2027 год",
+   "draft_id": "d18990814",
+   "title": "Путин заявил о более $12 млрд прямых инвестиций РФ в экономику Узбекистана",
    "date": "2026-12-01",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1132683"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28374479"
     ]
    ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-01",
-     "title": "Переговоры",
-     "note": "Продажи части госпакетов \"Аэрофлота\" и \"Совкомфлота\" в рамках SPO запланированы на следующий год, сообщил вице-премьер - министр финансов Антон Силуанова.\"Мы на следующий год планируем продать часть компаний.",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/business/1132683"
-     ]
-    }
+   "sum": "$12 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d63585497",
+   "title": "Путин: объем инвестиций РФ в экономику Узбекистана превысил 12 млрд долларов",
+   "date": "2026-12-01",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261201/obem-875716581.html"
+    ]
    ],
+   "sum": "$12 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,

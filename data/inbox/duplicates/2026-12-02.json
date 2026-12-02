@@ -1,0 +1,36 @@
+{
+ "made": "2026-12-02",
+ "items": [
+  {
+   "key": "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие редкие слова: более, втб, рублей",
+   "draft": {
+    "draft_id": "d70327844",
+    "title": "ВТБ вложил в развитие Арктики более 800 млрд рублей",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
+     ]
+    ],
+    "sum": "800 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "ВТБ",
+    "asset": "развитие Арктики более 800 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ВТБ",
+     "asset": "развитие Арктики более 800 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-02"
+  }
+ ]
+}
