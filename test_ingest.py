@@ -7421,7 +7421,8 @@ def test_monthly_digest_tells_the_month_in_human_words_and_links_to_deals(base):
     assert text.count("/#/deal/") == len(st["top"]) and st["top"], text[:400]
     # Число называет свое множество — закрытые сделки (владелец, 2 ноября 2026);
     # оговорку о публичных данных владелец снял своим текстом.
-    assert "закрыт" in text and "с раскрытой суммой" in text and "Особенности месяца" not in text
+    # Заголовок раздела — «с раскрытой суммой» или тот, что выбрал владелец (ноябрь 2026).
+    assert "закрыт" in text and st["top_heading"] in text and "Особенности месяца" not in text
     # Никакого нашего диалекта — сводку читают в канале, а не в репозитории.
     low = text.lower()
     for word in ("карточк", "база", "знаменател", "bulk", "json", "инвариант"):
@@ -13693,3 +13694,24 @@ def test_a_news_item_like_an_addition_to_a_card_is_not_dropped_unread():
     assert raw_screen.unread_drop_refusal([("d1", "g1")], "прочитано: нового нет — все факты уже на карточке") == ""
     refusal = raw_screen.unread_drop_refusal([("d1", "g1")], "повтор")
     assert refusal.startswith("ОТКАЗ") and "d1 → g1" in refusal and "--nothing-new" in refusal
+
+
+def test_shares_sold_and_bought_must_balance_when_sellers_exit_fully():
+    """«Циан», 2 декабря 2026: продавцы вышли полностью с 46,39%, покупатели получили 43,38%, и
+    текст этого не объяснял — владелец: «не бьются проценты»."""
+    import accept_card
+    old = {"law": {"struct": (
+        "Продавцами выступили компании трех акционеров; все трое вышли из капитала полностью: "
+        "у структур Крюкова было 32,99% акций, Демина — 7,16%, Мельникова — 6,24%.\n\n"
+        "ООО «Технологии недвижимости» получило 21,97% акций, группа «Атон» — 21,41%.\n\n"
+        "Доля каждого покупателя не превышает 30%: владелец большего пакета обязан предложить "
+        "остальным акционерам выкупить их акции.")}}
+    assert accept_card.share_gap(old) == (46.39, 43.38)
+    explained = {"law": {"struct": old["law"]["struct"] + "\n\nКому перешли остальные акции, компания не раскрыла."}}
+    assert accept_card.share_gap(explained) is None
+    partial = {"law": {"struct": "Продавцу принадлежало 70%, покупатель купил 30%."}}
+    assert accept_card.share_gap(partial) is None
+    base = {"companies": {}}
+    assert "share_gap" in [c for c, _ in accept_card.findings(old, base)]
+    old["accepted_notes"] = {"checked": {"share_gap": "многоступенчатая история"}}
+    assert "share_gap" not in [c for c, _ in accept_card.findings(old, base)]
