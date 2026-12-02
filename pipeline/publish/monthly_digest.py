@@ -143,9 +143,12 @@ def stats(base, year, month):
     # прошла строгий допуск к «крупнейшим», и сводка молча не вышла. Владелец сам
     # назвал сделки для «Самых дорогих» — они записаны в состоянии сводки
     # (`telegram_digests[месяц].owner_top`), а допуск «Аналитики» не тронут.
-    chosen = ((base.get('telegram_digests') or {}).get(month_key(year, month)) or {}).get('owner_top')
+    own = (base.get('telegram_digests') or {}).get(month_key(year, month)) or {}
+    chosen = own.get('owner_top')
     if chosen:
-        by_id = {d.get('id'): d for d in all_cur}
+        # Из всей базы, не только из сделок месяца: у «Циана» (ноябрь 2026) в
+        # карточке год без месяца, а владелец назвал сделку месяца он.
+        by_id = {d.get('id'): d for d in deals}
         tops = [((((by_id[i].get('facts') or {}).get('price') or {}).get('value_rub') or 0) / 1e9, by_id[i])
                 for i in chosen if i in by_id]
     prev_year, prev_month = (year - 1, 12) if month == 1 else (year, month - 1)
@@ -190,6 +193,10 @@ def stats(base, year, month):
                                 key=lambda kv: -kv[1])[:3],
         'themes': themes if len(themes) >= MIN_THEMES_TO_SHOW else [],
         'closed': closed, 'talks': talks,
+        # Заголовок раздела и суммы — тоже выбор владельца (2 декабря 2026, ноябрь:
+        # «не самые дорогие, а самые знаковые, без суммы»).
+        'top_heading': own.get('owner_top_heading') or 'Самые дорогие сделки (с раскрытой суммой)',
+        'top_sums': own.get('owner_top_sums', True),
     }
 
 
@@ -239,15 +246,18 @@ def render(base, year, month):
     lines.append('')
 
     if st['top']:
-        lines.append('<b>Самые дорогие сделки (с раскрытой суммой)</b>')
+        lines.append('<b>%s</b>' % esc(st['top_heading']))
         lines.append('')
         for i, d in enumerate(st['top'], 1):
             # Сумма стоит после тире — «за 1,2 млрд ₽» в конце заголовка ее повторял бы
             # («…за 1,2 млрд ₽ — 1,2 млрд ₽», сводка за ноябрь 2026).
             title = re.sub(r'\s+за\s+[\d\s,.]+\s*(?:тыс\.|млн|млрд|трлн)?\s*(?:₽|руб\w*)$', '',
                            d.get('title') or '')
-            lines.append('%d. <a href="%s/#/deal/%s">%s</a> — %s'
-                         % (i, SITE, d['id'], esc(title), esc(d.get('sum') or '')))
+            if st['top_sums']:
+                lines.append('%d. <a href="%s/#/deal/%s">%s</a> — %s'
+                             % (i, SITE, d['id'], esc(title), esc(d.get('sum') or '')))
+            else:
+                lines.append('%d. <a href="%s/#/deal/%s">%s</a>' % (i, SITE, d['id'], esc(d.get('title') or '')))
             lines.append('')
 
     if st['industries']:
