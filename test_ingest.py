@@ -13662,6 +13662,13 @@ def test_monthly_digest_uses_deals_chosen_by_the_owner_when_none_pass_the_strict
     assert monthly_digest.admitted_price(deals[9], "top_purchases") is None
     deals[9]["title"] = "Фонд купил долю в холдинге за 1,2 млрд ₽"
     assert "холдинге</a> — " in monthly_digest.render(base, 2030, 5)
+    # «Самые знаковые» без сумм; сделка вне месяца (год без месяца) тоже берется.
+    base["deals"].append(dict(deal("cian", 5e9), date="2030"))
+    base["telegram_digests"]["2030-05"] = {"owner_top": ["cian", "g9"], "owner_top_heading": "Самые знаковые сделки",
+                                           "owner_top_sums": False}
+    text = monthly_digest.render(base, 2030, 5)
+    assert "<b>Самые знаковые сделки</b>" in text and "/#/deal/cian" in text and " — 5000 млн ₽" not in text
+    assert monthly_digest.stats(base, 2030, 5)["total"] == 10
 
 
 def test_a_due_digest_draft_keeps_the_publication_run_going_without_decisions(monkeypatch):
