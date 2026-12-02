@@ -1073,127 +1073,126 @@
    ]
   },
   {
-   "draft_id": "d25252346",
-   "title": "Bloomberg назвал главную проблему возможного слияния SpaceX и Tesla",
+   "draft_id": "d78392535",
+   "title": "Путин разрешил ЛУКОЙЛу выкупить долю в КТК у своей австрийской компании",
    "date": "2026-12-02",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/02/12/2026/6b103fa486f0ec1082b2d424"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148408"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d07917819",
-   "title": "В Петербурге доцента приговорили за донаты. В пользу государства конфисковано 3 тысячи рублей",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/02/76806959/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d39192939",
-   "title": "«Циан» 7 декабря рассмотрит предложение «Т-Технологий» о выкупе акций",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/02/czian-7-dekabrya-rassmotrit-predlozhenie-t-tehnologij-o-vykupe-akczij/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35347047",
-   "title": "Ямальцы купили более полумиллиона товаров по сертификату школьника",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261202/yamal-2135668497.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
+   "status": "Согласование получено",
    "events": [
     {
-     "kind": "closed",
+     "kind": "approval",
      "date": "2026-12-02",
-     "title": "Сделка завершена",
-     "note": "",
+     "title": "Президент разрешил сделку",
+     "note": "Доли ЛУКОЙЛа в Каспийском трубопроводном консорциуме (КТК) и компании, участвующей в разработке нефтяного месторождения в Западной Сибири, могут перейти от иностранных структур группы к российской. Распоряжение подписал президент Владимир Путин в условиях…",
      "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261202/yamal-2135668497.html"
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148408"
      ]
     }
    ],
-   "buyer_name": "Ямальцы",
-   "asset": "более полумиллиона товаров по сертификату школьника",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Ямальцы",
-    "asset": "более полумиллиона товаров по сертификату школьника",
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d14216564",
+   "title": "Активы разделили до сделки // ЛУКОЙЛ может выкупить у своей австрийской компании долю в КТК",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:kommersant.ru/business",
+     "https://www.kommersant.ru/doc/9148297"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d54730022",
+   "title": "Хохлова: законопроект о прекращении продажи вейпов подготовили во Владимирской области",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28378503"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73188018",
+   "title": "В преддверии Нового года женщины покупают чаще, а мужчины тратят больше",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/v-preddverii-novogo-goda-zhenshchiny-pokupayut-chashche-a-muzhchiny-tratyat-bolshe/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "чаще, а мужчины тратят больше",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "чаще, а мужчины тратят больше",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
