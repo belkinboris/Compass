@@ -626,209 +626,6 @@
    ]
   },
   {
-   "draft_id": "d18291262",
-   "title": "Эстония хочет с нового года запретить россиянам покупку недвижимости",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1132857"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-02",
-     "title": "Переговоры",
-     "note": "Аналогичный запрет планируется ввести и в отношении граждан Белоруссии",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/world/1132857"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d01250223",
-   "title": "Россельхознадзор изъял из продажи 6 тонн продукции в Петербурге и Ленобласти",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/rosselhoznadzor-izjal-iz"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08459818",
-   "title": "Минпромторг сообщил о продажах новых автомобилей в России",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261202/minpromtorg-875728959.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d95118205",
-   "title": "Итальянский антимонопольный регулятор одобрил покупку Intesa Sanpaolo MPS",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261202/reguljator-875727564.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "ФАС одобрила сделку",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261202/reguljator-875727564.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d41768472",
-   "title": "Porsche создала новый венчурный фонд с целевым объемом €150 млн: инвестиции направят в промышленные технологии и ИИ",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/porsche-sozdala-novyj-venchurnyj-fond-s-celevym-obemom-150-mln-investicii-napravyat-v-promyshlennye-tehnologii-i-ii/"
-    ]
-   ],
-   "sum": "€150 млн",
-   "type": "Инвестиция",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-02",
-     "title": "Сделка завершена",
-     "note": "Porsche Ventures завершила первое закрытие фонда Porsche Ventures II с целевым объёмом €150 млн, сообщает Dealroom. Фонд будет инвестировать в технологические стартапы на ранних стадиях в Европе, США и на отдельных растущих рынках. Якорным инвестором выступит…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/porsche-sozdala-novyj-venchurnyj-fond-s-celevym-obemom-150-mln-investicii-napravyat-v-promyshlennye-tehnologii-i-ii/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d22340549",
-   "title": "Esteo обновил программу cубсидирования: покупатели могут сэкономить до 1,15 млн ₽ на покупке гибридных авто",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/esteo-obnovil-programmu-cubsidirovaniya-pokupateli-mogut-sekonomit-do-115-mln-na-pokupke-gibridnyh-avto/"
-    ]
-   ],
-   "sum": "1,15 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d84261507",
    "title": "Итальянский регулятор разрешил Intesa Sanpaolo купить старейший банк в мире",
    "date": "2026-12-02",
@@ -863,21 +660,90 @@
    },
    "ind": "Банки",
    "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d91223613",
+   "title": "Gold Fields улучшила предложение о покупке австралийской Northern Star",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132872"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-02",
+     "title": "Переговоры",
+     "note": "Компания намерена отклонить его",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1132872"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d99849411",
+   "title": "Италия одобрила слияние Intesa и Monte Paschi с рядом условий",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1132877"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "та же новость, что «Итальянский антимонопольный регулятор одобрил покупку Intesa» — второе издание, в группу не шлем"
+    "та же новость, что «Итальянский регулятор разрешил Intesa Sanpaolo купить старей» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d55347044",
-   "title": "Редчайшая серебряная монета ушла с молотка за семь миллионов рублей",
+   "draft_id": "d71776105",
+   "title": "Пиратство на 35 лет вперед: чем ЕС расплатится за попытку «продать» российские резервы",
    "date": "2026-12-02",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/02/redchayshaya-moneta-ushla-s-molotka-za-sem-millionov-rubley/"
+     "web:tass.ru",
+     "https://tass.ru/opinions/28376039"
     ]
    ],
    "sum": null,
@@ -899,13 +765,13 @@
    ]
   },
   {
-   "draft_id": "d89969550",
-   "title": "Юрист рассказал о новых подводных камнях при покупке ж/д билетов",
+   "draft_id": "d54474837",
+   "title": "Возбуждено дело о незаконной продаже 160 га земли в Чаплыгинском районе",
    "date": "2026-12-02",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053149361"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/119830-vozbuzhdeno-delo-o-nezakonnoy-prodazhe-160-ga-zemli-v-chaplyginskom-rayone/"
     ]
    ],
    "sum": null,
@@ -920,11 +786,39 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "похоже на уже описанную сделку g17a522dc (общие редкие слова: продаж, районе) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d69161664",
+   "title": "Вакансия: M&A‑менеджер в международную транспортную компанию «Транзит». https://hh.ru/vacancy/139905899",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7645"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
