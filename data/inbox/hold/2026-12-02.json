@@ -706,63 +706,6 @@
    ]
   },
   {
-   "draft_id": "d24562176",
-   "title": "Объем инвестиций в развитие экономики Арктики превысил 800 млрд руб.",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/radio/02/12/2026/6b1019e4acfda267e6e30e2b"
-    ]
-   ],
-   "sum": "800 млрд ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g173b33a1 (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d63941004",
-   "title": "Богатейший бизнесмен Африки удвоил свое состояние до $68 млрд после IPO",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/02/12/2026/6b101cab5bc2c4c2a8687c4c"
-    ]
-   ],
-   "sum": "$68 млрд",
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Финтех",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d88642267",
    "title": "Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р",
    "date": "2026-12-02",
@@ -925,16 +868,126 @@
    ]
   },
   {
-   "draft_id": "d64672307",
-   "title": "Акции Nvidia, AMD и Micron начали дешеветь: инвесторы распродают бумаги из-за сомнений в перспективах ИИ-рынка",
+   "draft_id": "d29342607",
+   "title": "ВТБ привлек в 2 млн россиян в ПДС со взносами на сумму 210 млрд рублей",
    "date": "2026-12-02",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/akcii-nvidia-amd-i-micron-nachali-deshevet-investory-rasprodayut-bumagi-iz-za-somnenij-v-perspektivah-ii-rynka/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148290"
     ]
    ],
    "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "ВТБ",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "ВТБ",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d35476332",
+   "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil International",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/02/1417483-lukoilu-dolyu-ktk"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/politics/news/2026/12/02/1417483-lukoilu-dolyu-ktk"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d83396265",
+   "title": "Путин разрешил «Лукойлу» выкупить у иностранной «дочки» акции «КТК-Р»",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d65437408",
+   "title": "Прямые инвестиции России в Армению превысили $4 млрд",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2212327/2026-12-02/priamye-investitcii-rossii-v-armeniiu-prevysili-4-mlrd"
+    ]
+   ],
+   "sum": "$4 млрд",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -946,21 +999,61 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Искусственный интеллект",
+   "ind": "Холдинги",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d96916257",
-   "title": "Россиянин выставил на продажу раритетную советскую машину",
+   "draft_id": "d01899438",
+   "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil Int.",
    "date": "2026-12-02",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/02/rossiyanin-vystavil-na-prodazhu-raritetnuyu-sovetskuyu-mashinu/"
+     "web:iz.ru",
+     "https://iz.ru/2212306/2026-12-02/putin-razreshil-lukoilu-vykupit-doliu-v-ktk-u-lukoil-int"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент РФ Владимир Путин разрешил российской нефтегазовой компании «Лукойл» выкупить долю в «ЛУКОЙЛ-АИК» и «Каспийского Трубопроводного Консорциума-Р» (КТК-Р). Соответствующий документ 2 декабря был опубликован на официальном интернет-портале правовой…",
+     "source": [
+      "web:iz.ru",
+      "https://iz.ru/2212306/2026-12-02/putin-razreshil-lukoilu-vykupit-doliu-v-ktk-u-lukoil-int"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d29530894",
+   "title": "Путин рассказал о прямых инвестициях России в Армению",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261202/putin-2135647770.html"
     ]
    ],
    "sum": null,
@@ -979,6 +1072,88 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d49700680",
+   "title": "Путин разрешил «Лукойлу» приобрести всю долю своей зарубежной «дочки» в КТК",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261202/putin-2135636820.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261202/putin-2135636820.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d54374962",
+   "title": "Путин разрешил «Лукойлу» выкупить долю своей зарубежной «дочки» в КТК",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717268"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент России Владимир Путин разрешил ПАО «Лукойл» и подконтрольным ему компаниям приобрести активы, принадлежащие двум иностранным структурам группы. Речь идет о 49% долей в ООО «Лукойл-АИК» и 133 750 акциях АО «Каспийский трубопроводный консорциум-Р»…",
+     "source": [
+      "web:business-gazeta.ru",
+      "https://www.business-gazeta.ru/news/717268"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
    ]
   }
  ]
