@@ -788,34 +788,6 @@
    ]
   },
   {
-   "draft_id": "d89944531",
-   "title": "«Финам» открыл квалифицированным инвесторам доступ к pre-IPO Applied Intuition",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/03/1417624-otkril-investoram"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Финансовые услуги",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d51272458",
    "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей",
    "date": "2026-12-03",
@@ -841,62 +813,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d21702762",
-   "title": "Депутат Ивлев: Макрон и Бернем в разговоре перешли к шовинизму",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28379881"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35251098",
-   "title": "В Югре запретят продавать вейпы",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28379907"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -928,13 +844,13 @@
    ]
   },
   {
-   "draft_id": "d02121193",
-   "title": "Дума ХМАО приняла закон о запрете продажи вейпов",
+   "draft_id": "d47865748",
+   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
    "date": "2026-12-03",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053149668"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1133122"
     ]
    ],
    "sum": null,
@@ -953,6 +869,211 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73833130",
+   "title": "ГК «Сумма Элементов» перевела партнерские продажи жилой и коммерческой недвижимости в единый кабинет на базе «KTS.Агент»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-03_gk_summa_elementov_perevela"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d16673726",
+   "title": "Продажи новых электромобилей «Атом» в России в ноябре составили 25 единиц",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261203/rossija-875758365.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29902959",
+   "title": "Вебинар «Переменная цена в сложных M&A-сделках»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:pravo.ru",
+     "https://pravo.ru/company_news/267087/?erid=2Vfnxvq8oTs"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d33390014",
+   "title": "Банкротный след: как не купить бизнес с риском оспаривания сделок и субсидиарной ответственности",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:pravo.ru",
+     "https://pravo.ru/opinion/267043/"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Если продавец обанкротится, управляющий может оспорить саму сделку с инвестором, будь то продажа предприятия, отдельных активов, доли или акций. При покупке доли или акций для инвестора важны и прежние сделки самого общества. Допустим, до смены собственников…",
+     "source": [
+      "web:pravo.ru",
+      "https://pravo.ru/opinion/267043/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d12886383",
+   "title": "Степаненко купила роскошную квартиру в США",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/03/stepanenko-kupila-roskoshnuyu-kvartiru-v-ssha/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/03/stepanenko-kupila-roskoshnuyu-kvartiru-v-ssha/"
+     ]
+    }
+   ],
+   "buyer_name": "Степаненко",
+   "asset": "роскошная квартира в США",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Степаненко",
+    "asset": "роскошная квартира в США",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d34255837",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой ",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7649"
+    ]
+   ],
+   "sum": "1,9 млрд ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой до сделки принадлежало 75% акций. Покупатель воспользовался…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7649"
+     ]
+    }
+   ],
+   "buyer_name": "«ПНК-Урал», которой",
+   "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "«ПНК-Урал», которой",
+    "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
+    "seller": null
+   },
+   "ind": "ГМК и добыча",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "похоже на уже описанную сделку g2193455a (общие слова заголовка: 3) — проверьте, не дубль ли",
+    "та же новость, что «РЖД сообщила о продаже 25% «Первой нерудной компании» ее акц» — второе издание, в группу не шлем"
    ]
   }
  ]

@@ -523,6 +523,123 @@
     "draft_id": "d88642267",
     "title": "Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р"
    }
+  },
+  {
+   "id": "g180e94a7",
+   "date": "2026-12-03",
+   "title": "Туроператоры продали около 60% туров по стране на Новый год",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/turoperatory-875758894.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Туроператоры",
+   "asset": "около 60% туров по стране на Новый год",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "ПРАЙМ",
+      "https://1prime.ru/20261203/turoperatory-875758894.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "около 60% туров по стране на Новый год",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Туроператоры",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T09:54:20+00:00"
+  },
+  {
+   "id": "g971a80a5",
+   "date": "2026-12-03",
+   "title": "Минфин купит валюту и золото по бюджетному правилу на 176,5 миллиарда рублей",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/minfin-875758514.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Минфин",
+   "asset": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Минфин",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/minfin-875758514.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/minfin-875758514.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T09:54:20+00:00"
   }
  ]
 }
