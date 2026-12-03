@@ -166,6 +166,37 @@
     "needs_review": true
    },
    "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9148300::gd2ff6aab",
+   "candidate_id": "gd2ff6aab",
+   "reason": "общие слова заголовка: 4",
+   "draft": {
+    "draft_id": "d93286539",
+    "title": "Новые акционеры «Аквариуса» вложили в компанию более 10 млрд рублей",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148300"
+     ]
+    ],
+    "sum": "10 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Новые акционеры «Аквариуса»",
+    "asset": "компания более 10 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые акционеры «Аквариуса»",
+     "asset": "компания более 10 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
   }
  ]
 }

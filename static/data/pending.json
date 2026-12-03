@@ -729,6 +729,71 @@
     ]
    },
    "pending_since": "2026-12-03T10:53:52+00:00"
+  },
+  {
+   "id": "ge4bfe7a9",
+   "date": "2026-12-03",
+   "title": "Три года назад продали 1к и деньги на депозит. Был план, но…",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Smart-Lab",
+     "https://smart-lab.ru/blog/1382977.php"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Три года назад",
+   "asset": "1к и деньги на депозит. Был план, но…",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Что изменилось? Три года назад, в октябре 23 года клиенты продали 1к в Братеево (метро Алма-Атинская), отдаленном спальном районе Москвы. Цель — посидеть в депозите, неспешно присмотреть вариант с большей перспективой, в частности двушку в доме под реновацию.…",
+     "source": [
+      "Smart-Lab",
+      "https://smart-lab.ru/blog/1382977.php"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "1к и деньги на депозит. Был план, но…",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://smart-lab.ru/blog/1382977.php"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Три года назад",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://smart-lab.ru/blog/1382977.php"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T11:53:45+00:00"
   }
  ]
 }
