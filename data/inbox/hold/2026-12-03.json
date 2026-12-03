@@ -960,198 +960,6 @@
    ]
   },
   {
-   "draft_id": "d97022285",
-   "title": "Французская Safran купит производителя тепловизоров Theon за €3,7 млрд",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9148986"
-    ]
-   ],
-   "sum": "€3,7 млрд",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-03",
-     "title": "Переговоры",
-     "note": "Французский оборонный концерн Safran договорился о покупке за €3,7 млрд 70-процентной доли в нидерландской компании Theon. Она производит портативные приборы ночного видения, тепловизоры, очки дополненной реальности и т. п.",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9148986"
-     ]
-    }
-   ],
-   "buyer_name": "Французская Safran",
-   "asset": "производитель тепловизоров Theon",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Французская Safran",
-    "asset": "производитель тепловизоров Theon",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d81197611",
-   "title": "Forbes узнал о споре молодых миллиардеров из-за продажи ИИ-данных Китаю",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/technology_and_media/03/12/2026/6b11611453bac39b1f164835"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d31167326",
-   "title": "Депутаты доработали проект о продаже изъятых по антикоррупционным делам участков под застройку",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1133195"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d50880446",
-   "title": "В Алтайском крае обсуждают возможный запрет продажи вейпов",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1133188"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-03",
-     "title": "Переговоры",
-     "note": "Губернатор Алтайского края Виктор Томенко пообещал подписать закон о запрете вейпов, если депутаты Алтайского Заксобрания решат его принять.\"Если депутаты такой закон поддержат, то я его подпишу\", - сказал он на прямой линии.",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/russia/1133188"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19761584",
-   "title": "#smartlabonline с представителями ВТБ Мои Инвестиции завтра в 14:00!",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1382994.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60567775",
-   "title": "Инвестиция в убыточную фармкомпанию принесла миллиардеру 5,6 млрд долларов за один день",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:pharmvestnik.ru",
-     "https://pharmvestnik.ru/content/news/investiciya-v-ubytochnuu-farmkompaniu-prinesla-milliarderu-5-6-mlrd-doll-za-odin-den.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Фармацевтика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
    "draft_id": "d67445912",
    "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
    "date": "2026-12-03",
@@ -1188,6 +996,73 @@
    "needs_review": true,
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d24694951",
+   "title": "Созданный россиянами игровой разработчик не смог выкупить собственные акции. Не нашлось желающих продать",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj"
+    ]
+   ],
+   "sum": "$20 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90165345",
+   "title": "Родители ямальских школьников приобрели 1,7 тыс авиабилетов по спецтарифу",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261203/aviabilety-2135940859.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261203/aviabilety-2135940859.html"
+     ]
+    }
+   ],
+   "buyer_name": "Родители ямальских школьников",
+   "asset": "1,7 тыс авиабилетов по спецтарифу",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Родители ямальских школьников",
+    "asset": "1,7 тыс авиабилетов по спецтарифу",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
