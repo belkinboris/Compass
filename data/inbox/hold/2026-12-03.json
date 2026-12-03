@@ -999,17 +999,56 @@
    ]
   },
   {
-   "draft_id": "d01315044",
-   "title": "Женщина случайно отправила кота на склад в коробке с покупками",
+   "draft_id": "d78325314",
+   "title": "ВТБ объявил дату начала допэмиссии",
    "date": "2026-12-03",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/03/zhenschina-sluchayno-otpravila-kota-na-sklad-v-korobke-s-pokupkami/"
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c"
     ]
    ],
    "sum": null,
    "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-03",
+     "title": "Переговоры",
+     "note": "Банк планирует разместить акции по цене ₽87 за бумагу",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51076041",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1133231"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1020,11 +1059,66 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d25046699",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO во внебиржевом порядке",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28382329"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d05588857",
+   "title": "Опрос: россияне покупают жилье для себя в 3,5 раза чаще, чем для инвестиций",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261203/zhile-2135986987.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "жилье для себя в 3,5 раза чаще, чем для инвестиций",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "жилье для себя в 3,5 раза чаще, чем для инвестиций",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
