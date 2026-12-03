@@ -93,6 +93,37 @@
     "needs_review": true
    },
    "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: 800, более",
+   "draft": {
+    "draft_id": "d32608069",
+    "title": "«Руцентр» консолидировал доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "«Руцентр»",
+    "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Руцентр»",
+     "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
   }
  ]
 }

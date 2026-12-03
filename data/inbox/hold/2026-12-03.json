@@ -661,7 +661,8 @@
    "ind": "Нефть и газ",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общие слова заголовка: 3) — проверьте, не дубль ли"
    ]
   },
   {
@@ -702,373 +703,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d88642267",
-   "title": "Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1132936"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент РФ Владимир Путин разрешил ПАО \"ЛУКОЙЛ\" и подконтрольным ему лицам приобрести 133 750 акций АО \"Каспийский Трубопроводный Консорциум-Р\" (КТК-Р), принадлежащих Lukoil International GmbH.",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/business/1132936"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35866066",
-   "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil Int.",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28377979"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Также компания может выкупить 49% в ООО \"Лукойл-аик\", принадлежащих Lukoil Israel Ltd.",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28377979"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d82191991",
-   "title": "Путин разрешил «ЛУКОЙЛу» выкупить акции КТК-Р у LUKOIL International",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/02/76806722/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/02/76806722/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d39106757",
-   "title": "Путин разрешил «Лукойлу» приобрести долю своей зарубежной дочки в КТК",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261202/putin-875741326.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261202/putin-875741326.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d35476332",
-   "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil International",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/02/1417483-lukoilu-dolyu-ktk"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:vedomosti.ru",
-      "https://www.vedomosti.ru/politics/news/2026/12/02/1417483-lukoilu-dolyu-ktk"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d83396265",
-   "title": "Путин разрешил «Лукойлу» выкупить у иностранной «дочки» акции «КТК-Р»",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d01899438",
-   "title": "Путин разрешил «Лукойлу» выкупить долю в КТК у Lukoil Int.",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2212306/2026-12-02/putin-razreshil-lukoilu-vykupit-doliu-v-ktk-u-lukoil-int"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент РФ Владимир Путин разрешил российской нефтегазовой компании «Лукойл» выкупить долю в «ЛУКОЙЛ-АИК» и «Каспийского Трубопроводного Консорциума-Р» (КТК-Р). Соответствующий документ 2 декабря был опубликован на официальном интернет-портале правовой…",
-     "source": [
-      "web:iz.ru",
-      "https://iz.ru/2212306/2026-12-02/putin-razreshil-lukoilu-vykupit-doliu-v-ktk-u-lukoil-int"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d49700680",
-   "title": "Путин разрешил «Лукойлу» приобрести всю долю своей зарубежной «дочки» в КТК",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261202/putin-2135636820.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261202/putin-2135636820.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d54374962",
-   "title": "Путин разрешил «Лукойлу» выкупить долю своей зарубежной «дочки» в КТК",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/717268"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент России Владимир Путин разрешил ПАО «Лукойл» и подконтрольным ему компаниям приобрести активы, принадлежащие двум иностранным структурам группы. Речь идет о 49% долей в ООО «Лукойл-АИК» и 133 750 акциях АО «Каспийский трубопроводный консорциум-Р»…",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/717268"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общие слова заголовка: 3) — проверьте, не дубль ли",
     "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
    ]
   },
@@ -1148,21 +783,78 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2193455a (общие редкие слова: акцион, ржд) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d74988103",
-   "title": "BYD увеличит инвестиции в Венгрии",
+   "draft_id": "d89944531",
+   "title": "«Финам» открыл квалифицированным инвесторам доступ к pre-IPO Applied Intuition",
    "date": "2026-12-03",
    "src": [
     [
      "web:vedomosti.ru",
-     "https://www.vedomosti.ru/auto/news/2026/12/03/1417596-byd-uvelichit"
+     "https://www.vedomosti.ru/investments/news/2026/12/03/1417624-otkril-investoram"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Финансовые услуги",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51272458",
+   "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28379855"
+    ]
+   ],
+   "sum": "210 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Разработчик сервиса для финансовых консультантов",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Разработчик сервиса для финансовых консультантов",
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d21702762",
+   "title": "Депутат Ивлев: Макрон и Бернем в разговоре перешли к шовинизму",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/politika/28379881"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1180,81 +872,13 @@
    ]
   },
   {
-   "draft_id": "d58881305",
-   "title": "Серебряную супницу XVIII века продали на аукционе за $15,9 млн",
+   "draft_id": "d35251098",
+   "title": "В Югре запретят продавать вейпы",
    "date": "2026-12-03",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b1111292103624164f0447a"
-    ]
-   ],
-   "sum": "$15,9 млн",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Серебряную супницу времен Людовика XV, созданную французским ювелиром Жюстом-Орелем Мейссонье, продали на аукционе Christie&rsquo;s в Лондоне за &pound;12,125 млн ($15,9 млн), сообщает аукционный дом.",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/rbcfreenews/6b1111292103624164f0447a"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "на аукционе",
-   "seller": "Серебряную супницу XVIII века",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "на аукционе",
-    "seller": "Серебряную супницу XVIII века"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d27411237",
-   "title": "Бывший главный ученый Google привлек $1,2 млрд на создание самоулучшающегося ИИ",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/byvshij-glavnyj-uchenyj-google-privlek-1-2-mlrd-na-sozdanie-samouluchshayushhegosya-ii/"
-    ]
-   ],
-   "sum": "$1,2 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Бывший главный ученый Google",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Бывший главный ученый Google",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d55633299",
-   "title": "Россияне вложили в программу долгосрочных сбережений более 1,3 трлн рублей",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/03/76807519/"
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28379907"
     ]
    ],
    "sum": null,
@@ -1262,117 +886,58 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "программа долгосрочных сбережений более 1,3 трлн рублей",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "программа долгосрочных сбережений более 1,3 трлн рублей",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку g173b33a1 (общие редкие слова: более, вложил, рублей) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d19246090",
-   "title": "В ХМАО приняли закон о запрете продажи вейпов",
+   "draft_id": "d77671480",
+   "title": "Участник проекта «Сколково» привлек 210 млн рублей частных инвестиций",
    "date": "2026-12-03",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261203/vape-2135750034.html"
+     "https://ria.ru/20261203/skolkovo-2135669999.html"
     ]
    ],
-   "sum": null,
+   "sum": "210 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "Участник проекта «Сколково»",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "Участник проекта «Сколково»",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d16787709",
-   "title": "Переменная цена в M&A. Как структурировать сделку и не потерять в налогах в 2027 🗣 10 декабря пройдёт вебинар Orlova\\Ermolenko о том, как выстроить сделку от выбора договорной конструкции до окончател",
+   "draft_id": "d02121193",
+   "title": "Дума ХМАО приняла закон о запрете продажи вейпов",
    "date": "2026-12-03",
    "src": [
     [
-     "tg:LawFirms",
-     "https://t.me/LawFirms/11742"
+     "web:ura.news",
+     "https://ura.news/news/1053149668"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d86605545",
-   "title": "В городе Ачинске одну и ту же дверь предприниматель умудрилась продать дважды",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:krasrab.ru",
-     "https://krasrab.ru/news/biznes/60880"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d78054219",
-   "title": "В Екатеринбурге экс-инспектор МЧС передал государству незаконно заработанные миллионы",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/ekaterinburg/20261203120800/v-ekaterinburge-eks-inspektor-mchs-peredal-gosudarstvu-nezakonno-zarabotannye-milliony"
-    ]
-   ],
-   "sum": "2,5 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
