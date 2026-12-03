@@ -960,97 +960,80 @@
    ]
   },
   {
-   "draft_id": "d95080269",
-   "title": "Израиль надеется на отмену запрета продажи туров из России в начале 2027 года",
+   "draft_id": "d97022285",
+   "title": "Французская Safran купит производителя тепловизоров Theon за €3,7 млрд",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148986"
+    ]
+   ],
+   "sum": "€3,7 млрд",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-03",
+     "title": "Переговоры",
+     "note": "Французский оборонный концерн Safran договорился о покупке за €3,7 млрд 70-процентной доли в нидерландской компании Theon. Она производит портативные приборы ночного видения, тепловизоры, очки дополненной реальности и т. п.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148986"
+     ]
+    }
+   ],
+   "buyer_name": "Французская Safran",
+   "asset": "производитель тепловизоров Theon",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Французская Safran",
+    "asset": "производитель тепловизоров Theon",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d81197611",
+   "title": "Forbes узнал о споре молодых миллиардеров из-за продажи ИИ-данных Китаю",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/technology_and_media/03/12/2026/6b11611453bac39b1f164835"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d31167326",
+   "title": "Депутаты доработали проект о продаже изъятых по антикоррупционным делам участков под застройку",
    "date": "2026-12-03",
    "src": [
     [
      "web:interfax.ru",
-     "https://www.interfax.ru/business/1133170"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d36964262",
-   "title": "Конец эпохи SaaS? Почему бизнес начинает создавать собственное ПО вместо покупки готового",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/konets-epohi-saas-pochemu-biznes-nachinaet-sozdavat-sobstvennoe-po-vmesto-pokupki-gotovogo/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59495623",
-   "title": "Россияне чаще стали оплачивать покупки QR-кодом и лицом",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/319440"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d61194275",
-   "title": "Родителям предложили необычный способ отказать ребенку в покупке невозможного подарка",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/03/roditelyam-predlozhili-neobychnyy-sposob-otkazat-rebenku-v-pokupke-nevozmozhnogo-podarka/"
+     "https://www.interfax.ru/russia/1133195"
     ]
    ],
    "sum": null,
@@ -1073,13 +1056,13 @@
    ]
   },
   {
-   "draft_id": "d13049196",
-   "title": "Перспективы развития инвестиционных товариществ в России: колонка Екатерины Макаровой в ИД «Коммерсантъ» В ИД «Коммерсантъ» вышла авторская колонка управляющего партнера московского офиса White Square",
+   "draft_id": "d50880446",
+   "title": "В Алтайском крае обсуждают возможный запрет продажи вейпов",
    "date": "2026-12-03",
    "src": [
     [
-     "tg:whitesquarenews",
-     "https://t.me/whitesquarenews/1652"
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1133188"
     ]
    ],
    "sum": null,
@@ -1090,10 +1073,10 @@
      "kind": "negotiations",
      "date": "2026-12-03",
      "title": "Переговоры",
-     "note": "Перспективы развития инвестиционных товариществ в России: колонка Екатерины Макаровой в ИД «Коммерсантъ» В ИД «Коммерсантъ» вышла авторская колонка управляющего партнера московского офиса White Square Екатерины Макаровой «Американская мечта в российской…",
+     "note": "Губернатор Алтайского края Виктор Томенко пообещал подписать закон о запрете вейпов, если депутаты Алтайского Заксобрания решат его принять.\"Если депутаты такой закон поддержат, то я его подпишу\", - сказал он на прямой линии.",
      "source": [
-      "tg:whitesquarenews",
-      "https://t.me/whitesquarenews/1652"
+      "web:interfax.ru",
+      "https://www.interfax.ru/russia/1133188"
      ]
     }
    ],
@@ -1105,11 +1088,106 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Порты и инфраструктура",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19761584",
+   "title": "#smartlabonline с представителями ВТБ Мои Инвестиции завтра в 14:00!",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1382994.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d60567775",
+   "title": "Инвестиция в убыточную фармкомпанию принесла миллиардеру 5,6 млрд долларов за один день",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:pharmvestnik.ru",
+     "https://pharmvestnik.ru/content/news/investiciya-v-ubytochnuu-farmkompaniu-prinesla-milliarderu-5-6-mlrd-doll-za-odin-den.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Фармацевтика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d67445912",
+   "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Два исторических здания в Екатеринбурге, которые продавала корпорация «Дом.рф», приобрела компания бизнесмена Сергея Флеганова. Об этом говорится в тендерной документации.",
+     "source": [
+      "web:eanews.ru",
+      "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "в Екатеринбурге два исторических здания",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "в Екатеринбурге два исторических здания",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
