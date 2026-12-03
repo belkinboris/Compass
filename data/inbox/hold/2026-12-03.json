@@ -1073,394 +1073,43 @@
    ]
   },
   {
-   "draft_id": "d82485973",
-   "title": "Таджикистан представил инвестиционные возможности в ряде сфер на саммите в Вашингтоне",
+   "draft_id": "d64992779",
+   "title": "Силуанов: государство в 2027 году продаст часть пакетов «Аэрофлота» и «Совкомфлота»",
    "date": "2026-12-03",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1133027"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d97952778",
-   "title": "СГК оценила инвестиции в модернизацию генерации на 2030 год в 78,45 млрд рублей",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28379351"
-    ]
-   ],
-   "sum": "78,45 млрд ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d28080087",
-   "title": "В ДНР 2026 год стал лучшим по инвестициям в рамках свободной экономической зоны",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28379135"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d17597362",
-   "title": "Плановые инвестиции в ЦОДы на Северо–Западе достигли 64 млрд рублей",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/planovie-investicii-v-codi"
-    ]
-   ],
-   "sum": "64 млрд ₽",
-   "type": "Инвестиция",
+   "type": "IPO",
    "status": "Обсуждается",
    "events": [
     {
      "kind": "negotiations",
      "date": "2026-12-03",
      "title": "Переговоры",
-     "note": "",
+     "note": "Государство планирует в следующем году сократить долю в «Аэрофлоте» и «Совкомфлоте» через SPO. Об этом вице-премьер — министр финансов Антон Силуанов заявил в интервью телеканалу РБК. По его словам, в «Аэрофлоте» долю снизят до 50% плюс 1 акция, в…",
      "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/02/planovie-investicii-v-codi"
+      "web:abn.agency",
+      "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
     "seller": null
    },
-   "ind": null,
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d09678709",
-   "title": "Перезапуск программы льготных автокредитов поможет резко увеличить продажи машин",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/perezapusk-programmi-lgotnih"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d24389203",
-   "title": "Московские ИТ-компании привлекли более 7 млрд руб. через венчурный фонд",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:comnews.ru",
-     "https://www.comnews.ru/content/248731/2026-12-03/2026-w49/1008/moskovskie-it-kompanii-privlekli-bolee-7-mlrd-rub-cherez-venchurnyy-fond"
-    ]
-   ],
-   "sum": "7 млрд ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Московские ИТ-компании",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Московские ИТ-компании",
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d68595803",
-   "title": "Стало известно, когда должен вступить в силу запрет для россиян на покупку недвижимости в Эстонии",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/02/76807072/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26230061",
-   "title": "Уоррен Баффет передал фонду сына акции стоимостью $1,58 миллиарда",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261203/baffet-875750965.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d50852568",
-   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:techcrunch.com",
-     "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d73936560",
-   "title": "Дом Панфилова в Казани продают за 130 миллионов, он стоил в 2,5 раза дешевле",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/717142"
-    ]
-   ],
-   "sum": "130 млн ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Объект культурного наследия дом Панфилова в центре Казани снова выставили на продажу. Он стоит 130 млн рублей, следует из информации на сайте бесплатных объявлений. Отметим, в середине октября его продали на торгах за 56,7 миллиона.",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/717142"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d21577837",
-   "title": "В Перми продают элитный жилой дом-замок с фруктовым садом. Фото",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053149421"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d67819427",
-   "title": "В Тюмени выставили на продажу популярную раковарню",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053149380"
-    ]
-   ],
-   "sum": "19 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g6e759772 (общие редкие слова: выстав, продаж, тюмени) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d02604967",
-   "title": "До 2 тысяч за баночку: красная икра исчезает из магазинов, а оставшуюся продают по космическим ценам — что происходит",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/food/2026/12/03/76802870/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g3dcf441e (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
    ]
   }
  ]
