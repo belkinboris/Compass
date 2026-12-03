@@ -999,16 +999,16 @@
    ]
   },
   {
-   "draft_id": "d24694951",
-   "title": "Созданный россиянами игровой разработчик не смог выкупить собственные акции. Не нашлось желающих продать",
+   "draft_id": "d01315044",
+   "title": "Женщина случайно отправила кота на склад в коробке с покупками",
    "date": "2026-12-03",
    "src": [
     [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/03/zhenschina-sluchayno-otpravila-kota-na-sklad-v-korobke-s-pokupkami/"
     ]
    ],
-   "sum": "$20 млн",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -1020,48 +1020,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d90165345",
-   "title": "Родители ямальских школьников приобрели 1,7 тыс авиабилетов по спецтарифу",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261203/aviabilety-2135940859.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261203/aviabilety-2135940859.html"
-     ]
-    }
-   ],
-   "buyer_name": "Родители ямальских школьников",
-   "asset": "1,7 тыс авиабилетов по спецтарифу",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Родители ямальских школьников",
-    "asset": "1,7 тыс авиабилетов по спецтарифу",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }

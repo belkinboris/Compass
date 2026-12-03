@@ -197,6 +197,37 @@
     "needs_review": true
    },
    "queued": "2026-12-03"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/119882-minfin-kupit-valyutu-i-zoloto-na-176-5-mlrd-rubley/::g971a80a5",
+   "candidate_id": "g971a80a5",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d44667175",
+    "title": "Минфин купит валюту и золото на 176,5 млрд рублей",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/119882-minfin-kupit-valyutu-i-zoloto-na-176-5-mlrd-rubley/"
+     ]
+    ],
+    "sum": "176,5 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Минфин",
+    "asset": "валюта и золото на 176,5 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Минфин",
+     "asset": "валюта и золото на 176,5 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
   }
  ]
 }
