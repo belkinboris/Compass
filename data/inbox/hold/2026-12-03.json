@@ -1094,13 +1094,41 @@
    ]
   },
   {
-   "draft_id": "d05588857",
-   "title": "Опрос: россияне покупают жилье для себя в 3,5 раза чаще, чем для инвестиций",
+   "draft_id": "d06552458",
+   "title": "ВТБ объявил подписку на SPO",
    "date": "2026-12-03",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261203/zhile-2135986987.html"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9149292"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d70363181",
+   "title": "Может занять до года, США получат миллиарды долларов: что известно о cделке по покупке зарубежных активов «ЛУКОЙЛа»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/03/76809129/"
     ]
    ],
    "sum": null,
@@ -1108,17 +1136,46 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "жилье для себя в 3,5 раза чаще, чем для инвестиций",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "жилье для себя в 3,5 раза чаще, чем для инвестиций",
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d75580871",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках допэмиссии",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261203/vtb-875775415.html"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
