@@ -55,7 +55,7 @@ SITE = 'https://projectcompass.ru/api/companies/%s/fns'
 API = 'https://api-fns.ru/api/egr?req=%s'
 
 OWNER_BLOCKS = (('УчрЮЛ', 'ЮЛ'), ('УчрФЛ', 'ФЛ'), ('УчрИН', 'ИН'), ('УчрПИФ', 'ПИФ'),
-                ('УчрРФ', 'РФ'), ('УчрСубРФ', 'СубРФ'), ('УчрМО', 'МО'))
+                ('УчрРФ', 'РФ'), ('УчрСубРФ', 'СубРФ'), ('УчрМО', 'МО'), ('ИнвТов', 'ИнвТов'))
 
 
 def _entity(data):
@@ -85,6 +85,8 @@ def owner_line(w):
             or b.get('НаимПИФ') or ('Российская Федерация' if kind == 'РФ' else '') or '?')
     if kind == 'ПИФ':
         name = 'ПИФ под управлением %s' % name
+    elif kind == 'ИнвТов':
+        name = 'инвестиционное товарищество (управляющий товарищ %s)' % name
     inn = b.get('ИНН') or b.get('ИННФЛ') or b.get('ИННЮЛ')
     share = w.get('Процент')
     if share in (None, '') and isinstance(w.get('Доля'), dict):

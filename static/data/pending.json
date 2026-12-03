@@ -409,6 +409,517 @@
     ]
    },
    "pending_since": "2026-12-02T12:55:06+00:00"
+  },
+  {
+   "id": "g2193455a",
+   "date": "2026-12-03",
+   "title": "РЖД продали 25% ПНК по преимущественному праву акционеру",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/rzhd-875754845.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "РЖД",
+   "asset": "25% ПНК по преимущественному праву акционеру",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "ПРАЙМ",
+      "https://1prime.ru/20261203/rzhd-875754845.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "25% ПНК по преимущественному праву акционеру",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/rzhd-875754845.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "РЖД",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/rzhd-875754845.html"
+     }
+    ]
+   },
+   "seller_id": "g8ec7e7bf",
+   "pending_since": "2026-12-03T07:54:18+00:00"
+  },
+  {
+   "id": "g6a1f3aee",
+   "date": "2026-12-02",
+   "title": "Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Согласование получено",
+   "src": [
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/business/1132936"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент РФ Владимир Путин разрешил ПАО \"ЛУКОЙЛ\" и подконтрольным ему лицам приобрести 133 750 акций АО \"Каспийский Трубопроводный Консорциум-Р\" (КТК-Р), принадлежащих Lukoil International GmbH.",
+     "source": [
+      "Интерфакс",
+      "https://www.interfax.ru/business/1132936"
+     ]
+    }
+   ],
+   "pending_since": "2026-12-03T08:06:53+00:00",
+   "from_raw": {
+    "draft_id": "d88642267",
+    "title": "Путин разрешил «ЛУКОЙЛу» выкупить у Lukoil Int. долю в КТК-Р"
+   }
+  },
+  {
+   "id": "g180e94a7",
+   "date": "2026-12-03",
+   "title": "Туроператоры продали около 60% туров по стране на Новый год",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/turoperatory-875758894.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Туроператоры",
+   "asset": "около 60% туров по стране на Новый год",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "ПРАЙМ",
+      "https://1prime.ru/20261203/turoperatory-875758894.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "около 60% туров по стране на Новый год",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Туроператоры",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T09:54:20+00:00"
+  },
+  {
+   "id": "g971a80a5",
+   "date": "2026-12-03",
+   "title": "Минфин купит валюту и золото по бюджетному правилу на 176,5 миллиарда рублей",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/minfin-875758514.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Минфин",
+   "asset": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Минфин",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/minfin-875758514.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/minfin-875758514.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T09:54:20+00:00"
+  },
+  {
+   "id": "g3bceb6ef",
+   "date": "2026-12-03",
+   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/business/1133122"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "pending_since": "2026-12-03T10:06:13+00:00",
+   "from_raw": {
+    "draft_id": "d47865748",
+    "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»"
+   }
+  },
+  {
+   "id": "gd2ff6aab",
+   "date": "2026-12-03",
+   "title": "Новые акционеры знаменитой российской ИТ-компании вложили в нее больше 10 миллиардов",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "CNews",
+     "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "10 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "10 млрд ₽",
+   "buyer_name": "Новые акционеры знаменитой российской ИТ-компании",
+   "asset": "нее больше 10 миллиардов",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Новые акционеры знаменитой российской ИТ-компании",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+     }
+    ],
+    "target": [
+     {
+      "value": "нее больше 10 миллиардов",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T10:53:52+00:00"
+  },
+  {
+   "id": "ge4bfe7a9",
+   "date": "2026-12-03",
+   "title": "Три года назад продали 1к и деньги на депозит. Был план, но…",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Smart-Lab",
+     "https://smart-lab.ru/blog/1382977.php"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Три года назад",
+   "asset": "1к и деньги на депозит. Был план, но…",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Что изменилось? Три года назад, в октябре 23 года клиенты продали 1к в Братеево (метро Алма-Атинская), отдаленном спальном районе Москвы. Цель — посидеть в депозите, неспешно присмотреть вариант с большей перспективой, в частности двушку в доме под реновацию.…",
+     "source": [
+      "Smart-Lab",
+      "https://smart-lab.ru/blog/1382977.php"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "1к и деньги на депозит. Был план, но…",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://smart-lab.ru/blog/1382977.php"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Три года назад",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://smart-lab.ru/blog/1382977.php"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T11:53:45+00:00"
+  },
+  {
+   "id": "gfb785e50",
+   "date": "2026-12-03",
+   "title": "ВТБ объявил дату начала допэмиссии",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "РБК",
+     "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-03",
+     "title": "Переговоры",
+     "note": "Банк планирует разместить акции по цене ₽87 за бумагу",
+     "source": [
+      "РБК",
+      "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c"
+     ]
+    }
+   ],
+   "pending_since": "2026-12-03T18:06:51+00:00",
+   "from_raw": {
+    "draft_id": "d78325314",
+    "title": "ВТБ объявил дату начала допэмиссии"
+   }
+  },
+  {
+   "id": "gd4a39c0a",
+   "date": "2026-12-03",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO",
+   "ind": "Не определена",
+   "type": "IPO",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/business/1133231"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "themes": [
+    "IPO / SPO"
+   ],
+   "pending_since": "2026-12-03T18:06:51+00:00",
+   "from_raw": {
+    "draft_id": "d51076041",
+    "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO"
+   }
+  },
+  {
+   "id": "g4e958b82",
+   "date": "2026-12-03",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO во внебиржевом порядке",
+   "ind": "Не определена",
+   "type": "IPO",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/ekonomika/28382329"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "themes": [
+    "IPO / SPO"
+   ],
+   "pending_since": "2026-12-03T18:06:51+00:00",
+   "from_raw": {
+    "draft_id": "d25046699",
+    "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO во внебиржевом порядке"
+   }
   }
  ]
 }

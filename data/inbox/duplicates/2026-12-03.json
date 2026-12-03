@@ -1,0 +1,233 @@
+{
+ "made": "2026-12-03",
+ "items": [
+  {
+   "key": "https://www.interfax.ru/russia/1132907::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "по всей базе: та же сторона и редкое слово: вложил",
+   "draft": {
+    "draft_id": "d39284417",
+    "title": "Недропользователи в 2026 г. вложили в геологоразведку 400 млрд руб., государство - 28 млрд руб.",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:interfax.ru",
+      "https://www.interfax.ru/russia/1132907"
+     ]
+    ],
+    "sum": "400 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Недропользователи в 2026 г.",
+    "asset": "геологоразведка 400 млрд руб., государство - 28 млрд руб.",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Недропользователи в 2026 г.",
+     "asset": "геологоразведка 400 млрд руб., государство - 28 млрд руб.",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28377321::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: вложил, рублей",
+   "draft": {
+    "draft_id": "d31828507",
+    "title": "Частные компании вложили больше 400 млрд рублей в геологоразведку в 2026 году",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28377321"
+     ]
+    ],
+    "sum": "400 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Частные компании",
+    "asset": "геологоразведка в 2026 году",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Частные компании",
+     "asset": "геологоразведка в 2026 году",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9148300::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: более, вложил, рублей",
+   "draft": {
+    "draft_id": "d93286539",
+    "title": "Новые акционеры «Аквариуса» вложили в компанию более 10 млрд рублей",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148300"
+     ]
+    ],
+    "sum": "10 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Новые акционеры «Аквариуса»",
+    "asset": "компания более 10 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые акционеры «Аквариуса»",
+     "asset": "компания более 10 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: 800, более",
+   "draft": {
+    "draft_id": "d32608069",
+    "title": "«Руцентр» консолидировал доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "«Руцентр»",
+    "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Руцентр»",
+     "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.gazeta.ru/business/news/2026/12/03/29885923.shtml::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: более, рублей",
+   "draft": {
+    "draft_id": "d14005448",
+    "title": "Самый дорогой новогодний тур продали за более 14 млн рублей",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/03/29885923.shtml"
+     ]
+    ],
+    "sum": "14 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-03",
+      "title": "Сделка завершена",
+      "note": "Самый дорогой тур на новогодние праздники продали за 14,3 млн рублей. Об этом рассказала исполнительный директор Ассоциации туроператоров (АТОР) Майя Ломидзе, передает ТАСС. \"Самый дорогой — это 14,3 млн рублей. Это Мальдивы, ...",
+      "source": [
+       "web:gazeta.ru",
+       "https://www.gazeta.ru/business/news/2026/12/03/29885923.shtml"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "за более 14 млн рублей",
+    "seller": "Самый дорогой новогодний тур",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "за более 14 млн рублей",
+     "seller": "Самый дорогой новогодний тур"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9148300::gd2ff6aab",
+   "candidate_id": "gd2ff6aab",
+   "reason": "общие слова заголовка: 4",
+   "draft": {
+    "draft_id": "d93286539",
+    "title": "Новые акционеры «Аквариуса» вложили в компанию более 10 млрд рублей",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148300"
+     ]
+    ],
+    "sum": "10 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Новые акционеры «Аквариуса»",
+    "asset": "компания более 10 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые акционеры «Аквариуса»",
+     "asset": "компания более 10 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/119882-minfin-kupit-valyutu-i-zoloto-na-176-5-mlrd-rubley/::g971a80a5",
+   "candidate_id": "g971a80a5",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d44667175",
+    "title": "Минфин купит валюту и золото на 176,5 млрд рублей",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/119882-minfin-kupit-valyutu-i-zoloto-na-176-5-mlrd-rubley/"
+     ]
+    ],
+    "sum": "176,5 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Минфин",
+    "asset": "валюта и золото на 176,5 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Минфин",
+     "asset": "валюта и золото на 176,5 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-03"
+  }
+ ]
+}
