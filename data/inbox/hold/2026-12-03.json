@@ -858,35 +858,6 @@
    ]
   },
   {
-   "draft_id": "d58482970",
-   "title": "Кассационный суд утвердил обращение в доход государства акций «Русагро»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/society/03/12/2026/6b1134346e409b5c481a91eb"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 2) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -952,11 +923,9 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 4) — проверьте, не дубль ли",
-    "та же новость, что «Кассационный суд утвердил обращение в доход государства акци» — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 4) — проверьте, не дубль ли"
    ]
   },
   {
@@ -987,21 +956,21 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Кассационный суд утвердил обращение в доход государства акци» — второе издание, в группу не шлем"
+    "та же новость, что «Кассационный суд утвердил передачу РФ контрольного пакета ак» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d55350361",
-   "title": "IBC Real Estate: инвестиции в недвижимость упадут на треть по итогам года",
+   "draft_id": "d95080269",
+   "title": "Израиль надеется на отмену запрета продажи туров из России в начале 2027 года",
    "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9148912"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1133170"
     ]
    ],
-   "sum": "900 млрд ₽",
-   "type": "Инвестиция",
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1012,59 +981,76 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d16840300",
-   "title": "В России в ноябре продали 25 электромобилей «Атом»",
+   "draft_id": "d36964262",
+   "title": "Конец эпохи SaaS? Почему бизнес начинает создавать собственное ПО вместо покупки готового",
    "date": "2026-12-03",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28380803"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/konets-epohi-saas-pochemu-biznes-nachinaet-sozdavat-sobstvennoe-po-vmesto-pokupki-gotovogo/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Всего с начала производства на учет поставили 84 таких автомобиля, отметил глава аналитического агентства \"Автостат\" Сергей Целиков",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28380803"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": "25 электромобилей «Атом»",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "25 электромобилей «Атом»",
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d59495623",
+   "title": "Россияне чаще стали оплачивать покупки QR-кодом и лицом",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/319440"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d00010989",
-   "title": "Ученые рассказали о признаках повторных слияний черных дыр",
+   "draft_id": "d61194275",
+   "title": "Родителям предложили необычный способ отказать ребенку в покупке невозможного подарка",
    "date": "2026-12-03",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2212752/uchenye-rasskazali-o-priznakakh-povtornykh-sliianii-chernykh-dyr-izi"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/03/roditelyam-predlozhili-neobychnyy-sposob-otkazat-rebenku-v-pokupke-nevozmozhnogo-podarka/"
     ]
    ],
    "sum": null,
@@ -1087,98 +1073,30 @@
    ]
   },
   {
-   "draft_id": "d85926220",
-   "title": "Центробанки мира в октябре купили 40 тонн золота",
+   "draft_id": "d13049196",
+   "title": "Перспективы развития инвестиционных товариществ в России: колонка Екатерины Макаровой в ИД «Коммерсантъ» В ИД «Коммерсантъ» вышла авторская колонка управляющего партнера московского офиса White Square",
    "date": "2026-12-03",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261203/tsentrobanki-875764055.html"
+     "tg:whitesquarenews",
+     "https://t.me/whitesquarenews/1652"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "",
+     "title": "Переговоры",
+     "note": "Перспективы развития инвестиционных товариществ в России: колонка Екатерины Макаровой в ИД «Коммерсантъ» В ИД «Коммерсантъ» вышла авторская колонка управляющего партнера московского офиса White Square Екатерины Макаровой «Американская мечта в российской…",
      "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261203/tsentrobanki-875764055.html"
+      "tg:whitesquarenews",
+      "https://t.me/whitesquarenews/1652"
      ]
     }
    ],
-   "buyer_name": "Центробанки мира в октябре",
-   "asset": "40 тонн золота",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Центробанки мира в октябре",
-    "asset": "40 тонн золота",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d22548738",
-   "title": "Haval Jolion стал лидером среди иномарок по продажам в ноябре — за месяц реализовали 6,4 тыс. авто",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/haval-jolion-stal-liderom-sredi-inomarok-po-prodazham-v-noyabre-za-mesyac-realizovali-64-tys-avto/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Haval Jolion стал лидером по числу реализованных иномарок в России в ноябре 2026 года, сообщает аналитическое агентство «Автостат». За месяц в стране продали 6,4 тыс. автомобилей, что на 2,6% больше, чем в ноябре 2025 года. Всего в ноябре россияне купили 15,3…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/haval-jolion-stal-liderom-sredi-inomarok-po-prodazham-v-noyabre-za-mesyac-realizovali-64-tys-avto/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "6,4 тыс. авто",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "6,4 тыс. авто",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d39897257",
-   "title": "Имущество бывшего вице-губернатора захотели национализировать в пользу России",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/03/imuschestvo-byvshego-vitse-gubernatora-zahoteli-natsionalizirovat-v-polzu-rossii/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1187,37 +1105,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Порты и инфраструктура",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d51344004",
-   "title": "Базара нет? Базар есть: где в Уфе купить ёлку на Новый год — список мест",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ufa1.ru",
-     "https://ufa1.ru/text/gorod/2026/12/03/76808311/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
