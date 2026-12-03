@@ -816,225 +816,6 @@
    ]
   },
   {
-   "draft_id": "d77671480",
-   "title": "Участник проекта «Сколково» привлек 210 млн рублей частных инвестиций",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261203/skolkovo-2135669999.html"
-    ]
-   ],
-   "sum": "210 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Участник проекта «Сколково»",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Участник проекта «Сколково»",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d47865748",
-   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1133122"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d73833130",
-   "title": "ГК «Сумма Элементов» перевела партнерские продажи жилой и коммерческой недвижимости в единый кабинет на базе «KTS.Агент»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-03_gk_summa_elementov_perevela"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d16673726",
-   "title": "Продажи новых электромобилей «Атом» в России в ноябре составили 25 единиц",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261203/rossija-875758365.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29902959",
-   "title": "Вебинар «Переменная цена в сложных M&A-сделках»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/company_news/267087/?erid=2Vfnxvq8oTs"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d33390014",
-   "title": "Банкротный след: как не купить бизнес с риском оспаривания сделок и субсидиарной ответственности",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/opinion/267043/"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Если продавец обанкротится, управляющий может оспорить саму сделку с инвестором, будь то продажа предприятия, отдельных активов, доли или акций. При покупке доли или акций для инвестора важны и прежние сделки самого общества. Допустим, до смены собственников…",
-     "source": [
-      "web:pravo.ru",
-      "https://pravo.ru/opinion/267043/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d12886383",
-   "title": "Степаненко купила роскошную квартиру в США",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/03/stepanenko-kupila-roskoshnuyu-kvartiru-v-ssha/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/03/stepanenko-kupila-roskoshnuyu-kvartiru-v-ssha/"
-     ]
-    }
-   ],
-   "buyer_name": "Степаненко",
-   "asset": "роскошная квартира в США",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Степаненко",
-    "asset": "роскошная квартира в США",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
    "draft_id": "d34255837",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой ",
    "date": "2026-12-03",
@@ -1074,6 +855,322 @@
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "похоже на уже описанную сделку g2193455a (общие слова заголовка: 3) — проверьте, не дубль ли",
     "та же новость, что «РЖД сообщила о продаже 25% «Первой нерудной компании» ее акц» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d74675571",
+   "title": "Кассационный суд утвердил передачу «Русагро» государству",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148781"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 3) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d58482970",
+   "title": "Кассационный суд утвердил обращение в доход государства акций «Русагро»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/society/03/12/2026/6b1134346e409b5c481a91eb"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 2) — проверьте, не дубль ли",
+    "та же новость, что «Кассационный суд утвердил передачу «Русагро» государству» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2193455a (общие редкие слова: акцион, ржд) — проверьте, не дубль ли",
+    "та же новость, что «РЖД сообщила о продаже 25% «Первой нерудной компании» ее акц» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d35750045",
+   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Kassacionnyj-sud-utverdil-peredachu-RF-kontrolnogo-paketa-akcij-PAO-Rusagro-87863"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 4) — проверьте, не дубль ли",
+    "та же новость, что «Кассационный суд утвердил передачу «Русагро» государству» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d03336710",
+   "title": "Инвесторы приобрели облигации ID.World более чем на 37 млн рублей за первый месяц",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-03_investory_priobreli_obligatsii"
+    ]
+   ],
+   "sum": "37 млн ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Инвесторы приобрели облигации ИT-компании ID.World (ООО «МСК Мобайл»), резидента «Сколково», на сумму более 37 млн рублей...",
+     "source": [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-03_investory_priobreli_obligatsii"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "облигации ID.World более чем на 37 млн рублей за первый месяц",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "облигации ID.World более чем на 37 млн рублей за первый месяц",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g173b33a1 (общие редкие слова: более, рублей) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d49434823",
+   "title": "Кассация оставила в силе решение об изъятии акций «Русагро» в пользу государства",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/kassatsiya-ostavila-v-sile-reshenie-ob-izyatii-aktsij-rusagro-v-polzu-gosudarstva-89140.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках) — проверьте, не дубль ли",
+    "та же новость, что «Кассационный суд утвердил передачу «Русагро» государству» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d90977289",
+   "title": "Роснедра оценили инвестиции в геологоразведку ТПИ в 2026 году",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261203/rosnedra-875761427.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d57870425",
+   "title": "BHP одобрила инвестиции в 4,3 млрд долларов для проекта добычи меди в Аргентине",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261203/bhp-875760486.html"
+    ]
+   ],
+   "sum": "$4,3 млрд",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67041284",
+   "title": "В АТОР рассказали, когда можно купить туры дешевле на 30%",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261203/ator-875760003.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92850033",
+   "title": "PlayStation установила рекорд Гиннесса по продажам консолей",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/03/playstation-record/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

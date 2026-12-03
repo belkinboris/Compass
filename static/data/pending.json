@@ -676,6 +676,59 @@
     "draft_id": "d47865748",
     "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»"
    }
+  },
+  {
+   "id": "gd2ff6aab",
+   "date": "2026-12-03",
+   "title": "Новые акционеры знаменитой российской ИТ-компании вложили в нее больше 10 миллиардов",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "CNews",
+     "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "10 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "10 млрд ₽",
+   "buyer_name": "Новые акционеры знаменитой российской ИТ-компании",
+   "asset": "нее больше 10 миллиардов",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Новые акционеры знаменитой российской ИТ-компании",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+     }
+    ],
+    "target": [
+     {
+      "value": "нее больше 10 миллиардов",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj"
+     }
+    ]
+   },
+   "pending_since": "2026-12-03T10:53:52+00:00"
   }
  ]
 }
