@@ -1111,6 +1111,284 @@
     "не названа ни одна сторона — ни покупатель, ни продавец",
     "похоже на уже описанную сделку g3dcf441e (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
    ]
+  },
+  {
+   "draft_id": "d08807890",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148646"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148646"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d74988103",
+   "title": "BYD увеличит инвестиции в Венгрии",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/auto/news/2026/12/03/1417596-byd-uvelichit"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58881305",
+   "title": "Серебряную супницу XVIII века продали на аукционе за $15,9 млн",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b1111292103624164f0447a"
+    ]
+   ],
+   "sum": "$15,9 млн",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Серебряную супницу времен Людовика XV, созданную французским ювелиром Жюстом-Орелем Мейссонье, продали на аукционе Christie&rsquo;s в Лондоне за &pound;12,125 млн ($15,9 млн), сообщает аукционный дом.",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/rbcfreenews/6b1111292103624164f0447a"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "на аукционе",
+   "seller": "Серебряную супницу XVIII века",
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "на аукционе",
+    "seller": "Серебряную супницу XVIII века"
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d27411237",
+   "title": "Бывший главный ученый Google привлек $1,2 млрд на создание самоулучшающегося ИИ",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/byvshij-glavnyj-uchenyj-google-privlek-1-2-mlrd-na-sozdanie-samouluchshayushhegosya-ii/"
+    ]
+   ],
+   "sum": "$1,2 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Бывший главный ученый Google",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Бывший главный ученый Google",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d55633299",
+   "title": "Россияне вложили в программу долгосрочных сбережений более 1,3 трлн рублей",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/03/76807519/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "программа долгосрочных сбережений более 1,3 трлн рублей",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "программа долгосрочных сбережений более 1,3 трлн рублей",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g173b33a1 (общие редкие слова: более, вложил, рублей) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d19246090",
+   "title": "В ХМАО приняли закон о запрете продажи вейпов",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261203/vape-2135750034.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d16787709",
+   "title": "Переменная цена в M&A. Как структурировать сделку и не потерять в налогах в 2027 🗣 10 декабря пройдёт вебинар Orlova\\Ermolenko о том, как выстроить сделку от выбора договорной конструкции до окончател",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "tg:LawFirms",
+     "https://t.me/LawFirms/11742"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d86605545",
+   "title": "В городе Ачинске одну и ту же дверь предприниматель умудрилась продать дважды",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:krasrab.ru",
+     "https://krasrab.ru/news/biznes/60880"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78054219",
+   "title": "В Екатеринбурге экс-инспектор МЧС передал государству незаконно заработанные миллионы",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261203120800/v-ekaterinburge-eks-inspektor-mchs-peredal-gosudarstvu-nezakonno-zarabotannye-milliony"
+    ]
+   ],
+   "sum": "2,5 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }

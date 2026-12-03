@@ -409,6 +409,72 @@
     ]
    },
    "pending_since": "2026-12-02T12:55:06+00:00"
+  },
+  {
+   "id": "g2193455a",
+   "date": "2026-12-03",
+   "title": "РЖД продали 25% ПНК по преимущественному праву акционеру",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261203/rzhd-875754845.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "РЖД",
+   "asset": "25% ПНК по преимущественному праву акционеру",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "ПРАЙМ",
+      "https://1prime.ru/20261203/rzhd-875754845.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "25% ПНК по преимущественному праву акционеру",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/rzhd-875754845.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "РЖД",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261203/rzhd-875754845.html"
+     }
+    ]
+   },
+   "seller_id": "g8ec7e7bf",
+   "pending_since": "2026-12-03T07:54:18+00:00"
   }
  ]
 }
