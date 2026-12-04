@@ -178,58 +178,17 @@
    ]
   },
   {
-   "draft_id": "d83396265",
-   "title": "Путин разрешил «Лукойлу» выкупить у иностранной «дочки» акции «КТК-Р»",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d51011011",
-   "title": "«Магнит» начал продавать книги в магазинах у дома",
+   "draft_id": "d36431635",
+   "title": "Звезда «Барселоны» Ламин Ямаль может вывести бизнес на IPO — правда, сначала эту компанию нужно создать",
    "date": "2026-12-04",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/magnit-nachal-prodavat-knigi-v-magazinakh-u-doma-89160.html"
+     "web:rb.ru",
+     "https://rb.ru/news/zvezda-barselony-lamin-yamal-mozhet-vyvesti-biznes-na-ipo-pravda-snachala-etu-kompaniyu-nuzhno-sozdat/"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "$5 млрд",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -240,63 +199,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d49434823",
-   "title": "Кассация оставила в силе решение об изъятии акций «Русагро» в пользу государства",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/kassatsiya-ostavila-v-sile-reshenie-ob-izyatii-aktsij-rusagro-v-polzu-gosudarstva-89140.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d76139724",
-   "title": "Национализированный «Ариант» ликвидирует все фирменные магазины в Челябинске",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/chelyabinsk/20261204121041/natsionalizirovannyy-ariant-likvidiruet-vse-firmennye-magaziny-v-chelyabinske"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"

@@ -248,8 +248,13 @@ def _candidates(text):
     out = []
     for m in _QUOTED.finditer(text):
         out.append(m.group(1) or m.group(2))
-    plain = _QUOTED.sub(' ', text)
+    plain = _QUOTED.sub(' \x00 ', text)
     for m in _CAP.finditer(plain):
+        # Слово вплотную перед названием в кавычках — описание, а не имя:
+        # «Звезда «Барселоны» может вывести бизнес на IPO» уходила в профиль
+        # застройщика «Звезда» (4 декабря 2026).
+        if plain[m.end():].lstrip(' ').startswith('\x00'):
+            continue
         out.append(m.group(1))
         words = m.group(1).split()
         if len(words) > 1:

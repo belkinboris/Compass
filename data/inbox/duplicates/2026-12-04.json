@@ -188,6 +188,79 @@
     "needs_review": true
    },
    "queued": "2026-12-04"
+  },
+  {
+   "key": "https://tass.ru/nedvizhimost/28383933::gb88e1cdc",
+   "candidate_id": "gb88e1cdc",
+   "reason": "общие редкие слова: дом, рф",
+   "draft": {
+    "draft_id": "d00390961",
+    "title": "ДОМ.РФ продает усадьбу фаворита Екатерины II",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/nedvizhimost/28383933"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "усадьба фаворита Екатерины II",
+    "seller": "ДОМ.РФ",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "усадьба фаворита Екатерины II",
+     "seller": "ДОМ.РФ"
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://mergers.ru/news/Stokmann-prodal-byvshie-magaziny-Hugo-Boss-v-Rossii-87867::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d18997018",
+    "title": "«Стокманн» продал бывшие магазины Hugo Boss в России",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Stokmann-prodal-byvshie-magaziny-Hugo-Boss-v-Rossii-87867"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Владельцем 100% долей ООО «Линк фэшн» (бывшее «Хьюго босс рус») 29 июня 2026 года стала компания «Индекс групп». Она принадлежит ЗПИФ «Семь холмов», которым управляет АО «АБ «Капитал». Эта компания занимается управлением девелоперскими инвестиционными…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Stokmann-prodal-byvshie-magaziny-Hugo-Boss-v-Rossii-87867"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "бывшие магазины Hugo Boss в России",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "бывшие магазины Hugo Boss в России",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
   }
  ]
 }
