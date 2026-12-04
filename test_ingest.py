@@ -13742,3 +13742,11 @@ def test_fns_owners_reads_history_from_our_paid_registry():
     assert fns_owners.other_events(data) == ["2026-11-26 | Внесение сведений о недостоверности сведений о юридическом лице"]
     inn, name, text = fns_owners.render(data)
     assert "Участники сейчас: АО \"А\" (ИНН 7736328675) 51%; ПИФ под управлением" in text
+
+
+def test_post_quotes_are_all_guillemets():
+    """Владелец, 4 декабря 2026: «Кавычки одинаковые сделай» — вложенные „лапки“ в посте становятся «елочками»."""
+    import format_post
+    assert format_post.esc("АО «АБ „Капитал“»") == "АО «АБ «Капитал»»"
+    assert format_post.esc("просто “так”") == "просто «так»"
+    assert format_post.esc("«Лента» & <b>") == "«Лента» &amp; &lt;b&gt;"
