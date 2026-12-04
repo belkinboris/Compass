@@ -688,6 +688,70 @@
    "shown_hash": "c205b430b7ba.2bb120",
    "post_draft_sent": true,
    "post_preview": "<b>«ЕвроАвтоЦентр» купил оренбургский «Нико-банк»</b>\n\n<b>Покупатель:</b> ЕвроАвтоЦентр — компания Олега Карчева, одного из совладельцев холдинга «Бюрократ».\n<b>Продавец:</b> Александр Зеленцов\n<b>Предмет:</b> НИКО-БАНК\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Банки\n\n<b>Источник:</b> <a href=\"https://eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank\">Eanews.ru</a>\nЕще 3 источника — в карточке сделки\n\n#финансы #банки #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g5ca943ae\">карточке сделки</a>"
+  },
+  {
+   "id": "g81d0b5d1",
+   "date": "2026-12-04",
+   "title": "Воронежский девелопер приобрел шесть площадок в Подмосковье",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Недвижимость",
+     "https://realty.ria.ru/20261204/podmoskove-2136189691.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Воронежский девелопер",
+   "asset": "шесть площадок в Подмосковье",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Недвижимость",
+      "https://realty.ria.ru/20261204/podmoskove-2136189691.html"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Воронежский девелопер",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261204/podmoskove-2136189691.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "шесть площадок в Подмосковье",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261204/podmoskove-2136189691.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-04T13:23:20+00:00"
   }
  ]
 }
