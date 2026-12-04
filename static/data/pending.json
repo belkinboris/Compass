@@ -531,6 +531,74 @@
    "shown_hash": "e0372624c3d9.bc1f26",
    "post_draft_sent": true,
    "post_preview": "<b>«Индекс Групп» купила у «Стокманна» бывший российский бизнес Hugo Boss</b>\n\n<b>Покупатель:</b> Индекс Групп — принадлежит закрытому паевому фонду «Семь холмов» под управлением АО «АБ „Капитал“».\n<b>Продавец:</b> Стокманн\n<b>Предмет:</b> 100% долей в ООО «Линк Фэшн» (бывшее «Хьюго Босс Рус»)\n<b>Сумма:</b> 500 млн ₽ (по оценке)\n<b>Статус:</b> Закрыта · июнь 2026\n<b>Отрасль:</b> Ритейл\n\n<b>Источник:</b> <a href=\"https://iz.ru/2212909/denis-kuznetcov/stokmann-prodal-byvshie-magaziny-hugo-boss-v-rossii\">Известия</a>\nЕще 4 источника — в карточке сделки\n\n#потребрынок #ритейл #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g27b7743b\">карточке сделки</a>"
+  },
+  {
+   "id": "g26d2deb6",
+   "date": "2026-12-04",
+   "title": "Мужчина нашел в ящике золотой кубик Lego и продал его с аукциона за 1,6 миллиона рублей",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Лента.ру",
+     "https://lenta.ru/news/2026/12/04/muzhchina-nashel-v-yaschike-zolotoy-kubik-lego-i-prodal-ego-s-auktsiona-za-1-6-milliona-rubley/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Мужчина нашел в ящике золотой кубик Lego и",
+   "asset": "его с аукциона",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Лента.ру",
+      "https://lenta.ru/news/2026/12/04/muzhchina-nashel-v-yaschike-zolotoy-kubik-lego-i-prodal-ego-s-auktsiona-za-1-6-milliona-rubley/"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "его с аукциона",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/04/muzhchina-nashel-v-yaschike-zolotoy-kubik-lego-i-prodal-ego-s-auktsiona-za-1-6-milliona-rubley/"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Мужчина нашел в ящике золотой кубик Lego и",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/04/muzhchina-nashel-v-yaschike-zolotoy-kubik-lego-i-prodal-ego-s-auktsiona-za-1-6-milliona-rubley/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-04T09:53:15+00:00"
   }
  ]
 }

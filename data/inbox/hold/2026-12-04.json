@@ -243,6 +243,142 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d71197851",
+   "title": "Skydance может уволить до 8 тыс. сотрудников после слияния Warner Bros. и Paramount",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/skydance-mozhet-uvolit-do-8-tys-sotrudnikov-posle-sliyaniya-warner-bros-i-paramount-89169.html"
+    ]
+   ],
+   "sum": "$6 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d58650292",
+   "title": "Каждый второй удаленщик хотя бы иногда совершает покупки в рабочее время",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/x-media-89167.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d97525865",
+   "title": "Свердловский бизнесмен купил на девять миллионов воздух вместо бензина",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150012"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "В Артемовском директор автозаправки стал жертвой дерзкой схемы мошенников, которые решили, что обманывать обычных пенсионеров — это прошлый век.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053150012"
+     ]
+    }
+   ],
+   "buyer_name": "Свердловский бизнесмен",
+   "asset": "на девять миллионов воздух вместо бензина",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Свердловский бизнесмен",
+    "asset": "на девять миллионов воздух вместо бензина",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d21583067",
+   "title": "На рынках «Москва — на волне» продали 3 тыс. тонн рыбы за три года",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/msk/2026/12/4/rynki-moskva-na-volne-prodali-3-tys-tonn-ryby-za-tri-god"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "Посетители рыбных рынков проекта «Москва – на волне», которому недавно исполнилось три года, приобрели уже 3 тыс. тонн товаров.",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/center/news/msk/2026/12/4/rynki-moskva-na-volne-prodali-3-tys-tonn-ryby-za-tri-god"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "3 тыс. тонн рыбы за три года",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "3 тыс. тонн рыбы за три года",
+    "seller": null
+   },
+   "ind": "Пищепром и напитки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
   }
  ]
 }
