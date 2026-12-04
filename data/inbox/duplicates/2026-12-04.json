@@ -104,6 +104,90 @@
     "needs_review": true
    },
    "queued": "2026-12-04"
+  },
+  {
+   "key": "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d33879379",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss структуре ЗПИФ «Семь холмов»",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:retail.ru",
+      "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:retail.ru",
+       "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/"
+      ]
+     }
+    ],
+    "buyer_name": "ЗПИФ «Семь холмов»",
+    "asset": "российский бизнес Hugo Boss",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": "ЗПИФ «Семь холмов»",
+     "asset": "российский бизнес Hugo Boss",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d52334866",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:retailer.ru",
+      "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Новым владельцем актива в июне 2026 года стала компания «Индекс групп». Сообщение «Стокманн» продал российский бизнес Hugo Boss появились сначала на RETAILER.ru .",
+      "source": [
+       "web:retailer.ru",
+       "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российский бизнес Hugo Boss",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Hugo Boss",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
   }
  ]
 }
