@@ -177,240 +177,6 @@
    }
   },
   {
-   "id": "g173b33a1",
-   "date": "2026-12-02",
-   "title": "ВТБ вложил в развитие Арктики более 800 млрд рублей",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Абирег",
-     "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "800 млрд ₽",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "800 млрд ₽",
-   "asset": "развитие Арктики более 800 млрд рублей",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "ВТБ",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
-     }
-    ],
-    "target": [
-     {
-      "value": "развитие Арктики более 800 млрд рублей",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/119806-vtb-vlozhil-v-razvitie-arktiki-bolee-800-mlrd-rubley/"
-     }
-    ]
-   },
-   "buyer": "gcafc31dc",
-   "pending_since": "2026-12-02T10:13:16+00:00"
-  },
-  {
-   "id": "g663c6eae",
-   "date": "2026-12-02",
-   "title": "ЕС постепенно приобретает качество военного союза, заявил Песков",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "РИА Новости",
-     "https://ria.ru/20261202/es-2135477103.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "ЕС постепенно",
-   "asset": "качество военного союза, заявил Песков",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "ЕС постепенно",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261202/es-2135477103.html"
-     }
-    ],
-    "target": [
-     {
-      "value": "качество военного союза, заявил Песков",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261202/es-2135477103.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-02T10:13:16+00:00"
-  },
-  {
-   "id": "g18d29251",
-   "date": "2026-12-02",
-   "title": "Страны ЕС купили российского СПГ на €10 млрд в преддверии запрета на импорт",
-   "ind": "Нефть и газ",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Известия",
-     "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "€10 млрд",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "€10 млрд",
-   "buyer_name": "Страны ЕС",
-   "asset": "российского СПГ на €10 млрд в преддверии запрета на импорт",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-02",
-     "title": "Сделка завершена",
-     "note": "Страны Евросоюза потратили больше €10 млрд на закупку российского сжиженного природного газа (СПГ) в преддверии запрета на импорт российских энергоресурсов, который вступит в силу 1 января 2027 года. Об этом 2 декабря сообщил телеканал Euronews со ссылкой на…",
-     "source": [
-      "Известия",
-      "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Страны ЕС",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
-     }
-    ],
-    "target": [
-     {
-      "value": "российского СПГ на €10 млрд в преддверии запрета на импорт",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://iz.ru/2212086/strany-es-kupili-rossiiskogo-spg-na-eu10-mlrd-v-preddverii-zapreta-na-import-izi"
-     }
-    ]
-   },
-   "pending_since": "2026-12-02T12:55:06+00:00"
-  },
-  {
-   "id": "gb913cd5c",
-   "date": "2026-12-02",
-   "title": "Отца осудят в Башкирии — он купил 14-летнему сыну питбайк, на котором тот и погиб",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Ufa1.ru",
-     "https://ufa1.ru/text/transport/2026/12/02/76805920/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Отца осудят в Башкирии — он",
-   "asset": "14-летнему сыну питбайк, на котором тот и погиб",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-02",
-     "title": "Сделка завершена",
-     "note": "«Вовлечение в противоправные действия» — именно под такую статью попал отец",
-     "source": [
-      "Ufa1.ru",
-      "https://ufa1.ru/text/transport/2026/12/02/76805920/"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Отца осудят в Башкирии — он",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://ufa1.ru/text/transport/2026/12/02/76805920/"
-     }
-    ],
-    "target": [
-     {
-      "value": "14-летнему сыну питбайк, на котором тот и погиб",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ufa1.ru/text/transport/2026/12/02/76805920/"
-     }
-    ]
-   },
-   "pending_since": "2026-12-02T12:55:06+00:00"
-  },
-  {
    "id": "g2193455a",
    "date": "2026-11-26",
    "title": "«ПНК-Урал» купила у РЖД 25% акций ПНК",
@@ -585,123 +351,6 @@
    }
   },
   {
-   "id": "g180e94a7",
-   "date": "2026-12-03",
-   "title": "Туроператоры продали около 60% туров по стране на Новый год",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "ПРАЙМ",
-     "https://1prime.ru/20261203/turoperatory-875758894.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Туроператоры",
-   "asset": "около 60% туров по стране на Новый год",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "ПРАЙМ",
-      "https://1prime.ru/20261203/turoperatory-875758894.html"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "около 60% туров по стране на Новый год",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Туроператоры",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261203/turoperatory-875758894.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-03T09:54:20+00:00"
-  },
-  {
-   "id": "g971a80a5",
-   "date": "2026-12-03",
-   "title": "Минфин купит валюту и золото по бюджетному правилу на 176,5 миллиарда рублей",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "ПРАЙМ",
-     "https://1prime.ru/20261203/minfin-875758514.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Минфин",
-   "asset": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Минфин",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261203/minfin-875758514.html"
-     }
-    ],
-    "target": [
-     {
-      "value": "валюта и золото по бюджетному правилу на 176,5 миллиарда рублей",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261203/minfin-875758514.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-03T09:54:20+00:00"
-  },
-  {
    "id": "g3bceb6ef",
    "date": "2026-12-03",
    "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
@@ -789,71 +438,6 @@
     ]
    },
    "pending_since": "2026-12-03T10:53:52+00:00"
-  },
-  {
-   "id": "ge4bfe7a9",
-   "date": "2026-12-03",
-   "title": "Три года назад продали 1к и деньги на депозит. Был план, но…",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Smart-Lab",
-     "https://smart-lab.ru/blog/1382977.php"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Три года назад",
-   "asset": "1к и деньги на депозит. Был план, но…",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Что изменилось? Три года назад, в октябре 23 года клиенты продали 1к в Братеево (метро Алма-Атинская), отдаленном спальном районе Москвы. Цель — посидеть в депозите, неспешно присмотреть вариант с большей перспективой, в частности двушку в доме под реновацию.…",
-     "source": [
-      "Smart-Lab",
-      "https://smart-lab.ru/blog/1382977.php"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "1к и деньги на депозит. Был план, но…",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://smart-lab.ru/blog/1382977.php"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Три года назад",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://smart-lab.ru/blog/1382977.php"
-     }
-    ]
-   },
-   "pending_since": "2026-12-03T11:53:45+00:00"
   },
   {
    "id": "gfb785e50",
@@ -982,21 +566,21 @@
    }
   },
   {
-   "id": "geeccf766",
-   "date": "2026-12-03",
-   "title": "Супницу времен Людовика XV продали в Лондоне за рекордные $16 млн",
-   "ind": "Не определена",
+   "id": "g27b7743b",
+   "date": "2026-12-04",
+   "title": "«Стокманн» продал российский бизнес Hugo Boss на фоне реструктуризации сети",
+   "ind": "Потребительские товары",
    "type": "M&A",
    "status": "Закрыта",
    "src": [
     [
-     "ТАСС",
-     "https://tass.ru/obschestvo/28382599"
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/04/stokmann-prodal-rossijskij"
     ]
    ],
    "from_ingest": true,
    "eco": {
-    "sum": "$16 млн",
+    "sum": "—",
     "share": "—",
     "val": "—",
     "target_fin": "—",
@@ -1011,41 +595,108 @@
     "adv": [],
     "terms": "—"
    },
-   "sum": "$16 млн",
-   "seller": "Супницу времен Людовика XV",
-   "asset": "в Лондоне за рекордные $16 млн",
+   "seller": "«Стокманн»",
+   "asset": "российский бизнес Hugo Boss на фоне реструктуризации сети",
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "title": "Сделка завершена",
-     "note": "Ее вес составляет 20 кг",
+     "note": "",
      "source": [
-      "ТАСС",
-      "https://tass.ru/obschestvo/28382599"
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/04/stokmann-prodal-rossijskij"
      ]
     }
    ],
    "seller_src": "text",
+   "themes": [
+    "Уход иностранного владельца"
+   ],
    "party_evidence": {
     "target": [
      {
-      "value": "в Лондоне за рекордные $16 млн",
+      "value": "российский бизнес Hugo Boss на фоне реструктуризации сети",
       "field": "asset",
       "method": "explicit_news_title",
-      "url": "https://tass.ru/obschestvo/28382599"
+      "url": "https://www.dp.ru/a/2026/12/04/stokmann-prodal-rossijskij"
      }
     ],
     "seller": [
      {
-      "value": "Супницу времен Людовика XV",
+      "value": "«Стокманн»",
       "field": "seller",
       "method": "explicit_news_title",
-      "url": "https://tass.ru/obschestvo/28382599"
+      "url": "https://www.dp.ru/a/2026/12/04/stokmann-prodal-rossijskij"
      }
     ]
    },
-   "pending_since": "2026-12-03T19:56:30+00:00"
+   "seller_id": "stockmann",
+   "pending_since": "2026-12-04T05:23:26+00:00"
+  },
+  {
+   "id": "g93f4b1e9",
+   "date": "2026-12-04",
+   "title": "«Просвещение» приобрело контрольную долю в издательстве «Никея»",
+   "ind": "Медиа",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Sostav.ru",
+     "https://www.sostav.ru/publication/prosveshchenie-priobrelo-kontrolnuyu-dolyu-v-izdatelstve-dukhovnoj-literatury-89151.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "«Просвещение»",
+   "asset": "контрольная доля в издательстве «Никея»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "Оно занимается выпуском духовной литературы",
+     "source": [
+      "Sostav.ru",
+      "https://www.sostav.ru/publication/prosveshchenie-priobrelo-kontrolnuyu-dolyu-v-izdatelstve-dukhovnoj-literatury-89151.html"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Просвещение»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.sostav.ru/publication/prosveshchenie-priobrelo-kontrolnuyu-dolyu-v-izdatelstve-dukhovnoj-literatury-89151.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "контрольная доля в издательстве «Никея»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.sostav.ru/publication/prosveshchenie-priobrelo-kontrolnuyu-dolyu-v-izdatelstve-dukhovnoj-literatury-89151.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-04T05:23:26+00:00"
   }
  ]
 }
