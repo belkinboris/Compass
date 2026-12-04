@@ -934,45 +934,6 @@
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
-  },
-  {
-   "draft_id": "d74558642",
-   "title": "СМИ: компании, связанные с семьей Трампа, сокращают планы IPO",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261204/smi-875803831.html"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-04",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261204/smi-875803831.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
