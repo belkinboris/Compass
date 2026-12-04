@@ -42,6 +42,34 @@
    ]
   },
   {
+   "draft_id": "d72711039",
+   "title": "ВТБ объявил о старте размещения допэмиссии",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/04/1418064-vtb-o-dopemissii"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -178,17 +206,46 @@
    ]
   },
   {
-   "draft_id": "d36431635",
-   "title": "Звезда «Барселоны» Ламин Ямаль может вывести бизнес на IPO — правда, сначала эту компанию нужно создать",
+   "draft_id": "d02653194",
+   "title": "Кросс-канальная стратегия: как Dragonfly повысил продажи экипировки более чем в 2 раза",
    "date": "2026-12-04",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/zvezda-barselony-lamin-yamal-mozhet-vyvesti-biznes-na-ipo-pravda-snachala-etu-kompaniyu-nuzhno-sozdat/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/kross-kanalnaya-strategiya-kak-dragonfly-povysil-prodazhi-ekipirovki-bolee-chem-v-2-raza-89054.html"
     ]
    ],
-   "sum": "$5 млрд",
-   "type": "IPO",
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d67852497",
+   "title": "Sony начала продавать восстановленные консоли PS5",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/04/ps5-used/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -202,7 +259,8 @@
    "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
