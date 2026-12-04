@@ -188,6 +188,37 @@
     "needs_review": true
    },
    "queued": "2026-12-04"
+  },
+  {
+   "key": "https://tass.ru/nedvizhimost/28383933::gb88e1cdc",
+   "candidate_id": "gb88e1cdc",
+   "reason": "общие редкие слова: дом, рф",
+   "draft": {
+    "draft_id": "d00390961",
+    "title": "ДОМ.РФ продает усадьбу фаворита Екатерины II",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/nedvizhimost/28383933"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "усадьба фаворита Екатерины II",
+    "seller": "ДОМ.РФ",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "усадьба фаворита Екатерины II",
+     "seller": "ДОМ.РФ"
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
   }
  ]
 }

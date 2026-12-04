@@ -531,59 +531,6 @@
    "shown_hash": "e0372624c3d9.bc1f26",
    "post_draft_sent": true,
    "post_preview": "<b>«Индекс Групп» купила у «Стокманна» бывший российский бизнес Hugo Boss</b>\n\n<b>Покупатель:</b> Индекс Групп — принадлежит закрытому паевому фонду «Семь холмов» под управлением АО «АБ „Капитал“».\n<b>Продавец:</b> Стокманн\n<b>Предмет:</b> 100% долей в ООО «Линк Фэшн» (бывшее «Хьюго Босс Рус»)\n<b>Сумма:</b> 500 млн ₽ (по оценке)\n<b>Статус:</b> Закрыта · июнь 2026\n<b>Отрасль:</b> Ритейл\n\n<b>Источник:</b> <a href=\"https://iz.ru/2212909/denis-kuznetcov/stokmann-prodal-byvshie-magaziny-hugo-boss-v-rossii\">Известия</a>\nЕще 4 источника — в карточке сделки\n\n#потребрынок #ритейл #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g27b7743b\">карточке сделки</a>"
-  },
-  {
-   "id": "g933a74e4",
-   "date": "2026-12-04",
-   "title": "Частные инвесторы в ноябре вложили в ценные бумаги на 48% больше, чем в октябре",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Frank Media",
-     "https://frankmedia.ru/319574"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "17,6 млрд ₽",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "17,6 млрд ₽",
-   "buyer_name": "Частные инвесторы в ноябре",
-   "asset": "ценные бумаги на 48% больше, чем в октябре",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Частные инвесторы в ноябре",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://frankmedia.ru/319574"
-     }
-    ],
-    "target": [
-     {
-      "value": "ценные бумаги на 48% больше, чем в октябре",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://frankmedia.ru/319574"
-     }
-    ]
-   },
-   "pending_since": "2026-12-04T08:52:45+00:00"
   }
  ]
 }
