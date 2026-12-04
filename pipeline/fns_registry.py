@@ -938,6 +938,20 @@ REGISTRY += [
      "date": '2026-12-04'},
 ]
 
+# Приемка карточки g27b7743b — 2026-12-04 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'ga397ef08', "decision": "confirmed", "inn": '7706441440',
+     "reason": 'Приемка карточки g27b7743b (2026-12-04): юрлицо ООО «Индекс Групп» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-04'},
+]
+
+# Приемка карточки g6a1f3aee — 2026-12-04 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g2ba1fed6', "decision": "confirmed", "inn": '2310040800',
+     "reason": 'Приемка карточки g6a1f3aee (2026-12-04): юрлицо АО «КТК-Р» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-04'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
