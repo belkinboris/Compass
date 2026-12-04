@@ -936,13 +936,13 @@
    ]
   },
   {
-   "draft_id": "d33925019",
-   "title": "В ЦБ считают, что банки перенесут на клиентов расходы на покупку информации из госреестров",
+   "draft_id": "d51708879",
+   "title": "Почти 75% индивидуальных инвестиционных счетов в России оказались без активов",
    "date": "2026-12-04",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1133439"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/pochti-75-individualnyh-investitsionnyh-schetov-v-rossii-okazalis-bez-aktivov/"
     ]
    ],
    "sum": null,
@@ -957,20 +957,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Банки",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d55267034",
-   "title": "Мосгорсуд утвердил передачу государству 123 объектов недвижимости «Свидетелей Иеговы»",
+   "draft_id": "d60271778",
+   "title": "Эксперты подсчитали платежи при покупке Lada Azimut в кредит",
    "date": "2026-12-04",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1133430"
+     "web:iz.ru",
+     "https://iz.ru/2213529/eksperty-podschitali-platezhi-pri-pokupke-lada-azimut-v-kredit"
     ]
    ],
    "sum": null,
@@ -985,65 +985,27 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d64175711",
-   "title": "Petronas получила долю в 30% в нефтяном проекте Bay du Nord",
+   "draft_id": "d35670413",
+   "title": "Зевс, Кетти и Ритмик ищут новый дом. В Тюмени продают трех служебных собак — что случилось",
    "date": "2026-12-04",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261204/petronas-875800922.html"
+     "web:72.ru",
+     "https://72.ru/text/animals/2026/12/04/76811034/"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "Petronas",
-   "asset": "30% в нефтяном проекте Bay du Nord",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Petronas",
-    "asset": "30% в нефтяном проекте Bay du Nord",
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d36748794",
-   "title": "Продают или «изучают спрос»? Как продажа дома Панфилова насторожила «Дом.РФ»",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/article/717417"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-04",
-     "title": "Сделка завершена",
-     "note": "Инвестор купил объект XIX века на Булаке под обязательство восстановить — и вскоре выставил на продажу",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/article/717417"
-     ]
-    }
-   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1052,7 +1014,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Профессиональные услуги",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
