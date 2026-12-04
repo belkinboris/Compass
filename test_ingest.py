@@ -13757,3 +13757,20 @@ def test_post_quotes_are_all_guillemets():
     assert format_post.esc("АО «АБ „Капитал“»") == "АО «АБ «Капитал»»"
     assert format_post.esc("просто “так”") == "просто «так»"
     assert format_post.esc("«Лента» & <b>") == "«Лента» &amp; &lt;b&gt;"
+
+
+def test_an_approved_post_also_publishes_its_queued_card():
+    """Hugo Boss, 4 декабря 2026: владелец нажал «📰 В основной канал» под проектом поста,
+    а карточка ждала отдельного «Опубликовать» десять часов. Кнопка поста теперь выпускает
+    и карточку; «придержать» у карточки сильнее."""
+    import approve
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc)
+    cards = [{"id": "p1", "draft_sent": True, "reviewed": "2026-12-04", "accepted": "2026-12-04"},
+             {"id": "p2", "draft_sent": True, "reviewed": "2026-12-04", "accepted": "2026-12-04"}]
+    decisions = approve.normalize_channels([{"deal_id": "p1", "verdict": "post_main"},
+                                            {"deal_id": "p2", "verdict": "post_main"},
+                                            {"deal_id": "p2", "verdict": "hold"}])
+    publish, hold, _wait, _discard = approve.plan_actions(cards, decisions, now)
+    assert {c["id"] for c, _o, _w in publish} == {"p1"}
+    assert {c["id"] for c, _w in hold} == {"p2"}
