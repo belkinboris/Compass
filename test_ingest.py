@@ -9658,6 +9658,13 @@ def test_signal_is_linked_to_the_company_profile_by_party_keys():
     assert profiles.find("Knauf") is None
     # профиля нет — признака нет; госорган — не компания с будущей сделкой
     assert signals.from_item("Тайвань намерен купить ракеты", "https://c.ru/4", "2026-10-15", "c", profiles, set()) == []
+    # слово вплотную перед названием в кавычках — описание, а не компания:
+    # «Звезда «Барселоны»…» уходила в профиль застройщика «Звезда» (4 декабря 2026)
+    star = signals.Profiles({"zv": {"name": "Звезда", "ind": "Недвижимость", "desc": ""}}, {})
+    assert signals.from_item("Звезда «Барселоны» Ламин Ямаль может вывести бизнес на IPO", "https://rb.ru/6",
+                             "2026-12-04", "rb.ru", star, set()) == []
+    assert [r["company_id"] for r in signals.from_item("Звезда может выйти на IPO в 2027 году", "https://rb.ru/7",
+                                                       "2026-12-04", "rb.ru", star, set())] == ["zv"]
     assert signals.from_item("«ДОМ.РФ» намерен продать долю в проекте", "https://c.ru/5", "2026-10-15", "c",
                              profiles, set()) == []
 
