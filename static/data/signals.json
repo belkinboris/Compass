@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "signals": [
   {
    "id": "sc9fbea9d8",
@@ -10,6 +10,19 @@
    "source": [
     "abn.agency",
     "https://abn.agency/2026/12/03/sberbank-vystavil-na-prodazhu-dolgi-garant-investa-na-6-mlrd-rublej/"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
+   "id": "sf03532af4",
+   "company_id": "g2ba1fed6",
+   "date": "2026-12-02",
+   "kind": "for_sale",
+   "summary": "КТК-Р — к активам компании присматриваются покупатели",
+   "source": [
+    "kommersant.ru",
+    "https://www.kommersant.ru/doc/9148266"
    ],
    "origin": "news",
    "strength": "strong"

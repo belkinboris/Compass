@@ -1,0 +1,193 @@
+{
+ "made": "2026-12-04",
+ "items": [
+  {
+   "key": "https://www.kommersant.ru/doc/9148300::gd2ff6aab",
+   "candidate_id": "gd2ff6aab",
+   "reason": "общие слова заголовка: 4",
+   "draft": {
+    "draft_id": "d93286539",
+    "title": "Новые акционеры «Аквариуса» вложили в компанию более 10 млрд рублей",
+    "date": "2026-12-02",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148300"
+     ]
+    ],
+    "sum": "10 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Новые акционеры «Аквариуса»",
+    "asset": "компания более 10 млрд рублей",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые акционеры «Аквариуса»",
+     "asset": "компания более 10 млрд рублей",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval::g173b33a1",
+   "candidate_id": "g173b33a1",
+   "reason": "общие редкие слова: 800, более",
+   "draft": {
+    "draft_id": "d32608069",
+    "title": "«Руцентр» консолидировал доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "date": "2026-12-03",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "«Руцентр»",
+    "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Руцентр»",
+     "asset": "доменный портфель «Лаборатории Касперского» из более чем 800 доменов",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d97597725",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss | New Retail",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Сеть универмагов «Стокманн» продала российский бизнес немецкого производителя одежды Hugo Boss, который приобрела в августе 2024 года.",
+      "source": [
+       "web:new-retail.ru",
+       "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российский бизнес Hugo Boss | New Retail",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Hugo Boss | New Retail",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d33879379",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss структуре ЗПИФ «Семь холмов»",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:retail.ru",
+      "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:retail.ru",
+       "https://www.retail.ru/news/stokmann-prodal-rossiyskiy-biznes-hugo-boss-strukture-zpif-sem-kholmov--4-dekabrya-2026-285296/"
+      ]
+     }
+    ],
+    "buyer_name": "ЗПИФ «Семь холмов»",
+    "asset": "российский бизнес Hugo Boss",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": "ЗПИФ «Семь холмов»",
+     "asset": "российский бизнес Hugo Boss",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  },
+  {
+   "key": "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d52334866",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:retailer.ru",
+      "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Новым владельцем актива в июне 2026 года стала компания «Индекс групп». Сообщение «Стокманн» продал российский бизнес Hugo Boss появились сначала на RETAILER.ru .",
+      "source": [
+       "web:retailer.ru",
+       "https://retailer.ru/stokmann-prodal-rossijskij-biznes-hugo-boss/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российский бизнес Hugo Boss",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Hugo Boss",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
+  }
+ ]
+}

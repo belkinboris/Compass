@@ -85,10 +85,12 @@ def has(value):
 
 
 from pipeline.textutil import plural as _plural  # noqa: E402
+from pipeline.textutil import uniform_quotes as _uniform_quotes  # noqa: E402
 
 
 def esc(text):
-    return (str(text or '').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
+    # Кавычки в посте — одни «елочки», вложенные тоже (владелец, 4 декабря 2026).
+    return (_uniform_quotes(str(text or '')).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
 
 
 # ЭТАП 9 (реакция партнеров на пост «Алор брокер»): «Он пишет в предмет кусок
