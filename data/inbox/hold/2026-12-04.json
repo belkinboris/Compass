@@ -936,47 +936,30 @@
    ]
   },
   {
-   "draft_id": "d47609344",
-   "title": "Tesla и SpaceX могут объявить о слиянии в преддверии Рождества",
+   "draft_id": "d74558642",
+   "title": "СМИ: компании, связанные с семьей Трампа, сокращают планы IPO",
    "date": "2026-12-04",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2213633/video/tesla-i-spacex-mogut-obiavit-o-sliianii-v-preddverii-rozhdestva"
+     "web:1prime.ru",
+     "https://1prime.ru/20261204/smi-875803831.html"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75337503",
-   "title": "ВТБ проведет допэмиссию во внебиржевом порядке",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/319720"
-    ]
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-04",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261204/smi-875803831.html"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
