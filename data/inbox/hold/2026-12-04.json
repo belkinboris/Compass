@@ -2,177 +2,13 @@
  "made": "2026-12-04",
  "drafts": [
   {
-   "draft_id": "d69305269",
-   "title": "AP: правительство США заработает свыше $3,5 млрд на покупке активов ЛУКОЙЛа",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9149347"
-    ]
-   ],
-   "sum": "$3,5 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d88037168",
-   "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9148266"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент России Владимир Путин разрешил ПАО «ЛУКОЙЛ» и связанным с ним лицам выкупить у Lukoil International GmbH пакет из 133,75 тыс. акций АО «Каспийский трубопроводный консорциум-Р». Соответствующее распоряжение размещено на портале официального…",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9148266"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g6a1f3aee (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d37588893",
-   "title": "CNBC: Tesla и SpaceX рассчитывают согласовать слияние до Рождества",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/business/news/2026/12/03/1417922-tesla-i-spacex"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d02874927",
-   "title": "Таджикистан представил инвестиционный потенциал на международных форумах в Лондоне",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1133297"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d15305731",
+   "title": "У торговой галереи «Модный сезон» рядом с Кремлем вновь сменился владелец",
+   "date": "2026-11-06",
    "src": [
     [
      "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35750045",
-   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Kassacionnyj-sud-utverdil-peredachu-RF-kontrolnogo-paketa-akcij-PAO-Rusagro-87863"
+     "https://mergers.ru/news/U-torgovoj-galerei-Modnyj-sezon-ryadom-s-Kremlem-vnov-smenilsya-vladelec-87747"
     ]
    ],
    "sum": null,
@@ -180,32 +16,32 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "торговой галереи «Модный сезон» рядом с Кремлем вновь",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "торговой галереи «Модный сезон» рядом с Кремлем вновь",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 4) — проверьте, не дубль ли"
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку gfd435463 (общее название в кавычках) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d90701704",
-   "title": "Фонды Газпромбанка вышли из капитала арматурного завода «Гусар»",
-   "date": "2026-11-26",
+   "draft_id": "d34423503",
+   "title": "Крупный акционер Совкомбанка вышел из капитала после продажи 2,1% акций",
+   "date": "2026-11-17",
    "src": [
     [
      "web:mergers.ru",
-     "https://mergers.ru/news/Fondy-Gazprombanka-vyshli-iz-kapitala-armaturnogo-zavoda-Gusar-87851"
+     "https://mergers.ru/news/Krupnyj-akcioner-Sovkombanka-vyshel-iz-kapitala-posle-prodazhi-21-akcij-87795"
     ]
    ],
-   "sum": "1,7 млрд ₽",
-   "type": "M&A",
+   "sum": null,
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -223,32 +59,186 @@
    ]
   },
   {
-   "draft_id": "d18241175",
-   "title": "Wylsacom стал совладельцем разработчика ИИ-сервисов",
-   "date": "2026-11-20",
+   "draft_id": "d75712205",
+   "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
+   "date": "2026-11-19",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Wylsacom-stal-sovladelcem-razrabotchika-II-servisov-87819"
+     "web:techcrunch.com",
+     "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "IPO",
    "status": null,
    "events": [],
-   "buyer_name": "Wylsacom",
-   "asset": "разработчик ИИ-сервисов",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Wylsacom",
-    "asset": "разработчик ИИ-сервисов",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
-   "ind": "Искусственный интеллект",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
-    "похоже на уже описанную сделку g74dbc4b1 (общие слова заголовка: 4) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d51747038",
+   "title": "Anthropic’s IPO could deliver $156 billion to charity",
+   "date": "2026-11-19",
+   "src": [
+    [
+     "web:techcrunch.com",
+     "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d78483493",
+   "title": "CNN: после IPO Anthropic 96% сотрудников стали миллионерами",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/11/20/1413580-ipo-anthropic"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d89954199",
+   "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:techcrunch.com",
+     "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d28699980",
+   "title": "В «Т-Банк Инвестициях» появился неоактив на акцию Anthropic после крупнейшего в мировой истории IPO на $81 млрд",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-11-20_v_t-bank_investitsiyah_poyavilsya"
+    ]
+   ],
+   "sum": "$81 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d64590518",
+   "title": "Anthropic после IPO стала седьмой самой дорогой компанией в мире",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/technology_and_media/20/11/2026/6affe9e4459f2d4d30911be7"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -292,17 +282,17 @@
    ]
   },
   {
-   "draft_id": "d39486741",
-   "title": "Затянувшийся выкуп земли тормозит начало работ по дорожным стройкам в Петербурге",
-   "date": "2026-12-04",
+   "draft_id": "d67379680",
+   "title": "Anthropic – рекордное за всю историю размещение акций",
+   "date": "2026-11-20",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/03/zatjanuvshijsja-vikup-zemli-tormozit"
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1377308.php"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "$81.34 млрд",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -314,19 +304,566 @@
     "seller": null
    },
    "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d90645230",
+   "title": "Anthropic вышла на биржу с оценкой $1,5 трлн. Как прошло крупнейшее IPO в истории",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/t_invest/blog/1377291.php"
+    ]
+   ],
+   "sum": "$81,3 млрд",
+   "type": "IPO",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-20",
+     "title": "Сделка завершена",
+     "note": "18 ноября 2026 года Anthropic разместила акции по $83 за бумагу — выше первоначального диапазона $70–78. Компания продала 956,4 млн акций, а ее сооснователи — еще 23,6 млн. IPO принесло $81,3 млрд, а оценка Anthropic достигла примерно $1,5 трлн. Это…",
+     "source": [
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/company/t_invest/blog/1377291.php"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d64858449",
+   "title": "После IPO Anthropic занял седьмое место среди самых дорогих компаний мира",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9114412"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d57392391",
+   "title": "Продажи GTA VI в первый день оценили более чем в $2 млрд",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2205386/2026-11-20/prodazhi-gta-vi-v-pervyi-den-otcenili-bolee-chem-v-2-mlrd"
+    ]
+   ],
+   "sum": "$2 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d18241175",
+   "title": "Wylsacom стал совладельцем разработчика ИИ-сервисов",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Wylsacom-stal-sovladelcem-razrabotchika-II-servisov-87819"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "Wylsacom",
+   "asset": "разработчик ИИ-сервисов",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Wylsacom",
+    "asset": "разработчик ИИ-сервисов",
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
+    "похоже на уже описанную сделку g74dbc4b1 (общие слова заголовка: 4) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d80259424",
+   "title": "Как инвесторы в России отыгрывали рекордное IPO Anthropic",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/20/11/2026/6b0037a53559e147749d1565"
+    ]
+   ],
+   "sum": "$107 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d53545276",
+   "title": "Космический рекорд побит: как прошло первичное публичное размещение акций Anthropic",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28340723"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d58423037",
+   "title": "Anthropic по итогам IPO привлекла $93,5 млрд",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/317394"
+    ]
+   ],
+   "sum": "$93,5 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Anthropic по итогам IPO",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Anthropic по итогам IPO",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d69351357",
+   "title": "Акции Anthropic упали более чем на 10% после рекордного IPO",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9126673"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d38808793",
+   "title": "Акции SpaceX и Tesla дешевеют после IPO Anthropic",
+   "date": "2026-11-20",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261120/aktsii-875433275.html"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Anthropic hits Nasdaq exchanges at $111, 33% above IPO price» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d90701704",
+   "title": "Фонды Газпромбанка вышли из капитала арматурного завода «Гусар»",
+   "date": "2026-11-26",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Fondy-Gazprombanka-vyshli-iz-kapitala-armaturnogo-zavoda-Gusar-87851"
+    ]
+   ],
+   "sum": "1,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d27784788",
-   "title": "Полицейского в Петербурге обвинили в продаже врачебной тайны за 25 тыс. рублей",
+   "draft_id": "d88037168",
+   "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9148266"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент России Владимир Путин разрешил ПАО «ЛУКОЙЛ» и связанным с ним лицам выкупить у Lukoil International GmbH пакет из 133,75 тыс. акций АО «Каспийский трубопроводный консорциум-Р». Соответствующее распоряжение размещено на портале официального…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9148266"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общие слова заголовка: 3) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d27410600",
+   "title": "Путин разрешил покупку ЛУКОЙЛом акций КТК и 49% в «дочке»",
+   "date": "2026-12-02",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/02/12/2026/6b103862f5ac525b63457907"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент Владимир Путин разрешил&nbsp;ЛУКОЙЛу и подконтрольным ему компаниям приобрести 49% ООО &laquo;Лукойл-АИК&raquo; и 133 750 акций АО &laquo;Каспийский трубопроводный консорциум-Р&raquo; (КТК-Р).",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/business/02/12/2026/6b103862f5ac525b63457907"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общие слова заголовка: 3) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d64992779",
+   "title": "Силуанов: государство в 2027 году продаст часть пакетов «Аэрофлота» и «Совкомфлота»",
    "date": "2026-12-03",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/03/policejskogo-v-peterburge"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-03",
+     "title": "Переговоры",
+     "note": "Государство планирует в следующем году сократить долю в «Аэрофлоте» и «Совкомфлоте» через SPO. Об этом вице-премьер — министр финансов Антон Силуанов заявил в интервью телеканалу РБК. По его словам, в «Аэрофлоте» долю снизят до 50% плюс 1 акция, в…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g3dcf441e (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d51272458",
+   "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28379855"
+    ]
+   ],
+   "sum": "210 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Разработчик сервиса для финансовых консультантов",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Разработчик сервиса для финансовых консультантов",
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d34255837",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой ",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7649"
+    ]
+   ],
+   "sum": "1,9 млрд ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой до сделки принадлежало 75% акций. Покупатель воспользовался…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7649"
+     ]
+    }
+   ],
+   "buyer_name": "«ПНК-Урал», которой",
+   "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "«ПНК-Урал», которой",
+    "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
+    "seller": null
+   },
+   "ind": "ГМК и добыча",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "похоже на уже описанную сделку g2193455a (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «РЖД сообщила о продаже 25% «Первой нерудной компании» ее акц» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d35750045",
+   "title": "Кассационный суд утвердил передачу РФ контрольного пакета акций ПАО «Русагро»",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Kassacionnyj-sud-utverdil-peredachu-RF-kontrolnogo-paketa-akcij-PAO-Rusagro-87863"
     ]
    ],
    "sum": null,
@@ -344,7 +881,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g3bceb6ef (общее название в кавычках и общие слова: 4) — проверьте, не дубль ли"
    ]
   },
   {
@@ -379,164 +917,56 @@
    ]
   },
   {
-   "draft_id": "d38851621",
-   "title": "«Чудес нет, рынок не растёт»: в АвтоВАЗе рассказали о планах по продажам автомобилей в 2027 году",
-   "date": "2026-12-04",
+   "draft_id": "d67445912",
+   "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/chudes-net-rynok-ne-rastyot-v-avtovaze-rasskazali-o-planah-po-prodazham-avtomobilej-v-2027-godu/"
+     "web:eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-04",
-     "title": "Переговоры",
-     "note": "АвтоВАЗ планирует продать в 2027 году 330–350 тыс. автомобилей — примерно столько же, сколько в 2026-м, сообщил «Интерфаксу» первый исполнительный вице-президент компании по стратегии и техническому развитию Евгений Шмелев. По его словам, производство также…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/chudes-net-rynok-ne-rastyot-v-avtovaze-rasskazali-o-planah-po-prodazham-avtomobilej-v-2027-godu/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Автопром",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d28565230",
-   "title": "Инвестиции в ребенка: квартира и портфель сгорают первыми. Что реально передается по наследству",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1383208.php"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d67452681",
-   "title": "Супницу 18 века продали за рекордную сумму для серебряного предмета",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/04/29891107.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
    "status": "Закрыта",
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-04",
+     "date": "2026-12-03",
      "title": "Сделка завершена",
-     "note": "Продажа супницы Жюста-Ореля Мейссонье на аукционе Christie's в Лондоне установила новый мировой рекорд стоимости для изделий из серебра, более чем вдвое превысив предварительную оценку экспертов. Ее продали за £12,125 млн ($15,9 ...",
+     "note": "Два исторических здания в Екатеринбурге, которые продавала корпорация «Дом.рф», приобрела компания бизнесмена Сергея Флеганова. Об этом говорится в тендерной документации.",
      "source": [
-      "web:gazeta.ru",
-      "https://www.gazeta.ru/business/news/2026/12/04/29891107.shtml"
+      "web:eanews.ru",
+      "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "за рекордную сумму для серебряного предмета",
-   "seller": "Супницу 18 века",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "за рекордную сумму для серебряного предмета",
-    "seller": "Супницу 18 века"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку geeccf766 (общие редкие слова: продал, рекорд, супниц) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d61355526",
-   "title": "Россияне назвали запланированную на покупку новогодних украшений сумму",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/04/rossiyane-raskryli-zaplanirovannuyu-na-pokupku-novogodnih-ukrasheniy-summu/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-04",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/04/rossiyane-raskryli-zaplanirovannuyu-na-pokupku-novogodnih-ukrasheniy-summu/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
+   "asset": "в Екатеринбурге два исторических здания",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "в Екатеринбурге два исторических здания",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d77635019",
-   "title": "Ставший мультимиллионером победитель лотереи рассказал о первой покупке",
-   "date": "2026-12-04",
+   "draft_id": "d51969974",
+   "title": "ВТБ 4 декабря начнет размещение акций в рамках SPO",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/04/stavshiy-multimillionerom-pobeditel-loterei-rasskazal-o-pervoy-pokupke/"
+     "web:ria.ru",
+     "https://ria.ru/20261203/vtb-2136004046.html"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -551,7 +981,64 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd4a39c0a (общие слова заголовка: 4) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d69305269",
+   "title": "AP: правительство США заработает свыше $3,5 млрд на покупке активов ЛУКОЙЛа",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9149347"
+    ]
+   ],
+   "sum": "$3,5 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d23290383",
+   "title": "Национализированный «Ариант» закроет все фирменные магазины",
+   "date": "2026-12-04",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053149897"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -562,34 +1049,6 @@
     [
      "web:ura.news",
      "https://ura.news/news/1053149463"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d54669780",
-   "title": "В ХМАО запретили продавать топливо несовершеннолетним",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053149833"
     ]
    ],
    "sum": null,
@@ -636,115 +1095,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d34255837",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой ",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7649"
-    ]
-   ],
-   "sum": "1,9 млрд ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру 🟢 Статус сделки: закрыта 26 ноября 2026 года. РЖД продала 25% акций АО «Первая нерудная компания» (ПНК) компании «ПНК-Урал», которой до сделки принадлежало 75% акций. Покупатель воспользовался…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7649"
-     ]
-    }
-   ],
-   "buyer_name": "«ПНК-Урал», которой",
-   "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "«ПНК-Урал», которой",
-    "asset": "25% акций АО «Первая нерудная компания» (ПНК)",
-    "seller": null
-   },
-   "ind": "ГМК и добыча",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "похоже на уже описанную сделку g2193455a (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «РЖД сообщила о продаже 25% «Первой нерудной компании» ее акц» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d52980659",
-   "title": "Что можно купить за 300 рублей в театральных буфетах Новосибирска — где-то не хватит и на воду",
-   "date": "2026-12-04",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/culture/2026/12/04/76805408/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d67445912",
-   "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Два исторических здания в Екатеринбурге, которые продавала корпорация «Дом.рф», приобрела компания бизнесмена Сергея Флеганова. Об этом говорится в тендерной документации.",
-     "source": [
-      "web:eanews.ru",
-      "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "в Екатеринбурге два исторических здания",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "в Екатеринбурге два исторических здания",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
