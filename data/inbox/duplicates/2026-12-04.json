@@ -62,6 +62,48 @@
     "needs_review": true
    },
    "queued": "2026-12-04"
+  },
+  {
+   "key": "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d97597725",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss | New Retail",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Сеть универмагов «Стокманн» продала российский бизнес немецкого производителя одежды Hugo Boss, который приобрела в августе 2024 года.",
+      "source": [
+       "web:new-retail.ru",
+       "https://new-retail.ru/novosti/retail/stokmann_prodal_rossiyskiy_biznes_hugo_boss/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российский бизнес Hugo Boss | New Retail",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Hugo Boss | New Retail",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-12-04"
   }
  ]
 }
