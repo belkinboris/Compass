@@ -531,6 +531,71 @@
    "shown_hash": "e0372624c3d9.bc1f26",
    "post_draft_sent": true,
    "post_preview": "<b>«Индекс Групп» купила у «Стокманна» бывший российский бизнес Hugo Boss</b>\n\n<b>Покупатель:</b> Индекс Групп — принадлежит закрытому паевому фонду «Семь холмов» под управлением АО «АБ „Капитал“».\n<b>Продавец:</b> Стокманн\n<b>Предмет:</b> 100% долей в ООО «Линк Фэшн» (бывшее «Хьюго Босс Рус»)\n<b>Сумма:</b> 500 млн ₽ (по оценке)\n<b>Статус:</b> Закрыта · июнь 2026\n<b>Отрасль:</b> Ритейл\n\n<b>Источник:</b> <a href=\"https://iz.ru/2212909/denis-kuznetcov/stokmann-prodal-byvshie-magaziny-hugo-boss-v-rossii\">Известия</a>\nЕще 4 источника — в карточке сделки\n\n#потребрынок #ритейл #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g27b7743b\">карточке сделки</a>"
+  },
+  {
+   "id": "g5ca943ae",
+   "date": "2026-12-04",
+   "title": "Оренбургский олигарх Александр Зеленцов продал свой «Нико-банк»",
+   "ind": "Финтех",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Eanews.ru",
+     "https://eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Оренбургский олигарх Александр Зеленцов",
+   "asset": "свой «Нико-банк»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-04",
+     "title": "Сделка завершена",
+     "note": "Оренбургский региональный «Нико-банк» продан основным владельцем Александром Зеленцовым. ЕАН запросил комментарии у самого бизнесмена через его приемную, пока их нет.",
+     "source": [
+      "Eanews.ru",
+      "https://eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "свой «Нико-банк»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Оренбургский олигарх Александр Зеленцов",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+     }
+    ]
+   },
+   "pending_since": "2026-12-04T11:53:40+00:00"
   }
  ]
 }
