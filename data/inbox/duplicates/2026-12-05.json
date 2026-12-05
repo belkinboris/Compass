@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-05"
+  },
+  {
+   "key": "https://rb.ru/news/stokmann-prodal-rossijskij-biznes-hugo-boss-novym-vladelcem-stala-indeks-grupp/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d65266237",
+    "title": "«Стокманн» продал российский бизнес Hugo Boss: новым владельцем стала «Индекс групп»",
+    "date": "2026-12-05",
+    "src": [
+     [
+      "web:rb.ru",
+      "https://rb.ru/news/stokmann-prodal-rossijskij-biznes-hugo-boss-novym-vladelcem-stala-indeks-grupp/"
+     ]
+    ],
+    "sum": "500 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-05",
+      "title": "Сделка завершена",
+      "note": "Сеть универмагов «Стокманн» продала принадлежавший ей российский бизнес Hugo Boss компании «Индекс групп», сообщают «Известия» со ссылкой на данные ЕГРЮЛ. В июне 2026 года «Индекс групп» стала владельцем ООО «Линк фэшн», которому принадлежат 21 бывший магазин…",
+      "source": [
+       "web:rb.ru",
+       "https://rb.ru/news/stokmann-prodal-rossijskij-biznes-hugo-boss-novym-vladelcem-stala-indeks-grupp/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российский бизнес Hugo Boss: новым владельцем стала «Индекс групп»",
+    "seller": "«Стокманн»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Hugo Boss: новым владельцем стала «Индекс групп»",
+     "seller": "«Стокманн»"
+    },
+    "ind": "Холдинги",
+    "needs_review": true
+   },
+   "queued": "2026-12-05"
   }
  ]
 }
