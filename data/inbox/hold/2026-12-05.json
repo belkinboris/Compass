@@ -786,6 +786,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g6a1f3aee (общие редкие слова: ктк, своей) — проверьте, не дубль ли",
     "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
    ]
   },
@@ -933,62 +934,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d32442797",
-   "title": "Тамбовский оператор «Ланта» перешел от Росимущества к АО «Плаза Групп»",
-   "date": "2026-12-05",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/119943-tambovskiy-operator-lanta-pereshel-ot-rosimushchestva-k-ao-plaza-grupp/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Телеком",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d91646059",
-   "title": "Агрохолдинг продают более чем за полмиллиарда рублей в Курганской области",
-   "date": "2026-12-05",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053150148"
-    ]
-   ],
-   "sum": "570 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

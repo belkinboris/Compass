@@ -13774,3 +13774,18 @@ def test_an_approved_post_also_publishes_its_queued_card():
     publish, hold, _wait, _discard = approve.plan_actions(cards, decisions, now)
     assert {c["id"] for c, _o, _w in publish} == {"p1"}
     assert {c["id"] for c, _w in hold} == {"p2"}
+
+
+def test_discard_drops_fix_file_that_names_the_card_through_a_variable(tmp_path):
+    """Партия пишет `'id': ID` через переменную — «выкинуть» обязано ее снять
+    (5 декабря 2026: партия выкинутой g81d0b5d1 осталась и main стал красным)."""
+    sys.path.insert(0, str(ROOT / "pipeline" / "ingest"))
+    import fix_files
+    own = tmp_path / "intake_one_card.py"
+    own.write_text("ID = 'g0000aaaa'\nFIXES = [{'id': ID, 'field': 'title', 'old': 'a', 'new': 'b'}]\n",
+                   encoding="utf-8")
+    other = tmp_path / "intake_other.py"
+    other.write_text("ID = 'g0000bbbb'\nFIXES = [{'id': ID, 'field': 'title', 'old': 'a', 'new': 'b'}]\n",
+                     encoding="utf-8")
+    fix_files.drop_fixes_for('g0000aaaa', folder=str(tmp_path))
+    assert not own.exists() and other.exists()
