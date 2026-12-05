@@ -20,6 +20,24 @@ ARCHIVE_DIR = os.path.join(HERE, 'fixes_archive')
 _ID_RE = re.compile(r"""['"]id['"]\s*:\s*['"]([^'"]+)['"]""")
 
 
+def _ids_in(path):
+    """id карточек в файле правок. Сначала по записям FIXES: файл может писать
+    `'id': ID` через переменную, и поиск по тексту такой файл не видит
+    (5 декабря 2026: g81d0b5d1 выкинута, ее партия осталась и уронила
+    test_review_table_is_applied_and_not_pending). Не исполнился — по тексту."""
+    src = open(path, encoding='utf-8').read()
+    try:
+        ns = {}
+        exec(src, ns)                                     # noqa: S102
+        ids = {f.get('id') for f in (ns.get('FIXES') or []) if isinstance(f, dict)}
+        ids.discard(None)
+        if ids:
+            return ids
+    except Exception:                                     # noqa: BLE001
+        pass
+    return set(_ID_RE.findall(src))
+
+
 def files_only_about(deal_id, folder=None):
     """Файлы правок, в которых ВСЕ записи — про эту карточку.
 
@@ -32,7 +50,7 @@ def files_only_about(deal_id, folder=None):
         if not name.endswith('.py') or name == '__init__.py':
             continue
         path = os.path.join(folder, name)
-        ids = set(_ID_RE.findall(open(path, encoding='utf-8').read()))
+        ids = _ids_in(path)
         if ids and ids == {deal_id}:
             out.append(path)
     return out
@@ -48,7 +66,7 @@ def daily_files_mentioning(deal_id, folder=None):
         if not name.startswith('written_') or not name.endswith('.py'):
             continue
         path = os.path.join(folder, name)
-        ids = set(_ID_RE.findall(open(path, encoding='utf-8').read()))
+        ids = _ids_in(path)
         if deal_id in ids and ids != {deal_id}:
             out.append(path)
     return out
