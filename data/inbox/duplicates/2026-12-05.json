@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-05",
+ "items": [
+  {
+   "key": "https://new-retail.ru/novosti/retail/glavnoe_za_nedelyu_novye_pravila_markirovki_tovarov_stokmann_prodal_hugo_boss_v_skolkovo_nazvali_top/::g27b7743b",
+   "candidate_id": "g27b7743b",
+   "reason": "по всей базе: та же сторона и редкое слово: boss, hugo",
+   "draft": {
+    "draft_id": "d07746182",
+    "title": "Главное за неделю: новые правила маркировки товаров, «Стокманн» продал Hugo Boss, в «Сколково» назвали топ самых инновационных розничных компаний РФ | New Retail",
+    "date": "2026-12-05",
+    "src": [
+     [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/glavnoe_za_nedelyu_novye_pravila_markirovki_tovarov_stokmann_prodal_hugo_boss_v_skolkovo_nazvali_top/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-05",
+      "title": "Сделка завершена",
+      "note": "Ретроспектива минувшей недели в обзоре самых важных и интересных новостей российского рынка.",
+      "source": [
+       "web:new-retail.ru",
+       "https://new-retail.ru/novosti/retail/glavnoe_za_nedelyu_novye_pravila_markirovki_tovarov_stokmann_prodal_hugo_boss_v_skolkovo_nazvali_top/"
+      ]
+     }
+    ],
+    "buyer_name": "РФ | New Retail",
+    "asset": "Hugo Boss, в «Сколково» назвали топ самых инновационных розничных",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "РФ | New Retail",
+     "asset": "Hugo Boss, в «Сколково» назвали топ самых инновационных розничных",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-05"
+  }
+ ]
+}
