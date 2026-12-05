@@ -935,6 +935,62 @@
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
+  },
+  {
+   "draft_id": "d44601830",
+   "title": "Путешествующие пешком из Москвы во Владивосток супруги перешли Амур по льду",
+   "date": "2026-12-05",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2214094/puteshestvuiushchie-peshkom-iz-moskvy-vo-vladivostok-suprugi-pereshli-amur-po-ldu-izi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12973974",
+   "title": "Вакансия: Старший юрист M&A в LCH.LEGAL https://hh.ru/vacancy/139910167",
+   "date": "2026-12-05",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7661"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
