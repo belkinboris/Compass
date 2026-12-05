@@ -1542,6 +1542,17 @@ html.ai-sheet-open,html.ai-sheet-open body{overflow:hidden}
    огрызок линии в 14px все равно торчал слева от рамки актива. */
 .dp-flow.no-seller .dp-mid:before{left:14px}
 .dp-flow .dp-party{min-width:0}
+/* Раунд: инвестор → стрелка → предмет (4 декабря 2026). Линия и острие — те же
+   псевдоэлементы .dp-mid, предмет стоит отдельной клеткой справа (на телефоне — снизу). */
+.dp-flow.into{grid-template-columns:minmax(0,1fr) minmax(56px,.45fr) minmax(150px,1.15fr)}
+.dp-flow.into .dp-target{display:flex;justify-content:center;min-width:0}
+.dp-flow.into .dp-target .dp-asset{width:100%}
+/* Цельная стрелка (владелец, 4 декабря 2026: «кривая палка — с одной стороны наконечник
+   с другой»): линия и острие одного цвета и плотности, острие продолжает линию, а не
+   висит темным треугольником на конце бледной черты. */
+.deal-plate .dp-flow .dp-mid:before{right:9px;height:2px;opacity:.7}
+.deal-plate .dp-flow .dp-mid:after{right:0;top:calc(50% - 6px);border-top-width:6px;border-bottom-width:6px;border-left-width:10px;animation-name:finSoft}
+@keyframes finSoft{to{opacity:.7}}
 .dp-party.is-empty{border-style:dashed;background:transparent}
 .dp-party.is-empty .dp-name{color:var(--muted);font-family:var(--f-sans,inherit);font-size:14px;font-style:italic}
 .dp-mid{position:relative;display:flex;align-items:center;justify-content:center;padding:0 14px;min-height:64px}
@@ -1568,7 +1579,10 @@ a.dp-asset-name:hover{color:var(--accent)}
 /* На узких экранах поток разворачивается сверху вниз: линия становится
    вертикальной, стрелка смотрит вниз — порядок чтения «продавец → предмет → покупатель». */
 @media(max-width:680px){
-  .dp-flow,.dp-flow.no-asset,.dp-flow.no-seller,.dp-flow.no-asset.no-seller{grid-template-columns:1fr;gap:0}
+  .dp-flow,.dp-flow.no-asset,.dp-flow.no-seller,.dp-flow.no-asset.no-seller,.dp-flow.into{grid-template-columns:1fr;gap:0}
+  .dp-flow.into .dp-mid{min-height:56px}
+  .deal-plate .dp-flow .dp-mid:before{right:auto;left:calc(50% - 1px);bottom:9px;width:2px;height:auto}
+  .deal-plate .dp-flow .dp-mid:after{right:auto;top:auto;bottom:0;left:calc(50% - 6px);border-left-width:6px;border-right-width:6px;border-top-width:10px;border-bottom-width:0}
   .dp-mid{min-height:78px;padding:12px 0}
   .dp-mid:before{left:50%;right:auto;top:0;bottom:0;height:auto;width:2px;transform:scaleY(0);
     transform-origin:top;animation-name:wipeY}
@@ -8369,6 +8383,20 @@ function renderDeal(id, qs, previewCard){
         // карточки этого класса (продавца нет, предмет и инвестор известны),
         // просто ни разу не замечался раньше. `.no-seller` убирает пустую
         // колонку из сетки совсем, а не прячет ее визуально.
+        /* РАУНД: ИНВЕСТОР → ПРЕДМЕТ (владелец, 4 декабря 2026, «Бит за Бид»:
+           «схема кривая… от инвестора должна быть стрелочка в предмет»). Продавца
+           нет, деньги идут от инвестора в компанию — поэтому инвестор первым,
+           стрелка ведет в предмет. Раньше предмет стоял первым со стрелкой к
+           инвестору, а на телефоне от левого края торчала лишняя линия. */
+        if(!sellerBox && asset){
+          return `<div class="deal-plate"><span class="label">Структура сделки</span>
+          <div class="dp-flow into">
+            ${buyerBox}
+            <div class="dp-mid"></div>
+            <div class="dp-target">${asset}</div>
+          </div>
+        </div>`;
+        }
         return `<div class="deal-plate"><span class="label">Структура сделки</span>
           <div class="dp-flow${asset?"":" no-asset"}${sellerBox?"":" no-seller"}">
             ${sellerBox}
