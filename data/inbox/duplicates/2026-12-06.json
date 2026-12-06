@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-06"
+  },
+  {
+   "key": "https://www.eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank::g5ca943ae",
+   "candidate_id": "g5ca943ae",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d39131998",
+    "title": "Оренбургский олигарх Александр Зеленцов продал свой «Нико-банк»",
+    "date": "2026-12-04",
+    "src": [
+     [
+      "web:eanews.ru",
+      "https://www.eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-04",
+      "title": "Сделка завершена",
+      "note": "Оренбургский региональный «Нико-банк» продан основным владельцем Александром Зеленцовым. ЕАН запросил комментарии у самого бизнесмена через его приемную, пока их нет.",
+      "source": [
+       "web:eanews.ru",
+       "https://www.eanews.ru/orenburg/20261204164515/orenburgskiy-oligarh-aleksandr-zelentsov-prodal-svoy-niko-bank"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "свой «Нико-банк»",
+    "seller": "Оренбургский олигарх Александр Зеленцов",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "свой «Нико-банк»",
+     "seller": "Оренбургский олигарх Александр Зеленцов"
+    },
+    "ind": "Банки",
+    "needs_review": true
+   },
+   "queued": "2026-12-06"
   }
  ]
 }
