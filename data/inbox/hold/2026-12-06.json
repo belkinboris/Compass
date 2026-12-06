@@ -937,62 +937,6 @@
    ]
   },
   {
-   "draft_id": "d79482532",
-   "title": "Путин: многие компании уходили из России не добровольно",
-   "date": "2026-12-05",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28388039"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d95411089",
-   "title": "Многие партнеры уходили из России под политическим давлением, заявил Путин",
-   "date": "2026-12-05",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261205/putin-2136421277.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d94710531",
    "title": "Командир ВСУ купил особняк украинского олигарха почти за миллион долларов, пока его бригада погибает. Откуда он взял деньги?",
    "date": "2026-12-06",
@@ -1029,6 +973,34 @@
    "needs_review": true,
    "hold_reasons": [
     "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
+   ]
+  },
+  {
+   "draft_id": "d33949754",
+   "title": "СМИ: На Уолл-стрит начали распродавать акции компаний, связанных с ИИ",
+   "date": "2026-12-06",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717510"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
