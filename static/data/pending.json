@@ -262,6 +262,74 @@
    "shown_hash": "cc21c44263c8.052c30",
    "post_draft_sent": true,
    "post_preview": "<b>ЛУКОЙЛ покупает 12,5% КТК-Р у своей иностранной дочерней компании</b>\n\n<b>Покупатель:</b> ЛУКОЙЛ — нефтяная компания: добыча и переработка нефти, сеть АЗС, нефтехимия.\n<b>Продавец:</b> LUKOIL International GmbH\n<b>Предмет:</b> 12,5% акций АО «КТК-Р» (133 750 акций)\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1132936\">Интерфакс</a>\nЕще 7 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g6a1f3aee\">карточке сделки</a>"
+  },
+  {
+   "id": "gea01310c",
+   "date": "2026-12-06",
+   "title": "Автор книги «Богатый папа, бедный папа» испугался ИИ и продал все криптоактивы",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Известия",
+     "https://iz.ru/2214474/2026-12-06/avtor-knigi-bogatyi-papa-bednyi-papa-ispugalsia-ii-i-prodal-vse-kriptoaktivy"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Автор книги «Богатый папа, бедный папа» испугался ИИ и",
+   "asset": "все криптоактивы",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-06",
+     "title": "Сделка завершена",
+     "note": "Американский инвестор и автор бестселлера «Богатый папа, бедный папа» Роберт Кийосаки 6 декабря объявил о полной продаже своих запасов криптовалюты . Свое решение он объяснил опасениями перед возможностями искусственного интеллекта (ИИ). По словам Кийосаки…",
+     "source": [
+      "Известия",
+      "https://iz.ru/2214474/2026-12-06/avtor-knigi-bogatyi-papa-bednyi-papa-ispugalsia-ii-i-prodal-vse-kriptoaktivy"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Искусственный интеллект"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "все криптоактивы",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2214474/2026-12-06/avtor-knigi-bogatyi-papa-bednyi-papa-ispugalsia-ii-i-prodal-vse-kriptoaktivy"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Автор книги «Богатый папа, бедный папа» испугался ИИ и",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2214474/2026-12-06/avtor-knigi-bogatyi-papa-bednyi-papa-ispugalsia-ii-i-prodal-vse-kriptoaktivy"
+     }
+    ]
+   },
+   "pending_since": "2026-12-06T18:54:02+00:00"
   }
  ]
 }
