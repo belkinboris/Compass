@@ -974,34 +974,6 @@
    "hold_reasons": [
     "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
    ]
-  },
-  {
-   "draft_id": "d33949754",
-   "title": "СМИ: На Уолл-стрит начали распродавать акции компаний, связанных с ИИ",
-   "date": "2026-12-06",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/717510"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
