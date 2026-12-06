@@ -974,6 +974,34 @@
    "hold_reasons": [
     "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
    ]
+  },
+  {
+   "draft_id": "d95422173",
+   "title": "Монету с изображением Спаса на Крови продают в Новосибирске — за нее просят 1,5 миллиона рублей",
+   "date": "2026-12-06",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/entertainment/2026/12/06/76814103/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
