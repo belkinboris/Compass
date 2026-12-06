@@ -991,6 +991,45 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d94710531",
+   "title": "Командир ВСУ купил особняк украинского олигарха почти за миллион долларов, пока его бригада погибает. Откуда он взял деньги?",
+   "date": "2026-12-06",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/06/long-komandir-vsu-kupil-osobnyak-ukrainskogo-oligarha-pochti-za-million-dollarov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-06",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/06/long-komandir-vsu-kupil-osobnyak-ukrainskogo-oligarha-pochti-za-million-dollarov/"
+     ]
+    }
+   ],
+   "buyer_name": "Командир ВСУ",
+   "asset": "особняк украинского олигарха почти за миллион долларов, пока его бригада погибает. Откуда он взял де",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Командир ВСУ",
+    "asset": "особняк украинского олигарха почти за миллион долларов, пока его бригада погибает. Откуда он взял де",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
+   ]
   }
  ]
 }
