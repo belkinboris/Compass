@@ -262,6 +262,74 @@
    "shown_hash": "cc21c44263c8.052c30",
    "post_draft_sent": true,
    "post_preview": "<b>ЛУКОЙЛ покупает 12,5% КТК-Р у своей иностранной дочерней компании</b>\n\n<b>Покупатель:</b> ЛУКОЙЛ — нефтяная компания: добыча и переработка нефти, сеть АЗС, нефтехимия.\n<b>Продавец:</b> LUKOIL International GmbH\n<b>Предмет:</b> 12,5% акций АО «КТК-Р» (133 750 акций)\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1132936\">Интерфакс</a>\nЕще 7 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g6a1f3aee\">карточке сделки</a>"
+  },
+  {
+   "id": "g43b1d1eb",
+   "date": "2026-12-06",
+   "title": "Автор книги «Богатый папа, бедный папа» продал все криптоактивы из-за ИИ",
+   "ind": "Искусственный интеллект",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261206/kijosaki-2136545839.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Автор книги «Богатый папа, бедный папа»",
+   "asset": "все криптоактивы из-за ИИ",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-06",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Новости",
+      "https://ria.ru/20261206/kijosaki-2136545839.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Искусственный интеллект"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "все криптоактивы из-за ИИ",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261206/kijosaki-2136545839.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Автор книги «Богатый папа, бедный папа»",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261206/kijosaki-2136545839.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-06T15:54:11+00:00"
   }
  ]
 }
