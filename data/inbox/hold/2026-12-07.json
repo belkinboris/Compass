@@ -1021,34 +1021,6 @@
    ]
   },
   {
-   "draft_id": "d17821799",
-   "title": "Глава OTP назвал большой ошибкой уход иностранных банков из России",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053150478"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d13974101",
    "title": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компан",
    "date": "2026-12-07",
@@ -1127,13 +1099,41 @@
    ]
   },
   {
-   "draft_id": "d29305833",
-   "title": "С полкой для белья и подрукавником: какие гладильные доски продают в Новосибирске и как выбрать подходящую — обзор",
-   "date": "2026-12-06",
+   "draft_id": "d02135078",
+   "title": "В экосистеме СПБ Биржи открыта книга заявок на покупку акций ИT-платформы проката всесезонных электроснегокатов через АО «Кашалот Инвест»",
+   "date": "2026-12-07",
    "src": [
     [
-     "web:ngs.ru",
-     "https://ngs.ru/text/house/2026/12/07/76798945/"
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Рынок ценных бумаг",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d60330224",
+   "title": "F6 раскрыла сеть из 1100 мошеннических сайтов для продажи документов",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-07_f6_raskryla_set_iz_1100_moshennicheskih"
     ]
    ],
    "sum": null,
@@ -1151,7 +1151,76 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d38881219",
+   "title": "Конур: «Наполи» планирует приобрести футболиста «Зенита» Педро",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/sport/28390431"
+    ]
+   ],
+   "sum": "€45 млн",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "По информации источника, недавно \"Зенит\" отклонил предложение в размере €45 млн",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/sport/28390431"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d60033541",
+   "title": "Татарстан поднялся на 14-е место в рейтинге регионов по доступности покупки новых машин",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717558"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
