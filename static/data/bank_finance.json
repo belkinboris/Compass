@@ -107,6 +107,42 @@
     "net_profit_rub": 75509043000,
     "regnum": 3349
   },
+  "g24700b6e": {
+    "as_of_balance": "2026-07-01",
+    "as_of_profit": "2026-11-01",
+    "assets_rub": 13062602000,
+    "assets_rub_prior_year": 13211984000,
+    "derived": {
+      "metrics": [
+        {
+          "group": "Капитал",
+          "how": "собственные средства к активам",
+          "key": "equity_to_assets",
+          "kind": "percent",
+          "label": "Собственные средства к активам",
+          "primary": true,
+          "value": 15.6
+        },
+        {
+          "group": "Капитал",
+          "how": "прибыль с начала года ÷ собственные средства",
+          "key": "return_on_equity",
+          "kind": "percent",
+          "label": "Рентабельность капитала за 10 мес. 2026",
+          "primary": true,
+          "value": 0.0
+        }
+      ],
+      "notes": [
+        "Прибыль за 10 мес. 2026 года, без пересчета на год."
+      ]
+    },
+    "equity_rub": 2034961000,
+    "equity_rub_prior_year": 2051052000,
+    "legal_name": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО «НОВЫЙ ИНВЕСТИЦИОННО-КОММЕРЧЕСКИЙ ОРЕНБУРГСКИЙ БАНК РАЗВИТИЯ ПРОМЫШЛЕННОСТИ»",
+    "net_profit_rub": 0,
+    "regnum": 702
+  },
   "g28ff15bb": {
     "as_of_balance": "2026-07-01",
     "as_of_profit": "2026-11-01",
