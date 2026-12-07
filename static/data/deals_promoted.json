@@ -301798,7 +301798,8 @@
    "reread_hash": "cff887118f9b.377c0d",
    "reread_note": "статьи: 5",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-07"
   },
   {
    "id": "g8b57089b",
@@ -302035,7 +302036,8 @@
     }
    ],
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-07"
   },
   {
    "id": "g2883c476",
@@ -302056,6 +302058,14 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/9093071"
+    ],
+    [
+     "47News",
+     "https://47news.ru/articles/295508/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Маслодельный завод «Моршанский»»",
+     "https://projectcompass.ru/api/companies/g37441f46/fns"
     ]
    ],
    "from_ingest": true,
@@ -302321,7 +302331,8 @@
    ],
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-07"
   },
   {
    "id": "gde69fa27",
@@ -340266,7 +340277,8 @@
      "multiple_text": "no_target",
      "all_sums": "talks"
     }
-   }
+   },
+   "weekly_researched": "2026-12-07"
   },
   {
    "id": "g1c67696d",
