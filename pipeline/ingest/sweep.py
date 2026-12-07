@@ -271,7 +271,12 @@ def main(argv):
         return 0
     rc = commit_and_push('Забор новостей: очередь и сырье (sweep.py)')
     print('\nНЕСРЕШЕННОЕ СЫРЬЕ — отсеять мусор (raw_screen.py --drop <id…> --reason "…" --write), затем sweep.py --send:')
-    run('raw_screen.py', must=False)
+    # Список печатается ЦЕЛИКОМ, а не тремя последними строками через run():
+    # 30 ноября и 5–7 декабря 2026 рутина видела в выводе одну новость, отсеивала
+    # ее, а остальные уходили владельцу в консоль несмотренными.
+    listing = subprocess.run([sys.executable, os.path.join(HERE, 'raw_screen.py')], cwd=ROOT,
+                             capture_output=True, text=True)
+    print((listing.stdout or '').strip() or (listing.stderr or '').strip()[-600:])
     return rc
 
 

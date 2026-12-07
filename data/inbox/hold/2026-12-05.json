@@ -935,6 +935,90 @@
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
+  },
+  {
+   "draft_id": "d79482532",
+   "title": "Путин: многие компании уходили из России не добровольно",
+   "date": "2026-12-05",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28388039"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95411089",
+   "title": "Многие партнеры уходили из России под политическим давлением, заявил Путин",
+   "date": "2026-12-05",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261205/putin-2136421277.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d59842203",
+   "title": "Путин заявил, что многие партнеры уходили из России под политическим давлением",
+   "date": "2026-12-05",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/05/29903155.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
