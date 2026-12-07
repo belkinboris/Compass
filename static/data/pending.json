@@ -367,6 +367,71 @@
     "draft_id": "d13974101",
     "title": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компан"
    }
+  },
+  {
+   "id": "ga9e1f002",
+   "date": "2026-12-07",
+   "title": "Астраханец продал банковскую карту за 3 тысячи рублей",
+   "ind": "Банки",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Abnews.ru",
+     "https://abnews.ru/ug/news/astrakhan/2026/12/7/astrahanecz-prodal-bankovskuyu-kartu-za-3-tysyachi-rublej"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Астраханец",
+   "asset": "банковская карта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "В Астрахани 19-летнего местного жителя заподозрили в незаконной передаче банковской карты.",
+     "source": [
+      "Abnews.ru",
+      "https://abnews.ru/ug/news/astrakhan/2026/12/7/astrahanecz-prodal-bankovskuyu-kartu-za-3-tysyachi-rublej"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "банковская карта",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abnews.ru/ug/news/astrakhan/2026/12/7/astrahanecz-prodal-bankovskuyu-kartu-za-3-tysyachi-rublej"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Астраханец",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://abnews.ru/ug/news/astrakhan/2026/12/7/astrahanecz-prodal-bankovskuyu-kartu-za-3-tysyachi-rublej"
+     }
+    ]
+   },
+   "pending_since": "2026-12-07T07:53:00+00:00"
   }
  ]
 }

@@ -937,168 +937,6 @@
    ]
   },
   {
-   "draft_id": "d72665912",
-   "title": "Директор по продажам сети «Глобус» в РФ Андрей Щавлев о работе гипермаркетов",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9164898"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d64928904",
-   "title": "Бизнес–центр на Каменном острове сменил владельца",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/06/biznescentr-na-kamennom-ostrove"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d18092822",
-   "title": "В Красноярске не продают билеты на концерт комика Амаряна",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261207/amaryan-2136596933.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d13974101",
-   "title": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компан",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7663"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-07",
-     "title": "Сделка завершена",
-     "note": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компания осуществляет лесоуправление и заготовку древесины на…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7663"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года.",
-   "seller": "Алексей Грибанов и Руслан Пряников",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года.",
-    "seller": "Алексей Грибанов и Руслан Пряников"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d41699895",
-   "title": "«Тут нужно очень бережно». Новосибирский застройщик выкупил «сталинку» возле площади Ленина: что с ней теперь будет",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/realty/2026/12/07/76804092/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-07",
-     "title": "Сделка завершена",
-     "note": "Комплекс из двух зданий на улице Потанинской раньше принадлежал «Росгеологии», а одно оказалось чуть-чуть жилым",
-     "source": [
-      "web:ngs.ru",
-      "https://ngs.ru/text/realty/2026/12/07/76804092/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "«сталинк» возле площади Ленина: что с ней теперь будет",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "«сталинк» возле площади Ленина: что с ней теперь будет",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d02135078",
    "title": "В экосистеме СПБ Биржи открыта книга заявок на покупку акций ИT-платформы проката всесезонных электроснегокатов через АО «Кашалот Инвест»",
    "date": "2026-12-07",
@@ -1127,13 +965,13 @@
    ]
   },
   {
-   "draft_id": "d60330224",
-   "title": "F6 раскрыла сеть из 1100 мошеннических сайтов для продажи документов",
+   "draft_id": "d15088414",
+   "title": "«Эльдорадо» будет продавать одежду и косметику под брендом «Эльдо»",
    "date": "2026-12-07",
    "src": [
     [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-07_f6_raskryla_set_iz_1100_moshennicheskih"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/07/jeldorado-budet-prodavat"
     ]
    ],
    "sum": null,
@@ -1148,38 +986,111 @@
     "asset": null,
     "seller": null
    },
+   "ind": "Потребительские товары",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d07193202",
+   "title": "Эксперт назвал необходимый доход для покупки квартиры в ипотеку",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2214614/ekonomist-nazval-neobkhodimyi-dokhod-dlia-pokupki-kvartiry-v-ipoteku-izi"
+    ]
+   ],
+   "sum": "6 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d59661288",
+   "title": "Какие IPO состоятся в 2027 году?",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/finam/blog/1384142.php"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d38881219",
-   "title": "Конур: «Наполи» планирует приобрести футболиста «Зенита» Педро",
+   "draft_id": "d70436399",
+   "title": "Глава OTP Group назвал ошибкой уход европейских банков из России",
    "date": "2026-12-07",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/sport/28390431"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/319874"
     ]
    ],
-   "sum": "€45 млн",
+   "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-07",
-     "title": "Переговоры",
-     "note": "По информации источника, недавно \"Зенит\" отклонил предложение в размере €45 млн",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/sport/28390431"
-     ]
-    }
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d44002470",
+   "title": "Китайская автомобильная марка прекратила продажи машин в России",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/07/kitayskaya-avtomobilnaya-marka-prekratila-prodazhi-mashin-v-rossii/"
+    ]
    ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1195,13 +1106,13 @@
    ]
   },
   {
-   "draft_id": "d60033541",
-   "title": "Татарстан поднялся на 14-е место в рейтинге регионов по доступности покупки новых машин",
+   "draft_id": "d46201687",
+   "title": "Суд запретил продавать квартиру племянника лидера ОПГ «Махонинские»*",
    "date": "2026-12-07",
    "src": [
     [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/717558"
+     "web:ura.news",
+     "https://ura.news/news/1053150537"
     ]
    ],
    "sum": null,
@@ -1219,8 +1130,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
