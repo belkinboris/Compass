@@ -232,6 +232,10 @@
     [
      "Nsp.ru",
      "https://nsp.ru/5012-nabereznuyu-podelili"
+    ],
+    [
+     "РИА Недвижимость",
+     "https://realty.ria.ru/20261207/lenoblast-2136754949.html"
     ]
    ],
    "from_ingest": true,
@@ -347,70 +351,6 @@
    "shown_hash": "e92fde957169.2d9891",
    "post_draft_sent": true,
    "post_preview": "<b>«Аквилон» купил у ЦДС площадку под жилой комплекс в Новосаратовке</b>\n\n<b>Покупатель:</b> Группа «Аквилон»\n<b>Продавец:</b> Группа ЦДС\n<b>Предмет:</b> Земельный участок 1,66 га в деревне Новосаратовка\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Недвижимость\n\n<b>Источник:</b> <a href=\"https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u\">Деловой Петербург</a>\nЕще 1 источник — в карточке сделки\n\n#недвижимость #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gb2fc85d3\">карточке сделки</a>"
-  },
-  {
-   "id": "g48fb60f7",
-   "date": "2026-12-07",
-   "title": "«Аквилон» приобрел участок под строительство жилья в Ленобласти",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "РИА Недвижимость",
-     "https://realty.ria.ru/20261207/lenoblast-2136754949.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "«Аквилон»",
-   "asset": "участок под строительство жилья в Ленобласти",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-07",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "РИА Недвижимость",
-      "https://realty.ria.ru/20261207/lenoblast-2136754949.html"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "«Аквилон»",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://realty.ria.ru/20261207/lenoblast-2136754949.html"
-     }
-    ],
-    "target": [
-     {
-      "value": "участок под строительство жилья в Ленобласти",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://realty.ria.ru/20261207/lenoblast-2136754949.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-07T13:52:55+00:00"
   }
  ]
 }
