@@ -965,13 +965,196 @@
    ]
   },
   {
-   "draft_id": "d39973883",
-   "title": "В Финляндии хотят продавать земли по 1 евро за «квадрат» для привлечения жителей",
+   "draft_id": "d26061286",
+   "title": "Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал трейдинг»",
    "date": "2026-12-07",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/07/v-finljandii-hotjat-prodavat"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9165139"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64670154",
+   "title": "Росимущество выбрало организатора продажи пакета «Совкомфлота» в размере 7,8% - 1 акция",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1133819"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d09733073",
+   "title": "Организатором продажи акций «Совкомфлота» выбрали «ВТБ капитал трейдинг»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28391135"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d61673871",
+   "title": "The United Stand: саудовский консорциум может приобрести «Манчестер Юнайтед»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/sport/28391085"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "На данный момент \"Манчестер Юнайтед\" владеет американская семья Глейзеров",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/sport/28391085"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d85690071",
+   "title": "«Зенит» отказался продать своего футболиста в Италию за 45 млн евро",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/07/76815447/"
+    ]
+   ],
+   "sum": "€45 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51852993",
+   "title": "Запонки, 150 млн рублей и слитки золота. Суд в Петербурге обратил в доход государства имущество семьи экс-главы клиники Мешалкина",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/07/76815365/"
+    ]
+   ],
+   "sum": "150 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d25005212",
+   "title": "Марка Livan прекратила продажи трех моделей в России",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2214705/2026-12-07/marka-livan-prekratila-prodazhi-trekh-modelei-v-rossii"
     ]
    ],
    "sum": null,
@@ -993,17 +1176,212 @@
    ]
   },
   {
-   "draft_id": "d81406478",
-   "title": "Как минимум 15 человек стали миллиардерами благодаря инвестициям в Berkshire",
+   "draft_id": "d05903541",
+   "title": "Продажи кроссовера Jeland C4 могут начаться в России в конце зимы",
    "date": "2026-12-07",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261207/ljudi-875815849.html"
+     "web:iz.ru",
+     "https://iz.ru/2214680/2026-12-07/prodazhi-krossovera-jeland-c4-mogut-nachatsia-v-rossii-v-kontce-zimy"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d79411527",
+   "title": "Компания из Ленобласти стала официальным владельцем национализированной тамбовской «Ланты»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/07/kompaniya-iz-lenoblasti-stala-oficzialnym-vladelczem-naczionalizirovannoj-tambovskoj-lanty/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "АО «Плаза Групп» из Ленинградской области стало новым владельцем тамбовского интернет-провайдера «Ланта», национализированного осенью 2025 года по иску Генпрокуратуры. Смена собственника зарегистрирована в ЕГРЮЛ 4 декабря 2026 года. Покупатель приобрел…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/07/kompaniya-iz-lenoblasti-stala-oficzialnym-vladelczem-naczionalizirovannoj-tambovskoj-lanty/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Телеком",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb276639b (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d57447098",
+   "title": "Кириленко пять лет не может продать участок в Лос-Анджелесе, пишут СМИ",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261207/kirilenko-2136670641.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261207/kirilenko-2136670641.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19083163",
+   "title": "«Реал» готов продать Винисиуса за 130 миллионов евро, сообщили СМИ",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261207/gonsales-2136652810.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04029828",
+   "title": "«Зенит» отказался продавать «Наполи» Педро, пишут СМИ",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261207/futbol-2136652088.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Зенит» отказался продать своего футболиста в Италию за 45 м» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d47621635",
+   "title": "Росимущество выбрало структуру ВТБ организатором продажи акций «Совкомфлота»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/316369"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d68359262",
+   "title": "В Японии кибератака привела к отмене крупнейшего IPO 2026 года",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/319904"
+    ]
+   ],
+   "sum": "$2,4 млрд",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1019,6 +1397,143 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d60425347",
+   "title": "Клиентам Альфа-банка предложат pre-IPO «Медси» до выхода на биржу",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/319890"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12157200",
+   "title": "Activision купила студию Methodical Games для новой Halo",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/07/methodical/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/07/methodical/"
+     ]
+    }
+   ],
+   "buyer_name": "Activision",
+   "asset": "студия Methodical Games для новой Halo",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Activision",
+    "asset": "студия Methodical Games для новой Halo",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
+    "похоже на уже описанную сделку gb3029360 (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d84004659",
+   "title": "Низкая заболеваемость ОРВИ и гриппом «уронила» продажи препаратов от насморка.   🟢 Розничный рынок назальных препаратов впервые за несколько лет показал снижение натурального спроса, рассказали в RNC ",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "tg:bezrec",
+     "https://t.me/bezrec/8338"
+    ]
+   ],
+   "sum": "57,8 млрд ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "Низкая заболеваемость ОРВИ и гриппом «уронила» продажи препаратов от насморка. 🟢 Розничный рынок назальных препаратов впервые за несколько лет показал снижение натурального спроса, рассказали в RNC Pharma. По итогам января-октября 2026 года розничный сегмент…",
+     "source": [
+      "tg:bezrec",
+      "https://t.me/bezrec/8338"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Фармацевтика",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d52644221",
+   "title": "Цифровой рубль: как открыть кошелек и оплачивать покупки",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/rossiya/20261207142820/tsifrovoy-rubl-kak-otkryt-koshelek-i-oplachivat-pokupki"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
