@@ -1,0 +1,473 @@
+{
+ "made": "2026-12-07",
+ "drafts": [
+  {
+   "draft_id": "d51893456",
+   "title": "«РИА Новости»: купить бюджетную машину в кредит могут 21% российских семей",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9164842"
+    ]
+   ],
+   "sum": "1,3 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d75742878",
+   "title": "Глава венгерской OTP назвал уход банков из России большой ошибкой",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9164840"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "Гендиректор венгерской банковской группы OTP Петер Чани назвал уход иностранных банков из России большой ошибкой — особенно тех, кто покинул рынок на раннем этапе. По его мнению, такой шаг принес бы группе крупные финансовые потери, а сама OTP не намерена…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9164840"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d57757955",
+   "title": "Крупнейшие железнодорожные операторы нарастили долю рынка до 49,4%",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9164797"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d70604817",
+   "title": "Уголь сделал ставки // Крупнейшие железнодорожные операторы нарастили долю рынка",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru/business",
+     "https://www.kommersant.ru/doc/9164670"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Уголь",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d81889162",
+   "title": "«Сегежа» начнет продавать пеллеты и топливные брикеты в розницу",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/business/articles/2026/12/07/1418455-segezha-nachnet-prodavat-v-roznitsu"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90701704",
+   "title": "Фонды Газпромбанка вышли из капитала арматурного завода «Гусар»",
+   "date": "2026-11-26",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Fondy-Gazprombanka-vyshli-iz-kapitala-armaturnogo-zavoda-Gusar-87851"
+    ]
+   ],
+   "sum": "1,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64928904",
+   "title": "Бизнес–центр на Каменном острове сменил владельца",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/06/biznescentr-na-kamennom-ostrove"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d59125619",
+   "title": "YouTube может разрешить сторонним компаниям продавать рекламу на площадке",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/youtube-mozhet-razreshit-storonnim-kompaniyam-prodavat-reklamu-89202.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "Мера обсуждается на фоне замедления роста доходов от рекламы",
+     "source": [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/youtube-mozhet-razreshit-storonnim-kompaniyam-prodavat-reklamu-89202.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d79839795",
+   "title": "Большинству россиян неудобно говорить продавцам о недостатке денег на покупку",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/72-rossiyan-predpochli-by-iskat-tovary-s-pomoshchyu-ii-89201.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92866667",
+   "title": "Россиянам объяснили, какой доход нужен для покупки квартиры",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/04/29895199.shtml"
+    ]
+   ],
+   "sum": "6 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d57731172",
+   "title": "В крупнейшем банке Венгрии назвали ошибкой уход банков из России",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/07/29907769.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84952571",
+   "title": "Банки возмутились тратами на «покупку огнетушителя у поджигателей» в связи с ИИ-гонкой",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/07/banki-vozmutilis-tratami-na-pokupku-ognetushitelya-u-podzhigateley-v-svyazi-s-ii-gonkoy/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d17821799",
+   "title": "Глава OTP назвал большой ошибкой уход иностранных банков из России",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150478"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Глава венгерской OTP назвал уход банков из России большой ош» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d13974101",
+   "title": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компан",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7663"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "Алексей Грибанов и Руслан Пряников продали по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года. Объект сделки 80% долей ООО «Западнодвинская ЛК». Компания осуществляет лесоуправление и заготовку древесины на…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7663"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года.",
+   "seller": "Алексей Грибанов и Руслан Пряников",
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "по 80% лесозаготовительной компании в Тверской области 🟢 Статус сделки: закрыта 25 ноября 2026 года.",
+    "seller": "Алексей Грибанов и Руслан Пряников"
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+   ]
+  }
+ ]
+}
