@@ -511,6 +511,80 @@
    "shown_hash": "4c020ec2aaad.1642e3",
    "post_draft_sent": true,
    "post_preview": "<b>Юрий Вишнев, Галина Ладнюк и Иван Полюшкин купили 80% «Западнодвинской ЛК»</b>\n\n<b>Покупатель:</b> Юрий Вишнев, Галина Ладнюк, Иван Полюшкин\n<b>Продавцы:</b> Алексей Грибанов и Руслан Пряников\n<b>Предмет:</b> 80% долей в ООО «Западнодвинская ЛК»\n<b>Статус:</b> Закрыта · ноябрь 2026\n<b>Отрасль:</b> Лесопром\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9164676\">Коммерсантъ</a>\nЕще 2 источника — в карточке сделки\n\n#промышленность #лесопром #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/ga37b2764\">карточке сделки</a>"
+  },
+  {
+   "id": "gb2fc85d3",
+   "date": "2026-12-07",
+   "title": "Группа «Аквилон» купила у ЦДС земельный участок в Новосаратовке",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "ЦДС",
+   "buyer_name": "«Аквилон»",
+   "asset": "земельный участок в Новосаратовке",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Аквилон»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u"
+     }
+    ],
+    "target": [
+     {
+      "value": "земельный участок в Новосаратовке",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u"
+     }
+    ],
+    "seller": [
+     {
+      "value": "ЦДС",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u"
+     }
+    ]
+   },
+   "pending_since": "2026-12-07T11:24:20+00:00"
   }
  ]
 }
