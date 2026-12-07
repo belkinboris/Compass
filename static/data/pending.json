@@ -351,6 +351,70 @@
    "shown_hash": "e92fde957169.2d9891",
    "post_draft_sent": true,
    "post_preview": "<b>«Аквилон» купил у ЦДС площадку под жилой комплекс в Новосаратовке</b>\n\n<b>Покупатель:</b> Группа «Аквилон»\n<b>Продавец:</b> Группа ЦДС\n<b>Предмет:</b> Земельный участок 1,66 га в деревне Новосаратовка\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Недвижимость\n\n<b>Источник:</b> <a href=\"https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u\">Деловой Петербург</a>\nЕще 1 источник — в карточке сделки\n\n#недвижимость #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gb2fc85d3\">карточке сделки</a>"
+  },
+  {
+   "id": "g4c17a6fe",
+   "date": "2026-12-07",
+   "title": "Оператор из «большой четверки» покупает бывшие в употреблении серверы Oracle с древней памятью DDR3",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "CNews",
+     "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Оператор из «большой четверки»",
+   "asset": "бывшие в употреблении серверы Oracle с древней памятью DDR3",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-07",
+     "title": "Переговоры",
+     "note": "Один из крупнейших в России операторов сотовой связи T2 планирует приобретение серверов на архитектуре Oracle SPARC с установленной операционной системой Oracle Solaris 11.4. Компания готова приобретать бывшее в употреблении и восстановленное оборудование…",
+     "source": [
+      "CNews",
+      "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Оператор из «большой четверки»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki"
+     }
+    ],
+    "target": [
+     {
+      "value": "бывшие в употреблении серверы Oracle с древней памятью DDR3",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki"
+     }
+    ]
+   },
+   "pending_since": "2026-12-07T15:53:10+00:00"
   }
  ]
 }
