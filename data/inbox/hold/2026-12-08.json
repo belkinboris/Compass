@@ -1,0 +1,948 @@
+{
+ "made": "2026-12-08",
+ "drafts": [
+  {
+   "draft_id": "d87442631",
+   "title": "Путин разрешил «Глобал девелопмент» купить акции ING Bank",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9165685"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-07",
+     "title": "Президент разрешил сделку",
+     "note": "Президент России Владимир Путин подписал распоряжение, разрешающее АО «Глобал девелопмент» совершить сделки по приобретению акций «ИНГ Банк (Евразия)». Документ опубликован на официальном портале правовой информации.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9165685"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d26061286",
+   "title": "Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал трейдинг»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9165139"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71026754",
+   "title": "Путин разрешил «Глобал девелопмент» приобрести акции дочки ING Bank",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/07/1418817-putin-razreshil"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-07",
+     "title": "Президент разрешил сделку",
+     "note": "Речь идет, в том числе, о 4,8 млн обыкновенных акций ИНГ банка (Евразия)",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/07/1418817-putin-razreshil"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d37476322",
+   "title": "Росимущество выбрало организатора продажи пакета «Совкомфлота»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/07/1418625-organizatora-prodazhi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d02135078",
+   "title": "В экосистеме СПБ Биржи открыта книга заявок на покупку акций ИT-платформы проката всесезонных электроснегокатов через АО «Кашалот Инвест»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Рынок ценных бумаг",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d85060404",
+   "title": "Аналитики сообщили о росте поштучной продажи книг в России",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28393577"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d00533315",
+   "title": "В Петербурге продали первые четыре кроссовера Lada Azimut",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/07/v-peterburge-prodali-pervie"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/07/v-peterburge-prodali-pervie"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "первые четыре кроссовера Lada Azimut",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "первые четыре кроссовера Lada Azimut",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d02877740",
+   "title": "ЦОДы разрешили передавать во временное управление в случае несоблюдения безопасности",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/putin-razreshil-peredavat-data-tsentry-pod-vneshnee-upravlenie-89249.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51320085",
+   "title": "Банки будут три года хранить чеки за покупки",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/banki-budut-tri-goda-khranit-cheki-za-pokupki-89248.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d96876987",
+   "title": "Большой театр предупредил, что билеты на «Щелкунчик» в кассах продавать не будут",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/08/76817168/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d66881933",
+   "title": "Путин разрешил «Глобал Девелопмент» приобрести акции дочерней структуры нидерландского ING Bank",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/07/76817004/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-07",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/07/76817004/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d12900765",
+   "title": "За первую неделю продаж в РФ купили 183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/za-pervuyu-nedelyu-prodazh-v-rf-kupili-183-krossovera-lada-azimut-naibolshim-sprosom-polzuetsya-versiya-s-variatorom/"
+    ]
+   ],
+   "sum": "1,899 млн ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "За первую неделю после выхода на российский рынок кроссовер Lada Azimut разошёлся тиражом 183 автомобиля, сообщили в агентстве «Автостат». Модель поступила в продажу 1 декабря. Цена автомобиля начинается от 1,899 млн рублей.",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/za-pervuyu-nedelyu-prodazh-v-rf-kupili-183-krossovera-lada-azimut-naibolshim-sprosom-polzuetsya-versiya-s-variatorom/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "та же новость, что «В Петербурге продали первые четыре кроссовера Lada Azimut» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d14795528",
+   "title": "В Госдуме призвали отказаться от продажи фейерверков на Новый год",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261208/feyerverk-2136848308.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51897346",
+   "title": "На Украине продают елочные игрушки с символикой бандеровцев",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261208/ukraina-2136846296.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Потребительские товары",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92690294",
+   "title": "Путин разрешил «Глобал девелопмент» купить российскую «дочку» ING",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/320098"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-07",
+     "title": "Президент разрешил сделку",
+     "note": "Нидерландская группа в апреле отменила эту сделку, не надеясь на одобрение властей Сообщение Путин разрешил «Глобал девелопмент» купить российскую «дочку» ING появилось сначала на Frank Media .",
+     "source": [
+      "web:frankmedia.ru",
+      "https://frankmedia.ru/320098"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d47621635",
+   "title": "Росимущество выбрало структуру ВТБ организатором продажи акций «Совкомфлота»",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/316369"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d26156047",
+   "title": "Квартиры от 5,4 миллиона рублей и ремонт в ипотеку: Новастрой открыл продажи новой очереди ЖК «Белая аллея»",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717588"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-08",
+     "title": "Переговоры",
+     "note": "Девелопер «Новастрой» объявил о старте продаж квартир в шестой очереди жилого комплекса «Белая аллея»*. Для покупателей — минимальные цены от 5,4 млн рублей.** и широкий выбор планировок — от функциональных 1-комнатных до просторных семейных форматов. Также в…",
+     "source": [
+      "web:business-gazeta.ru",
+      "https://www.business-gazeta.ru/news/717588"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76843922",
+   "title": "Россиянам рассказали о предстоящем бесплатном хранении банками чеков за покупки",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/08/29915941.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21712358",
+   "title": "Мошенники придумали новую схему обмана россиян при покупке билетов на спектакли",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/08/moshenniki-pridumali-novuyu-shemu-obmana-rossiyan-pri-pokupke-biletov-na-spektakli/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43753974",
+   "title": "Путин разрешил купить акции российской «дочки» ING Bank",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d66486203",
+   "title": "Сказочный домик с кухней Снежной королевы продается под Челябинском за 105 миллионов. Фото",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150682"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72438338",
+   "title": "Эксперт раскрыла, какие товары к Новому году лучше купить заранее",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150829"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-08",
+     "title": "Переговоры",
+     "note": "Кандидат экономических наук, доцент экономического факультета РУДН Софья Главина рекомендует заранее планировать покупки к Новому году.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053150829"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d24414616",
+   "title": "Уходит ли самый опасный хищник из России в Европу и Америку",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/articles/1053150680"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d11928222",
+   "title": "Путин разрешил «Глобал девелопмент» купить акции ING Bank",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150821"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "Президент РФ Владимир Путин разрешил компании «Глобал Девелопмент» купить более 4 млн акций российской «дочки» нидерландской финансовой группы ING. Документ с соответствующим распоряжением размещен на сайте правовых актов.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053150821"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d03858532",
+   "title": "Бизнесмен из ХМАО купил крупное госпредприятие Ямала за 226 млн рублей",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053150709"
+    ]
+   ],
+   "sum": "226 млн ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-07",
+     "title": "Сделка завершена",
+     "note": "ООО «Юграпромбезопасность» (ХМАО) приобрело на госторгах крупный актив ЯНАО — «Ямальскую противофонтанную часть». Стоимость пакета акций собственник оценил в 226,8 млн рублей, сообщается на площадке ГИС «Торги». Аукцион объявлен 7 октября 2026 года.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053150709"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "крупное госпредприятие Ямала",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "крупное госпредприятие Ямала",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d88115906",
+   "title": "ncma.ru : открытая база сделок M&A по России и соседним рынкам Команда Novus Capital собрала на одном сайте все базы сделок слияний и поглощений. Пользоваться можно бесплатно и без регистрации. Что ес",
+   "date": "2026-12-07",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7670"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03400011",
+   "title": "Путин разрешил «Глобал девелопмент» приобрести российский банк ING 🟡 Статус сделки. Президент РФ разрешил сделку. Об объекте сделки 100% акций АО ИНГ Банк (Евразия) — российская дочерняя структура нид",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7673"
+    ]
+   ],
+   "sum": "60,4 млрд ₽",
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "Путин разрешил «Глобал девелопмент» приобрести российский банк ING 🟡 Статус сделки. Президент РФ разрешил сделку. Об объекте сделки 100% акций АО ИНГ Банк (Евразия) — российская дочерняя структура нидерландской финансовой группы ING. Банк работает в России с…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7673"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (по всей базе: та же сторона и редкое слово: ing, инг) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил «Глобал девелопмент» купить акции ING Bank» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d23612517",
+   "title": "«Стоит смотреть не на ценник»: экономист раскрыл уловки маркетологов, которые заставляют волгоградцев купить новогодние товары",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:v1.ru",
+     "https://v1.ru/text/economics/2026/12/08/76817281/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}
