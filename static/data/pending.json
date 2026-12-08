@@ -352,6 +352,75 @@
    "shown_hash": "924270f01a93.3d4d3b",
    "post_draft_sent": true,
    "post_preview": "<b>Freedom Holding покупает Teez</b>\n\n<b>Покупатель:</b> Freedom Holding — казахстанский финансовый холдинг (инвестиции, брокеридж, страхование), головная структура Freedom Finance.\n<b>Продавец:</b> не раскрыт\n<b>Предмет:</b> Teez\n<b>Статус:</b> Подписана\n<b>Отрасль:</b> E-commerce\n\n<b>Источник:</b> <a href=\"https://www.business-gazeta.ru/news/717689\">Business-gazeta.ru</a>\nЕще 10 источников — в карточке сделки\n\n#потребрынок #ecommerce #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gde506a90\">карточке сделки</a>"
+  },
+  {
+   "id": "g85e9f660",
+   "date": "2026-12-08",
+   "title": "Куртку Майкла Джексона продали на аукционе за $13,3 млн",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Известия",
+     "https://iz.ru/2215682/video/kurtku-maikla-dzheksona-prodali-na-auktcione-za-133-mln"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$13,3 млн",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$13,3 млн",
+   "seller": "Куртку Майкла Джексона",
+   "asset": "на аукционе",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-08",
+     "title": "Сделка завершена",
+     "note": "Куртку Майкла Джексона из клипа Thriller продали на аукционе, передает телеканал «Известия» . Стоимость лота составила $13,3 млн. Это самая дорогая одежда из музыкального клипа, проданная на аукционе. Примечательно, что в 2011 году этот же лот уже продавали…",
+     "source": [
+      "Известия",
+      "https://iz.ru/2215682/video/kurtku-maikla-dzheksona-prodali-na-auktcione-za-133-mln"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "на аукционе",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2215682/video/kurtku-maikla-dzheksona-prodali-na-auktcione-za-133-mln"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Куртку Майкла Джексона",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2215682/video/kurtku-maikla-dzheksona-prodali-na-auktcione-za-133-mln"
+     }
+    ]
+   },
+   "pending_since": "2026-12-08T16:53:03+00:00"
   }
  ]
 }
