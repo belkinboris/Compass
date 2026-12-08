@@ -13805,3 +13805,16 @@ def test_discard_drops_fix_file_that_names_the_card_through_a_variable(tmp_path)
                      encoding="utf-8")
     fix_files.drop_fixes_for('g0000aaaa', folder=str(tmp_path))
     assert not own.exists() and other.exists()
+
+
+def test_quoted_common_word_is_not_a_name_for_same_news():
+    """«Дочка» в кавычках — не имя: два указа о разных компаниях не одна новость
+    (8 декабря 2026, Sinopec/НИПИгаз против ЛУКОЙЛа/КТК)."""
+    import promote
+    lukoil = 'Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК'
+    assert promote.raw_same_news(
+        'Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИгаза у ее кипрской структуры',
+        [lukoil]) is None
+    assert promote.raw_same_news('Путин разрешил ЛУКОЙЛу выкупить долю в КТК у своей австрийской компании',
+                                 [lukoil]) == lukoil
+
