@@ -1128,7 +1128,8 @@ def test_sequential_tranches_remain_separate(base, deals):
 
 
 def test_ing_sale_is_one_lifecycle(base, deals):
-    """Объявление и отмена продажи ИНГ Банка — одна карточка."""
+    """Объявление, отмена продажи ИНГ Банка и разрешение президента тому же
+    покупателю (7 декабря 2026) — одна карточка."""
     ids = set(ids_of(deals))
     assert "g2d90c4d5" in ids
     assert "geb8eaeab" not in ids
@@ -1138,10 +1139,11 @@ def test_ing_sale_is_one_lifecycle(base, deals):
     assert card.get("buyer") == "gc905c016"
     assert card.get("target") == "gc0e9c501"
     assert card.get("seller_id") == "g84ef6ac1"
-    assert card.get("status") == "Не состоялась"
+    assert card.get("status") == "Согласование получено"
     assert [(e.get("kind"), e.get("date")) for e in card.get("events", [])] == [
         ("signed", "2025-01-28"),
         ("cancelled", "2026-04-07"),
+        ("approval", "2026-12-07"),
     ]
 
 

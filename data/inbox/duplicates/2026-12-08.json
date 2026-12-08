@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-08",
+ "items": [
+  {
+   "key": "https://lenta.ru/news/2026/12/08/kurtku-maykla-dzheksona-iz-klipa-thriller-prodali-bolee-chem-za-milliard-rubley/::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d53297621",
+    "title": "Куртку Майкла Джексона из клипа Thriller продали более чем за миллиард рублей",
+    "date": "2026-12-08",
+    "src": [
+     [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/08/kurtku-maykla-dzheksona-iz-klipa-thriller-prodali-bolee-chem-za-milliard-rubley/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-08",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:lenta.ru",
+       "https://lenta.ru/news/2026/12/08/kurtku-maykla-dzheksona-iz-klipa-thriller-prodali-bolee-chem-za-milliard-rubley/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "более чем за миллиард рублей",
+    "seller": "Куртку Майкла Джексона из клипа Thriller",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "более чем за миллиард рублей",
+     "seller": "Куртку Майкла Джексона из клипа Thriller"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-08"
+  }
+ ]
+}

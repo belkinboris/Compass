@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "signals": [
+  {
+   "id": "s690d79a7e",
+   "company_id": "g28ff15bb",
+   "date": "2026-12-08",
+   "kind": "sell",
+   "summary": "Сбербанк — готовит продажу части бизнеса",
+   "source": [
+    "abn.agency",
+    "https://abn.agency/2026/12/08/sberbank-vystavil-na-prodazhu-prava-trebovaniya-k-proizvoditelyu-oborudovaniya-dlya-ochistki-vody-za-6008-mln-rublej/"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
+   "id": "s527fdaa2a",
+   "company_id": "gc0e9c501",
+   "date": "2026-12-08",
+   "kind": "for_sale",
+   "summary": "ИНГ Банк — к активам компании присматриваются покупатели",
+   "source": [
+    "lenta.ru",
+    "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
+   "id": "sd73847fa1",
+   "company_id": "gc905c016",
+   "date": "2026-12-07",
+   "kind": "buy",
+   "summary": "Глобал Девелопмент — возможная покупка: ИНГ Банк",
+   "source": [
+    "1prime.ru",
+    "https://1prime.ru/20261207/genby-875833718.html"
+   ],
+   "origin": "news",
+   "strength": "normal",
+   "object_id": "gc0e9c501"
+  },
   {
    "id": "s4fed8405a",
    "company_id": "gf197ff80",
