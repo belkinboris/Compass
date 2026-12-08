@@ -1062,103 +1062,210 @@
    ]
   },
   {
-   "draft_id": "d09775058",
-   "title": "Продавать билеты на спецпоказ «Щелкунчика» начнут 14 декабря",
+   "draft_id": "d97769717",
+   "title": "Такая корова нужна самому. Власти Ростова передумали продавать перевозчика, который чуть не обанкротился",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:161.ru",
+     "https://161.ru/text/transport/2026/12/08/76819356/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d99654715",
+   "title": "Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИГАЗа",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9166515"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "Президент Владимир Путин разрешил гонконгской «дочке» Sinopec (Soihl Hong Kong Holding Limited) выкупить 28,2 тыс. обыкновенных акций «НИПИгазпереработки» у своей кипрской структуры (Soihl Cyprus Investment Limited). Распоряжение опубликовано на портале…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9166515"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d73503206",
+   "title": "Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИгаза у ее кипрской структуры",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1134221"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "Президент РФ Владимир Путин своим указом разрешил Soihl Hong Kong Holding Limited совершить сделку по покупке 28236 (4,4% уставного капитала - ИФ) акций \"НИПИгазпереработки\" у Soihl Cyprus Investment Limited (дочерняя компания Sinopec), говорится в…",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1134221"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d05733783",
+   "title": "Путин разрешил китайской Sinopec приобрести 28,2 тыс акций НИПИГАЗ",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261208/putin-875870598.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261208/putin-875870598.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d94380108",
+   "title": "Мошенники создали более 1 тыс. доменов для продажи поддельных документов — водительских прав, паспортов и дипломов",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/moshenniki-sozdali-bolee-1-tys-domenov-dlya-prodazhi-poddelnyh-dokumentov-voditelskih-prav-pasportov-i-diplomov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d76764549",
+   "title": "Путин разрешил китайской Sinopec приобрести 28,2 тысячи акций НИПИГАЗа",
    "date": "2026-12-08",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261208/schelkunchik-2137008759.html"
+     "https://ria.ru/20261208/putin-2137073409.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d05963210",
-   "title": "В «Максе» появилась монетизация через покупку товаров из постов в каналах",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28396385"
-    ]
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-08",
+     "title": "Президент разрешил сделку",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261208/putin-2137073409.html"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d63726760",
-   "title": "Четыре марки Chery обошли Volkswagen по продажам в Великобритании",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2215558/2026-12-08/chetyre-marki-chery-oboshli-volkswagen-po-prodazham-v-velikobritanii"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d03579663",
-   "title": "В интернете начали продавать билеты на «Щелкунчика» в Большой театр: сколько они стоят и как не нарваться на мошенников",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ngs24.ru",
-     "https://ngs24.ru/text/winter/2026/12/08/76816865/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1172,37 +1279,8 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Продавать билеты на спецпоказ «Щелкунчика» начнут 14 декабря» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d98886892",
-   "title": "В интернете начали продавать билеты на «Щелкунчика» в Большой театр: сколько они стоят и как не нарваться на мошенников",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/winter/2026/12/08/76816870/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Продавать билеты на спецпоказ «Щелкунчика» начнут 14 декабря» — второе издание, в группу не шлем"
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
    ]
   }
  ]
