@@ -4264,7 +4264,7 @@ function companyRole(d, id){
   // ключ, что у плашки карточки (`kindKey`): тип, а при обычной покупке — `kind`.
   const jv = kind === "jv" || (kind === "acquisition" && d.kind === "jv");
   const roles = reorg ? reorgRoles(d) : isCustody(d) ? CUSTODY_ROLES : isManagement(d) ? MANAGEMENT_ROLES : null;
-  if(d.buyer===id) return roles ? roles.a : jv ? "Участник СП" : "Покупатель";
+  if(d.buyer===id) return isManagement(d) ? managerLabel(co(id) && co(id).name) : roles ? roles.a : jv ? "Участник СП" : "Покупатель";
   if(d.seller_id===id) return "Продавец";
   if(d.target===id || d.asset_id===id) return roles ? roles.b : jv ? "Участник СП" : "Предмет сделки";
   return "";
@@ -7678,7 +7678,15 @@ const CUSTODY_ROLES = {a:"Временный управляющий", b:"Акт�
    карточки с ролью «Управляющая компания», не покупатель. */
 const isManagement = d => dealKindOf(d.type) === "management";
 const MANAGEMENT_ROLES = {a:"Управляющая компания", b:"Актив под управлением"};
-const buyerRole = d => isRound(d) ? "Инвестор" : isReorg(d) ? reorgRoles(d).a : isCustody(d) ? CUSTODY_ROLES.a : isManagement(d) ? MANAGEMENT_ROLES.a : "Покупатель";
+/* Человек — «Управляющий», компания — «Управляющая компания» (владелец,
+   8 декабря 2026, «Четыре лапы»: доли переданы в доверительное управление сыну
+   основателей, а подпись была как у УК). То же правило — format_post.manager_label. */
+const managerLabel = name => {
+  const n = String(name||"").trim();
+  const org = /[«»"„]|(^|[^А-Яа-яЁё])(ООО|ОАО|ЗАО|ПАО|АО|НАО|УК|ГК|ИП|АНО)([^А-Яа-яЁё]|$)|компани|групп|фонд|холдинг|управлени|банк|group|holding|llc|ltd|capital|management/i;
+  return (n && !org.test(n) && /^[А-ЯЁ][а-яё-]+(\s+[А-ЯЁ][а-яё-]+){1,2}$/.test(n)) ? "Управляющий" : MANAGEMENT_ROLES.a;
+};
+const buyerRole = d => isRound(d) ? "Инвестор" : isReorg(d) ? reorgRoles(d).a : isCustody(d) ? CUSTODY_ROLES.a : isManagement(d) ? managerLabel(buyerOf(d)) : "Покупатель";
 const targetRole = d => isReorg(d) ? reorgRoles(d).b : isCustody(d) ? CUSTODY_ROLES.b : isManagement(d) ? MANAGEMENT_ROLES.b : "Предмет сделки";
 
 function knownRowsHtml(d, withSum){

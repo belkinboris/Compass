@@ -42,6 +42,37 @@
     "needs_review": true
    },
    "queued": "2026-12-08"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/120042-rosimushchestvo-vnov-prodaet-kompanii-eks-deputata-timofeeva-za-1-32-mlrd-rubley/::g71aec6a5",
+   "candidate_id": "g71aec6a5",
+   "reason": "по всей базе: та же сторона и редкое слово: тимофе",
+   "draft": {
+    "draft_id": "d51414910",
+    "title": "Росимущество вновь продает компании экс-депутата Тимофеева за 1,32 млрд рублей",
+    "date": "2026-12-08",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120042-rosimushchestvo-vnov-prodaet-kompanii-eks-deputata-timofeeva-za-1-32-mlrd-rubley/"
+     ]
+    ],
+    "sum": "1,32 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "экс-депутата Тимофеева",
+    "seller": "Росимущество вновь",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "экс-депутата Тимофеева",
+     "seller": "Росимущество вновь"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-08"
   }
  ]
 }

@@ -406,6 +406,22 @@ NOT_A_MOTIVE = re.compile(
     re.I)
 
 
+
+# Подпись управляющего у «Передачи в управление»: человек — «Управляющий»,
+# компания — «Управляющая компания» (владелец, 8 декабря 2026, «Четыре лапы»:
+# «Управляющая компания Дмитрий Цыпин? Ты серьезно?» — доли переданы в
+# доверительное управление сыну основателей, а подпись была как у УК).
+_ORG_CUE = re.compile(r'[«»"„]|\b(?:ООО|ОАО|ЗАО|ПАО|АО|НАО|УК|ГК|ИП|АНО|ФГУП|МУП|ГУП)\b|'
+                      r'компани|групп|фонд|холдинг|управлени|банк|Group|Holding|LLC|Ltd|Capital|Management',
+                      re.I)
+
+
+def manager_label(name):
+    n = str(name or '').strip()
+    if n and not _ORG_CUE.search(n) and re.fullmatch(r'[А-ЯЁ][а-яё\-]+(?:\s+[А-ЯЁ][а-яё\-]+){1,2}', n):
+        return 'Управляющий'
+    return 'Управляющая компания'
+
 def party_names(deal, companies):
     """Стороны так, как их видит читатель: имя из профиля либо имя текстом."""
     def name(ref, text):
@@ -1292,7 +1308,7 @@ def is_seizure(deal):
     return bool(SEIZURE_TITLE.search(str(deal.get('title') or '')))
 
 
-def post_roles(deal):
+def post_roles(deal, buyer_name=None):
     """Подписи трех строк сторон и какие из них печатаются ВСЕГДА.
 
     Для покупки — все три, с «не раскрыт» на месте неизвестной (решение
@@ -1328,7 +1344,8 @@ def post_roles(deal):
         # Решение владельца 6 ноября 2026: управляющая компания — сторона
         # карточки, строка «Управляющая компания» печатается всегда (как
         # покупатель у покупки); продавца нет — собственник не меняется.
-        return 'Управляющая компания', 'Собственник', 'Предмет', {'buyer', 'subject'}
+        return (manager_label(buyer_name or deal.get('buyer_name')), 'Собственник', 'Предмет',
+                {'buyer', 'subject'})
     # Несколько продавцов текстом — «Продавцы» (владелец, 2 ноября 2026, Domina Пулково).
     # Исключение — госорган, у которого «и» внутри собственного названия
     # («Министерство имущественных отношений И госзаказа Тамбовской
@@ -1417,7 +1434,7 @@ def render(deal, companies, updates=(), today=None, fin=None):
     # стоит всегда, неизвестная сторона называется «не раскрыт», как на
     # плашке карточки сайта. Правило новизны осталось только для ПОЯСНЕНИЙ
     # после тире: имя повторить можно, пересказывать заголовок — нет.
-    buyer_label, seller_label, subject_label, required = post_roles(deal)
+    buyer_label, seller_label, subject_label, required = post_roles(deal, buyer)
     card = []
 
     def add(line):
@@ -1730,7 +1747,7 @@ def render_milestone(deal, event):
     buyer_label, seller_label, subject_label, required = post_roles(
         {'type': snap.get('type') or deal.get('type'), 'kind': deal.get('kind'),
          'title': snap.get('title') or deal.get('title'), 'seller': snap.get('seller'),
-         'seller_id': deal.get('seller_id')})
+         'seller_id': deal.get('seller_id')}, snap.get('buyer'))
     card = []
     for value, label, role in ((snap.get('buyer'), buyer_label, 'buyer'),
                                (snap.get('seller'), seller_label, 'seller'),
