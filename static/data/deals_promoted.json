@@ -94152,6 +94152,18 @@
       [
        "Официальное опубликование правовых актов",
        "http://publication.pravo.gov.ru/document/0001202612070064"
+      ],
+      [
+       "Телеграм-канал: Сделки M&A",
+       "https://t.me/dealsma/7673"
+      ],
+      [
+       "Ведомости",
+       "https://www.vedomosti.ru/business/news/2026/12/07/1418817-putin-razreshil"
+      ],
+      [
+       "Frank Media",
+       "https://frankmedia.ru/320098"
       ]
      ],
      "id": "g2d90c4d5-approval",
@@ -94337,7 +94349,18 @@
    "reread": "2026-11-12",
    "reread_hash": "55a3731ed468.634b93",
    "reread_note": "статьи: 2",
-   "date_basis": "announcement"
+   "date_basis": "announcement",
+   "retracted": {
+    "sum": [
+     "123–60,4 млрд ₽"
+    ]
+   },
+   "discovery_src": [
+    [
+     "Телеграм-канал: Сделки M&A",
+     "https://t.me/dealsma/7673"
+    ]
+   ]
   },
   {
    "id": "gfa1163ce",
@@ -268906,7 +268929,17 @@
       "https://www.kommersant.ru/doc/9025051"
      ],
      "title": "Сделка завершена",
-     "id": "g4d7b2e19-closed"
+     "id": "g4d7b2e19-closed",
+     "sources": [
+      [
+       "Коммерсантъ",
+       "https://www.kommersant.ru/doc/9025051"
+      ],
+      [
+       "АБН",
+       "https://abn.agency/2026/12/08/alfa-bank-vyvodit-medsi-na-pre-ipo/"
+      ]
+     ]
     }
    ],
    "from_ingest": true,

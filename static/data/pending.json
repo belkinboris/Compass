@@ -353,58 +353,6 @@
    "post_preview": "<b>«Аквилон» купил у ЦДС площадку под жилой комплекс в Новосаратовке</b>\n\n<b>Покупатель:</b> Группа «Аквилон»\n<b>Продавец:</b> Группа ЦДС\n<b>Предмет:</b> Земельный участок 1,66 га в деревне Новосаратовка\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Недвижимость\n\n<b>Источник:</b> <a href=\"https://www.dp.ru/a/2026/12/07/gruppa-akvilon-kupila-u\">Деловой Петербург</a>\nЕще 1 источник — в карточке сделки\n\n#недвижимость #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gb2fc85d3\">карточке сделки</a>"
   },
   {
-   "id": "g8d39365d",
-   "date": "2026-12-08",
-   "title": "Потративший взятку на покупку бронетехники для СВО экс-чиновник получил 13 лет",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Лента.ру",
-     "https://lenta.ru/news/2026/12/08/potrativshiy-vzyatku-na-pokupku-bronetehniki-dlya-svo-eks-chinovnik-poluchil-13-let/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Потративший взятку на покупку бронетехники для СВО экс-чиновник",
-   "asset": "13 лет",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Потративший взятку на покупку бронетехники для СВО экс-чиновник",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://lenta.ru/news/2026/12/08/potrativshiy-vzyatku-na-pokupku-bronetehniki-dlya-svo-eks-chinovnik-poluchil-13-let/"
-     }
-    ],
-    "target": [
-     {
-      "value": "13 лет",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://lenta.ru/news/2026/12/08/potrativshiy-vzyatku-na-pokupku-bronetehniki-dlya-svo-eks-chinovnik-poluchil-13-let/"
-     }
-    ]
-   },
-   "pending_since": "2026-12-08T06:53:28+00:00"
-  },
-  {
    "id": "g9d24e5d4",
    "date": "2026-12-07",
    "title": "Компания из Ленобласти стала официальным владельцем национализированной тамбовской «Ланты»",
