@@ -382857,7 +382857,8 @@
   "g5ca943ae": null,
   "gbdbb72e9": null,
   "ga37b2764": null,
-  "g6a1f3aee": 312
+  "g6a1f3aee": 312,
+  "gb2fc85d3": null
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -382948,6 +382949,11 @@
   "gmru-vim-poklonka-closed": {
    "at": "2026-12-02T09:21:33+00:00",
    "realty_message_id": 93
+  },
+  "ge816c5b4-closed": {
+   "at": "2026-12-08T13:32:29+00:00",
+   "message_id": 313,
+   "by": "site"
   }
  },
  "telegram_digests": {
@@ -383022,7 +383028,8 @@
   "g0e611ecc": 89,
   "gb88e1cdc": 90,
   "g89b4c747": 91,
-  "gff8d6ce7": 92
+  "gff8d6ce7": 92,
+  "gb2fc85d3": 94
  },
  "telegram_post_state": {
   "ga525c46b": {
@@ -384980,8 +384987,8 @@
    "seller": "Western Union Financial Services Eastern Europe LLC",
    "target": "ga8981f42",
    "asset": "100% доли в ООО «НКО «Вестерн Юнион ДП Восток»»",
-   "status": "Согласование получено",
-   "title": "«Софтэкс» покупает российскую «дочку» Western Union",
+   "status": "Закрыта",
+   "title": "«Софтэкс» купил российскую «дочку» Western Union",
    "law": {
     "adv": []
    },
@@ -384992,6 +384999,9 @@
    "events": [
     {
      "kind": "approval"
+    },
+    {
+     "kind": "closed"
     }
    ]
   },
@@ -388305,6 +388315,25 @@
      "kind": "approval"
     }
    ]
+  },
+  "gb2fc85d3": {
+   "buyer": "geb8b4e4e",
+   "seller": "ЦДС",
+   "asset": "Земельный участок 1,66 га в деревне Новосаратовка",
+   "status": "Закрыта",
+   "title": "«Аквилон» купил у ЦДС площадку под жилой комплекс в Новосаратовке",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "closed"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -388734,5 +388763,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-08T07:07:30+00:00"
+ "telegram_last_post_at": "2026-12-08T14:12:37+00:00"
 }
