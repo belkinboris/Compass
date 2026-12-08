@@ -414,6 +414,71 @@
     "draft_id": "d03858532",
     "title": "Бизнесмен из ХМАО купил крупное госпредприятие Ямала за 226 млн рублей"
    }
+  },
+  {
+   "id": "g4f3a6d32",
+   "date": "2026-12-08",
+   "title": "Ушедшая из России Western Union продала местный бизнес калининградской IT-компании",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/08/29917903.shtml"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Ушедшая из России Western Union",
+   "asset": "местный бизнес калининградской IT-компании",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-08",
+     "title": "Сделка завершена",
+     "note": "Американская платежная система Western Union закрыла сделку по продаже российского юрлица — НКО \"Вестерн Юнион ДП Восток\". Новым владельцем стала калининградская ИТ-компания \"Софтэкс\", что подтверждается данными ...",
+     "source": [
+      "Gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/08/29917903.shtml"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "местный бизнес калининградской IT-компании",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.gazeta.ru/business/news/2026/12/08/29917903.shtml"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Ушедшая из России Western Union",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.gazeta.ru/business/news/2026/12/08/29917903.shtml"
+     }
+    ]
+   },
+   "pending_since": "2026-12-08T08:53:35+00:00"
   }
  ]
 }

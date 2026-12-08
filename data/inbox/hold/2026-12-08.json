@@ -937,34 +937,6 @@
    ]
   },
   {
-   "draft_id": "d64670154",
-   "title": "Росимущество выбрало организатора продажи пакета «Совкомфлота» в размере 7,8% - 1 акция",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1133819"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Управление активами",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d09733073",
    "title": "Организатором продажи акций «Совкомфлота» выбрали «ВТБ капитал трейдинг»",
    "date": "2026-12-07",
@@ -988,10 +960,8 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Росимущество выбрало организатора продажи пакета «Совкомфлот» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1021,7 +991,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Росимущество выбрало организатора продажи пакета «Совкомфлот» — второе издание, в группу не шлем"
+    "та же новость, что «Организатором продажи акций «Совкомфлота» выбрали «ВТБ капит» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -1051,7 +1021,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Росимущество выбрало организатора продажи пакета «Совкомфлот» — второе издание, в группу не шлем"
+    "та же новость, что «Организатором продажи акций «Совкомфлота» выбрали «ВТБ капит» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -1329,16 +1299,16 @@
    ]
   },
   {
-   "draft_id": "d99175457",
-   "title": "WSJ назвала причину срыва слияния Tesla и SpaceX в последний момент",
+   "draft_id": "d84291708",
+   "title": "Сбербанк выставил на продажу права требования к производителю оборудования для очистки воды за 600,8 млн рублей",
    "date": "2026-12-08",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/08/12/2026/6b17ab473c508cba9ceb40fb"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/08/sberbank-vystavil-na-prodazhu-prava-trebovaniya-k-proizvoditelyu-oborudovaniya-dlya-ochistki-vody-za-6008-mln-rublej/"
     ]
    ],
-   "sum": null,
+   "sum": "600,8 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -1350,107 +1320,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d12985817",
-   "title": "В Петербурге сократилось количество магазинов по продаже шуб",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/08/v-peterburge-sokratilos-kolichestvo"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
+   "ind": "Банки",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d22228817",
-   "title": "WPP заработал $713 млн на перепродаже рекламы",
+   "draft_id": "d26596712",
+   "title": "Wеstern Union закрыла сделку по продаже бизнеса в России",
    "date": "2026-12-08",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/wpp-zarabotal-713-mln-na-pereprodazhe-reklamy-89258.html"
-    ]
-   ],
-   "sum": "$713 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d20527757",
-   "title": "Кейс AgencyX и UIS: как обосновать инвестиции в маркетинг и увеличить обращения в 2,3 раза",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/kejs-agencyx-i-uis-89240.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d55494802",
-   "title": "Автомобили китайской марки Livan исчезли из продажи в России — дилеры распродали остатки",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/avtomobili-kitajskoj-marki-livan-ischezli-iz-prodazhi-v-rossii-dilery-rasprodali-ostatki/"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/320199"
     ]
    ],
    "sum": null,
@@ -1461,10 +1344,10 @@
      "kind": "closed",
      "date": "2026-12-08",
      "title": "Сделка завершена",
-     "note": "Российский рынок покинули три модели китайской марки Livan — седан S6 Pro и кроссоверы X3 Pro и X6 Pro. Как сообщают «Китайские автомобили», с сайта бренда исчезли прайс-листы и информация о наличии этих машин.",
+     "note": "Платежная система Wеstern Union закрыла сделку по продаже своей &#171;дочки&#187; в России IT-компании &#171;Софтэкс&#187;, следует из данных СПАРК-Интерфакс. В сентябре сделка по продаже НКО была одобрена президентом Владимиром Путиным. В России…",
      "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/avtomobili-kitajskoj-marki-livan-ischezli-iz-prodazhi-v-rossii-dilery-rasprodali-ostatki/"
+      "web:frankmedia.ru",
+      "https://frankmedia.ru/320199"
      ]
     }
    ],
