@@ -29289,7 +29289,8 @@
    "date_basis": "closing",
    "reread": "2026-11-11",
    "reread_hash": "2fbfc534e142.fd8134",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "separate_transaction_reviewed": true
   },
   {
    "id": "g554eb6ae",
@@ -261809,6 +261810,10 @@
       [
        "Frank Media",
        "https://frankmedia.ru/320199"
+      ],
+      [
+       "Коммерсантъ",
+       "https://www.kommersant.ru/doc/9166196"
       ]
      ],
      "id": "ge816c5b4-closed",

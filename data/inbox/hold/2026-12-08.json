@@ -2,199 +2,6 @@
  "made": "2026-12-08",
  "drafts": [
   {
-   "draft_id": "d71733627",
-   "title": "Western Union закрыла сделку по продаже своего бизнеса в РФ",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9166196"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-08",
-     "title": "Сделка завершена",
-     "note": "Wеstern Union (WU) продала 100% долей своей дочерней компании (ООО «НКО ”Вестерн Юнион ДП Восток”») калининградской IT-фирме «Софтэкс». Соответствующая информация размещена в ЕГРЮЛ 7 декабря.",
-     "source": [
-      "web:kommersant.ru/business",
-      "https://www.kommersant.ru/doc/9166196"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общие редкие слова: union, wester) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d28241628",
-   "title": "Продажи билетов на «Щелкунчика» в Большом театре пройдут 9, 10 и 11 декабря",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261208/schelkunchik-2136979503.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d45804233",
-   "title": "В Большом театре разъяснили правила покупки билетов на балет «Щелкунчик»",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261208/teatr-2136979032.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Продажи билетов на «Щелкунчика» в Большом театре пройдут 9, » — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d43808023",
-   "title": "Модный скалодром можно купить в Челябинске за 36 миллионов. Скрин",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053150984"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75045228",
-   "title": "В России упростят покупку льготных авиабилетов в 2027 году",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/rossiya/20261208170638/v-rossii-uprostyat-pokupku-lgotnyh-aviabiletov-v-2027-godu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-08",
-     "title": "Переговоры",
-     "note": "В России в 2027 году планируется расширить цифровые сервисы для покупки льготных авиабилетов. Новые механизмы позволят пассажирам дистанционно подтверждать право на скидки, рассказал заместитель председателя комитета Госдумы по экономической политике Алексей…",
-     "source": [
-      "web:eanews.ru",
-      "https://eanews.ru/rossiya/20261208170638/v-rossii-uprostyat-pokupku-lgotnyh-aviabiletov-v-2027-godu"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d83522874",
-   "title": "ОЭСР сообщила о росте прямых иностранных инвестиций в мире в 2025 году до $1,4 трлн",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1134148"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -256,6 +63,246 @@
     "seller": null
    },
    "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d86778067",
+   "title": "В Европе готовится закон о передаче работодателям данных о мозговой активности сотрудников",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/top/2026-12-08_v_evrope_formiruet_pravila"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-08",
+     "title": "Переговоры",
+     "note": "Европейская комиссия готовит законопроект, позволяющий работодателям использовать данные мозговой активности сотрудников для мониторинга стресса и усталости. Согласно проекту, национальные правительства смогут предоставлять работодателям право использовать…",
+     "source": [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/top/2026-12-08_v_evrope_formiruet_pravila"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d05093922",
+   "title": "Blue Origin впервые привлекла внешние инвестиции на сумму более $10 млрд",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/blue-origin-vpervye-privlekla-vneshnie-investitsii-na-summu-bolee-10-mlrd/"
+    ]
+   ],
+   "sum": "$10 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Blue Origin впервые",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Blue Origin впервые",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d81567700",
+   "title": "Tesla и SpaceX отказались от слияния из-за разногласий по стоимости компаний",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/tesla-i-spacex-otkazalis-ot-sliyaniya-iz-za-raznoglasij-po-stoimosti-kompanij/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d06584400",
+   "title": "Выжить в 2027-м смогут не все: небольшие хозяйства начнут продавать землю",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120038-vyzhit-v-2027-m-smogut-ne-vse-nebolshie-khozyaystva-nachnut-prodavat-zemlyu/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d66164342",
+   "title": "Путин сообщил о снижении инвестиций в основной капитал",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261208/putin-2136985788.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d45804233",
+   "title": "В Большом театре разъяснили правила покупки билетов на балет «Щелкунчик»",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261208/teatr-2136979032.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58269330",
+   "title": "В Госдуме выступили против свободной продажи фейерверков | New Retail",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/v_gosdume_vystupili_protiv_svobodnoy_prodazhi_feyerverkov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09546766",
+   "title": "Жители Сургута обратились к Путину из-за проблем с выкупом детского сада",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053151084"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Образование",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
