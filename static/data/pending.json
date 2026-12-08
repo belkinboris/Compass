@@ -520,6 +520,70 @@
     ]
    },
    "pending_since": "2026-12-08T12:53:36+00:00"
+  },
+  {
+   "id": "gde506a90",
+   "date": "2026-12-08",
+   "title": "Freedom Holding покупает маркетплейс Teez, созданный Линаром Хуснуллиным",
+   "ind": "E-commerce",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/717689"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "маркетплейс Teez, созданный Линаром Хуснуллиным",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-08",
+     "title": "Переговоры",
+     "note": "Freedom Holding Corp. покупает казахстанский маркетплейс Teez, созданный татарстанским предпринимателем, основателем KazanExpress Линаром Хуснуллиным и его партнерами. Информацию о покупке подтвердил основатель и мажоритарный акционер холдинга Тимур Турлов…",
+     "source": [
+      "Business-gazeta.ru",
+      "https://www.business-gazeta.ru/news/717689"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Freedom Holding",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.business-gazeta.ru/news/717689"
+     }
+    ],
+    "target": [
+     {
+      "value": "маркетплейс Teez, созданный Линаром Хуснуллиным",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.business-gazeta.ru/news/717689"
+     }
+    ]
+   },
+   "buyer": "g587ec65e",
+   "pending_since": "2026-12-08T13:53:40+00:00"
   }
  ]
 }
