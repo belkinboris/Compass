@@ -39,7 +39,7 @@ def render_screens(card, companies):
                                  card.get('sum') if has(card.get('sum')) else 'Не раскрыта')]
     # Подпись покупателя — как на плашке сайта: у передачи в управление это
     # «Управляющая компания» (владелец, 6 ноября 2026).
-    buyer_label = {'management': 'Управляющая компания', 'custody': 'Временный управляющий'}.get(
+    buyer_label = {'management': format_post.manager_label(buyer), 'custody': 'Временный управляющий'}.get(
         format_post.deal_kind(card), 'Покупатель')
     out += _row('Продавец', seller) + _row('Предмет сделки', card.get('asset') or asset) + _row(buyer_label, buyer)
     # С 28 октября 2026 на сайте две вкладки: «Обзор» (стороны, структура,

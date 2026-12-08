@@ -9463,6 +9463,22 @@ def test_management_handover_post_names_the_managing_company():
     assert "<b>Управляющая компания:</b> не раскрыт" in bare, bare
 
 
+
+def test_management_handover_to_a_person_is_signed_manager_not_company():
+    """Доли переданы в доверительное управление человеку — подпись «Управляющий»,
+    а не «Управляющая компания» (владелец, 8 декабря 2026, «Четыре лапы»:
+    «Управляющая компания Дмитрий Цыпин? Ты серьезно?»). Пост и консоль."""
+    deal = {"id": "gmg3", "title": "«Тест» передан в управление Ивану Петрову",
+            "type": "Передача в управление", "status": "Закрыта", "date": FRESH_DATE,
+            "buyer_name": "Иван Петров", "asset": "100% долей ООО «Тест»", "ind": "Ритейл"}
+    text = format_post.render(deal, {})
+    assert "<b>Управляющий:</b> Иван Петров" in text and "Управляющая компания" not in text, text
+    import send_drafts
+    msg = send_drafts.card_message(deal, {})
+    assert "Управляющий: Иван Петров" in msg and "Управляющая компания" not in msg, msg
+    assert format_post.manager_label("УК «Альфа-Капитал»") == "Управляющая компания"
+    assert format_post.manager_label("Иван Петрович Сидоров") == "Управляющий"
+
 def test_post_shows_price_per_share_without_premium():
     """Цена за акцию (оферта, выкуп) — строка «Цена: 993,05 ₽ за акцию» из
     `eco.price_per_share`; премию («на 29,3% выше») пост не печатает

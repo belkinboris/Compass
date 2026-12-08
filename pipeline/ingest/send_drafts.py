@@ -162,7 +162,7 @@ def card_message(card, companies=None):
     elif format_post.deal_kind(card) == 'management':
         # Передача в управление (владелец, 6 ноября 2026): управляющая
         # компания — сторона карточки, собственник не меняется.
-        sides = (field('Управляющая компания', buyer) + field('Собственник', seller)
+        sides = (field(format_post.manager_label(buyer), buyer) + field('Собственник', seller)
                  + field('Предмет', asset))
     channel = '' if goes_to_channel(card) else _channel_gate_line(card)
     return ('🗂 [карточка %s] — НА САЙТ, на проверку\n'
