@@ -468,6 +468,122 @@
    },
    "accepted": "2026-12-08",
    "accepted_hash": "a1c85133c948.515e95"
+  },
+  {
+   "id": "g120fba5b",
+   "date": "2026-12-08",
+   "title": "Народные облигации Новосибирской области купили жители 80 регионов РФ",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/ekonomika/28395637"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Народные облигации Новосибирской области",
+   "asset": "жители 80 регионов РФ",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-08",
+     "title": "Сделка завершена",
+     "note": "Первые выплаты по выпуску инвесторы получили 8 декабря",
+     "source": [
+      "ТАСС",
+      "https://tass.ru/ekonomika/28395637"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Народные облигации Новосибирской области",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/ekonomika/28395637"
+     }
+    ],
+    "target": [
+     {
+      "value": "жители 80 регионов РФ",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/ekonomika/28395637"
+     }
+    ]
+   },
+   "pending_since": "2026-12-08T12:53:36+00:00"
+  },
+  {
+   "id": "gb18393e5",
+   "date": "2026-12-08",
+   "title": "Сын основателей «Четырех лап» получил в управление доли двух компаний сети",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Inc. Russia",
+     "https://incrussia.ru/news/syn-osnovatelej-chetyreh-lap-poluchil-v-upravlenie-doli-dvuh-kompanij-seti/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Сын основателей «Четырех лап»",
+   "asset": "в управление доли двух компаний сети",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Сын основателей «Четырех лап»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://incrussia.ru/news/syn-osnovatelej-chetyreh-lap-poluchil-v-upravlenie-doli-dvuh-kompanij-seti/"
+     }
+    ],
+    "target": [
+     {
+      "value": "в управление доли двух компаний сети",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://incrussia.ru/news/syn-osnovatelej-chetyreh-lap-poluchil-v-upravlenie-doli-dvuh-kompanij-seti/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-08T12:53:36+00:00"
   }
  ]
 }
