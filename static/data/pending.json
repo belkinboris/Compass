@@ -468,59 +468,6 @@
    },
    "accepted": "2026-12-08",
    "accepted_hash": "a1c85133c948.515e95"
-  },
-  {
-   "id": "ge7558cfa",
-   "date": "2026-12-08",
-   "title": "ФНБ вложил в ноябре 16 млрд рублей, а золото принесло минус 164 млрд",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Абирег",
-     "https://abireg.ru/newsitem/120028-fnb-vlozhil-v-noyabre-16-mlrd-rubley-a-zoloto-prineslo-minus-164-mlrd/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "16 млрд ₽",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "16 млрд ₽",
-   "buyer_name": "ФНБ",
-   "asset": "ноябрь 16 млрд рублей, а золото принесло минус 164 млрд",
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "ФНБ",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/120028-fnb-vlozhil-v-noyabre-16-mlrd-rubley-a-zoloto-prineslo-minus-164-mlrd/"
-     }
-    ],
-    "target": [
-     {
-      "value": "ноябрь 16 млрд рублей, а золото принесло минус 164 млрд",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/120028-fnb-vlozhil-v-noyabre-16-mlrd-rubley-a-zoloto-prineslo-minus-164-mlrd/"
-     }
-    ]
-   },
-   "pending_since": "2026-12-08T09:53:21+00:00"
   }
  ]
 }
