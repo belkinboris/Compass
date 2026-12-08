@@ -185,6 +185,27 @@ REGISTRY += [
      "date": '2026-12-07'},
 ]
 
+# Приемка карточки ga2768fca — 2026-12-08 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g85d216a9', "decision": "confirmed", "inn": '8911033703',
+     "reason": 'Приемка карточки ga2768fca (2026-12-08): юрлицо АО «АСФ «ЯПФЧ» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-08'},
+]
+
+# Приемка карточки ga2768fca — 2026-12-08 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'ge33d4c28', "decision": "confirmed", "inn": '8602146298',
+     "reason": 'Приемка карточки ga2768fca (2026-12-08): юрлицо ООО «Юграпромбезопасность» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-08'},
+]
+
+# Приемка карточки ga2768fca — 2026-12-08 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g568bd37d', "decision": "confirmed", "inn": '8901017357',
+     "reason": 'Приемка карточки ga2768fca (2026-12-08): юрлицо Департамент имущественных отношений ЯНАО и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-08'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 

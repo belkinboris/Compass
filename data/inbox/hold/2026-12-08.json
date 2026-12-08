@@ -662,7 +662,7 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g6a1f3aee (общие редкие слова: ктк, лукойл) — проверьте, не дубль ли"
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли"
    ]
   },
   {
@@ -745,6 +745,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
     "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
    ]
   },
@@ -786,7 +787,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g6a1f3aee (общие редкие слова: ктк, своей) — проверьте, не дубль ли",
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
     "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
    ]
   },
@@ -937,34 +938,6 @@
    ]
   },
   {
-   "draft_id": "d09733073",
-   "title": "Организатором продажи акций «Совкомфлота» выбрали «ВТБ капитал трейдинг»",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28391135"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d47621635",
    "title": "Росимущество выбрало структуру ВТБ организатором продажи акций «Совкомфлота»",
    "date": "2026-12-07",
@@ -988,10 +961,8 @@
    },
    "ind": "Управление активами",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Организатором продажи акций «Совкомфлота» выбрали «ВТБ капит» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1021,46 +992,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Организатором продажи акций «Совкомфлота» выбрали «ВТБ капит» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d12900765",
-   "title": "За первую неделю продаж в РФ купили 183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
-   "date": "2026-12-07",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/za-pervuyu-nedelyu-prodazh-v-rf-kupili-183-krossovera-lada-azimut-naibolshim-sprosom-polzuetsya-versiya-s-variatorom/"
-    ]
-   ],
-   "sum": "1,899 млн ₽",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-07",
-     "title": "Сделка завершена",
-     "note": "За первую неделю после выхода на российский рынок кроссовер Lada Azimut разошёлся тиражом 183 автомобиля, сообщили в агентстве «Автостат». Модель поступила в продажу 1 декабря. Цена автомобиля начинается от 1,899 млн рублей.",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/za-pervuyu-nedelyu-prodazh-v-rf-kupili-183-krossovera-lada-azimut-naibolshim-sprosom-polzuetsya-versiya-s-variatorom/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "183 кроссовера Lada Azimut — наибольшим спросом пользуется версия с вариатором",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "та же новость, что «Росимущество выбрало структуру ВТБ организатором продажи акц» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -1225,105 +1157,8 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
     "та же новость, что «Путин разрешил Global Development купить бизнес нидерландско» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d67521632",
-   "title": "Чище (не) станет? Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:74.ru",
-     "https://74.ru/text/business/2026/12/08/76816246/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Строительство",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d33367696",
-   "title": "Владимир Путин разрешил «Глобал девелопмент» выкупить акции ING Bank",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/vladimir-putin-razreshil-global-development-vykupit-aktsii-ing-bank-89255.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-08",
-     "title": "Президент разрешил сделку",
-     "note": "Компания сможет приобрести более 4,7 млн акций банка у нидерландских ING Bank N.V. и Van Zwamen Holding B.V.",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/vladimir-putin-razreshil-global-development-vykupit-aktsii-ing-bank-89255.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g2d90c4d5 (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Путин разрешил Global Development купить бизнес нидерландско» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d84291708",
-   "title": "Сбербанк выставил на продажу права требования к производителю оборудования для очистки воды за 600,8 млн рублей",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/08/sberbank-vystavil-na-prodazhu-prava-trebovaniya-k-proizvoditelyu-oborudovaniya-dlya-ochistki-vody-za-6008-mln-rublej/"
-    ]
-   ],
-   "sum": "600,8 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1351,6 +1186,62 @@
      ]
     }
    ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d45279351",
+   "title": "ЦИАН рекомендовал акционерам продать бумаги хозяевам бывшего банка «Тинькофф»",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/top/2026-12-08_tsian_rekomendoval_aktsioneram"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03010991",
+   "title": "Haval прекратил продажи кроссовера Dargo X в России — модель больше не представлена на сайте бренда",
+   "date": "2026-12-08",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/haval-prekratil-prodazhi-krossovera-dargo-x-v-rossii-model-bolshe-ne-predstavlena-na-sajte-brenda/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
