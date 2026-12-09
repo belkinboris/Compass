@@ -302892,6 +302892,10 @@
     [
      "Деловой Петербург",
      "https://www.dp.ru/a/2026/11/09/bivshij-vladelec-seti-uppetit"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Аппетит»",
+     "https://projectcompass.ru/api/companies/gcb6d7b28/fns"
     ]
    ],
    "from_ingest": true,
@@ -303109,7 +303113,8 @@
    "date_basis": "registry",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-09"
   },
   {
    "id": "gaa5d4eb6",
@@ -303348,7 +303353,8 @@
    "date_basis": "registry",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-09"
   },
   {
    "id": "gb89d3a84",
@@ -303373,6 +303379,10 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/9093182"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «ВТС»",
+     "https://projectcompass.ru/api/companies/g5dd91352/fns"
     ]
    ],
    "from_ingest": true,
@@ -303596,7 +303606,8 @@
    "target": "g5dd91352",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-09"
   },
   {
    "id": "g09b38753",
@@ -303609,6 +303620,14 @@
     [
      "CNews",
      "https://www.cnews.ru/news/top/2026-11-09_krupnyj_proizvoditel_elektroniki"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «ДЕПО Электроникс»",
+     "https://projectcompass.ru/api/companies/g03b0a5e0/fns"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Кванто Спейс»",
+     "https://projectcompass.ru/api/companies/gf16f4ae7/fns"
     ]
    ],
    "from_ingest": true,
@@ -303857,7 +303876,8 @@
    "reread_hash": "d608a06cd8d2.e2976e",
    "reread_note": "статьи: 2",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-09"
   },
   {
    "date": "2022-09-08",
@@ -340802,6 +340822,10 @@
     [
      "E1.RU",
      "https://www.e1.ru/text/gorod/2026/11/25/76790447/"
+    ],
+    [
+     "Коммерсантъ",
+     "https://kommersant.ru/doc/9147347"
     ]
    ],
    "from_ingest": true,
@@ -340955,7 +340979,8 @@
      "multiple_text": "price_not_disclosed",
      "all_sums": "price_not_disclosed"
     }
-   }
+   },
+   "weekly_researched": "2026-12-09"
   },
   {
    "id": "g2102fa4a",
@@ -340972,6 +340997,10 @@
     [
      "Новости Липецка",
      "https://newslipetsk.ru/fn_2005989.html"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Лебедяньмолоко»",
+     "https://projectcompass.ru/api/companies/g087c39db/fns"
     ]
    ],
    "from_ingest": true,
@@ -341131,7 +341160,8 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "no_post": true
+   "no_post": true,
+   "weekly_researched": "2026-12-09"
   },
   {
    "id": "gde630f71",
@@ -341304,7 +341334,8 @@
      "all_sums": "ok"
     }
    },
-   "no_post": true
+   "no_post": true,
+   "weekly_researched": "2026-12-09"
   },
   {
    "id": "g93f4b1e9",
