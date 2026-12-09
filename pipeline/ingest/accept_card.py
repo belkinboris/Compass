@@ -537,7 +537,9 @@ def fin_prose(rows, legal_name=None, employees=None):
         parts.append(s)
     text = 'По данным ГИР БО, ' + ', '.join(parts) + '.'
     if employees:
-        text += ' Средняя численность работников за %d год — %d человек (ЕГРЮЛ).' % employees
+        from pipeline.textutil import plural   # «153 человека», а не «153 человек»
+        text += ' Средняя численность работников за %d год — %d %s (ЕГРЮЛ).' % (
+            employees[0], employees[1], plural(employees[1], 'человек', 'человека', 'человек'))
     return text
 
 
