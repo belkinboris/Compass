@@ -1157,13 +1157,41 @@
    ]
   },
   {
-   "draft_id": "d88648727",
-   "title": "Эстония запретила покупку недвижимости гражданам России и Белоруссии",
+   "draft_id": "d82236978",
+   "title": "«Черкизово» может выкупить активы ГК «Останкино»",
    "date": "2026-12-09",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28401001"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9167524"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01807133",
+   "title": "Парламент Эстонии принял закон об ограничениях на покупку недвижимости россиянами",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/09/76822254/"
     ]
    ],
    "sum": null,
@@ -1185,13 +1213,13 @@
    ]
   },
   {
-   "draft_id": "d62335075",
-   "title": "Парламент Эстонии ограничил покупку недвижимости гражданами РФ и Белоруссии",
+   "draft_id": "d86645001",
+   "title": "ЮГК видит долгосрочный потенциал в консолидации угольного актива «МелТЭК»",
    "date": "2026-12-09",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2216408/2026-12-09/parlament-estonii-ogranichil-pokupku-nedvizhimosti-grazhdanami-rf-i-belorussii"
+     "web:1prime.ru",
+     "https://1prime.ru/20261209/jugk-875903406.html"
     ]
    ],
    "sum": null,
@@ -1206,37 +1234,26 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Уголь",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d54640871",
-   "title": "«Галатасарай» может купить Батракову дом в Греции, сообщили СМИ",
+   "draft_id": "d92332968",
+   "title": "Целую деревню в Испании продадут за бесценок",
    "date": "2026-12-09",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261209/batrakov-2137338124.html"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/09/tseluyu-derevnyu-v-ispanii-prodadut-za-bestsenok/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-09",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261209/batrakov-2137338124.html"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
