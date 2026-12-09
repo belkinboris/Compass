@@ -57,6 +57,15 @@ def main(write):
         assert '«ПР-Лизинг» сделку подтвердил.' in th['eco']['context']
         th['extra'] = '—'
         changed += 1
+    # второе чтение, круг 2: в «Оценке и дисконте» ЛСР стояли затраты на реконструкцию, а не оценка
+    # здания; они перенесены в «Зачем сделка», поле очищается
+    lsr = cards['g35a99cfa']
+    val = lsr['eco'].get('val')
+    assert val in (None, '', '—') or val.startswith('Цена сделки не раскрывалась. Известны только оценки затрат'), val
+    if val and val != '—':
+        assert '6,5 млрд ₽' in lsr['eco']['rationale']
+        lsr['eco']['val'] = '—'
+        changed += 1
     print('изменений: %d' % changed)
     if write and changed:
         json.dump(data, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
