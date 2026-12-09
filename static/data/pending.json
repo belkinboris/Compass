@@ -377,7 +377,7 @@
    "accepted": "2026-12-09",
    "accepted_hash": "447db47d63b4.f54a02",
    "second_read": "2026-12-09",
-   "second_read_hash": "713ea3008663.f54a02",
+   "second_read_hash": "447db47d63b4.f54a02",
    "draft_sent": true,
    "shown_hash": "713ea3008663.f54a02",
    "post_draft_sent": true,
@@ -771,7 +771,9 @@
     ]
    },
    "accepted": "2026-12-09",
-   "accepted_hash": "25ceed8bdbef.c44be2"
+   "accepted_hash": "25ceed8bdbef.c44be2",
+   "second_read": "2026-12-09",
+   "second_read_hash": "25ceed8bdbef.c44be2"
   }
  ]
 }
