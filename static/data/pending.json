@@ -796,6 +796,57 @@
    "shown_hash": "25ceed8bdbef.c44be2",
    "post_draft_sent": true,
    "post_preview": "<b>Гонконгская структура Sinopec покупает 4,4% НИПИГАЗа у кипрской компании той же группы</b>\n\n<b>Покупатель:</b> Soihl Hong Kong Holding — гонконгская холдинговая компания китайской группы Sinopec.\n<b>Продавец:</b> Soihl Cyprus Investment\n<b>Предмет:</b> 4,4% акций АО «НИПИгазпереработка» (НИПИГАЗ): 28 236 обыкновенных акций, или 5% обыкновенных\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1134221\">Интерфакс</a>\nЕще 5 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g58971980\">карточке сделки</a>"
+  },
+  {
+   "id": "g7cc7660e",
+   "date": "2026-12-09",
+   "title": "ЮГК переоформила на свою дочернюю компанию национализированные активы в Челябинской области",
+   "ind": "Финтех",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/09/yugk-pereoformila-na-svoyu-dochernyuyu-kompaniyu-naczionalizirovannye-aktivy-v-chelyabinskoj-oblasti/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "ПАО «Южуралзолото группа компаний» (ЮГК) через дочернее ООО «Соврудник» стало владельцем ряда предприятий, ранее обращенных в доход государства по иску Генпрокуратуры. Изменения в составе собственников затронули несколько десятков юридических лиц, включая…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/09/yugk-pereoformila-na-svoyu-dochernyuyu-kompaniyu-naczionalizirovannye-aktivy-v-chelyabinskoj-oblasti/"
+     ]
+    }
+   ],
+   "themes": [
+    "Национализация / иск Генпрокуратуры"
+   ],
+   "pending_since": "2026-12-09T14:06:03+00:00",
+   "from_raw": {
+    "draft_id": "d19982658",
+    "title": "ЮГК переоформила на свою дочернюю компанию национализированные активы в Челябинской области"
+   }
   }
  ]
 }
