@@ -19,7 +19,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PENDING = os.path.join(ROOT, 'static', 'data', 'pending.json')
 
 OLD_NOTE_HEAD = 'Входящее в группу ЛСР АО «СЗ «ЛСР. Недвижимость-М» стало владельцем'
-NOTE = ('Здание на Большой Садовой перешло к АО «СЗ «ЛСР. Недвижимость-М» из группы ЛСР. День закрытия '
+NOTE_V1 = ('Здание на Большой Садовой перешло к АО «СЗ «ЛСР. Недвижимость-М» из группы ЛСР. День закрытия '
+           'сделки — по данным сервиса Asseto; покупку подтвердил представитель ЛСР.')
+NOTE = ('Здание на Большой Садовой перешло к АО «СЗ „ЛСР. Недвижимость-М“» из группы ЛСР. День закрытия '
         'сделки — по данным сервиса Asseto; покупку подтвердил представитель ЛСР.')
 KOMM = 'https://www.kommersant.ru/doc/9166536'
 
@@ -30,7 +32,7 @@ def main(write):
     changed = 0
     ev = cards['g35a99cfa']['events'][0]
     assert ev['kind'] == 'closed' and ev['date'] in ('2026-12-09', '2026-12-07'), ev
-    assert ev['note'].startswith(OLD_NOTE_HEAD) or ev['note'] == NOTE, ev['note']
+    assert ev['note'].startswith(OLD_NOTE_HEAD) or ev['note'] in (NOTE, NOTE_V1), ev['note']
     if ev['date'] != '2026-12-07' or ev['note'] != NOTE:
         ev['date'], ev['note'] = '2026-12-07', NOTE
         changed += 1
@@ -38,6 +40,13 @@ def main(write):
     assert [s[1] for s in src].count(KOMM) == 1, src
     if src[0][1] != KOMM:
         src.sort(key=lambda s: s[1] != KOMM)
+        changed += 1
+    th = cards['g737fd52c']
+    # тема прицепилась к словам о правкомиссии в «Согласованиях», хотя этой сделке согласование не нужно;
+    # текст поля переписан, тема снимается (add_themes сам только дописывает)
+    assert th.get('themes') in (['Правкомиссия / указ президента'], [], None), th.get('themes')
+    if th.get('themes'):
+        th['themes'] = []
         changed += 1
     print('изменений: %d' % changed)
     if write and changed:
