@@ -938,6 +938,75 @@
    "shown_hash": "8243048a0b68.539418",
    "post_draft_sent": true,
    "post_preview": "<b>«Соврудник» купил «УК ЮГК», «Хоум» и еще два ООО у «БТС-Мост Холдинга»</b>\n\n<b>Покупатель:</b> «Соврудник» — золотодобывающая компания из Северо-Енисейского района Красноярского края, дочернее общество ЮГК (100%).\n<b>Продавец:</b> АО «БТС-Мост Холдинг»\n<b>Предмет:</b> 100% долей в ООО «Бизнес-актив», ООО «УК ЮГК», ООО «Хоум» и ООО «Уралтранскомплект»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> ГМК и добыча\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/12/09/yugk-pereoformila-na-svoyu-dochernyuyu-kompaniyu-naczionalizirovannye-aktivy-v-chelyabinskoj-oblasti/\">АБН</a>\nЕще 4 источника — в карточке сделки\n\n#промышленность #ГМК #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g7cc7660e\">карточке сделки</a>"
+  },
+  {
+   "id": "g9986116f",
+   "date": "2026-12-09",
+   "title": "«Платье мести» принцессы Дианы продали на аукционе за рекордные $5,8 млн",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РБК",
+     "https://www.rbc.ru/society/09/12/2026/6b198bb9c54438faf04352dc"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$5,8 млн",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$5,8 млн",
+   "seller": "«Платье мести» принцессы Дианы",
+   "asset": "на аукционе за рекордные $5,8 млн",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "Знаменитое &laquo;платье мести&raquo; принцессы Дианы продали на аукционе Sotheby&rsquo;s за $5,8 млн.",
+     "source": [
+      "РБК",
+      "https://www.rbc.ru/society/09/12/2026/6b198bb9c54438faf04352dc"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "на аукционе за рекордные $5,8 млн",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.rbc.ru/society/09/12/2026/6b198bb9c54438faf04352dc"
+     }
+    ],
+    "seller": [
+     {
+      "value": "«Платье мести» принцессы Дианы",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.rbc.ru/society/09/12/2026/6b198bb9c54438faf04352dc"
+     }
+    ]
+   },
+   "pending_since": "2026-12-09T17:53:55+00:00"
   }
  ]
 }
