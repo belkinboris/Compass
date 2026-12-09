@@ -115,6 +115,48 @@
     "needs_review": true
    },
    "queued": "2026-12-09"
+  },
+  {
+   "key": "https://rb.ru/news/motorika-kupila-kompaniyu-nyustep-medteh-startap-razrabotal-tehnologiyu-krepleniya-protezov-napryamuyu-k-kosti/::gfbd30e67",
+   "candidate_id": "gfbd30e67",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d28715735",
+    "title": "«Моторика» купила компанию «НьюСтеп»: медтех-стартап разработал технологию крепления протезов напрямую к кости",
+    "date": "2026-12-09",
+    "src": [
+     [
+      "web:rb.ru",
+      "https://rb.ru/news/motorika-kupila-kompaniyu-nyustep-medteh-startap-razrabotal-tehnologiyu-krepleniya-protezov-napryamuyu-k-kosti/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-09",
+      "title": "Сделка завершена",
+      "note": "Российский производитель протезов «Группа Моторика» приобрел 100% медтех-стартапа «НьюСтеп», сообщили Russian Business в пресс-службе компании. «НьюСтеп» владеет первым запатентованным в России способом протезирования с креплением протеза непосредственно к…",
+      "source": [
+       "web:rb.ru",
+       "https://rb.ru/news/motorika-kupila-kompaniyu-nyustep-medteh-startap-razrabotal-tehnologiyu-krepleniya-protezov-napryamuyu-k-kosti/"
+      ]
+     }
+    ],
+    "buyer_name": "«Моторика»",
+    "asset": "компания «НьюСтеп»: медтех-стартап разработал технологию крепления протезов напрямую к кости",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Моторика»",
+     "asset": "компания «НьюСтеп»: медтех-стартап разработал технологию крепления протезов напрямую к кости",
+     "seller": null
+    },
+    "ind": "Здравоохранение",
+    "needs_review": true
+   },
+   "queued": "2026-12-09"
   }
  ]
 }
