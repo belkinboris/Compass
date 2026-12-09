@@ -2,6 +2,19 @@
  "updated": "2026-12-09",
  "signals": [
   {
+   "id": "s8a7e207bc",
+   "company_id": "gc7e70c25",
+   "date": "2026-12-09",
+   "kind": "for_sale",
+   "summary": "НИПИГАЗ — к активам компании присматриваются покупатели",
+   "source": [
+    "gazeta.ru",
+    "https://www.gazeta.ru/business/news/2026/12/09/29924917.shtml"
+   ],
+   "origin": "news",
+   "strength": "strong"
+  },
+  {
    "id": "s3dcb15b33",
    "company_id": "g3256a9bf",
    "date": "2026-12-09",
@@ -14,6 +27,19 @@
    "origin": "news",
    "strength": "normal",
    "object_id": "g6603fdff"
+  },
+  {
+   "id": "sfec076ffa",
+   "company_id": "gc7e70c25",
+   "date": "2026-12-08",
+   "kind": "for_sale",
+   "summary": "НИПИГАЗ — к активам компании присматриваются покупатели",
+   "source": [
+    "1prime.ru",
+    "https://1prime.ru/20261208/putin-875870598.html"
+   ],
+   "origin": "news",
+   "strength": "strong"
   },
   {
    "id": "s690d79a7e",

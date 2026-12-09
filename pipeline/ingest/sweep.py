@@ -173,6 +173,11 @@ def lost_takes(state, cards, merged=None, now=None):
     ids = {c.get('id') for c in cards}
     by_raw = {str((c.get('from_raw') or {}).get('draft_id')) for c in cards if c.get('from_raw')}
     discarded = set(state.get('discarded_urls') or {})
+    # Выкинутая карточка запоминается адресами СВОИХ источников; если при
+    # сборке источник сменили (9 декабря 2026, здание на Покровке: заметку
+    # New Retail сняли с сайта, карточку написали по релизу брокера), адреса
+    # сырья среди них нет — узнаем выкинутую еще и по id карточки.
+    discarded_ids = {v.get('id') for v in (state.get('discarded_urls') or {}).values() if isinstance(v, dict)}
     out = []
     for did, rec in (state.get('take_log') or {}).items():
         try:
@@ -183,6 +188,8 @@ def lost_takes(state, cards, merged=None, now=None):
         if now - at < timedelta(minutes=LOST_TAKE_MIN):
             continue
         card = rec.get('card')
+        if card and card in discarded_ids:
+            continue
         seen = set()
         while card in merged and card not in seen:
             seen.add(card)
