@@ -383323,7 +383323,8 @@
   "ga37b2764": null,
   "g6a1f3aee": 312,
   "gb2fc85d3": null,
-  "gde506a90": 315
+  "gde506a90": 315,
+  "gb18393e5": 316
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -388823,6 +388824,21 @@
      "kind": "announced"
     }
    ]
+  },
+  "gb18393e5": {
+   "buyer_name": "Дмитрий Цыпин",
+   "target": "g9b59bd87",
+   "asset": "наследственная масса — доли ООО «Четыре лапы» (100%) и ООО «Петэксперт», переданные в доверительное управление наследнику",
+   "status": "Закрыта",
+   "title": "«Четыре лапы» переданы в управление Дмитрию Цыпину",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "По оценке Infoline, в 2025 году выручка «Четырех лап» составила 37,7 млрд ₽, на 35,6% больше, чем годом ранее; в 2023 году, по той же оценке, она была 16,9 млрд ₽.",
+    "finadv": "—"
+   },
+   "events": []
   }
  },
  "consumed_urls": [
@@ -389252,5 +389268,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-09T07:10:30+00:00"
+ "telegram_last_post_at": "2026-12-09T07:30:30+00:00"
 }
