@@ -737,6 +737,70 @@
    },
    "accepted": "2026-12-09",
    "accepted_hash": "bae83bbe648f.b2424f"
+  },
+  {
+   "id": "gfbd30e67",
+   "date": "2026-12-09",
+   "title": "«Моторика» купила разработчика первой в России системы остеоинтеграции «НьюСтеп»",
+   "ind": "ИТ и интернет",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/09/motorika-kupila-razrabotchika-pervoj-v-rossii-sistemy-osteointegraczii-nyustep/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "разработчик первой в России системы остеоинтеграции «НьюСтеп»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "Производитель бионических протезов «Моторика» приобрел медтех-стартап «НьюСтеп», который запатентовал первую в стране систему остеоинтеграции. Технология позволяет крепить протез без культеприемной гильзы, сообщает «Коммерсант». До этого проект «НьюСтеп»…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/09/motorika-kupila-razrabotchika-pervoj-v-rossii-sistemy-osteointegraczii-nyustep/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Моторика»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/09/motorika-kupila-razrabotchika-pervoj-v-rossii-sistemy-osteointegraczii-nyustep/"
+     }
+    ],
+    "target": [
+     {
+      "value": "разработчик первой в России системы остеоинтеграции «НьюСтеп»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/09/motorika-kupila-razrabotchika-pervoj-v-rossii-sistemy-osteointegraczii-nyustep/"
+     }
+    ]
+   },
+   "buyer": "g523665d3",
+   "pending_since": "2026-12-09T05:53:46+00:00"
   }
  ]
 }
