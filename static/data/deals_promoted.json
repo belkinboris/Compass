@@ -86035,7 +86035,8 @@
    "asset": "Российский бизнес Sucden",
    "reread": "2026-11-13",
    "reread_hash": "cd546750e809.a28e75",
-   "reread_note": "статьи: 2"
+   "reread_note": "статьи: 2",
+   "separate_transaction_reviewed": true
   },
   {
    "id": "g09cee885",
@@ -226489,7 +226490,8 @@
    },
    "reread": "2026-11-13",
    "reread_hash": "1a6f0395faf1.3ba1d5",
-   "reread_note": "статьи: 2"
+   "reread_note": "статьи: 2",
+   "separate_transaction_reviewed": true
   },
   {
    "id": "c4341479b",
@@ -261836,6 +261838,10 @@
       [
        "ТАСС",
        "https://tass.ru/ekonomika/28396825"
+      ],
+      [
+       "Телеграм-канал: Сделки M&A",
+       "https://t.me/dealsma/7675"
       ]
      ],
      "id": "ge816c5b4-closed",
@@ -261960,6 +261966,10 @@
     [
      "Телеграм-канал: Сделки M&A",
      "https://t.me/dealsma/7435"
+    ],
+    [
+     "Телеграм-канал: Сделки M&A",
+     "https://t.me/dealsma/7675"
     ]
    ],
    "target": "ga8981f42",

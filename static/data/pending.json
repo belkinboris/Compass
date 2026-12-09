@@ -455,6 +455,174 @@
    "post_draft_sent": true,
    "target_label": "наследственная масса — доли ООО «Четыре лапы» (100%) и ООО «Петэксперт», переданные в доверительное управление наследнику",
    "post_preview": "<b>«Четыре лапы» переданы в управление Дмитрию Цыпину</b>\n\n<b>Управляющий:</b> Дмитрий Цыпин — сын основателей, в бизнесе сети с 2011 года.\n<b>Предмет:</b> наследственная масса — доли ООО «Четыре лапы» (100%) и ООО «Петэксперт», переданные в доверительное управление наследнику\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Ритейл\n\n<b>Источник:</b> <a href=\"https://incrussia.ru/news/syn-osnovatelej-chetyreh-lap-poluchil-v-upravlenie-doli-dvuh-kompanij-seti/\">Inc. Russia</a>\nЕще 3 источника — в карточке сделки\n\n#потребрынок #ритейл #передача_в_управление\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gb18393e5\">карточке сделки</a>"
+  },
+  {
+   "id": "g35a99cfa",
+   "date": "2026-12-09",
+   "title": "Группа ЛСР приобрела бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Ведомости",
+     "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "ЛСР",
+   "asset": "бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "Входящее в группу ЛСР АО «СЗ «ЛСР. Недвижимость-М» стало владельцем бывшего здания Министерства монтажных и специальных строительных работ СССР, расположенного на Большой Садовой улице в Пресненском районе Москвы. По данным сервиса Asseto, сделка была закрыта…",
+     "source": [
+      "Ведомости",
+      "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ЛСР",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+     }
+    ],
+    "target": [
+     {
+      "value": "бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+     }
+    ]
+   },
+   "pending_since": "2026-12-09T05:23:16+00:00"
+  },
+  {
+   "id": "g737fd52c",
+   "date": "2026-12-09",
+   "title": "«ПР-лизинг» выкупает часть лизингового портфеля «Райффайзен-лизинга»",
+   "ind": "Финансовые услуги",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Frank Media",
+     "https://frankmedia.ru/320390"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "«ПР-лизинг»",
+   "asset": "часть лизингового портфеля «Райффайзен-лизинга»",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«ПР-лизинг»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://frankmedia.ru/320390"
+     }
+    ],
+    "target": [
+     {
+      "value": "часть лизингового портфеля «Райффайзен-лизинга»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://frankmedia.ru/320390"
+     }
+    ]
+   },
+   "pending_since": "2026-12-09T05:23:16+00:00"
+  },
+  {
+   "id": "g675c9f3e",
+   "date": "2026-12-09",
+   "title": "Вагоны нашли попутчика // «ПР-Лизинг» выкупает портфель лизинговой «дочки» Райффайзенбанка",
+   "ind": "Банки",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9166536"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Вагоны нашли попутчика // «ПР-Лизинг»",
+   "asset": "портфель лизинговой «дочки» Райффайзенбанка",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Вагоны нашли попутчика // «ПР-Лизинг»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9166536"
+     }
+    ],
+    "target": [
+     {
+      "value": "портфель лизинговой «дочки» Райффайзенбанка",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9166536"
+     }
+    ]
+   },
+   "pending_since": "2026-12-09T05:23:53+00:00"
   }
  ]
 }
