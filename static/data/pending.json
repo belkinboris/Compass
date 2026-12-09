@@ -938,6 +938,71 @@
    "shown_hash": "8243048a0b68.539418",
    "post_draft_sent": true,
    "post_preview": "<b>«Соврудник» купил «УК ЮГК», «Хоум» и еще два ООО у «БТС-Мост Холдинга»</b>\n\n<b>Покупатель:</b> «Соврудник» — золотодобывающая компания из Северо-Енисейского района Красноярского края, дочернее общество ЮГК (100%).\n<b>Продавец:</b> АО «БТС-Мост Холдинг»\n<b>Предмет:</b> 100% долей в ООО «Бизнес-актив», ООО «УК ЮГК», ООО «Хоум» и ООО «Уралтранскомплект»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> ГМК и добыча\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/12/09/yugk-pereoformila-na-svoyu-dochernyuyu-kompaniyu-naczionalizirovannye-aktivy-v-chelyabinskoj-oblasti/\">АБН</a>\nЕще 4 источника — в карточке сделки\n\n#промышленность #ГМК #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g7cc7660e\">карточке сделки</a>"
+  },
+  {
+   "id": "g15247cf8",
+   "date": "2026-12-09",
+   "title": "Розничные инвесторы вложили 186 млрд рублей в корпоративные облигации",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/09/roznichnye-investory-vlozhili-186-mlrd-rublej-v-korporativnye-obligaczii/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "186 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "186 млрд ₽",
+   "buyer_name": "Розничные инвесторы",
+   "asset": "корпоративные облигации",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "В ноябре розничные инвесторы вложили в корпоративные облигации 186 млрд рублей — это максимальный показатель за всю историю наблюдений. На фоне роста интереса к рублевым облигациям граждане также купили ОФЗ на 42,5 млрд рублей. Наибольшая часть средств…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/09/roznichnye-investory-vlozhili-186-mlrd-rublej-v-korporativnye-obligaczii/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Розничные инвесторы",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/09/roznichnye-investory-vlozhili-186-mlrd-rublej-v-korporativnye-obligaczii/"
+     }
+    ],
+    "target": [
+     {
+      "value": "корпоративные облигации",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/09/roznichnye-investory-vlozhili-186-mlrd-rublej-v-korporativnye-obligaczii/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-09T16:53:36+00:00"
   }
  ]
 }
