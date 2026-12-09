@@ -383322,7 +383322,8 @@
   "gbdbb72e9": null,
   "ga37b2764": null,
   "g6a1f3aee": 312,
-  "gb2fc85d3": null
+  "gb2fc85d3": null,
+  "gde506a90": 315
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -388803,6 +388804,25 @@
      "kind": "closed"
     }
    ]
+  },
+  "gde506a90": {
+   "buyer": "g587ec65e",
+   "target": "g90965b62",
+   "asset": "маркетплейс Teez",
+   "status": "Подписана",
+   "title": "Freedom Holding покупает Teez",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "announced"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -389232,5 +389252,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-08T14:12:37+00:00"
+ "telegram_last_post_at": "2026-12-09T07:10:30+00:00"
 }
