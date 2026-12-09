@@ -5,35 +5,17 @@
   "profiles": [
    {
     "role": "target",
-    "name": "НИПИГАЗ",
-    "ind": "Нефть и газ",
-    "desc": "Инжиниринговый центр нефтегазопереработки и нефтехимии. Проектирует и строит заводы, ведет поставки и логистику; принадлежит акционерам СИБУРа. Юрлицо — АО «НИПИгазпереработка» (АО «НИПИГАЗ»).",
-    "match_keys": [
-     "нипигаз",
-     "нипигазпереработка"
-    ],
+    "id": "gc7e70c25",
     "legal_name": "АО «НИПИГАЗ»",
     "inn": "2310004087"
    },
    {
     "role": "buyer",
-    "name": "Soihl Hong Kong Holding",
-    "ind": "Холдинги",
-    "desc": "Гонконгская холдинговая компания китайской группы Sinopec. Полностью принадлежит Sinopec Overseas Investment Holdings Limited.",
-    "match_keys": [
-     "soihl hong kong holding",
-     "soihl hong kong holding limited"
-    ]
+    "id": "g2284c48d"
    },
    {
     "role": "seller",
-    "name": "Soihl Cyprus Investment",
-    "ind": "Холдинги",
-    "desc": "Кипрская холдинговая компания китайской группы Sinopec. Полностью принадлежит Sinopec Overseas Investment Holdings Limited.",
-    "match_keys": [
-     "soihl cyprus investment",
-     "soihl cyprus investment limited"
-    ]
+    "id": "g94bb95b8"
    }
   ],
   "no_profile": {},

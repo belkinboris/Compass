@@ -41,8 +41,6 @@ FIXES = [
  {'id': ID, 'field': 'src', 'old': None, 'new': ['Коммерсантъ', _K], 'quote': Q_K, 'why': 'основание для разрешения'},
  {'id': ID, 'field': 'asset', 'old': None, 'new': '28 236 обыкновенных акций АО НИПИгазпереработка', 'quote': Q_N, 'url': _N,
   'why': 'предмет — пакет акций общества'},
- {'id': ID, 'field': 'buyer_name', 'old': None, 'new': 'Soihl Hong Kong Holding Limited', 'quote': Q_DEAL, 'url': _I,
-  'why': 'покупатель назван в распоряжении'},
  {'id': ID, 'field': 'seller', 'old': None, 'new': 'Soihl Cyprus Investment Limited', 'quote': Q_DEAL, 'url': _I,
   'why': 'продавец назван в распоряжении'},
  {'id': ID, 'field': 'title', 'old': OLD_T,
