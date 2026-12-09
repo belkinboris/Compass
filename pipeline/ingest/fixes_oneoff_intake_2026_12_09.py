@@ -48,6 +48,15 @@ def main(write):
     if th.get('themes'):
         th['themes'] = []
         changed += 1
+    # второе чтение: «Дополнительно» повторяло «Как устроена сделка» и «Согласования»; единственное новое
+    # (покупатель подтвердил сделку) перенесено в «Контекст», поле очищается
+    OLD_EXTRA = '«ПР-Лизинг» покупает не компанию, а договоры: по 18 договорам лизинга'
+    ex = th.get('extra')
+    assert ex in (None, '', '—') or ex.startswith(OLD_EXTRA), ex
+    if ex and ex != '—':
+        assert '«ПР-Лизинг» сделку подтвердил.' in th['eco']['context']
+        th['extra'] = '—'
+        changed += 1
     print('изменений: %d' % changed)
     if write and changed:
         json.dump(data, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
