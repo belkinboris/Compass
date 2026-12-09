@@ -826,7 +826,7 @@ def test_post_party_block_is_the_same_across_the_base(base):
     comps = base["companies"]
     for deal in base["deals"][-300:]:
         labels = re.findall(r"<b>([^<:]+):</b>", format_post.render(deal, comps))
-        roles = [l for l in labels if l in ("Покупатель", "Инвестор", "Инвесторы", "Временный управляющий",
+        roles = [l for l in labels if l in ("Покупатель", "Инвестор", "Инвесторы", "Временный управляющий", "Управляющий",
                                             "Управляющая компания",
                                             "Продавец", "Продавцы", "Собственник", "Предмет")]
         buyer_label, seller_label, subject_label, required = format_post.post_roles(deal)

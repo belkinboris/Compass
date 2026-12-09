@@ -1062,46 +1062,6 @@
    ]
   },
   {
-   "draft_id": "d73503206",
-   "title": "Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИгаза у ее кипрской структуры",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1134221"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-08",
-     "title": "Президент разрешил сделку",
-     "note": "Президент РФ Владимир Путин своим указом разрешил Soihl Hong Kong Holding Limited совершить сделку по покупке 28236 (4,4% уставного капитала - ИФ) акций \"НИПИгазпереработки\" у Soihl Cyprus Investment Limited (дочерняя компания Sinopec), говорится в…",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/business/1134221"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d05733783",
    "title": "Путин разрешил китайской Sinopec приобрести 28,2 тыс акций НИПИГАЗ",
    "date": "2026-12-08",
@@ -1136,179 +1096,9 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d76764549",
-   "title": "Путин разрешил китайской Sinopec приобрести 28,2 тысячи акций НИПИГАЗа",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261208/putin-2137073409.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-08",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261208/putin-2137073409.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d00909550",
-   "title": "Vevo прекратит работу и передаст продажи рекламы Sony и Universal Music",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/vevo-prekratit-rabotu-v-2027-godu-i-peredast-prodazhi-reklamy-sony-i-universal-music-89302.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d35020806",
-   "title": "Ювелирная сеть Sokolov займется продажей БАДов и товаров для дома",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/yuvelirnaya-set-sokolov-zaymetsya-prodazhey-badov-i-tovarov-dlya-doma-9-dekabrya-2026-285439/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Потребительские товары",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d73270902",
-   "title": "Путин разрешил структуре Sinopec из Гонконга купить 4,4% «НИПИгазпереработки»",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/09/putin-razreshil-strukture-sinopec-iz-gonkonga-kupit-44-nipigazpererabotki/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-09",
-     "title": "Президент разрешил сделку",
-     "note": "Президент России Владимир Путин подписал указ, который дает Soihl Hong Kong Holding Limited право приобрести 28 236 акций «НИПИгазпереработки», что составляет 4,4% уставного капитала. Продавцом выступит Soihl Cyprus Investment Limited, дочерняя компания…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/09/putin-razreshil-strukture-sinopec-iz-gonkonga-kupit-44-nipigazpererabotki/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d31629548",
-   "title": "Экс-миноритарии ПИК СЗ оспорили в суде выкуп акций",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/320391"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "похоже на уже описанную сделку g58971980 (общие редкие слова: sinope, нипига) — проверьте, не дубль ли"
    ]
   },
   {
@@ -1350,17 +1140,105 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "та же новость, что «Путин разрешил гонконгской «дочке» Sinopec купить акции НИПИ» — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку g58971980 (общие редкие слова: sinope, нипига) — проверьте, не дубль ли",
+    "та же новость, что «Путин разрешил китайской Sinopec приобрести 28,2 тыс акций Н» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d28330856",
-   "title": "Экс-владельцы национализированного «Арианта» накручивают цену на арестованное имущество",
+   "draft_id": "d82749048",
+   "title": "Маркетплейсы сообщили об отсутствии объявлений о продаже краснокнижных животных",
    "date": "2026-12-09",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053151227"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28398235"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "E-commerce",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d48685496",
+   "title": "WB не выявил на платформе предложений о продаже краснокнижных животных",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261209/wildberries-2137157989.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d88729870",
+   "title": "Sokolov начнет продавать БАДы",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/sokolov-nachnet-prodavat-bady/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Потребительские товары",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d57684383",
+   "title": "Билеты на «Щелкунчика» в Большом театре в 2026 году: как купить и что нужно знать перед покупкой",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/articles/2026/12/09/bilety-na-schelkunchika-v-bolshom-teatre-v-2026-godu/"
     ]
    ],
    "sum": null,
@@ -1382,30 +1260,19 @@
    ]
   },
   {
-   "draft_id": "d16041383",
-   "title": "«Почти середина декабря, а нигде не продают». В мэрии назвали дату открытия елочных базаров в Челябинске",
+   "draft_id": "d66056729",
+   "title": "Россиянам объяснили, какие авто выгодно купить до повышения утильсбора",
    "date": "2026-12-09",
    "src": [
     [
-     "web:74.ru",
-     "https://74.ru/text/gorod/2026/12/09/76820239/"
+     "web:ura.news",
+     "https://ura.news/news/1053151289"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-09",
-     "title": "Переговоры",
-     "note": "Спойлер: всё идет по плану",
-     "source": [
-      "web:74.ru",
-      "https://74.ru/text/gorod/2026/12/09/76820239/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1418,6 +1285,47 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d99574120",
+   "title": "#газеты Производитель протезов «Моторика» приобрел медтех-компанию «НьюСтеп» Российский производитель протезов «Моторика» приобрел медтех-компанию «НьюСтеп» , которая ранее принадлежала подконтрольном",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "tg:rusven",
+     "https://t.me/rusven/7897"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-09",
+     "title": "Сделка завершена",
+     "note": "#газеты Производитель протезов “Моторика” приобрел медтех-компанию “НьюСтеп” Российский производитель протезов “Моторика” приобрел медтех-компанию “НьюСтеп” , которая ранее принадлежала подконтрольному “Роснано” ООО “Северо-Западный центр трансфера…",
+     "source": [
+      "tg:rusven",
+      "https://t.me/rusven/7897"
+     ]
+    }
+   ],
+   "buyer_name": "#газеты Производитель протезов «Моторика»",
+   "asset": "медтех-компания «НьюСтеп» Российский производитель протезов «Моторика» приобрел медтех-компанию «Нью",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "#газеты Производитель протезов «Моторика»",
+    "asset": "медтех-компания «НьюСтеп» Российский производитель протезов «Моторика» приобрел медтех-компанию «Нью",
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
+    "похоже на уже описанную сделку gfbd30e67 (общее название в кавычках) — проверьте, не дубль ли"
    ]
   }
  ]

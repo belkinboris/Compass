@@ -73,6 +73,48 @@
     "needs_review": true
    },
    "queued": "2026-12-09"
+  },
+  {
+   "key": "https://realty.ria.ru/20261209/zdanie-2137149473.html::g35a99cfa",
+   "candidate_id": "g35a99cfa",
+   "reason": "общие слова заголовка: 3",
+   "draft": {
+    "draft_id": "d88423372",
+    "title": "ЛСР приобрела бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+    "date": "2026-12-09",
+    "src": [
+     [
+      "web:realty.ria.ru",
+      "https://realty.ria.ru/20261209/zdanie-2137149473.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-09",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:realty.ria.ru",
+       "https://realty.ria.ru/20261209/zdanie-2137149473.html"
+      ]
+     }
+    ],
+    "buyer_name": "ЛСР",
+    "asset": "бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ЛСР",
+     "asset": "бывшее здание Минмонтажспецстроя СССР в центре Москвы",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-09"
   }
  ]
 }
