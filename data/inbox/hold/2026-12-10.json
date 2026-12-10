@@ -1213,129 +1213,6 @@
    ]
   },
   {
-   "draft_id": "d17145336",
-   "title": "Большой театр объявил о продаже льготных билетов на «Щелкунчика»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b1aa97fd8bd5963072f725a"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d93108395",
-   "title": "Трамп заявил, что знает о заинтересованности Ирака приобрести С-400 у Турции",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1134785"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Президент США Дональд Трамп в четверг заявил, что знает о желании иракской стороны получить зенитные ракетные системы (ЗРС) С-400 у Турции.\"Я знаю, что Ирак рассматривает вариант с С-400, мы поговорим об этом\", - сказал Трамп журналистам.",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/world/1134785"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d61283435",
-   "title": "«Соллерс» рассчитывает увеличить продажи авто в 2026 году на 10%",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28405245"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d74714081",
-   "title": "Трамп: Ирак хотел бы приобрести С-400 у Турции",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28405225"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d21082154",
    "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS",
    "date": "2026-12-10",
@@ -1366,35 +1243,6 @@
    ]
   },
   {
-   "draft_id": "d16656456",
-   "title": "Путин обещал решить вопрос со сроками выкупа купе для маломобильных",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28405117"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
    "draft_id": "d22338818",
    "title": "«Соллерс» рассчитывает продать 45 тысяч новых автомобилей в 2026 году",
    "date": "2026-12-10",
@@ -1418,10 +1266,8 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Соллерс» рассчитывает увеличить продажи авто в 2026 году на» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1467,13 +1313,13 @@
    ]
   },
   {
-   "draft_id": "d26600127",
-   "title": "«Не надо питать иллюзий: спрос падает, продажи падают»: как казанские девелоперы спорили с банками",
+   "draft_id": "d70526143",
+   "title": "Совет директоров Совкомбанка определил цену выкупа обыкновенных акций",
    "date": "2026-12-10",
    "src": [
     [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/article/717878"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/10/1419834-sovet-direktorov"
     ]
    ],
    "sum": null,
@@ -1488,11 +1334,95 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35236389",
+   "title": "DeepSeek нацелилась на IPO с оценкой в $250 млрд. Что это значит",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/10/12/2026/6b1a9d57d8bd5963072f71f9"
+    ]
+   ],
+   "sum": "$250 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d78237590",
+   "title": "Трамп заявил, что Ирак присматривается к покупке у Турции российских С-400",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261210/tramp-2137605622.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d52588397",
+   "title": "Курьер аферистов забрал у пенсионерки из Калининграда 4,2 млн рублей",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/kaliningrad/2026/12/10/kurer-aferistov-zabral-u-pensionerki-iz-kaliningrada-42-mln-rublej"
+    ]
+   ],
+   "sum": "4,2 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
