@@ -1185,290 +1185,6 @@
    ]
   },
   {
-   "draft_id": "d27253626",
-   "title": "Что Путин рассказал о национализации и внешнем управлении",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/economics/articles/2026/12/10/1419729-chto-putin-rasskazal"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d20266070",
-   "title": "Путин объяснил передачу иностранных активов под внешнее управление",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/politics/10/12/2026/6b1a8c0049b1386e27e08434"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71244328",
-   "title": "Путин заявил, что временное управление активами иностранных компаний не является национализацией",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1134714"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d18308134",
-   "title": "ДОМ.РФ получит полномочия «суперагента» по продаже объектов культурного наследия",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28403893"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Профессиональные услуги",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb88e1cdc (общие редкие слова: дом, рф) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d46282619",
-   "title": "Путин: введение внешнего управления у иностранных компаний не является национализацией",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28403921"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d74617768",
-   "title": "Путин: антикоррупционная деятельность не является национализацией",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28403913"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d61684489",
-   "title": "Бронзовая версия «Мыслителя» Родена ушла с молотка за $6,2 млн",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/kultura/28403681"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d38542518",
-   "title": "СМИ узнали об отказе Греции финансировать покупку американского оружия для ВСУ",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2216892/2026-12-10/smi-uznali-ob-otkaze-gretcii-finansirovat-pokupku-amerikanskogo-oruzhiia-dlia-vsu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26075329",
-   "title": "Путин о национализации и внешнем управлении компаниями",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2216923/video/putin-o-natcionalizatcii-i-vneshnem-upravlenii-kompaniiami"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d30011183",
-   "title": "Президент РФ объяснил национализацию частных компаний борьбой с коррупцией",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2216914/2026-12-10/prezident-rf-obiasnil-natcionalizatciiu-chastnykh-kompanii-borboi-s-korruptciei"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d74433831",
    "title": "ДОМ.РФ получит полномочия «суперагента» по продаже ОКН",
    "date": "2026-12-10",
@@ -1492,21 +1208,19 @@
    },
    "ind": "Профессиональные услуги",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb88e1cdc (общие редкие слова: дом, рф) — проверьте, не дубль ли",
-    "та же новость, что «ДОМ.РФ получит полномочия «суперагента» по продаже объектов » — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку gb88e1cdc (общие редкие слова: дом, рф) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d35122341",
-   "title": "Путин отказался считать изъятие незаконно полученных активов национализацией",
+   "draft_id": "d15508659",
+   "title": "Путин допустил возврат иностранных активов владельцам после внешнего управления // Путин: введение внешнего управления у иностранных компаний — не национализация",
    "date": "2026-12-10",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/10/putin-otkazalsya-schitat-izyatie-nezakonno-poluchennyh-aktivov-naczionalizacziej/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9168135"
     ]
    ],
    "sum": null,
@@ -1524,18 +1238,17 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d87048202",
-   "title": "«Совкомбанк Лизинг» рассказал о доходах от продажи изъятой техники",
+   "draft_id": "d48954977",
+   "title": "Венгерская MOL достигла договоренностей о выкупе российской доли в сербской NIS",
    "date": "2026-12-10",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/10/sovkombank-lizing-rasskazal-o-dohodah-ot-prodazhi-izyatoj-tehniki/"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1134725"
     ]
    ],
    "sum": null,
@@ -1550,34 +1263,34 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Финансовые услуги",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d50512848",
-   "title": "DeepSeek готовит IPO в Шанхае с оценкой около $250 млрд",
+   "draft_id": "d84486265",
+   "title": "Путин объяснил, почему проект ВСМ Москва — Петербург не купили у китайцев",
    "date": "2026-12-10",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/10/deepseek-gotovit-ipo-v-shanhae-s-oczenkoj-okolo-250-mlrd/"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/10/putin-o-srokah-dlja-vsm-sdvizhka"
     ]
    ],
-   "sum": "$250 млрд",
-   "type": "IPO",
-   "status": "Обсуждается",
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
+     "kind": "closed",
      "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Китайский ИИ-стартап DeepSeek намерен не позднее 6 февраля подать документы для первичного публичного размещения акций (IPO) в Шанхае. Об этом сообщает Reuters со ссылкой на источники. Компания рассчитывает на оценку стоимости около $250 млрд. По словам…",
+     "title": "Сделка завершена",
+     "note": "",
      "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/10/deepseek-gotovit-ipo-v-shanhae-s-oczenkoj-okolo-250-mlrd/"
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/10/putin-o-srokah-dlja-vsm-sdvizhka"
      ]
     }
    ],
@@ -1596,41 +1309,13 @@
    ]
   },
   {
-   "draft_id": "d98831198",
-   "title": "Путин прокомментировал передачу активов зарубежных компаний под управление",
+   "draft_id": "d48987857",
+   "title": "Путин объяснил, чем антикоррупционная работа отличается от национализации",
    "date": "2026-12-10",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261210/putin-2137523399.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d90844305",
-   "title": "Путин опроверг национализацию активов западных компаний",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/10/drugoe/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261210/kapital-875925981.html"
     ]
    ],
    "sum": null,
@@ -1653,13 +1338,13 @@
    ]
   },
   {
-   "draft_id": "d13733685",
-   "title": "Путин заявил, что внешнее управление не является национализацией",
+   "draft_id": "d47939830",
+   "title": "Путин объяснил причины введения внешнего управления в компаниях: это не национализация, а борьба с коррупцией",
    "date": "2026-12-10",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053151781"
+     "web:rb.ru",
+     "https://rb.ru/news/putin-obyasnil-prichiny-vvedeniya-vneshnego-upravleniya-v-kompaniyah-eto-ne-nacionalizaciya-borba-s-korrupciej/"
     ]
    ],
    "sum": null,
@@ -1674,10 +1359,80 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d53943875",
+   "title": "«Черкизово» может купить «Останкинский мясоперерабатывающий комбинат»",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:agroinvestor.ru",
+     "https://www.agroinvestor.ru/companies/news/46960-cherkizovo-mozhet-kupit-ostankinskiy-myasopererabatyvayushchiy-kombinat/"
+    ]
+   ],
+   "sum": "50 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Стоимость бизнеса оценивается в 40-50 млрд рублей",
+     "source": [
+      "web:agroinvestor.ru",
+      "https://www.agroinvestor.ru/companies/news/46960-cherkizovo-mozhet-kupit-ostankinskiy-myasopererabatyvayushchiy-kombinat/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d50163188",
+   "title": "Путин на примере Coca-Cola объяснил, почему контроль над активами зарубежных компаний не национализация",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/rossiya/20261210165136/putin-na-primere-coca-cola-ob-yasnil-pochemu-kontrol-nad-aktivami-zarubezhnyh-kompaniy-ne-natsionalizatsiya"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   }
  ]
