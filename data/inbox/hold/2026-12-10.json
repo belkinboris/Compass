@@ -1213,13 +1213,166 @@
    ]
   },
   {
-   "draft_id": "d87452953",
-   "title": "Продажи SSD-накопителей рухнули. По заоблачной цене они никому не нужны",
+   "draft_id": "d17145336",
+   "title": "Большой театр объявил о продаже льготных билетов на «Щелкунчика»",
    "date": "2026-12-10",
    "src": [
     [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/top/2026-12-10_prodazhi_ssd-nakopitelej_ruhnuli"
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b1aa97fd8bd5963072f725a"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d93108395",
+   "title": "Трамп заявил, что знает о заинтересованности Ирака приобрести С-400 у Турции",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1134785"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Президент США Дональд Трамп в четверг заявил, что знает о желании иракской стороны получить зенитные ракетные системы (ЗРС) С-400 у Турции.\"Я знаю, что Ирак рассматривает вариант с С-400, мы поговорим об этом\", - сказал Трамп журналистам.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1134785"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d61283435",
+   "title": "«Соллерс» рассчитывает увеличить продажи авто в 2026 году на 10%",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28405245"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d74714081",
+   "title": "Трамп: Ирак хотел бы приобрести С-400 у Турции",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28405225"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21082154",
+   "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28405123"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Венгерская MOL достигла договоренностей о выкупе российской » — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d16656456",
+   "title": "Путин обещал решить вопрос со сроками выкупа купе для маломобильных",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28405117"
     ]
    ],
    "sum": null,
@@ -1238,20 +1391,50 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d02458129",
-   "title": "Почти век в гостиной. Редкого «Мыслителя» Родена продали за $ 7,8 млн",
+   "draft_id": "d22338818",
+   "title": "«Соллерс» рассчитывает продать 45 тысяч новых автомобилей в 2026 году",
    "date": "2026-12-10",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/10/76823954/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261210/sollers-875934766.html"
     ]
    ],
-   "sum": "$7,8 млн",
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Соллерс» рассчитывает увеличить продажи авто в 2026 году на» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d99235538",
+   "title": "Венгерская MOL завершила переговоры о покупке контрольного пакета акций NIS",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261210/nis-875934065.html"
+    ]
+   ],
+   "sum": null,
    "type": "M&A",
    "status": "Закрыта",
    "events": [
@@ -1259,35 +1442,38 @@
      "kind": "closed",
      "date": "2026-12-10",
      "title": "Сделка завершена",
-     "note": "Скульптура хранилась в коллекции семьи основателя агентства Reuters",
+     "note": "",
      "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/10/76823954/"
+      "web:1prime.ru",
+      "https://1prime.ru/20261210/nis-875934065.html"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "за $ 7,8 млн",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "за $ 7,8 млн",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Венгерская MOL достигла договоренностей о выкупе российской » — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d22087607",
-   "title": "Билеты на «Щелкунчика» 19 декабря можно будет купить по специальным программам",
+   "draft_id": "d26600127",
+   "title": "«Не надо питать иллюзий: спрос падает, продажи падают»: как казанские девелоперы спорили с банками",
    "date": "2026-12-10",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261210/schelkunchik-875930847.html"
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/article/717878"
     ]
    ],
    "sum": null,
@@ -1302,95 +1488,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d34828156",
-   "title": "СИБУР и «Россети» показали наибольший рост инвестиций в НИОКР",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261210/sibur-875924449.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Химия и удобрения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d69532545",
-   "title": "Сеть «Дикси» увеличила продажи готовой еды более чем в 2 раза",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/set-diksi-uvelichila-prodazhi-gotovoy-edy-bolee-chem-v-2-raza-10-dekabrya-2026-285519/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59084267",
-   "title": "Capcom объявила о продажах Onimusha: Way of the Sword",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/10/onimusha-way-of-the-sword/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
