@@ -1185,63 +1185,6 @@
    ]
   },
   {
-   "draft_id": "d74433831",
-   "title": "ДОМ.РФ получит полномочия «суперагента» по продаже ОКН",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2216888/2026-12-10/domrf-poluchit-polnomochiia-superagenta-po-prodazhe-okn"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Профессиональные услуги",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb88e1cdc (общие редкие слова: дом, рф) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d15508659",
-   "title": "Путин допустил возврат иностранных активов владельцам после внешнего управления // Путин: введение внешнего управления у иностранных компаний — не национализация",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9168135"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d48954977",
    "title": "Венгерская MOL достигла договоренностей о выкупе российской доли в сербской NIS",
    "date": "2026-12-10",
@@ -1270,16 +1213,45 @@
    ]
   },
   {
-   "draft_id": "d84486265",
-   "title": "Путин объяснил, почему проект ВСМ Москва — Петербург не купили у китайцев",
+   "draft_id": "d87452953",
+   "title": "Продажи SSD-накопителей рухнули. По заоблачной цене они никому не нужны",
    "date": "2026-12-10",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/10/putin-o-srokah-dlja-vsm-sdvizhka"
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/top/2026-12-10_prodazhi_ssd-nakopitelej_ruhnuli"
     ]
    ],
    "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d02458129",
+   "title": "Почти век в гостиной. Редкого «Мыслителя» Родена продали за $ 7,8 млн",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/10/76823954/"
+    ]
+   ],
+   "sum": "$7,8 млн",
    "type": "M&A",
    "status": "Закрыта",
    "events": [
@@ -1287,13 +1259,41 @@
      "kind": "closed",
      "date": "2026-12-10",
      "title": "Сделка завершена",
-     "note": "",
+     "note": "Скульптура хранилась в коллекции семьи основателя агентства Reuters",
      "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/10/putin-o-srokah-dlja-vsm-sdvizhka"
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/10/76823954/"
      ]
     }
    ],
+   "buyer_name": null,
+   "asset": "за $ 7,8 млн",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "за $ 7,8 млн",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d22087607",
+   "title": "Билеты на «Щелкунчика» 19 декабря можно будет купить по специальным программам",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261210/schelkunchik-875930847.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1309,13 +1309,41 @@
    ]
   },
   {
-   "draft_id": "d48987857",
-   "title": "Путин объяснил, чем антикоррупционная работа отличается от национализации",
+   "draft_id": "d34828156",
+   "title": "СИБУР и «Россети» показали наибольший рост инвестиций в НИОКР",
    "date": "2026-12-10",
    "src": [
     [
      "web:1prime.ru",
-     "https://1prime.ru/20261210/kapital-875925981.html"
+     "https://1prime.ru/20261210/sibur-875924449.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Химия и удобрения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d69532545",
+   "title": "Сеть «Дикси» увеличила продажи готовой еды более чем в 2 раза",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/set-diksi-uvelichila-prodazhi-gotovoy-edy-bolee-chem-v-2-raza-10-dekabrya-2026-285519/"
     ]
    ],
    "sum": null,
@@ -1333,87 +1361,17 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d47939830",
-   "title": "Путин объяснил причины введения внешнего управления в компаниях: это не национализация, а борьба с коррупцией",
+   "draft_id": "d59084267",
+   "title": "Capcom объявила о продажах Onimusha: Way of the Sword",
    "date": "2026-12-10",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/putin-obyasnil-prichiny-vvedeniya-vneshnego-upravleniya-v-kompaniyah-eto-ne-nacionalizaciya-borba-s-korrupciej/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d53943875",
-   "title": "«Черкизово» может купить «Останкинский мясоперерабатывающий комбинат»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:agroinvestor.ru",
-     "https://www.agroinvestor.ru/companies/news/46960-cherkizovo-mozhet-kupit-ostankinskiy-myasopererabatyvayushchiy-kombinat/"
-    ]
-   ],
-   "sum": "50 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Стоимость бизнеса оценивается в 40-50 млрд рублей",
-     "source": [
-      "web:agroinvestor.ru",
-      "https://www.agroinvestor.ru/companies/news/46960-cherkizovo-mozhet-kupit-ostankinskiy-myasopererabatyvayushchiy-kombinat/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d50163188",
-   "title": "Путин на примере Coca-Cola объяснил, почему контроль над активами зарубежных компаний не национализация",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/rossiya/20261210165136/putin-na-primere-coca-cola-ob-yasnil-pochemu-kontrol-nad-aktivami-zarubezhnyh-kompaniy-ne-natsionalizatsiya"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/10/onimusha-way-of-the-sword/"
     ]
    ],
    "sum": null,
