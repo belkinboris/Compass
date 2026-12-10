@@ -1093,6 +1093,58 @@
     ]
    },
    "pending_since": "2026-12-10T06:53:17+00:00"
+  },
+  {
+   "id": "g53380ea3",
+   "date": "2026-12-10",
+   "title": "«Дамате» вложила 15 млрд в индейку и достраивает репродуктор",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Абирег",
+     "https://abireg.ru/newsitem/120104-damate-vlozhila-15-mlrd-v-indeyku-i-dostraivaet-reproduktor/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "«Дамате»",
+   "asset": "индейка и достраивает репродуктор",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Дамате»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/120104-damate-vlozhila-15-mlrd-v-indeyku-i-dostraivaet-reproduktor/"
+     }
+    ],
+    "target": [
+     {
+      "value": "индейка и достраивает репродуктор",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/120104-damate-vlozhila-15-mlrd-v-indeyku-i-dostraivaet-reproduktor/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-10T07:53:13+00:00"
   }
  ]
 }

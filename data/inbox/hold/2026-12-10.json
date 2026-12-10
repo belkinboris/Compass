@@ -1320,16 +1320,83 @@
    ]
   },
   {
-   "draft_id": "d24692388",
-   "title": "Россияне в ноябре вложили в корпоративные облигации рекордные 186 млрд рублей",
+   "draft_id": "d88354961",
+   "title": "Турция может продать российские комплексы С-400 другой стране",
    "date": "2026-12-10",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/10/rossiyane-v-noyabre-vlozhili-v-korporativnye-obligaczii-rekordnye-186-mlrd-rublej/"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/10/1419596-turtsiya-mozhet-prodat"
     ]
    ],
-   "sum": "186 млрд ₽",
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/politics/news/2026/12/10/1419596-turtsiya-mozhet-prodat"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78809810",
+   "title": "Дефицит консолидированного бюджета РФ в январе-октябре составил 4,14 трлн рублей",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1134602"
+    ]
+   ],
+   "sum": "139,5 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95011700",
+   "title": "«АгроГард» с полями в Черноземье не продал 60% товарной продукции",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120107-agrogard-s-polyami-v-chernozeme-ne-prodal-60-tovarnoy-produktsii/"
+    ]
+   ],
+   "sum": null,
    "type": "M&A",
    "status": "Закрыта",
    "events": [
@@ -1337,35 +1404,35 @@
      "kind": "closed",
      "date": "2026-12-10",
      "title": "Сделка завершена",
-     "note": "Розничные инвесторы в ноябре купили рублевые корпоративные облигации на 186 млрд рублей. Это исторический максимум, следует из нового выпуска «Обзора рисков финансовых рынков» Банка России. Интерес населения к рынку рублевых облигаций продолжил расти. Бумаги…",
+     "note": "«АгроГард» с полями в Черноземье не продал 60% товарной продукции",
      "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/10/rossiyane-v-noyabre-vlozhili-v-korporativnye-obligaczii-rekordnye-186-mlrd-rublej/"
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120107-agrogard-s-polyami-v-chernozeme-ne-prodal-60-tovarnoy-produktsii/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "корпоративные облигации рекордные 186 млрд рублей",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "корпоративные облигации рекордные 186 млрд рублей",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d35151608",
-   "title": "Вакансия: Старший менеджер по спец. проектам и M&A в Т2 https://hh.ru/vacancy/140301748",
+   "draft_id": "d90632120",
+   "title": "Палата представителей США одобрила запрет на покупку акций президентом",
    "date": "2026-12-10",
    "src": [
     [
-     "tg:dealsma",
-     "https://t.me/dealsma/7681"
+     "web:ria.ru",
+     "https://ria.ru/20261210/ssha-2137406500.html"
     ]
    ],
    "sum": null,
@@ -1383,7 +1450,136 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d02046129",
+   "title": "Бизнес покупает онлайн: как B2B-маркетплейсы меняют корпоративные закупки | New-Retail.ru",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/business/e_commerce/biznes_pokupaet_onlayn_kak_b2b_marketpleysy_menyayut_korporativnye_zakupki/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "Бизнес",
+   "asset": "онлайн: как B2B-маркетплейсы меняют корпоративные закупки | New-Retail.ru",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Бизнес",
+    "asset": "онлайн: как B2B-маркетплейсы меняют корпоративные закупки | New-Retail.ru",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d35466490",
+   "title": "M&A с участием ЗПИФ: ловушка поручительства и риск «пустой» УК",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:pravo.ru",
+     "https://pravo.ru/story/266977/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d23644394",
+   "title": "«Черкизово» может купить ГК «Останкино»",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/cherkizovo-mozhet-kupit-gk-ostankino/"
+    ]
+   ],
+   "sum": "60 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Стоимость бизнеса оценивается в 40–60 млрд рублей. Сообщение «Черкизово» может купить ГК «Останкино» появились сначала на RETAILER.ru .",
+     "source": [
+      "web:retailer.ru",
+      "https://retailer.ru/cherkizovo-mozhet-kupit-gk-ostankino/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d14348727",
+   "title": "Сегодня в 15:00 вебинар ORLOVA\\ERMOLENKO «Переменная цена в M&A. Как структурировать сделку и не потерять в налогах в 2027 году» В 2027 году изменения законодательства затронут в том числе договоры, з",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7682"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «M&A с участием ЗПИФ: ловушка поручительства и риск «пустой» » — второе издание, в группу не шлем"
    ]
   }
  ]
