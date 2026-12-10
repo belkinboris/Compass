@@ -1157,34 +1157,6 @@
    ]
   },
   {
-   "draft_id": "d82236978",
-   "title": "«Черкизово» может выкупить активы ГК «Останкино»",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9167524"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d13566390",
    "title": "«Черкизово» может купить производителя колбасы «Останкино» за 50 млрд рублей",
    "date": "2026-12-09",
@@ -1219,68 +1191,8 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может выкупить активы ГК «Останкино»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d27472499",
-   "title": "Туристы стали чаще задумываться о покупке жилья в Кронштадте",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/10/sila-morskogo-pritjazhenija"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Гостиницы и туризм",
-   "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d49826979",
-   "title": "«Черкизово» может выкупить активы ГК «Останкино»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/cherkizovo-mozhet-vykupit-aktivy-gk-ostankino-89343.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может выкупить активы ГК «Останкино»» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -1321,35 +1233,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может выкупить активы ГК «Останкино»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d60521549",
-   "title": "Инвестиции «Дамате» в генетические проекты превысят 20 млрд рублей",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:agroinvestor.ru",
-     "https://www.agroinvestor.ru/investments/news/46952-investitsii-damate-v-geneticheskie-proekty-prevysyat-20-mlrd-rubley/"
-    ]
-   ],
-   "sum": "20 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -1391,17 +1275,97 @@
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может выкупить активы ГК «Останкино»» — второе издание, в группу не шлем"
+    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d61891715",
-   "title": "Крупная сеть АЗС в Екатеринбурге предупредила об ограничениях по продаже топлива",
+   "draft_id": "d09482509",
+   "title": "«Черкизово» рассматривает покупку «Останкино»",
    "date": "2026-12-10",
    "src": [
     [
-     "web:e1.ru",
-     "https://www.e1.ru/text/gorod/2026/12/10/76822472/"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/10/cherkizovo-rassmatrivaet-pokupku-ostankino/"
+    ]
+   ],
+   "sum": "60 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Группа «Черкизово» ведет переговоры о покупке бизнеса ГК «Останкино» с брендом «Папа может». Его стоимость оценивается в 50–60 млрд рублей. Если сделка состоится, на рынке может появиться мясопереработчик с крупнейшей долей в рознице, пишет «Коммерсант».…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/10/cherkizovo-rassmatrivaet-pokupku-ostankino/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d24692388",
+   "title": "Россияне в ноябре вложили в корпоративные облигации рекордные 186 млрд рублей",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/10/rossiyane-v-noyabre-vlozhili-v-korporativnye-obligaczii-rekordnye-186-mlrd-rublej/"
+    ]
+   ],
+   "sum": "186 млрд ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-10",
+     "title": "Сделка завершена",
+     "note": "Розничные инвесторы в ноябре купили рублевые корпоративные облигации на 186 млрд рублей. Это исторический максимум, следует из нового выпуска «Обзора рисков финансовых рынков» Банка России. Интерес населения к рынку рублевых облигаций продолжил расти. Бумаги…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/10/rossiyane-v-noyabre-vlozhili-v-korporativnye-obligaczii-rekordnye-186-mlrd-rublej/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "корпоративные облигации рекордные 186 млрд рублей",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "корпоративные облигации рекордные 186 млрд рублей",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d35151608",
+   "title": "Вакансия: Старший менеджер по спец. проектам и M&A в Т2 https://hh.ru/vacancy/140301748",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7681"
     ]
    ],
    "sum": null,
@@ -1416,7 +1380,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Нефть и газ",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
