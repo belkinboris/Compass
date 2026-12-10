@@ -956,6 +956,75 @@
    "shown_hash": "024e5a11ce74.539418",
    "post_draft_sent": true,
    "post_preview": "<b>«Соврудник» купил «УК ЮГК», «Хоум» и еще два ООО у «БТС-Мост Холдинга»</b>\n\n<b>Покупатель:</b> «Соврудник» — золотодобывающая компания из Северо-Енисейского района Красноярского края, дочернее общество ЮГК (100%).\n<b>Продавец:</b> АО «БТС-Мост Холдинг»\n<b>Предмет:</b> 100% долей в ООО «Бизнес-актив», ООО «УК ЮГК», ООО «Хоум» и ООО «Уралтранскомплект»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> ГМК и добыча\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/12/09/yugk-pereoformila-na-svoyu-dochernyuyu-kompaniyu-naczionalizirovannye-aktivy-v-chelyabinskoj-oblasti/\">АБН</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #ГМК #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g7cc7660e\">карточке сделки</a>"
+  },
+  {
+   "id": "gf44ecd44",
+   "date": "2026-12-10",
+   "title": "Слона Фаберже из коллекции потомков Романовых продали за $609 тыс.",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Известия",
+     "https://iz.ru/2216555/slona-faberzhe-iz-kollektcii-potomkov-romanovykh-prodali-za-609-tys-izi"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$609 тыс",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$609 тыс",
+   "seller": "Слона Фаберже из коллекции потомков Романовых",
+   "asset": "за $609 тыс.",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-10",
+     "title": "Сделка завершена",
+     "note": "Фигурку слона работы ювелирного дома Фаберже, созданную по заказу российской императорской семьи, продали на торгах в Женеве за $609 тыс. Об этом 9 декабря свидетельствуют результаты аукциона, указанные на сайте аукционного дома Piguet.",
+     "source": [
+      "Известия",
+      "https://iz.ru/2216555/slona-faberzhe-iz-kollektcii-potomkov-romanovykh-prodali-za-609-tys-izi"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "за $609 тыс.",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2216555/slona-faberzhe-iz-kollektcii-potomkov-romanovykh-prodali-za-609-tys-izi"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Слона Фаберже из коллекции потомков Романовых",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://iz.ru/2216555/slona-faberzhe-iz-kollektcii-potomkov-romanovykh-prodali-za-609-tys-izi"
+     }
+    ]
+   },
+   "pending_since": "2026-12-10T05:53:51+00:00"
   }
  ]
 }
