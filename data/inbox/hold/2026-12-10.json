@@ -1185,17 +1185,45 @@
    ]
   },
   {
-   "draft_id": "d91412512",
-   "title": "Бум сделок M&A в АПК ждут в декабре из-за налога с 1 января",
+   "draft_id": "d63203785",
+   "title": "Корпорация МСП и Российский экспортный центр объединяют усилия по продвижению малого и среднего бизнеса за рубежом",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-10_korporatsiya_msp_i_rossijskij"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Машиностроение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95369035",
+   "title": "Инвестиции в тепличную отрасль в 2027 году могут упасть еще сильнее",
    "date": "2026-12-10",
    "src": [
     [
      "web:abireg.ru",
-     "https://abireg.ru/newsitem/120109-bum-sdelok-m-a-v-apk-zhdut-v-dekabre-iz-za-naloga-s-1-yanvarya/"
+     "https://abireg.ru/newsitem/120127-investitsii-v-teplichnuyu-otrasl-v-2027-godu-mogut-upast-eshche-silnee/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1206,115 +1234,21 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Агро",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d73056950",
-   "title": "Сегодня купил, завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/10/76821154/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-10",
-     "title": "Сделка завершена",
-     "note": "Красивой рекламы и скидок уже недостаточно для лояльности",
-     "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/10/76821154/"
-     ]
-    }
-   ],
-   "buyer_name": "Сегодня",
-   "asset": "завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Сегодня",
-    "asset": "завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d58105022",
-   "title": "«Лента»: каждый третий откладывает покупки к Новому году на последние дни | New Retail",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/lenta_kazhdyy_tretiy_otkladyvaet_pokupki_ov_k_novomu_godu_na_poslednie_dni/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60303374",
-   "title": "Россиянка попала под следствие за покупку самоката для дочери",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/10/rossiyanka-popala-pod-sledstvie-za-pokupku-samokata-dlya-docheri/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08329464",
-   "title": "В Курганской области повторно выставили на продажу закрывшийся маслосырзавод. Фото",
+   "draft_id": "d15214559",
+   "title": "В Челябинске продается дом-музей с дворцовыми интерьерами. Фото",
    "date": "2026-12-10",
    "src": [
     [
      "web:ura.news",
-     "https://ura.news/news/1053151386"
+     "https://ura.news/news/1053151665"
     ]
    ],
    "sum": null,
@@ -1330,34 +1264,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35253253",
-   "title": "Удобство за свой счет: почему онлайн-покупки обходятся дороже",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/10/udobstvo-za-svoj-schet-pochemu-onlajn-pokupki-obhodyatsya-dorozhe"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Финтех",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
