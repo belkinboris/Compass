@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "signals": [
+  {
+   "id": "sa85396a1c",
+   "company_id": "gd3bb09b3",
+   "date": "2026-12-10",
+   "kind": "buy",
+   "summary": "Черкизово — присматривает новые покупки",
+   "source": [
+    "retail.ru",
+    "https://www.retail.ru/news/cherkizovo-planiruet-vykupit-aktivy-gk-ostankino--10-dekabrya-2026-285484/"
+   ],
+   "origin": "news",
+   "strength": "normal"
+  },
+  {
+   "id": "s37648fd5c",
+   "company_id": "gd3bb09b3",
+   "date": "2026-12-10",
+   "kind": "buy",
+   "summary": "Черкизово — присматривает новые покупки",
+   "source": [
+    "sostav.ru",
+    "https://www.sostav.ru/publication/cherkizovo-mozhet-vykupit-aktivy-gk-ostankino-89343.html"
+   ],
+   "origin": "news",
+   "strength": "normal"
+  },
   {
    "id": "see5ca344a",
    "company_id": "gd3bb09b3",
