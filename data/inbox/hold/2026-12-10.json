@@ -1243,34 +1243,6 @@
    ]
   },
   {
-   "draft_id": "d22338818",
-   "title": "«Соллерс» рассчитывает продать 45 тысяч новых автомобилей в 2026 году",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261210/sollers-875934766.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d99235538",
    "title": "Венгерская MOL завершила переговоры о покупке контрольного пакета акций NIS",
    "date": "2026-12-10",
@@ -1313,13 +1285,91 @@
    ]
   },
   {
-   "draft_id": "d70526143",
-   "title": "Совет директоров Совкомбанка определил цену выкупа обыкновенных акций",
+   "draft_id": "d64725611",
+   "title": "Reuters: создатели «Десяти процентов» и «Голодных игр» ведут переговоры о слиянии",
    "date": "2026-12-10",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/10/1419834-sovet-direktorov"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9168405"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Французская компания Mediawan, создавшая популярный сериал Netflix «Десять процентов», ведет переговоры о слиянии с киностудией Lionsgate, известной франшизами «Голодные игры», «Пила» и «Сумерки» и оскароносными фильмами «Ла-Ла-Ленд» и «Достать ножи». Об этом…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9168405"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d94386766",
+   "title": "Трамп заявил, что знает о желании Ирака купить С-400 у Турции",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b1acc6aa0333258883e0d34"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-10",
+     "title": "Переговоры",
+     "note": "Президент США Дональд Трамп знает, что Ирак рассматривает возможность получения от Турции зенитных ракетных систем С-400, заявил он журналистам в четверг.",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/rbcfreenews/6b1acc6aa0333258883e0d34"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67073868",
+   "title": "Минфин: указ о временном управлении имуществом защищает интересы РФ",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28405605"
     ]
    ],
    "sum": null,
@@ -1334,24 +1384,24 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Банки",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d35236389",
-   "title": "DeepSeek нацелилась на IPO с оценкой в $250 млрд. Что это значит",
+   "draft_id": "d12873877",
+   "title": "С лифтом, гаражом и спортзалом: в Новосибирске выставили на продажу пятиэтажную квартиру за 120 миллионов",
    "date": "2026-12-10",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/quote/10/12/2026/6b1a9d57d8bd5963072f71f9"
+     "web:ngs.ru",
+     "https://ngs.ru/text/realty/2026/12/10/76821350/"
     ]
    ],
-   "sum": "$250 млрд",
-   "type": "IPO",
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1366,63 +1416,7 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d78237590",
-   "title": "Трамп заявил, что Ирак присматривается к покупке у Турции российских С-400",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261210/tramp-2137605622.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d52588397",
-   "title": "Курьер аферистов забрал у пенсионерки из Калининграда 4,2 млн рублей",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/kaliningrad/2026/12/10/kurer-aferistov-zabral-u-pensionerki-iz-kaliningrada-42-mln-rublej"
-    ]
-   ],
-   "sum": "4,2 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "похоже на уже описанную сделку gbdd5b031 (общие редкие слова: 120, выстав, продаж) — проверьте, не дубль ли"
    ]
   }
  ]
