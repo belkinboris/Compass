@@ -906,6 +906,70 @@
     "draft_id": "d13566390",
     "title": "«Черкизово» может купить производителя колбасы «Останкино» за 50 млрд рублей"
    }
+  },
+  {
+   "id": "g9594fcae",
+   "date": "2026-12-10",
+   "title": "Боец UFC Царукян приобрел апартаменты в Сочи",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Недвижимость",
+     "https://realty.ria.ru/20261210/tsarukjan-2137438362.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Боец UFC Царукян",
+   "asset": "апартаменты в Сочи",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-10",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Недвижимость",
+      "https://realty.ria.ru/20261210/tsarukjan-2137438362.html"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Боец UFC Царукян",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261210/tsarukjan-2137438362.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "апартаменты в Сочи",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261210/tsarukjan-2137438362.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-10T09:52:51+00:00"
   }
  ]
 }

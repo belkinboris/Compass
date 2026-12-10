@@ -1157,239 +1157,6 @@
    ]
   },
   {
-   "draft_id": "d13566390",
-   "title": "«Черкизово» может купить производителя колбасы «Останкино» за 50 млрд рублей",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/09/cherkizovo-mozhet-kupit-proizvoditelja"
-    ]
-   ],
-   "sum": "50 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-09",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/09/cherkizovo-mozhet-kupit-proizvoditelja"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d11479563",
-   "title": "«Черкизово» планирует выкупить активы ГК «Останкино»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/cherkizovo-planiruet-vykupit-aktivy-gk-ostankino--10-dekabrya-2026-285484/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:retail.ru",
-      "https://www.retail.ru/news/cherkizovo-planiruet-vykupit-aktivy-gk-ostankino--10-dekabrya-2026-285484/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d91284435",
-   "title": "«ЧЕРКИЗОВО» ВЕДЕТ ПЕРЕГОВОРЫ О ПОКУПКЕ ГК «ОСТАНКИНО» 🟡 Статус сделки. П ереговоры. Объект сделки Бизнес ГК «Останкино», включая активы АО «Останкинский мясоперерабатывающий комбинат» (ОМПК). Компания",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7680"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "«ЧЕРКИЗОВО» ВЕДЕТ ПЕРЕГОВОРЫ О ПОКУПКЕ ГК «ОСТАНКИНО» 🟡 Статус сделки. П ереговоры. Объект сделки Бизнес ГК «Останкино», включая активы АО «Останкинский мясоперерабатывающий комбинат» (ОМПК). Компания производит мясную продукцию и полуфабрикаты, располагает…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7680"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d09482509",
-   "title": "«Черкизово» рассматривает покупку «Останкино»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/10/cherkizovo-rassmatrivaet-pokupku-ostankino/"
-    ]
-   ],
-   "sum": "60 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Группа «Черкизово» ведет переговоры о покупке бизнеса ГК «Останкино» с брендом «Папа может». Его стоимость оценивается в 50–60 млрд рублей. Если сделка состоится, на рынке может появиться мясопереработчик с крупнейшей долей в рознице, пишет «Коммерсант».…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/10/cherkizovo-rassmatrivaet-pokupku-ostankino/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d23644394",
-   "title": "«Черкизово» может купить ГК «Останкино»",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:retailer.ru",
-     "https://retailer.ru/cherkizovo-mozhet-kupit-gk-ostankino/"
-    ]
-   ],
-   "sum": "60 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Стоимость бизнеса оценивается в 40–60 млрд рублей. Сообщение «Черкизово» может купить ГК «Останкино» появились сначала на RETAILER.ru .",
-     "source": [
-      "web:retailer.ru",
-      "https://retailer.ru/cherkizovo-mozhet-kupit-gk-ostankino/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Черкизово» может купить производителя колбасы «Останкино» з» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d14348727",
-   "title": "Сегодня в 15:00 вебинар ORLOVA\\ERMOLENKO «Переменная цена в M&A. Как структурировать сделку и не потерять в налогах в 2027 году» В 2027 году изменения законодательства затронут в том числе договоры, з",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7682"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d14236945",
    "title": "«Ренессанс страхование» начала погашение первой части выкупленных акций",
    "date": "2026-12-10",
@@ -1418,198 +1185,6 @@
    ]
   },
   {
-   "draft_id": "d12672038",
-   "title": "Эксперт объяснил, как проверить ноутбук перед покупкой на маркетплейсе",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b1a59b6a7c1f0bd810aa9cf"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d39722230",
-   "title": "СМИ сообщили, что Турция ведет переговоры о продаже ЗРС С-400 другой стране",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1134623"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "Турция обсуждает с одной из стран продажу зенитных ракетных систем (ЗРС) С-400, переговоры идут конструктивно, сообщает Middle East Eye (MME) со ссылкой на источники.\"По словам двух турецких чиновников и еще одного собеседника, Турция находится на продвинутой…",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/world/1134623"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d09900634",
-   "title": "IPO казастанской нацкомпании КТЖ переносится на более поздний срок",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1134615"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75376987",
-   "title": "Распродажи растянулись на весь ноябрь: как меняется нагрузка на доставку",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-10_rasprodazhi_rastyanulis_na"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d63329490",
-   "title": "Биотех против старения привлек $1 млрд, но почти все деньги — в Северной Америке",
-   "date": "2026-12-09",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/bioteh-protiv-stareniya-privlek-1-mlrd-no-pochti-vse-dengi-v-severnoj-amerike/"
-    ]
-   ],
-   "sum": "$1 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Биотех против старения",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Биотех против старения",
-    "seller": null
-   },
-   "ind": "Фармацевтика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d71073819",
-   "title": "Omnicom вернется к покупке агентств после завершения продажи активов IPG",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/omnicom-vernetsya-k-pokupke-agentstv-posle-zaversheniya-prodazhi-aktivov-ipg-89356.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-10",
-     "title": "Переговоры",
-     "note": "В 2027 году рекламная группа планирует возобновить сделки M&A",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/omnicom-vernetsya-k-pokupke-agentstv-posle-zaversheniya-prodazhi-aktivov-ipg-89356.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
    "draft_id": "d91412512",
    "title": "Бум сделок M&A в АПК ждут в декабре из-за налога с 1 января",
    "date": "2026-12-10",
@@ -1633,49 +1208,57 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Сегодня в 15:00 вебинар ORLOVA\\ERMOLENKO «Переменная цена в » — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d19215167",
-   "title": "ИИ-стартап White Circle Дениса Шилова и Елены Юмагуловой привлек $60 млн Французский ИИ-стартап White Circle с российскими корнями привлек $60 млн. Раунд возглавил DST Global Partners при участии BOND",
+   "draft_id": "d73056950",
+   "title": "Сегодня купил, завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
    "date": "2026-12-10",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7899"
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/10/76821154/"
     ]
    ],
-   "sum": "$60 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ИИ-стартап White Circle Дениса Шилова и Елены Юмагуловой",
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-10",
+     "title": "Сделка завершена",
+     "note": "Красивой рекламы и скидок уже недостаточно для лояльности",
+     "source": [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/10/76821154/"
+     ]
+    }
+   ],
+   "buyer_name": "Сегодня",
+   "asset": "завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": "ИИ-стартап White Circle Дениса Шилова и Елены Юмагуловой",
+    "buyer": "Сегодня",
+    "asset": "завтра забыл: почему брендам все сложнее завоевывать и удерживать покупателей",
     "seller": null
    },
-   "ind": "Искусственный интеллект",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d58073128",
-   "title": "Семейный бюджет по-кущевски. Один из лидеров банды Цапков забрал у бывшей жены и детей 250 миллионов рублей",
+   "draft_id": "d58105022",
+   "title": "«Лента»: каждый третий откладывает покупки к Новому году на последние дни | New Retail",
    "date": "2026-12-10",
    "src": [
     [
-     "web:161.ru",
-     "https://161.ru/text/criminal/2026/12/10/76822937/"
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/lenta_kazhdyy_tretiy_otkladyvaet_pokupki_ov_k_novomu_godu_na_poslednie_dni/"
     ]
    ],
    "sum": null,
@@ -1693,18 +1276,17 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g8aebdb28 (общие редкие слова: миллио, рублей) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d90899248",
-   "title": "Продаётся сборник документальных материалов о событиях 1905 года в Красноярске",
+   "draft_id": "d60303374",
+   "title": "Россиянка попала под следствие за покупку самоката для дочери",
    "date": "2026-12-10",
    "src": [
     [
-     "web:krasrab.ru",
-     "https://krasrab.ru/news/society/61162"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/10/rossiyanka-popala-pod-sledstvie-za-pokupku-samokata-dlya-docheri/"
     ]
    ],
    "sum": null,
@@ -1720,6 +1302,62 @@
     "seller": null
    },
    "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08329464",
+   "title": "В Курганской области повторно выставили на продажу закрывшийся маслосырзавод. Фото",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053151386"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35253253",
+   "title": "Удобство за свой счет: почему онлайн-покупки обходятся дороже",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/10/udobstvo-za-svoj-schet-pochemu-onlajn-pokupki-obhodyatsya-dorozhe"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Финтех",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
