@@ -336,6 +336,48 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9182545::g84fd8194",
+   "candidate_id": "g84fd8194",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d66972496",
+    "title": "Chevron купил долю «ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9182545"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Российская компания «ЛУКОЙЛ» продал долю в проекте «Западная Курна — 2» в Ираке американской Сhevron. Об этом сообщил журналистам сооснователь Лукойла Вагит Алекперов.",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9182545"
+      ]
+     }
+    ],
+    "buyer_name": "Chevron",
+    "asset": "«ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Chevron",
+     "asset": "«ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+     "seller": null
+    },
+    "ind": "Нефть и газ",
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
