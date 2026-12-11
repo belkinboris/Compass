@@ -847,6 +847,65 @@
    "shown_hash": "e6a6d38f34c3.7e2127",
    "post_draft_sent": true,
    "post_preview": "<b>Chevron покупает долю ЛУКОЙЛа в «Западной Курне — 2»</b>\n\n<b>Покупатель:</b> Chevron — международная нефтегазовая компания со штаб-квартирой в США.\n<b>Продавец:</b> ЛУКОЙЛ\n<b>Предмет:</b> Западная Курна — 2\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1134979\">Интерфакс</a>\nЕще 8 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g9f87ccde\">карточке сделки</a>"
+  },
+  {
+   "id": "g348802f3",
+   "date": "2026-12-11",
+   "title": "В Подмосковье продали усадьбу Гончаровых",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Недвижимость",
+     "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "усадьба Гончаровых",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Недвижимость",
+      "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "усадьба Гончаровых",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T14:05:47+00:00",
+   "from_raw": {
+    "draft_id": "d79371968",
+    "title": "В Подмосковье продали усадьбу Гончаровых"
+   }
   }
  ]
 }
