@@ -13637,6 +13637,31 @@ def test_enrich_does_not_step_back_to_an_earlier_stage_after_a_later_one():
     assert any(p[0] == "event" and p[1]["kind"] == "closed" for p in enrich.proposals(fresh, closed, {}, {}))
 
 
+def test_enrich_does_not_write_second_talks_stage_after_the_deal_moved_on():
+    """11 декабря 2026, «Черкизово»/«Останкино» (gb8e42aa0): карточка закрыта 11-го,
+    в ходе сделки уже стояли «Переговоры» 9 декабря, а статья от 10-го дописала вторые
+    «Переговоры». Для карточки, прошедшей переговоры, такая статья — второй источник
+    записанных переговоров. Карточке без записи о переговорах старая новость этап дает."""
+    import enrich
+    talks_src = ["Деловой Петербург", "https://www.dp.ru/a/2026/12/09/x"]
+    closed_src = ["Интерфакс", "https://www.interfax.ru/business/1135053"]
+    deal = {"id": "g1", "title": "Группа «Черкизово» купила Останкинский комбинат", "type": "M&A",
+            "status": "Закрыта", "date": "2026-12-11", "src": [talks_src, closed_src],
+            "events": [{"kind": "negotiations", "date": "2026-12-09", "title": "Переговоры", "source": talks_src},
+                       {"kind": "closed", "date": "2026-12-11", "title": "Сделка завершена", "source": closed_src}]}
+    item = {"title": "«Черкизово» ведет переговоры о покупке Останкинского комбината",
+            "summary": "Компания ведет переговоры о покупке.", "date": "2026-12-10",
+            "url": "https://www.agroinvestor.ru/companies/news/1/", "source_id": "web:agroinvestor.ru"}
+    assert enrich.draft.guess_event(item)["kind"] == "negotiations"
+    props = enrich.proposals(deal, item, {}, {})
+    assert not any(p[0] == "event" for p in props), props
+    stage_src = [p for p in props if p[0] == "event_source"]
+    assert stage_src and (stage_src[0][1]["kind"], stage_src[0][1]["date"]) == ("negotiations", "2026-12-09"), props
+    enrich.apply_props(deal, props)
+    assert [e["kind"] for e in deal["events"]] == ["negotiations", "closed"]
+    assert not any(p[0] in ("event", "event_source") for p in enrich.proposals(deal, item, {}, {}))
+
+
 def test_seizure_post_has_no_buyer_and_seller_lines(base):
     """28.11.2026, владелец о посте g93c93cbc: «Какой покупатель, продавец, когда в доход
     государства? Стыдно». 85 из 99 постов об изъятиях несли «Покупатель: не раскрыт /
