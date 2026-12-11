@@ -384986,7 +384986,9 @@
   "g6a1f3aee": 312,
   "gb2fc85d3": null,
   "gde506a90": 315,
-  "gb18393e5": 316
+  "gb18393e5": 316,
+  "g35a99cfa": null,
+  "g58971980": 317
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -385162,7 +385164,8 @@
   "gb88e1cdc": 90,
   "g89b4c747": 91,
   "gff8d6ce7": 92,
-  "gb2fc85d3": 94
+  "gb2fc85d3": 94,
+  "g35a99cfa": 95
  },
  "telegram_post_state": {
   "ga525c46b": {
@@ -390501,6 +390504,46 @@
     "finadv": "—"
    },
    "events": []
+  },
+  "g35a99cfa": {
+   "sum": "10 млрд ₽ (по оценке)",
+   "buyer": "gb396abf4",
+   "seller": "ЗПИФ «Цитадель – максимум»",
+   "asset": "Здание бывшего Минмонтажспецстроя СССР на Большой Садовой улице в Москве",
+   "status": "Закрыта",
+   "title": "ЛСР купила у паевого фонда здание Минмонтажспецстроя на Большой Садовой",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "closed"
+    }
+   ]
+  },
+  "g58971980": {
+   "buyer": "g2284c48d",
+   "seller": "Soihl Cyprus Investment Limited",
+   "target": "gc7e70c25",
+   "asset": "4,4% акций АО «НИПИгазпереработка»",
+   "status": "Согласование получено",
+   "title": "Гонконгская структура Sinopec покупает 4,4% НИПИГАЗа у кипрской компании той же группы",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "Чистая прибыль НИПИГАЗа за 2025 год составила 982 млн ₽ против 9,6 млрд ₽ годом ранее.",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "approval"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -390930,5 +390973,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-09T07:30:30+00:00"
+ "telegram_last_post_at": "2026-12-11T07:26:18+00:00"
 }
