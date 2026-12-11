@@ -5305,3 +5305,25 @@
 {"id": "gb4d5ef43", "field": "src", "class": "other", "was": "Кавказский узел (материал иноагента ООО «МЕМО»)", "now": "снят", "tag": "r1202a"}
 {"id": "gb4d5ef43", "field": "law.appr", "class": "unsupported_claim", "was": "кассация 24.03.2026 отказала в пересмотре (только иноагент, и о деле о взыскании ущерба)", "now": "снято; сообщение пресс-службы судов 30.01.2026", "tag": "r1202a"}
 {"id": "gb4d5ef43", "field": "date", "class": "wrong_date", "was": "2026-01-30 (день сообщения)", "now": "2026", "tag": "r1202a"}
+{"id": "gb6b371c3", "field": "sum", "class": "wrong_sum", "was": "Не раскрыта", "now": "€0,9–1 млрд (по оценке) — цена со слов президента Сербии Вучича", "tag": "r1211a"}
+{"id": "gb6b371c3", "field": "eco.val", "class": "version_as_fact", "was": "«56% акций обошлись MOL» (сделка не закрыта), «Александара»", "now": "«обойдутся», «Александр», плюс слова о цене 1,7–2,5 млрд евро как абсурдной", "tag": "r1211a"}
+{"id": "gb6b371c3", "field": "eco.share", "class": "wrong_share", "was": "—", "now": "56,15% акций NIS", "tag": "r1211a"}
+{"id": "gb6b371c3", "field": "src", "class": "other", "was": "нет Ведомостей — источника этапа 21 октября", "now": "Ведомости добавлены в src", "tag": "r1211a"}
+{"id": "g1c8087ad", "field": "seller", "class": "wrong_seller", "was": "Сергей Студенников и Николай Тяка", "now": "Сергей Студенников, Николай Тяка и еще шесть совладельцев (ЕГРЮЛ: вышли все восемь)", "tag": "r1211a"}
+{"id": "g1c8087ad", "field": "law.struct", "class": "other", "was": "дата записи в ЕГРЮЛ и «теперь 100% у ПАО»", "now": "механика: периметр и выкуп у всех восьми участников", "tag": "r1211a"}
+{"id": "gb7b2da31", "field": "date", "class": "wrong_date", "was": "2025", "now": "2025-08-15 (ЕГРЮЛ)", "tag": "r1211a"}
+{"id": "gb7b2da31", "field": "eco.share", "class": "wrong_share", "was": "Доля в ООО «Система Геткурс»", "now": "17,12% доли в ООО «Система Геткурс» (ЕГРЮЛ)", "tag": "r1211a"}
+{"id": "gb7b2da31", "field": "eco.context", "class": "unsupported_claim", "was": "фонд передал 2,99% (Rusprofile), 17,12% — нынешний пакет", "now": "по ЕГРЮЛ перешли все 17,12%; 2,99% — доля «Интернет Университета»", "tag": "r1211a"}
+{"id": "ge31110bc", "field": "seller", "class": "wrong_seller", "was": "пусто", "now": "Татьяна Никишова, Бэлла Муталлапова и Альберт Идиятуллин (ЕГРЮЛ)", "tag": "r1211a"}
+{"id": "ge31110bc", "field": "date", "class": "wrong_date", "was": "2025-04-17 (объявление)", "now": "2025-04-16 (ЕГРЮЛ)", "tag": "r1211a"}
+{"id": "g5db4bcc2", "field": "seller", "class": "wrong_seller", "was": "Accent Capital", "now": "Александр Самонов (ЕГРЮЛ: единственный участник ООО «Интерпродресурс»)", "tag": "r1211a"}
+{"id": "g5db4bcc2", "field": "title", "class": "title_standard", "was": "…у Accent Capital", "now": "…у Александра Самонова", "tag": "r1211a"}
+{"id": "g5db4bcc2", "field": "date", "class": "wrong_date", "was": "2025", "now": "2025-12-04 (ЕГРЮЛ)", "tag": "r1211a"}
+{"id": "gb3029360", "field": "title", "class": "title_standard", "was": "Топ-менеджмент покупает My.Games у Александра Чачавы", "now": "Елена Григорян и Денис Савута покупают My.Games у Александра Чачавы", "tag": "r1211a"}
+{"id": "gb3029360", "field": "eco.share", "class": "wrong_share", "was": "описание группы", "now": "100% My.Games, состав группы — в контекст", "tag": "r1211a"}
+{"id": "gb3029360", "field": "law.terms", "class": "unsupported_claim", "was": "клиенты, партнеры и сотрудники не почувствуют смены собственника", "now": "компания сохранит отношения с клиентами, партнерами и сотрудниками", "tag": "r1211a"}
+{"id": "g72c0655b", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "3905069220 (ЕГРЮЛ + Интерфакс)", "tag": "r1211a"}
+{"id": "g30a74362", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "9731055900", "tag": "r1211a"}
+{"id": "g511a2f75", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "9731151925", "tag": "r1211a"}
+{"id": "g8af13b96", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "7707411150", "tag": "r1211a"}
+{"id": "gedd90fbf", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "7713282047", "tag": "r1211a"}
