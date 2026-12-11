@@ -746,6 +746,187 @@
    },
    "extra": "Сделка не заключена, стороны переговоры не подтверждали. При выручке комбината 90,76 млрд ₽ за 2025 год и неофициальной оценке 40–50 млрд ₽ покупателем может стать группа с чистым долгом выше 130 млрд ₽.",
    "deep_researched": "2026-12-11"
+  },
+  {
+   "id": "gd82b6d50",
+   "date": "2026-12-10",
+   "title": "Музей моды в Чили приобрел «платье мести» принцессы Дианы",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261210/muzej-875941949.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Музей моды в Чили",
+   "asset": "«платье мести» принцессы Дианы",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-10",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "ПРАЙМ",
+      "https://1prime.ru/20261210/muzej-875941949.html"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Музей моды в Чили",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261210/muzej-875941949.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "«платье мести» принцессы Дианы",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261210/muzej-875941949.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T05:53:30+00:00"
+  },
+  {
+   "id": "g758cbc3f",
+   "date": "2026-12-11",
+   "title": "Богатейший бизнесмен Мексики купил долю ЛУКОЙЛа в проекте в стране",
+   "ind": "Нефть и газ",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РБК",
+     "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Богатейший бизнесмен Мексики",
+   "asset": "ЛУКОЙЛа в проекте в стране",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "Мексиканская Grupo Carso миллиардера Карлоса Слима завершила покупку у ЛУКОЙЛа компании Fieldwood Mexico, сообщила&nbsp;группа&nbsp;Carso, передает&nbsp;Industry &amp; Energy Magazine.",
+     "source": [
+      "РБК",
+      "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Богатейший бизнесмен Мексики",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+     }
+    ],
+    "target": [
+     {
+      "value": "ЛУКОЙЛа в проекте в стране",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T05:53:30+00:00"
+  },
+  {
+   "id": "gcce4a133",
+   "date": "2026-12-11",
+   "title": "Депозитарий BNY продаст бумаги «Газпрома», ВТБ и «Норникеля»",
+   "ind": "Нефть и газ",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Frank Media",
+     "https://frankmedia.ru/320920"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Депозитарий BNY",
+   "asset": "бумаги «Газпрома», ВТБ и «Норникеля»",
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "бумаги «Газпрома», ВТБ и «Норникеля»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://frankmedia.ru/320920"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Депозитарий BNY",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://frankmedia.ru/320920"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T05:53:30+00:00"
   }
  ]
 }

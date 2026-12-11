@@ -42,6 +42,90 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28407005::pending-2",
+   "candidate_id": "pending-2",
+   "reason": "общие слова заголовка: 4",
+   "draft": {
+    "draft_id": "d16327779",
+    "title": "Богатейший бизнесмен Мексики купил долю «Лукойла» в проекте в стране",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28407005"
+     ]
+    ],
+    "sum": "$600 млн",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Сумма сделки составила $600 млн",
+      "source": [
+       "web:tass.ru",
+       "https://tass.ru/ekonomika/28407005"
+      ]
+     }
+    ],
+    "buyer_name": "Богатейший бизнесмен Мексики",
+    "asset": "«Лукойла» в проекте в стране",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Богатейший бизнесмен Мексики",
+     "asset": "«Лукойла» в проекте в стране",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
+  },
+  {
+   "key": "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj::ge816c5b4",
+   "candidate_id": "ge816c5b4",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d98267331",
+    "title": "Бывшая «дочка» финско-шведской Stora Enso в РФ купила «Кириши Леспром»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:dp.ru",
+       "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
+      ]
+     }
+    ],
+    "buyer_name": "Бывшая «дочка» финско-шведской Stora Enso в РФ",
+    "asset": "«Кириши Леспром»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Бывшая «дочка» финско-шведской Stora Enso в РФ",
+     "asset": "«Кириши Леспром»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
