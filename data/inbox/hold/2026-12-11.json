@@ -860,6 +860,45 @@
    ]
   },
   {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
    "draft_id": "d67445912",
    "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
    "date": "2026-12-03",
@@ -1093,172 +1132,6 @@
    ]
   },
   {
-   "draft_id": "d13628009",
-   "title": "Прочитал закон о делистинге ЛСР: кто купил после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1386148.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-11",
-     "title": "Сделка завершена",
-     "note": "9 декабря акции ЛСР на пике выросли на 36%, до 1 150 ₽, а 10 декабря ходили от 883 до 1 100 ₽. При этом 28 декабря собрание решает, уходить ли компании с биржи, и несогласным предложен выкуп всего по 710,2 ₽. Я разобрал закон об АО и посчитал голоса. Выкуп…",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1386148.php"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d81064870",
-   "title": "Минфин США пока не согласовал сделку по продаже зарубежных активов «Лукойла»",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261211/lukoyl-875955217.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d41236818",
-   "title": "Силуанов сравнил инвестиции в биткойн с походом в казино",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1135021"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Развлечения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d89623031",
-   "title": "Бизнесмен Карлос Слим выкупил долю «Лукойла» в нефтяном проекте Мексики",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:iz.ru",
-     "https://iz.ru/2217647/biznesmen-karlos-slim-vykupil-doliu-lukoila-v-neftianom-proekte-meksiki-izi"
-    ]
-   ],
-   "sum": "$600 млн",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-11",
-     "title": "Сделка завершена",
-     "note": "Мексиканский миллиардер Карлос Слим через принадлежащую ему Grupo Carso приобрел у «Лукойла» нефтяные активы в Мексике за $600 млн, получив полный контроль над двумя месторождениями в Мексиканском заливе. Об этом 11 декабря сообщило издание Industry & Energy…",
-     "source": [
-      "web:iz.ru",
-      "https://iz.ru/2217647/biznesmen-karlos-slim-vykupil-doliu-lukoila-v-neftianom-proekte-meksiki-izi"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "«Лукойла» в нефтяном проекте Мексики",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "«Лукойла» в нефтяном проекте Мексики",
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку g758cbc3f (общие редкие слова: мексик, нефтян) — проверьте, не дубль ли",
-    "та же новость, что «Минфин США пока не согласовал сделку по продаже зарубежных а» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d61103114",
-   "title": "В Сбере допустили покупку недвижимости ИИ-агентами",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/11/29947801.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d87997258",
    "title": "Егорьевскую колбасно-гастрономическую фабрику могут продать за 1,8–3 млрд рублей",
    "date": "2026-12-11",
@@ -1298,71 +1171,42 @@
    ]
   },
   {
-   "draft_id": "d64866532",
-   "title": "Сингапурский госфонд Temasek готовит IPO подразделения Mapletree",
+   "draft_id": "d13628009",
+   "title": "Прочитал закон о делистинге ЛСР: кто купил после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
    "date": "2026-12-11",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1135020"
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1386148.php"
     ]
    ],
    "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
+   "type": "M&A",
    "status": "Закрыта",
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-03",
+     "date": "2026-12-11",
      "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "note": "9 декабря акции ЛСР на пике выросли на 36%, до 1 150 ₽, а 10 декабря ходили от 883 до 1 100 ₽. При этом 28 декабря собрание решает, уходить ли компании с биржи, и несогласным предложен выкуп всего по 710,2 ₽. Я разобрал закон об АО и посчитал голоса. Выкуп…",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/blog/1386148.php"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
@@ -1406,42 +1250,31 @@
    ]
   },
   {
-   "draft_id": "d60788345",
-   "title": "Считал, что это металлолом. Петербуржец продал с завода запчастей от танков на 4 млн рублей",
+   "draft_id": "d15479204",
+   "title": "«Дамате» стала основным претендентом на покупку Егорьевской колбасно-гастрономической фабрики | New Retail",
    "date": "2026-12-11",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/11/76826666/"
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/damate_stala_osnovnym_pretendentom_na_pokupku_egorevskoy_kolbasno_gastronomicheskoy_fabriki/"
     ]
    ],
-   "sum": "4 млн ₽",
+   "sum": "3,1 млрд ₽",
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-11",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/11/76826666/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": "с завода запчастей от танков на 4 млн рублей",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "с завода запчастей от танков на 4 млн рублей",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -1486,34 +1319,6 @@
    ]
   },
   {
-   "draft_id": "d15479204",
-   "title": "«Дамате» стала основным претендентом на покупку Егорьевской колбасно-гастрономической фабрики | New Retail",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/damate_stala_osnovnym_pretendentom_na_pokupku_egorevskoy_kolbasno_gastronomicheskoy_fabriki/"
-    ]
-   ],
-   "sum": "3,1 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d09739708",
    "title": "Российский стартап «Стереотек» привлек 40 млн рублей от фонда «Лобачевский» Разработчик 5D-принтеров «Стереотек» подписал инвестиционное соглашение о привлечении 40 млн рублей от университетского венч",
    "date": "2026-12-11",
@@ -1540,6 +1345,170 @@
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d89623031",
+   "title": "Бизнесмен Карлос Слим выкупил долю «Лукойла» в нефтяном проекте Мексики",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2217647/biznesmen-karlos-slim-vykupil-doliu-lukoila-v-neftianom-proekte-meksiki-izi"
+    ]
+   ],
+   "sum": "$600 млн",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "Мексиканский миллиардер Карлос Слим через принадлежащую ему Grupo Carso приобрел у «Лукойла» нефтяные активы в Мексике за $600 млн, получив полный контроль над двумя месторождениями в Мексиканском заливе. Об этом 11 декабря сообщило издание Industry & Energy…",
+     "source": [
+      "web:iz.ru",
+      "https://iz.ru/2217647/biznesmen-karlos-slim-vykupil-doliu-lukoila-v-neftianom-proekte-meksiki-izi"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "«Лукойла» в нефтяном проекте Мексики",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "«Лукойла» в нефтяном проекте Мексики",
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g758cbc3f (общие редкие слова: мексик, нефтян) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d09381005",
+   "title": "Индийский рынок IPO достиг рекордных $21,3 млрд в 2026 году",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1135041"
+    ]
+   ],
+   "sum": "$21,3 млрд",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d42106091",
+   "title": "В Литве хотят расширить ограничения на покупку недвижимости для россиян",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261211/litva-875962627.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d79371968",
+   "title": "В Подмосковье продали усадьбу Гончаровых",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:realty.ria.ru",
+      "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "усадьба Гончаровых",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "усадьба Гончаровых",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d74706031",
+   "title": "В России начали продавать дешевые Toyota",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/11/v-rossii-nachali-prodavat-deshevye-toyota/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
