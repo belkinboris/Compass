@@ -46,7 +46,11 @@ _EN_UNIT = re.compile(
     r'square\s+met(?:er|re)s?|sq\.?\s*m|hectares?|'
     r'January|February|March|April|May|June|July|August|September|October|November|December|'
     r'Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|'
-    r'USD|EUR|RUB|GBP|CHF|SEK|NOK|DKK|PLN|CZK|HUF|JPY|CNY|SGD|dollars?|euros?|roubles?|rubles?|pounds?|kronor|krona)\b',
+    r'USD|EUR|RUB|GBP|CHF|SEK|NOK|DKK|PLN|CZK|HUF|JPY|CNY|SGD|dollars?|euros?|roubles?|rubles?|pounds?|kronor|krona|'
+    # испанские единицы и даты (11 декабря 2026: сообщения Grupo Carso бирже — «US$600 Millones»,
+    # «12 meses», «19 de enero» — терялись, и сумма сделки ЛУКОЙЛ / Fieldwood считалась «числом вне цитат»)
+    r'millones|mill[oó]n|mil|meses|a[nñ]os|barriles|pozos|por\s+ciento|'
+    r'de\s+(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre))\b',
     re.I)
 
 
@@ -54,8 +58,9 @@ def _numbers(text):
     out = set()
     for m in _NUM_RX.finditer(str(text or '')):
         tail = str(text)[m.end():]
-        if re.match(r'\s*[A-Za-z]', tail) and not _EN_UNIT.match(tail):
-            continue                     # «800 Degrees» — название, не число
+        if re.match(r'\s*[A-Z]', tail) and not _EN_UNIT.match(tail):
+            continue                     # «800 Degrees» — название, не число; слово со строчной
+                                         # («2025 la producción», «45 metros») — обычный текст
         n = re.sub(r'[\s\u00a0]', '', m.group(0)).replace(',', '.').rstrip('.')
         if n:
             out.add(n)

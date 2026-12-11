@@ -534,6 +534,15 @@ def proposals(deal, item, names, comps, match_keys=None):
             terminal_twin = next((e for e in existing_events
                                   if str(e.get('kind') or '') == event_key[0]), None)
         stepped_back, reached = later_stage_reached(deal, existing_events, event)
+        # Переговоры — состояние, а не событие: карточка, которая их уже
+        # прошла и держит запись «Переговоры», второй такой записи от вчерашней
+        # статьи не получает («Черкизово»/«Останкино», `gb8e42aa0`, 11 декабря
+        # 2026: после закрытия в ходе сделки встали «Переговоры» 9-го и 10-го).
+        # Статья — еще один источник уже записанных переговоров.
+        past_talks = None
+        if event_key[0] == 'negotiations' and (STAGE_RANK.get(STAGE_KIND.get(deal.get('status'))) or 0) > 0:
+            talks = [e for e in existing_events if str(e.get('kind') or '') == 'negotiations']
+            past_talks = max(talks, key=lambda e: str(e.get('date') or '')) if talks else None
         # Размещение закрывается в день размещения: карточка IPO уже стоит в
         # конечном статусе, и новость годом позже не «закрывает» ее второй
         # раз. IPO GloraX (`g6206d0f7`, 30 ноября 2026): исполнение оферты,
@@ -552,6 +561,11 @@ def proposals(deal, item, names, comps, match_keys=None):
                                              'date': str(reached.get('date') or ''),
                                              'source': list(event['source'][:2])},
                             'добавить', 'еще один источник этапа (карточка уже прошла этот вид этапа)'))
+        elif past_talks is not None:
+            if event_url and event_url not in {u for _l, u in format_post.milestone_sources(past_talks)}:
+                out.append(('event_source', {'kind': 'negotiations', 'date': str(past_talks.get('date') or ''),
+                                             'source': list(event['source'][:2])},
+                            'добавить', 'еще один источник этапа (переговоры у карточки уже записаны)'))
         elif terminal_twin is not None:
             if event_url and event_url not in {u for _l, u in format_post.milestone_sources(terminal_twin)}:
                 out.append(('event_source', {'kind': event_key[0], 'date': str(terminal_twin.get('date') or ''),

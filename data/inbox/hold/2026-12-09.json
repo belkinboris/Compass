@@ -1157,17 +1157,181 @@
    ]
   },
   {
-   "draft_id": "d36882971",
-   "title": "В Тюменской области за 50 тысяч рублей продают кошку без шерсти",
+   "draft_id": "d82236978",
+   "title": "«Черкизово» может выкупить активы ГК «Останкино»",
    "date": "2026-12-09",
    "src": [
     [
-     "web:72.ru",
-     "https://72.ru/text/animals/2026/12/09/76821559/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9167524"
     ]
    ],
    "sum": null,
    "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87516868",
+   "title": "«Платье мести» принцессы Дианы ушло с молотка за рекордные $5,8 млн",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1134518"
+    ]
+   ],
+   "sum": "$5,8 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d98040943",
+   "title": "«Авито» заблокировал объявления о перепродаже билетов на «Щелкунчика» в Большом",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9167531"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d62544559",
+   "title": "MEE: Турция не планирует перепродавать С-400 ОАЭ или Саудовской Аравии",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28401233"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-09",
+     "title": "Переговоры",
+     "note": "По утверждению издания, переговоры по российским зенитным ракетным системам продвигаются в позитивном направлении",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/mezhdunarodnaya-panorama/28401233"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d13566390",
+   "title": "«Черкизово» может купить производителя колбасы «Останкино» за 50 млрд рублей",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/09/cherkizovo-mozhet-kupit-proizvoditelja"
+    ]
+   ],
+   "sum": "50 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-09",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/09/cherkizovo-mozhet-kupit-proizvoditelja"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Черкизово» может выкупить активы ГК «Останкино»» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d10635691",
+   "title": "«Палмейрас» обыграл «Толуку» во втором раунде Межконтинентального кубка",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261209/palmeyras-2137354607.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,

@@ -738,5 +738,110 @@
   "verdict": "enrich",
   "candidate_id": "g35a99cfa",
   "day": "2026-12-09"
+ },
+ "https://rb.ru/news/motorika-kupila-kompaniyu-nyustep-medteh-startap-razrabotal-tehnologiyu-krepleniya-protezov-napryamuyu-k-kosti/::gfbd30e67": {
+  "verdict": "enrich",
+  "candidate_id": "gfbd30e67",
+  "day": "2026-12-09"
+ },
+ "https://1prime.ru/20261209/sovrudnik-875902648.html::g7cc7660e": {
+  "verdict": "enrich",
+  "candidate_id": "g7cc7660e",
+  "day": "2026-12-09"
+ },
+ "https://1prime.ru/20261210/plate-875914472.html::g8aebdb28": {
+  "verdict": "same_fact",
+  "candidate_id": "g8aebdb28",
+  "day": "2026-12-11"
+ },
+ "https://t.me/alumnipartnerslawfirm/2923::gmru-vim-poklonka": {
+  "verdict": "enrich",
+  "candidate_id": "gmru-vim-poklonka",
+  "day": "2026-12-11"
+ },
+ "https://tass.ru/ekonomika/28407005::pending-2": {
+  "verdict": "same_fact",
+  "candidate_id": "pending-2",
+  "day": "2026-12-11"
+ },
+ "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj::ge816c5b4": {
+  "verdict": "separate",
+  "candidate_id": "ge816c5b4",
+  "day": "2026-12-11"
+ },
+ "https://www.kommersant.ru/doc/9168617::g758cbc3f": {
+  "verdict": "enrich",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://tass.ru/ekonomika/28407005::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://1prime.ru/20261211/lukojl-875947155.html::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://www.kommersant.ru/doc/9168645::gcce4a133": {
+  "verdict": "same_fact",
+  "candidate_id": "gcce4a133",
+  "day": "2026-12-11"
+ },
+ "https://www.kommersant.ru/doc/9182545::g84fd8194": {
+  "verdict": "separate",
+  "candidate_id": "g84fd8194",
+  "day": "2026-12-11"
+ },
+ "https://abn.agency/2026/12/11/cherkizovo-zakrylo-sdelku-po-pokupke-proizvoditelya-kolbas-ostankino/::gb8e42aa0": {
+  "verdict": "new_stage",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://www.kommersant.ru/doc/9182819::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://www.vedomosti.ru/investments/news/2026/12/11/1420182-zavershila-po-ostankino::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://new-retail.ru/novosti/retail/gruppa_cherkizovo_zakryla_sdelku_po_pokupke_ostankino/::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://tass.ru/ekonomika/28409407::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://1prime.ru/20261211/cherkizovo-875963998.html::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://iz.ru/2217860/2026-12-11/gruppa-cherkizovo-kupila-proizvoditelia-kolbas-papa-mozhet::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://www.agroinvestor.ru/transaction/news/46967-gruppa-cherkizovo-zakryla-sdelku-po-pokupke-ostankino/::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
+ },
+ "https://www.retail.ru/news/gruppa-cherkizovo-priobrela-proizvoditelya-papa-mozhet-i-ostankino--11-dekabrya-2026-285573/::gb8e42aa0": {
+  "verdict": "same_fact",
+  "candidate_id": "gb8e42aa0",
+  "day": "2026-12-11"
  }
 }

@@ -12875,7 +12875,10 @@ def test_post_draft_is_caught_up_when_the_site_showed_only_the_card():
     from datetime import datetime, timedelta, timezone
     import send_drafts
     now = datetime(2026, 11, 17, 9, 0, tzinfo=timezone.utc)
-    fresh = {"id": "g1", "date": "2026-11-10", "title": "A купил B", "from_ingest": True}
+    # дата сделки — от сегодняшнего дня: свежесть (30 дней) считается по часам машины, и
+    # вписанное «2026-11-10» 11 декабря 2026 перестало быть свежим — тест упал сам собой
+    fresh = {"id": "g1", "date": (datetime.now(timezone.utc) - timedelta(days=3)).date().isoformat(),
+             "title": "A купил B", "from_ingest": True}
     old = (now - timedelta(minutes=10)).replace(tzinfo=None).isoformat()
     just = (now - timedelta(seconds=30)).replace(tzinfo=None).isoformat()
     assert send_drafts.post_missing({"shown_at": old}, fresh, now) is True
@@ -13440,6 +13443,18 @@ def test_prose_gate_sees_english_numbers_before_units_but_not_names():
     assert "800" not in nums
 
 
+def test_prose_gate_sees_numbers_before_lowercase_foreign_words():
+    """11 декабря 2026, ЛУКОЙЛ / Fieldwood Mexico: сумма сделки стояла только в
+    испанском сообщении покупателя бирже («US$600 Millones», «12 meses»,
+    «19 de enero de 2026», «2025 la producción») — проверка ее не видела и
+    называла «числом вне цитат». Именем считается только слово с заглавной."""
+    import prose_gate
+    nums = prose_gate._numbers("US$600 Millones de Dólares, U$75 millones en 12 meses; a 19 de enero de 2026. "
+                               "Al cierre de 2025 la producción; 30 a 45 metros; 800 Degrees")
+    assert {"600", "75", "12", "19", "2026", "2025", "30", "45"} <= nums
+    assert "800" not in nums
+
+
 def test_date_check_accepts_digits_and_english_but_not_other_days():
     """26 ноября 2026: даты из реестра («2026-07-07»), с нулем («02 декабря»),
     цифрами («02.12.2025») и из английских отчетов («31 May», «August 3») не
@@ -13620,6 +13635,31 @@ def test_enrich_does_not_step_back_to_an_earlier_stage_after_a_later_one():
     closed = dict(item, title="ЛУКОЙЛ закрыл сделку по продаже зарубежных активов",
                   summary="Сделка закрыта.", url="https://www.kommersant.ru/doc/9140000", date="2026-12-20")
     assert any(p[0] == "event" and p[1]["kind"] == "closed" for p in enrich.proposals(fresh, closed, {}, {}))
+
+
+def test_enrich_does_not_write_second_talks_stage_after_the_deal_moved_on():
+    """11 декабря 2026, «Черкизово»/«Останкино» (gb8e42aa0): карточка закрыта 11-го,
+    в ходе сделки уже стояли «Переговоры» 9 декабря, а статья от 10-го дописала вторые
+    «Переговоры». Для карточки, прошедшей переговоры, такая статья — второй источник
+    записанных переговоров. Карточке без записи о переговорах старая новость этап дает."""
+    import enrich
+    talks_src = ["Деловой Петербург", "https://www.dp.ru/a/2026/12/09/x"]
+    closed_src = ["Интерфакс", "https://www.interfax.ru/business/1135053"]
+    deal = {"id": "g1", "title": "Группа «Черкизово» купила Останкинский комбинат", "type": "M&A",
+            "status": "Закрыта", "date": "2026-12-11", "src": [talks_src, closed_src],
+            "events": [{"kind": "negotiations", "date": "2026-12-09", "title": "Переговоры", "source": talks_src},
+                       {"kind": "closed", "date": "2026-12-11", "title": "Сделка завершена", "source": closed_src}]}
+    item = {"title": "«Черкизово» ведет переговоры о покупке Останкинского комбината",
+            "summary": "Компания ведет переговоры о покупке.", "date": "2026-12-10",
+            "url": "https://www.agroinvestor.ru/companies/news/1/", "source_id": "web:agroinvestor.ru"}
+    assert enrich.draft.guess_event(item)["kind"] == "negotiations"
+    props = enrich.proposals(deal, item, {}, {})
+    assert not any(p[0] == "event" for p in props), props
+    stage_src = [p for p in props if p[0] == "event_source"]
+    assert stage_src and (stage_src[0][1]["kind"], stage_src[0][1]["date"]) == ("negotiations", "2026-12-09"), props
+    enrich.apply_props(deal, props)
+    assert [e["kind"] for e in deal["events"]] == ["negotiations", "closed"]
+    assert not any(p[0] in ("event", "event_source") for p in enrich.proposals(deal, item, {}, {}))
 
 
 def test_seizure_post_has_no_buyer_and_seller_lines(base):
