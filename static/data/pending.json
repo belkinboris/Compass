@@ -1038,6 +1038,58 @@
    "shown_hash": "121015c62c22.508ccc",
    "post_draft_sent": true,
    "post_preview": "<b>Усадьбу Гончаровых в Яропольце купил на торгах ДОМ.РФ предприниматель Борис Павлов за 168,1 млн ₽</b>\n\n<b>Покупатель:</b> Борис Павлов\n<b>Продавец:</b> ПАО «ДОМ.РФ»\n<b>Предмет:</b> Усадьба Гончаровых в селе Ярополец\n<b>Сумма:</b> 168,1 млн ₽\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Недвижимость\n\n<b>Источник:</b> <a href=\"https://realty.ria.ru/20261211/jaropolets-2137803612.html\">РИА Недвижимость</a>\nЕще 4 источника — в карточке сделки\n\n#недвижимость #торги\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g348802f3\">карточке сделки</a>"
+  },
+  {
+   "id": "gb4a3c2e0",
+   "date": "2026-12-11",
+   "title": "Российский судья стал владельцем автомойки",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Лента.ру",
+     "https://lenta.ru/news/2026/12/11/rossiyskiy-sudya-stal-vladeltsem-avtomoyki/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Российский судья",
+   "asset": "автомойки",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Российский судья",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/11/rossiyskiy-sudya-stal-vladeltsem-avtomoyki/"
+     }
+    ],
+    "target": [
+     {
+      "value": "автомойки",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/11/rossiyskiy-sudya-stal-vladeltsem-avtomoyki/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T15:52:47+00:00"
   }
  ]
 }

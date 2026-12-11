@@ -630,6 +630,90 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://iz.ru/2217860/2026-12-11/gruppa-cherkizovo-kupila-proizvoditelia-kolbas-papa-mozhet::gb8e42aa0",
+   "candidate_id": "gb8e42aa0",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d24390878",
+    "title": "Группа «Черкизово» купила производителя колбас «Папа может»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:iz.ru",
+      "https://iz.ru/2217860/2026-12-11/gruppa-cherkizovo-kupila-proizvoditelia-kolbas-papa-mozhet"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Группа «Черкизово» завершила сделку по покупке Останкинского мясоперерабатывающего комбината (ОМПК), выпускающего продукцию под брендами «Папа может» и «Останкино». Об этом говорится в сообщении группы от 11 декабря, поступившем в редакцию «Известий».…",
+      "source": [
+       "web:iz.ru",
+       "https://iz.ru/2217860/2026-12-11/gruppa-cherkizovo-kupila-proizvoditelia-kolbas-papa-mozhet"
+      ]
+     }
+    ],
+    "buyer_name": "«Черкизово»",
+    "asset": "производитель колбас «Папа может»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Черкизово»",
+     "asset": "производитель колбас «Папа может»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
+  },
+  {
+   "key": "https://www.agroinvestor.ru/transaction/news/46967-gruppa-cherkizovo-zakryla-sdelku-po-pokupke-ostankino/::gb8e42aa0",
+   "candidate_id": "gb8e42aa0",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d44876861",
+    "title": "Группа «Черкизово» закрыла сделку по покупке «Останкино»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:agroinvestor.ru",
+      "https://www.agroinvestor.ru/transaction/news/46967-gruppa-cherkizovo-zakryla-sdelku-po-pokupke-ostankino/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Компания будет работать в составе группы как отдельная бизнес-единица с самостоятельным портфелем брендов",
+      "source": [
+       "web:agroinvestor.ru",
+       "https://www.agroinvestor.ru/transaction/news/46967-gruppa-cherkizovo-zakryla-sdelku-po-pokupke-ostankino/"
+      ]
+     }
+    ],
+    "buyer_name": "«Черкизово»",
+    "asset": "«Останкино»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Черкизово»",
+     "asset": "«Останкино»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
