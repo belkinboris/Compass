@@ -120,6 +120,103 @@
    ]
   },
   {
+   "draft_id": "d08277460",
+   "title": "DeepSeek рассматривает выход на биржу с оценкой в $250 млрд",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/deepseek-rassmatrivaet-vyhod-na-birzhu-s-otsenkoj-v-250-mlrd/"
+    ]
+   ],
+   "sum": "$250 млрд",
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "DeepSeek готовится к возможному IPO на Шанхайской бирже при оценке в $250 млрд. Размещение акций может состояться в середине 2027 года.",
+     "source": [
+      "web:incrussia.ru",
+      "https://incrussia.ru/news/deepseek-rassmatrivaet-vyhod-na-birzhu-s-otsenkoj-v-250-mlrd/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d05931840",
+   "title": "«Дамате» и «Дымов» претендуют на покупку Егорьевской колбасной фабрики",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/damate-i-dymov-pretenduyut-na-egorevskuyu-kolbasnuyu-fabriku-89388.html"
+    ]
+   ],
+   "sum": "3,1 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12785071",
+   "title": "Azur Air продолжает переговоры по приобретению Ту-214",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261211/tu-214-875950719.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
    "draft_id": "d99792309",
    "title": "Владелица Finn Flare готова продать половину бизнеса стратегическому инвестору",
    "date": "2026-12-11",
@@ -162,35 +259,6 @@
    ]
   },
   {
-   "draft_id": "d78792337",
-   "title": "Как продавать бизнесу: четыре принципа, которые решают исход сделки | New-Retail.ru",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/business/kak_prodavat_biznesu_chetyre_printsipa_kotorye_reshayut_iskhod_sdelki/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
    "draft_id": "d15479204",
    "title": "«Дамате» стала основным претендентом на покупку Егорьевской колбасно-гастрономической фабрики | New Retail",
    "date": "2026-12-11",
@@ -217,7 +285,7 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Как продавать бизнесу: четыре принципа, которые решают исход» — второе издание, в группу не шлем"
+    "та же новость, что ««Дамате» и «Дымов» претендуют на покупку Егорьевской колбасн» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -260,6 +328,66 @@
    ]
   },
   {
+   "draft_id": "d67214388",
+   "title": "Владелица Finn Flare готова продать 50% компании",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/vladelica-finn-flare-gotova-prodat-50-kompanii/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Владелица Finn Flare может продать половину компании инвесто» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d93760169",
+   "title": "Покупка вслепую: почему не стоит платить продавцу без чека",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/11/pokupka-vslepuyu-pochemu-ne-stoit-platit-prodavczu-bez-cheka"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
    "draft_id": "d44902585",
    "title": "Finn Flare ищет стратегического инвестора на фоне финансовых проблем 🟡 Статус сделки: поиск инвестора. Объект сделки Finn Flare — российский fashion-бизнес по производству и продаже одежды под брендом",
    "date": "2026-12-11",
@@ -288,6 +416,34 @@
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "та же новость, что «Владелица Finn Flare может продать половину компании инвесто» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d35133796",
+   "title": "Продаётся «Словарь русских синонимов», изданный в Санкт-Петербурге 115 лет назад",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:krasrab.ru",
+     "https://krasrab.ru/news/kultura/61205"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
