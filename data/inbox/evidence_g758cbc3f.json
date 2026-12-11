@@ -1,0 +1,502 @@
+[
+ {
+  "field": "status",
+  "fact": "Сделка закрыта: Zamajal (дочерняя Grupo Carso) завершила покупку 100% Fieldwood México у Lukoil International; все отлагательные условия выполнены. Сообщение Grupo Carso датировано 10 декабря 2026",
+  "quote": "Ciudad de México, a 10 de diciembre de 2026. - Grupo Carso, S.A.B. de C.V. (“ Grupo Carso ”) (BMV: GCARSO), en seguimiento al evento relevante publicado el 19 de enero del presente año, informa al público inversionista que, habiéndose cumplido la totalidad de las condiciones suspensivas a las que se sujetó el cierre de la transacción, su subsidiaria Zamajal, S.A. de C.V., (“ Zamajal ”) consumó la adquisición del 100% de Fieldwood México, a través de la compra a Lukoil International (la “ Transacción ”).",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "date",
+  "fact": "Сообщение о закрытии — 10 декабря 2026; с этой даты Zamajal консолидирует 100% проекта",
+  "quote": "Ciudad de México, a 10 de diciembre de 2026. … En virtud de lo anterior, a partir de esta fecha Zamajal consolida el 100% del proyecto",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "sum",
+  "fact": "Сумма сделки $600 млн: $525 млн уплачено при закрытии, $75 млн — к уплате через 12 месяцев",
+  "quote": "El monto de la Transacción asciende a US$600 Millones de Dólares, de los cuales US$525 Millones se pagaron al cierre, y U$75 millones son pagaderos en 12 meses.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Получены все государственные и корпоративные разрешения: в Мексике — Национальная антимонопольная комиссия (CNA) и Минэнерго (Secretaría de Energía); в США — прямое и специальное разрешение OFAC Минфина",
+  "quote": "Entre las condiciones suspensivas cumplidas se encuentra la obtención de la totalidad de las autorizaciones gubernamentales y corporativas requeridas, incluyendo, (i) las autorizaciones de México (de la Comisión Nacional Antimonopolio (CNA) y de la Secretaría de Energía) y, (ii) la autorización expresa y específica por parte de la Oficina de Control de Activos Extranjeros (OFAC) del Departamento del Tesoro de los Estados Unidos de América.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "target",
+  "fact": "Точное название предмета в заголовке сообщения о закрытии: 100% Fieldwood Mexico B.V. и, как следствие, Fieldwood Energy E&P México, S. de R.L. de C.V.",
+  "quote": "Grupo Carso informa el cierre de la adquisición del 100% de Fieldwood Mexico B.V. y, en consecuencia, de Fieldwood Energy E&P México, S. de R.L. de C.V.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "eco.share",
+  "fact": "Fieldwood México — оператор и владелец 50% участия в месторождениях Ichalkil и Pokoch (мелководье, ~58 кв. км у побережья Кампече), контракт CNH-R01-L02-A4/2015, раздел продукции",
+  "quote": "Fieldwood México es la entidad “operadora” y titular del 50% de participación en los campos Ichalkil & Pokoch ubicados en aguas someras con una superficie aproximada de 58 km2 frente a la costa de Campeche, al amparo del contrato CNH-R01-L02-A4/2015 para la exploración y extracción de hidrocarburos bajo la modalidad de producción compartida.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Вторые 50% — у Mx Dlta NRG 1, S.A. de C.V.; ее покупку Grupo Carso через Zamajal оформила 20 июня 2024",
+  "quote": "El 50% restante de participación corresponde a Mx Dlta NRG 1, S.A. de C.V., cuya adquisición formalizó Grupo Carso, a través de Zamajal, el 20 de junio de 2024.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Месторождения: нефть и газ, ~80 км от берега Кампече, глубина моря 30–45 м, скважины ~6000 м; на дату закрытия 7 добывающих скважин, 3 из них подключены в последнем квартале",
+  "quote": "Los campos Ichalkil & Pokoch son campos de petróleo y gas ubicados en aguas someras, a aproximadamente 80 km de la costa de Campeche, con tirantes de agua de 30 a 45 metros y pozos de alrededor de 6,000 metros de profundidad. A la fecha se cuenta con 7 pozos productores, de los cuales 3 fueron incorporados en el último trimestre a través de la infraestructura instalada.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1610869_1.zip"
+ },
+ {
+  "field": "events",
+  "fact": "19 января 2026 Grupo Carso через Zamajal подписала обязывающее соглашение с Lukoil International Upstream Holding B.V. и Lukoil International Holding GMBH о покупке 100% Fieldwood Mexico B.V. (при выполнении условий)",
+  "quote": "Ciudad de México, a 19 de enero de 2026. - Grupo Carso, S.A.B. de C.V. (“ Grupo Carso ”) (BMV: GCARSO), informa al público inversionista que el día de hoy suscribió, a través de su subsidiaria Zamajal, S.A. de C.V., un acuerdo vinculante con Lukoil International Upstream Holding B.V. y Lukoil International Holding GMBH (en su conjunto “ Lukoil ”)",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "seller",
+  "fact": "Продавцы — два юрлица ЛУКОЙЛа: Lukoil International Upstream Holding B.V. и Lukoil International Holding GMBH",
+  "quote": "un acuerdo vinculante con Lukoil International Upstream Holding B.V. y Lukoil International Holding GMBH (en su conjunto “ Lukoil ”)",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "law.struct",
+  "fact": "Покупается 100% капитала Fieldwood Mexico B.V., которая прямо и косвенно владеет 100% двух мексиканских компаний: Fieldwood Energy de México, S. de R.L. de C.V. и Fieldwood Energy E&P México, S. de R.L. de C.V. (оператор)",
+  "quote": "adquiera el 100% del capital social de su subsidiaria Fieldwood Mexico B.V., quien a su vez es titular de manera directa e indirecta del 100% del capital social de, (i) Fieldwood Energy de México, S. de R.L. de C.V., y (ii) Fieldwood Energy E&P México, S. de R.L. de C.V. (“ Fieldwood México ”) (la “ Transacción ”).",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "buyer",
+  "fact": "Покупатель — Zamajal, S.A. de C.V.; Grupo Carso владеет 79% Zamajal",
+  "quote": "Grupo Carso a través de su filial Zamajal, de la cual es titular del 79% de su participación accionaria",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "law.terms",
+  "fact": "Условия января 2026: цена за 100% капитала — $270 млн плюс обязательство погасить долг компании перед самим ЛУКОЙЛом (продавцом) $330 млн; суммы и порядок оплаты подлежали корректировке при закрытии",
+  "quote": "El precio de compra por el 100% del capital social de la Sociedad es de EUA$270 millones además de asumir la obligación de pagar una deuda de la sociedad de EUA$330 millones con el propio Lukoil como vendedor. Dichas cifras y condiciones de pago están sujetas a ajustes de cierre de acuerdo a las condiciones del contrato.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Отлагательные условия в январе 2026: разрешения регуляторов Мексики (включая CNA и Минэнерго) и, особо, прямое специальное разрешение OFAC на сделку",
+  "quote": "La consumación de la Transacción está sujeta al cumplimiento de ciertas condiciones, entre ellas, la obtención de, (i) las autorizaciones regulatorias correspondientes en México (incluyendo sin limitar de la Comisión Nacional Antimonopolio (CNA) y de la Secretaría de Energía) y, (ii) en especial de la autorización expresa y específica de la Transacción por parte de la Oficina de Control de Activos Extranjeros (OFAC) de los Estados Unidos de América",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Контракт CNH-R01-L02-A4/2015 подписан 7 января 2016 Национальной комиссией по углеводородам с консорциумом: Fieldwood Energy E&P México — партнер-оператор, Petrobal Upstream Delta 1 (ныне Mx Dlta NRG 1) — финансовый партнер; раздел продукции, Контрактная зона 4",
+  "quote": "El 7 de enero de 2016, el gobierno de México a través de la Comisión Nacional de Hidrocarburos, suscribió el contrato CNH-R01-L02-A4/2015 con el consorcio integrado por Fieldwood Energy E&P México, S. de R.L. de C.V., como socio operador, y Petrobal Upstream Delta 1, S.A. de C.V. (ahora Mx Dlta NRG 1, S.A. de C.V.), como socio financiero",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "eco.context",
+  "fact": "20 июня 2024 Grupo Carso через Zamajal оформила покупку Petrobal Upstream Delta 1, S.A. de C.V. (теперь Mx Dlta NRG 1) — владельца других 50% Контрактной зоны 4",
+  "quote": "formalizó la adquisición de Petrobal Upstream Delta 1, S.A. de C.V. (ahora Mx Dlta NRG 1, S.A. de C.V.), titular del otro 50% de participación en el Área Contractual 4.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "eco.rationale",
+  "fact": "Мотив покупателя по сообщению Grupo Carso: закрепить мажоритарное и операторское участие в месторождении",
+  "quote": "Con esta transacción Grupo Carso, a través de su subsidiaria Zamajal consolida su participación mayoritaria y operativa en dicho campo, reafirmando su compromiso en el sector de extracción de hidrocarburos en México.",
+  "source": "Grupo Carso, сообщение на Мексиканской бирже (BMV)",
+  "url": "https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1524683_1.zip"
+ },
+ {
+  "field": "status",
+  "fact": "Grupo Carso завершила покупку у ЛУКОЙЛа компании Fieldwood Mexico; получила полный контроль над Ichalkil и Pokoch",
+  "quote": "Мексиканская Grupo Carso миллиардера Карлоса Слима завершила покупку у ЛУКОЙЛа компании Fieldwood Mexico, сообщила группа Carso, передает Industry & Energy Magazine.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "sum",
+  "fact": "$600 млн: $525 млн при закрытии, $75 млн в течение 12 месяцев; покупка через Zamajal",
+  "quote": "Покупка была проведена через дочернюю структуру Grupo Carso — Zamajal. Из общей суммы $525 млн выплатили при закрытии сделки, оставшиеся $75 млн должны быть перечислены в течение 12 месяцев.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Разрешения: Национальная антимонопольная комиссия и Минэнерго Мексики, OFAC Минфина США",
+  "quote": "Операция получила разрешения Национальной антимонопольной комиссии и Министерства энергетики Мексики, а также Управления по контролю за иностранными активами (OFAC) Минфина США.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "7 добывающих скважин, к III кв. 2027 — 9; прогноз добычи к 2033 — 110 тыс. барр. н. э. в сутки; доказанные запасы 670,7 млн барр. н. э. (данные FieldWood Energy); план разработки до 2041",
+  "quote": "на месторождениях сейчас работают семь добывающих скважин, а к третьему кварталу 2027 года их число планируется увеличить до девяти. Согласно прогнозам разработки, к 2033 году добыча на Ichalkil и Pokoch может достичь 110 тыс. баррелей нефтяного эквивалента в сутки. Согласно данным FieldWood Energy, доказанные запасы месторождений оцениваются в 670,7 млн баррелей нефтяного эквивалента. План разработки рассчитан до 2041 года.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "law.terms",
+  "fact": "Январское соглашение (по El Economista): 100% акций Fieldwood Mexico за $270 млн и погашение долга Fieldwood перед материнской компанией $330 млн",
+  "quote": "Согласно соглашению, Grupo Carso приобретет 100% акций Fieldwood Mexico за $270 млн, а также погасит долг Fieldwood с материнской компанией на сумму $330 млн, говорится в заявлении группы, которое приводит издание.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Остальные 50% Grupo Carso купила в июне 2024 через компанию MX DLTA NRG 1",
+  "quote": "Остальные 50% Grupo Carso приобрела в июне 2024 года через компанию MX DLTA NRG 1.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/11/12/2026/6b1b8ae22128becbb0cd16dc"
+ },
+ {
+  "field": "status",
+  "fact": "Grupo Carso завершила сделку по покупке 100% акций Fieldwood Mexico у LUKOIL International; $600 млн: $525 млн при закрытии, $75 млн через год; покупатель — Zamajal",
+  "quote": "завершил сделку по приобретению 100% акций Fieldwood Mexico у LUKOIL International. Сумма составила $600 млн: $525 млн выплачены при закрытии, еще $75 млн будут перечислены через год. Покупателем выступила дочерняя структура Zamajal.",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9168617"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Одобрения: Национальная антимонопольная комиссия Мексики, Минэнерго Мексики, OFAC",
+  "quote": "Сделка потребовала одобрения Национальной антимонопольной комиссии Мексики, Минэнерго страны и Управления по контролю за иностранными активами Минфина США (OFAC).",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9168617"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Извлекаемые запасы Ichalkil и Pokoch — 564 млн барр. н. э., более 80% — нефть",
+  "quote": "Fieldwood Mexico владеет 50% в месторождениях Ichalkil и Pokoch на шельфе Мексиканского залива с извлекаемыми запасами 564 млн барр. н.э., более 80% — нефть.",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9168617"
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ купил свою долю в феврале 2022 за $700 млн",
+  "quote": "«ЛУКОЙЛ» приобрел свою долю в феврале 2022 года за $700 млн.",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9168617"
+ },
+ {
+  "field": "seller",
+  "fact": "Соглашение в январе подписано с Lukoil International Upstream Holding B.V. и Lukoil International Holding GmbH",
+  "quote": "Соглашение о приобретении было подписано в январе с компаниями Lukoil International Upstream Holding B.V. и Lukoil International Holding GmbH.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261211/lukojl-875947155.html"
+ },
+ {
+  "field": "status",
+  "fact": "Уведомление Grupo Carso на Мексиканской бирже от 10 декабря: все отлагательные условия выполнены, Zamajal завершила приобретение 100% Fieldwood Mexico",
+  "quote": "\"После выполнения всех отлагательных условий... дочерняя компания Zamajal завершила приобретение 100% Fieldwood Mexico\", - говорится в сообщении.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261211/lukojl-875947155.html"
+ },
+ {
+  "field": "date",
+  "fact": "Уведомление о закрытии датировано 10 декабря",
+  "quote": "В уведомлении от 10 декабря компания подтвердила выполнение всех отлагательных условий и таким образом консолидировала полный пакет участия в разработке месторождений Ичалкиль и Покоч.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261211/lukojl-875947155.html"
+ },
+ {
+  "field": "law.terms",
+  "fact": "В январе условия были иными: $270 млн за 100% акций плюс обязательство покупателя погасить долг компании перед ЛУКОЙЛом $330 млн",
+  "quote": "Тогда условия предполагались несколько иными - Grupo Carso сообщала, что цена покупки 100% акций Fieldwood Mexico составит 270 миллионов долларов, но покупатель примет на себя обязательство погасить долг компании перед \"Лукойлом\" в размере 330 миллионов.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261211/lukojl-875947155.html"
+ },
+ {
+  "field": "sum",
+  "fact": "$600 млн: $525 млн уже выплачены, $75 млн — в течение года",
+  "quote": "Общая сумма покупки составила 600 миллионов долларов. Из них 525 миллионов уже выплачены, оставшиеся 75 миллионов подлежат выплате в течение года.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261211/lukojl-875947155.html"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Разрешения получены: антимонопольный регулятор Мексики CNA, Минэнерго Мексики, OFAC",
+  "quote": "на сделку получены все необходимые разрешения: от мексиканского антимонопольного регулятора CNA, министерства энергетики страны и Управления по контролю за иностранными активами (OFAC) Минфина США.",
+  "source": "Агентство Бизнес Новостей",
+  "url": "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/"
+ },
+ {
+  "field": "eco.share",
+  "fact": "Fieldwood Mexico — оператор и владелец 50% в Ichalkil и Pokoch (блок 4, шельф Мексиканского залива, штат Кампече); остальные 50% — Petrobal Upstream Delta 1, с 2024 принадлежит Zamajal",
+  "quote": "Fieldwood Mexico выступает оператором и владеет долей 50% в месторождениях Ichalkil и Pokoch, расположенных в блоке 4 на шельфе Мексиканского залива у побережья штата Кампече. Оставшиеся 50% в блоке принадлежат компании Petrobal Upstream Delta 1. С 2024 года её владельцем является Zamajal, входящая в Grupo Carso.",
+  "source": "Агентство Бизнес Новостей",
+  "url": "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/"
+ },
+ {
+  "field": "events",
+  "fact": "О сделке объявлено 19 января 2026; закрытие сообщено бирже 10 декабря 2026 (статья Milenio датирована 10-12-2026)",
+  "quote": "La operación, anunciada originalmente el 19 de enero de este año, estaba condicionada a la obtención de autorizaciones gubernamentales y corporativas.",
+  "source": "Milenio",
+  "url": "https://www.milenio.com/negocios/grupo-carso-concreta-adquisicion-de-fieldwood-mexico-a-lukoil"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "По отчету Grupo Carso за III кв. 2026 добыча Ichalkil и Pokoch — около 15 тыс. барр. в сутки",
+  "quote": "En su reporte financiero del tercer trimestre de 2026, Grupo Carso informó que Ichalkil y Pokoch alcanzaron una producción aproximada de 15 mil barriles diarios tras la reincorporación de pozos y la reanudación de trabajos de reparación y perforación.",
+  "source": "Milenio",
+  "url": "https://www.milenio.com/negocios/grupo-carso-concreta-adquisicion-de-fieldwood-mexico-a-lukoil"
+ },
+ {
+  "field": "law.struct",
+  "fact": "Проект работает по соглашению о разделе продукции: государство сохраняет долю, поэтому 100% Fieldwood не означает 100% добытых углеводородов",
+  "quote": "El proyecto opera bajo un contrato de producción compartida, en el que el Estado conserva una participación en los beneficios económicos de la extracción. Por ello, la adquisición del 100 por ciento de Fieldwood no significa que Grupo Carso reciba la totalidad de los hidrocarburos extraídos.",
+  "source": "Milenio",
+  "url": "https://www.milenio.com/negocios/grupo-carso-concreta-adquisicion-de-fieldwood-mexico-a-lukoil"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Доказанные запасы 670,7 млн барр. н. э. (по Fieldwood Energy); пик добычи 110 тыс. барр. н. э. в сутки к 2033; 9 скважин к III кв. 2027",
+  "quote": "Las estimaciones para ambos campos apuntan a alcanzar un máximo de 110,000 barriles diarios de petróleo crudo equivalente hacia 2033. Asimismo, se espera contar con un total de nueve pozos operativos para el tercer trimestre de 2027. Las reservas probadas para estos campos ascienden a 670.7 millones de barriles de petróleo crudo equivalente , de acuerdo con Fieldwood Energy.",
+  "source": "El CEO",
+  "url": "https://elceo.com/negocios/grupo-carso-concreta-compra-fieldwood-mexico-carlos-slim-tiene-control-total-ichalkil-pokoch/"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Накопленная добыча на конец 2025 — более 26,8 млн барр. н. э.; план до 2041 — около 406,9 млн барр. нефти и 404,9 млрд куб. футов газа; частные инвестиции в проект на конец 2025 — более $2,383 млрд",
+  "quote": "Al cierre de 2025 la producción acumulada superaba los 26.8 millones de barriles de petróleo crudo equivalente, dentro de un plan de recuperación de largo plazo hasta 2041 estimado en alrededor de 406.9 millones de barriles de crudo y 404.9 mil millones de pies cúbicos de gas . La inversión privada desde que se puso en marcha el proyecto y hasta el cierre de 2025 ascendía a más de 2,383 millones de dólares .",
+  "source": "El CEO",
+  "url": "https://elceo.com/negocios/grupo-carso-concreta-compra-fieldwood-mexico-carlos-slim-tiene-control-total-ichalkil-pokoch/"
+ },
+ {
+  "field": "status",
+  "fact": "Grupo Carso купила у LUKOIL International 100% акций Fieldwood Mexico; $600 млн, $525 млн при закрытии, $75 млн через год",
+  "quote": "купил у LUKOIL International 100% акций Fieldwood Mexico, сообщила Grupo Carso. Сумма сделки составила $600 млн, из них $525 млн выплачены при закрытии сделки, а $75 млн подлежат выплате через год.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/world/1134901"
+ },
+ {
+  "field": "eco.context",
+  "fact": "США и Великобритания ввели санкции против ЛУКОЙЛа в октябре 2025; после этого компания объявила о продаже зарубежных активов, которыми владела Lukoil International GmbH (LIG)",
+  "quote": "США и Великобритания ввели санкции в отношении \"ЛУКОЙЛа\" в октябре 2025 года. После этого НК объявила о намерении продать свои зарубежные активы, которыми владела Lukoil International GmbH (LIG).",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/world/1134901"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Минфин США ежемесячно выпускает лицензию на переговоры о покупке зарубежных активов ЛУКОЙЛа, каждую сделку согласует отдельно; OFAC не выдал разрешения Gunvor и Carlyle Group",
+  "quote": "Минфин США ежемесячно выпускает лицензию, разрешающую потенциальным покупателям вести переговоры о покупке зарубежных активов российской компании, однако все сделки должны быть согласованы им. Так, OFAC не выдал разрешения трейдеру Gunvor, а также американскому фонду Carlyle Group.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/world/1134901"
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ купил 50% Fieldwood в феврале 2022 за $700 млн; СРП 2016 года на 25 лет с продлением до 10 лет",
+  "quote": "\"ЛУКОЙЛ\" купил 50% Fieldwood в феврале 2022 года за $700 млн. Соглашение о разделе продукции по проекту, подписанное в 2016 году, рассчитано на 25 лет и предполагает возможность его продления на срок до десяти лет.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/world/1134901"
+ },
+ {
+  "field": "law.appr",
+  "fact": "На 30 июля 2026: единственное оставшееся условие закрытия — разрешение OFAC (финдиректор Grupo Carso Артуро Спиндола на звонке с аналитиками)",
+  "quote": "Arturo Spíndola , director de Finanzas de Grupo Carso, explicó que la única condición pendiente para cerrar la operación es la autorización de la Oficina de Control de Activos Extranjeros (OFAC) … “Solo estamos en espera de ciertas autorizaciones, en particular de la autoridad americana, que es la que más preocupa por las condiciones de ser una empresa rusa con todas las restricciones que esto tiene”, señaló el directivo.",
+  "source": "Industry & Energy Magazine",
+  "url": "https://energymagazine.mx/2026/07/grupo-carso-de-slim-espera-aval-de-eu-para-cerrar-compra-de-dos-campos-petroleros/",
+  "speech": "Solo estamos en espera de ciertas autorizaciones, en particular de la autoridad americana, que es la que más preocupa por las condiciones de ser una empresa rusa con todas las restricciones que esto tiene"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Спиндола: как только будет разрешение OFAC, сделку закроют и получат 100% месторождений; цель — передать операторство Zamajal до 2027",
+  "quote": "“En cuanto consigamos la autorización de la entidad americana, en este caso la OFAC, ya cerraríamos esto y tendríamos el 100% de estos campos”, afirmó. El objetivo de la empresa es transferir la operación de Ichalkil y Pokoch a Zamajal",
+  "source": "Industry & Energy Magazine",
+  "url": "https://energymagazine.mx/2026/07/grupo-carso-de-slim-espera-aval-de-eu-para-cerrar-compra-de-dos-campos-petroleros/",
+  "speech": "En cuanto consigamos la autorización de la entidad americana, en este caso la OFAC, ya cerraríamos esto y tendríamos el 100% de estos campos"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Санкции мешали работе месторождений: часть американских и британских подрядчиков не могла оказывать услуги компаниям с российским капиталом",
+  "quote": "Spíndola explicó que las sanciones internacionales han complicado la operación de los campos, ya que algunos contratistas estadounidenses y británicos no pueden prestar servicios a empresas vinculadas con capital ruso.",
+  "source": "Industry & Energy Magazine",
+  "url": "https://energymagazine.mx/2026/07/grupo-carso-de-slim-espera-aval-de-eu-para-cerrar-compra-de-dos-campos-petroleros/"
+ },
+ {
+  "field": "law.appr",
+  "fact": "На 27 октября 2026: Минэнерго Мексики и CNA уже выдали разрешения, ожидалось разрешение OFAC (заявка на рассмотрении с января 2026)",
+  "quote": "espera la autorización de OFAC para la compra total de la subsidiaria de Lukoil, Fieldwood Energy, con el fin de que Zamajal sea la dueña del 100% del bloque 4 donde se ubican los yacimientos, misma que se encuentra en trámite desde enero de 2026. La Secretaría de Energía y la Comisión Nacional Antinonopolio de México ya emitieron las autorizaciones correspondientes.",
+  "source": "Bloomberg Línea",
+  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/division-petrolera-de-carlos-slim-reactiva-produccion-en-campos-marinos-con-rusa-lukoil/"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "III кв. 2026: Zamajal возобновила работы на Ichalkil и Pokoch по генеральной лицензии OFAC; добыча к концу сентября — 15 000 барр. в сутки; активны 6 скважин из 9 возможных",
+  "quote": "Zamajal reincorporó a producción dos pozos, uno en Ichalkil y otro en Pokoch, lo que se tradujo en un aumento de producción que llegó a 15.000 barriles por día a finales de septiembre … La empresa tiene dos plataformas marinas, una en cada campo, que les da una capacidad instalada de tener en producción hasta nueve pozos, de los cuales, seis ya están activos.",
+  "source": "Bloomberg Línea",
+  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/division-petrolera-de-carlos-slim-reactiva-produccion-en-campos-marinos-con-rusa-lukoil/"
+ },
+ {
+  "field": "law.appr",
+  "fact": "По квартальному отчету Grupo Carso от 26 октября 2026: Минэнерго и CNA Мексики согласие дали, окончательного разрешения OFAC еще нет; месторождения работают по генеральной лицензии OFAC",
+  "quote": "aún requiere la autorización definitiva de la OFAC, la oficina del Tesoro estadounidense que sancionó a la petrolera rusa en octubre de 2025. De acuerdo con el reporte trimestral, emitido el lunes 26 de octubre, en México, la Secretaría de Energía y la Comisión Nacional Antimonopolio ya dieron su aval . Mientras tanto, los campos operan con una licencia general de OFAC .",
+  "source": "El Cronista",
+  "url": "https://www.cronista.com/mexico/finanzas-economia/carlos-slim-alista-ofensiva-petrolera-grupo-carso-va-por-15-pozos-en-campeche-y-espera-luz-verde-de-eeuu-por-lukoil/"
+ },
+ {
+  "field": "eco.context",
+  "fact": "I кв. 2026: добыча на Ichalkil и Pokoch снизилась из-за блокировок OFAC, связанных с санкциями против оператора — «дочки» ЛУКОЙЛа (квартальный отчет Grupo Carso)",
+  "quote": "Carso informó que el nivel de producción en los yacimientos marinos Ichalkil y Pokoch disminuyó en el primer trimestre del año, “dados algunos bloqueos de la OFAC por la sanción a la compañía operadora dueña en 50% de Fieldwood, subsidiaria de Lukoil”.",
+  "source": "Bloomberg Línea",
+  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/sanciones-de-eeuu-contra-lukoil-impactan-produccion-de-slim-en-campos-petroleros-en-el-golfo-de-mexico/"
+ },
+ {
+  "field": "events",
+  "fact": "19 января 2026 (понедельник) — сообщение о соглашении; Reuters со ссылкой на Grupo Carso: Fieldwood Mexico за $270 млн плюс погашение $330 млн долга",
+  "quote": "Москва. 19 января. INTERFAX.RU - Мексиканский конгломерат Grupo Carso, контролируемый магнатом Карлосом Слимом, выкупит у \"ЛУКОЙЛа\" долю в морских нефтяных месторождениях Ичалкиль и Покоч, передает Reuters со ссылкой на сообщение мексиканской компании. В рамках сделки Grupo Carso приобретет дочернюю компанию \"ЛУКОЙЛа\" - Fieldwood Mexico за $270 млн, а также погасит $330 млн долга.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/business/1068350"
+ },
+ {
+  "field": "law.terms",
+  "fact": "Grupo Carso в сообщении бирже: суммы и условия оплаты подлежат корректировке при закрытии по условиям договора",
+  "quote": "“Dichas cifras y condiciones de pago están sujetas a ajustes de cierre de acuerdo a las condiciones del contrato”, precisó Carso en el documento enviado a la BMV.",
+  "source": "Bloomberg Línea",
+  "url": "https://www.bloomberglinea.com/latinoamerica/mexico/slim-comprara-empresa-subsidiaria-de-rusa-lukoil-en-mexico-por-us270-millones/"
+ },
+ {
+  "field": "seller",
+  "fact": "ЛУКОЙЛ на запрос ТАСС в январе 2026 не ответил (запрос направлен); продавцы — Lukoil International Upstream Holding и Lukoil International Holding GMBH",
+  "quote": "Zamajal, a Grupo Carso company, signed a binding agreement with Lukoil International Upstream Holding and Lukoil International Holding GMBH to acquire 100% of Fieldwood Mexico … TASS has sent a request to Lukoil.",
+  "source": "ТАСС",
+  "url": "https://tass.com/economy/2073347"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Минфин США в январе 2026 продлил ЛУКОЙЛу срок продажи зарубежных активов до 28 февраля; санкции введены в октябре 2025",
+  "quote": "The transaction follows US Treasury Department sanctions imposed on Lukoil in October 2025 … Washington earlier in January extended the disposal deadline until February 28.",
+  "source": "bne IntelliNews",
+  "url": "https://www.intellinews.com/mexican-billionaire-slim-consolidates-gulf-of-mexico-oil-assets-in-600mn-lukoil-deal-421396/"
+ },
+ {
+  "field": "eco.val",
+  "fact": "Цена с долгом ($600 млн) ниже $685 млн, которые ЛУКОЙЛ заплатил Fieldwood Energy за 50% Контрактной зоны 4 (соглашение июля 2021)",
+  "quote": "The Mexico purchase price, including debt, falls below the $685mn Lukoil paid US independent Fieldwood Energy for the 50% Contract Area 4 stake in July 2021.",
+  "source": "bne IntelliNews",
+  "url": "https://www.intellinews.com/mexican-billionaire-slim-consolidates-gulf-of-mexico-oil-assets-in-600mn-lukoil-deal-421396/"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Зарубежный портфель ЛУКОЙЛа оценивается примерно в $22 млрд (Reuters)",
+  "quote": "Lukoil’s overseas portfolio, estimated at around $22 billion, spans upstream oil and gas projects, refining operations, and a global fuel retail network.",
+  "source": "Reuters (Baird Maritime)",
+  "url": "https://www.bairdmaritime.com/offshore/drilling-production/grupo-carso-acquires-lukoils-stake-in-offshore-mexico-fields"
+ },
+ {
+  "field": "eco.rationale",
+  "fact": "С учетом этой сделки Слим потратил более $2,4 млрд на морские нефтяные активы в Мексике (Bloomberg)",
+  "quote": "Including the latest deal with Lukoil, Slim has spent more than $2.4 billion on offshore oil assets in Mexico.",
+  "source": "Bloomberg (World Oil)",
+  "url": "https://worldoil.com/news/2026/1/19/carlos-slim-buys-remaining-stake-in-campeche-offshore-oil-fields/"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Добыча по контракту зоны 4: 11 451 барр. жидких углеводородов в сутки (январь 2025, последние данные CNH) — 13% добычи частных компаний; газ 21,43 млн куб. футов в сутки",
+  "quote": "producía 11 mil 451 barriles diarios de hidrocarburos líquidos. Esta cantidad representó el 13 por ciento de la producción total de petroleras privadas registradas en enero de 2025 … Hasta enero de 2025, producía 21.43 millones de pies cúbicos diarios de gas (MMpcd)",
+  "source": "El Financiero",
+  "url": "https://www.elfinanciero.com.mx/economia/2026/01/20/compra-de-fieldwood-carlos-slim-se-consolida-como-uno-de-los-grandes-jugadores-del-petroleo-privado/"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Добыча по контракту: в среднем 20 тыс. барр. в сутки в 2022, 12,2 тыс. в 2023, 9,8 тыс. в 2024",
+  "quote": "en 2022, el contrato petrolero correspondiente a esta área produjo un promedio de 20 mil barriles diarios, sin embargo, disminuyó su productividad en 2023 (12.2 mil barriles diarios) y en 2024 (9.8 mil barriles diarios).",
+  "source": "El Financiero",
+  "url": "https://www.elfinanciero.com.mx/economia/2026/01/20/compra-de-fieldwood-carlos-slim-se-consolida-como-uno-de-los-grandes-jugadores-del-petroleo-privado/"
+ },
+ {
+  "field": "eco.context",
+  "fact": "OFAC объявил санкции против ЛУКОЙЛа и «Роснефти» 22 октября 2025",
+  "quote": "El pasado 22 de octubre, la OFAC (Oficina de Control de Activos Extranjeros de EU) anunció sanciones a Lukoil y Rosneft",
+  "source": "Excélsior",
+  "url": "https://www.excelsior.com.mx/finanzas/carso-compro-lukoil-recientemente-sancionada-guerra-rusia"
+ },
+ {
+  "field": "eco.context",
+  "fact": "В день объявления (19.01.2026) акции Grupo Carso до закрытия торгов выросли на 0,19%, до 123,310 песо",
+  "quote": "Antes del cierre de las operaciones, las acciones de Grupo Carso avanzaron marginalmente (0.19%) a 123.310 pesos por papel en la BMV.",
+  "source": "Expansión",
+  "url": "https://expansion.mx/empresas/2026/01/19/carlos-slim-saca-la-cartera-grupo-carso-compra-lukoil"
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ закрыл покупку 50%-ной операторской доли в «Блоке 4» 25 февраля 2022 (через покупку холдинга, владеющего оператором); одобрение властей Мексики — 3 февраля; сумма $435 млн плюс около $250 млн расходов с 1 января 2021 до закрытия",
+  "quote": "MOSCOW. Feb 25 (Interfax) - PJSC Lukoil has closed a deal to acquire a 50% operator stake in the Block 4 project in Mexico by purchasing a holding that owns the operator company, Lukoil said in a statement. Lukoil received approval for the agreement from the Mexican authorities on February 3. The deal totaled $435 million plus actual expenses of around $250 million incurred from January 1, 2021, to the closing date.",
+  "source": "Interfax",
+  "url": "https://interfax.com/newsroom/top-stories/74205/"
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ оценил сделку 2022 года в $435 млн плюс расходы $250 млн; добыча начата в IV кв. 2021, на февраль 2022 — более 25 тыс. барр. в сутки",
+  "quote": "Lukoil put the transaction value at $435 million plus expenditures of $250 million. … Production at the fields started in 4Q 2021, while current average daily oil production has exceeded 25,000 barrels.",
+  "source": "Offshore Magazine",
+  "url": "https://www.offshore-mag.com/regional-reports/latin-america/article/14234602/russias-lukoil-completes-purchase-of-stake-in-offshore-oil-project-in-mexico"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Продавец в 2022 году — американская Fieldwood Energy (банкротство с августа 2020); итоговая сумма $685 млн = $435 млн + $250 млн расходов Fieldwood с 1 января 2021",
+  "quote": "Lukoil has acquired a 50% stake in the asset from US independent Fieldwood Energy, which filed for US bankruptcy protection in August 2020, for $685 million. The original deal was priced at $435 million; the additional $250 million is related to expenditures Fieldwood incurred since 1 January 2021.",
+  "source": "Journal of Petroleum Technology",
+  "url": "https://jpt.spe.org/lukoil-completes-area-4-deal-in-mexico"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Сделка Fieldwood Energy (Хьюстон) — ЛУКОЙЛ закрылась «в прошлую пятницу» относительно публикации 2 марта 2022 (то есть 25 февраля 2022), без объявлений",
+  "quote": "Texas Lawyers in Moscow Face Dilemma March 2, 2022 Mark Curriden While Russian tanks rolled toward the Ukraine border last week, lawyers and bankers in Texas and Moscow worked feverishly to finish a $435 million M&A deal between Houston-based Fieldwood Energy and Moscow-headquartered Lukoil Oil Co. Energy lawyers familiar with the transaction say Lukoil’s acquisition of Fieldwood’s assets in the Gulf of Mexico, which closed last Friday with zero fanfare and no headlines",
+  "source": "The Texas Lawbook",
+  "url": "https://texaslawbook.net/texas-lawyers-in-moscow-face-dilemma"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Соглашение ЛУКОЙЛа о покупке 50% «Блока 4» — 5 июля 2021: $435 млн плюс расходы 2021 года на дату закрытия; покупка холдинговой компании, владеющей оператором",
+  "quote": "Москва. 5 июля. INTERFAX.RU - \"ЛУКОЙЛ\" заключил соглашение о приобретении 50%-ной операторской доли участия в проекте Блок 4 в Мексике путем покупки холдинговой компании, владеющей компанией-оператором. Сумма сделки составляет $435 млн плюс фактически понесенные в 2021 году расходы по состоянию на дату закрытия сделки, сообщает \"ЛУКОЙЛ\".",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/business/776322"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Президент ЛУКОЙЛа Вагит Алекперов в 2021 году о покупке: Мексика — стратегический регион, проект с подтвержденной ресурсной базой, ЛУКОЙЛ — оператор",
+  "quote": "Новый проект, в котором мы будем оператором, отличается значительной подтвержденной ресурсной базой, существенным добычным потенциалом и органично дополняет уже имеющийся у нас портфель проектов в Мексиканском заливе\", - приводятся в сообщении слова президента \"ЛУКОЙЛа\" Вагита Алекперова.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/business/776322",
+  "speech": "Новый проект, в котором мы будем оператором, отличается значительной подтвержденной ресурсной базой, существенным добычным потенциалом и органично дополняет уже имеющийся у нас портфель проектов в Мексиканском заливе"
+ },
+ {
+  "field": "eco.context",
+  "fact": "7 февраля 2022: CNH Мексики одобрила передачу корпоративного контроля над Fieldwood Energy E&P Mexico в пользу Lukoil International Upstream Holding; покупка шла через Fieldwood Mexico B.V.",
+  "quote": "Национальная комиссия по углеводородам Мексики (CNH) одобрила передачу корпоративного контроля и косвенного управления Fieldwood Energy E&P Mexico в пользу Lukoil International Upstream Holding. … \"ЛУКОЙЛ\" в июле 2021 года заключил соглашение о приобретении 50%-ной операторской доли участия в проекте \"Блок 4\" в Мексике путем покупки Fieldwood Mexico B.V.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/business/820630"
+ },
+ {
+  "field": "eco.target_fin",
+  "fact": "Блок 4: два участка, 58 кв. км, 42 км от берега, глубина моря 30–45 м; извлекаемые запасы 564 млн барр. н. э., более 80% — нефть; три фазы, пик добычи более 115 тыс. барр. н. э. в сутки; СРП 2016 года на 25 лет с продлением до 10 лет",
+  "quote": "В пределах участков расположены два нефтяных месторождения Ichalkil и Pokoch с извлекаемыми запасами углеводородов 564 млн барр. н.э., из которых более 80% - нефть. Проект реализуется в три фазы с ожидаемой максимальной суточной добычей в объеме более 115 тыс. барр. н.э. Работы ведутся на условиях соглашения о разделе продукции, подписанного в 2016 году сроком на 25 лет с возможностью продления на срок до десяти лет.",
+  "source": "Интерфакс",
+  "url": "https://www.interfax.ru/business/820630"
+ },
+ {
+  "field": "eco.context",
+  "fact": "В 2021 году долю продавала Fieldwood Energy LLC (Хьюстон), вошедшая в банкротство в 2020; ЛУКОЙЛ покупал ее холдинговую компанию",
+  "quote": "PJSC Lukoil agreed to acquire the 50% operator interest in the Area 4 project offshore Mexico owned by Fieldwood Energy LLC, Houston, which entered bankruptcy in 2020. The Russian company will acquire Fieldwood’s holding company in a transaction valued at $435 million plus expenditures incurred in 2021 as of the transaction completion date",
+  "source": "Oil & Gas Journal",
+  "url": "https://www.ogj.com/general-interest/companies/article/14206497/lufieldwoodkoil-to-acquire-interest-operatorship-of-offshore-mexico-asset-from-fieldwood"
+ },
+ {
+  "field": "law.adv",
+  "fact": "Консультант по сделке 2021–2022 годов (покупка ЛУКОЙЛом, НЕ продажа 2026): Akin Gump консультировала ЛУКОЙЛ; команду вели партнер московского офиса Наталья Баратянц и партнер в Хьюстоне Дэвид Суини",
+  "quote": "A team from Akin Gump advised LUKOIL on the transaction … The cross-office Akin Gump team advising LUKOIL was led by Moscow office partner in charge Natalia Baratiants and Houston partner David Sweeney .",
+  "source": "CCBJ (пресс-релиз Akin Gump)",
+  "url": "https://ccbjournal.com/news/akin-gump-advises-lukoil-in-435-million-gulf-of-mexico-project"
+ }
+]
