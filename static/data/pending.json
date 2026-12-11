@@ -688,6 +688,70 @@
    "shown_hash": "a4312fc54fe7.8c0968",
    "post_draft_sent": true,
    "post_preview": "<b>«Сетново» купило лесозаготовителя «Кириши Леспром»</b>\n\n<b>Покупатель:</b> Сетново — лесопильный завод в поселке Неболчи Новгородской области, до 2022 года принадлежал Stora Enso.\n<b>Продавец:</b> Юрий Беленький\n<b>Предмет:</b> 100% долей в ООО «Кириши Леспром»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Лесопром\n\n<b>Источник:</b> <a href=\"https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj\">Деловой Петербург</a>\nЕще 2 источника — в карточке сделки\n\n#промышленность #лесопром #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g5a625326\">карточке сделки</a>"
+  },
+  {
+   "id": "g9f87ccde",
+   "date": "2026-12-11",
+   "title": "Chevron купил долю «ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+   "ind": "Нефть и газ",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9182545"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "«ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "Российская компания «ЛУКОЙЛ» продал долю в проекте «Западная Курна — 2» в Ираке американской Сhevron. Об этом сообщил журналистам сооснователь Лукойла Вагит Алекперов.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9182545"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Chevron",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9182545"
+     }
+    ],
+    "target": [
+     {
+      "value": "«ЛУКОЙЛа» в проекте «Западная Курна — 2»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9182545"
+     }
+    ]
+   },
+   "buyer": "gfdac4593",
+   "pending_since": "2026-12-11T11:28:27+00:00"
   }
  ]
 }
