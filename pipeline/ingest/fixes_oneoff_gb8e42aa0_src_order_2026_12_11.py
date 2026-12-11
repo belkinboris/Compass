@@ -14,7 +14,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PENDING = os.path.join(HERE, '..', '..', 'static', 'data', 'pending.json')
-URL = 'https://www.kommersant.ru/doc/9167503'
+# 11 декабря 2026, вечер: сделка закрыта — первым идет «Коммерсантъ» о закрытии (второе чтение:
+# пост «купила» ссылался на заметку о переговорах). Заметка от 9 декабря остается в списке.
+URL = 'https://www.kommersant.ru/doc/9182819'
 
 
 def main(write):
