@@ -756,6 +756,48 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://www.fontanka.ru/2026/12/11/76827575/::g9f87ccde",
+   "candidate_id": "g9f87ccde",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d38918502",
+    "title": "«ЛУКОЙЛ» продал свою долю в иракском проекте «Западная Курна — 2» компании Chevron",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/11/76827575/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:fontanka.ru",
+       "https://www.fontanka.ru/2026/12/11/76827575/"
+      ]
+     }
+    ],
+    "buyer_name": "Chevron",
+    "asset": "своя доля в иракском проекте «Западная Курна — 2»",
+    "seller": "«ЛУКОЙЛ»",
+    "parsed_parties": {
+     "buyer": "Chevron",
+     "asset": "своя доля в иракском проекте «Западная Курна — 2»",
+     "seller": "«ЛУКОЙЛ»"
+    },
+    "ind": "Нефть и газ",
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
