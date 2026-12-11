@@ -12875,7 +12875,10 @@ def test_post_draft_is_caught_up_when_the_site_showed_only_the_card():
     from datetime import datetime, timedelta, timezone
     import send_drafts
     now = datetime(2026, 11, 17, 9, 0, tzinfo=timezone.utc)
-    fresh = {"id": "g1", "date": "2026-11-10", "title": "A купил B", "from_ingest": True}
+    # дата сделки — от сегодняшнего дня: свежесть (30 дней) считается по часам машины, и
+    # вписанное «2026-11-10» 11 декабря 2026 перестало быть свежим — тест упал сам собой
+    fresh = {"id": "g1", "date": (datetime.now(timezone.utc) - timedelta(days=3)).date().isoformat(),
+             "title": "A купил B", "from_ingest": True}
     old = (now - timedelta(minutes=10)).replace(tzinfo=None).isoformat()
     just = (now - timedelta(seconds=30)).replace(tzinfo=None).isoformat()
     assert send_drafts.post_missing({"shown_at": old}, fresh, now) is True
