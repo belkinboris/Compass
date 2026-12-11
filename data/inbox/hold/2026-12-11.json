@@ -1,0 +1,519 @@
+{
+ "made": "2026-12-11",
+ "drafts": [
+  {
+   "draft_id": "d87997258",
+   "title": "Егорьевскую колбасно-гастрономическую фабрику могут продать за 1,8–3 млрд рублей",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9168560"
+    ]
+   ],
+   "sum": "3 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Активы Егорьевской колбасно-гастрономической фабрики (ЕКГФ) готовятся к продаже, рассказали два источника “Ъ” на инвестиционном рынке. Один из них говорит, что о покупке бизнеса уже договорилась ГК «Дамате».",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9168560"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb8e42aa0 (общие редкие слова: колбас, рублей) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d30794308",
+   "title": "Semafor: владелец UFC и WWE обсуждал покупку «Формулы-1»",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9168554"
+    ]
+   ],
+   "sum": "$28 млрд",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Компания TKO, владеющая Абсолютным бойцовским чемпионатом (UFC) и рестлинг-промоушеном WWE, провела предварительные переговоры о приобретении «Формулы-1» стоимостью $28 млрд. Об этом сообщает Semafor со ссылкой на источники.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9168554"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d14236945",
+   "title": "«Ренессанс страхование» начала погашение первой части выкупленных акций",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/10/1419614-renessans-strahovanie"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Страхование",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d69845723",
+   "title": "Трамп попросил Путина не передавать во временное управление активы Coca-Cola",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/business/articles/2026/12/11/1419911-vremennoe-upravlenie-aktivi-coca-cola"
+    ]
+   ],
+   "sum": null,
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d18742992",
+   "title": "BNY запланировал продать бумаги «Газпрома», ВТБ, «Норникеля» и «Полюса»",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Подписана",
+   "events": [
+    {
+     "kind": "signed",
+     "date": "2026-12-11",
+     "title": "Документы подписаны",
+     "note": "The Bank of New York Mellon (BNY) заключил договоры о продаже акций российских эмитентов, лежащих в основе депозитарных расписок (АДР).",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d26609927",
+   "title": "Grupo Carso купила у LUKOIL International 100% акций Fieldwood Mexico за $600 млн",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1134901"
+    ]
+   ],
+   "sum": "$600 млн",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "Мексиканский конгломерат Grupo Carso, контролируемый магнатом Карлосом Слимом, купил у LUKOIL International 100% акций Fieldwood Mexico, сообщила Grupo Carso.",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1134901"
+     ]
+    }
+   ],
+   "buyer_name": "Grupo Carso",
+   "asset": "Fieldwood Mexico",
+   "seller": "LUKOIL International",
+   "parsed_parties": {
+    "buyer": "Grupo Carso",
+    "asset": "Fieldwood Mexico",
+    "seller": "LUKOIL International"
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84056176",
+   "title": "Mediawan обсуждает слияние с Lionsgate",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/mediawan-predlozhila-2-mlrd-za-sliyanie-s-lionsgate-89379.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Сделка может объединить европейские и американские активы",
+     "source": [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/mediawan-predlozhila-2-mlrd-za-sliyanie-s-lionsgate-89379.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d18760460",
+   "title": "В Лондоне продали немецкую рукопись «Книга чудес» XVI века за $4,6 млн",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2217431/2026-12-11/v-londone-prodali-nemetckuiu-rukopis-kniga-chudes-xvi-veka-za-46-mln"
+    ]
+   ],
+   "sum": "$4,6 млн",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "Германская рукопись XVI века, известная как «Книга чудес» (Augsburger Wunderzeichenbuch), продана на аукционе Christie’s в Лондоне за £3,57 млн (около $4,61 млн). Об этом свидетельствуют данные торгов, опубликованные на сайте аукционного дома. Фолиант стал…",
+     "source": [
+      "web:iz.ru",
+      "https://iz.ru/2217431/2026-12-11/v-londone-prodali-nemetckuiu-rukopis-kniga-chudes-xvi-veka-za-46-mln"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "немецкая рукопись «Книга чудес» XVI века",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "немецкая рукопись «Книга чудес» XVI века",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d07160947",
+   "title": "Мошенники начали размещать объявления о продаже билетов на балет «Щелкунчик»",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261211/moshenniki-875944994.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d41884063",
+   "title": "«Кристалл» одобрил передачу 50% доли завода в залог ФНС для разморозки счетов",
+   "date": "2026-12-09",
+   "src": [
+    [
+     "web:pravo.ru",
+     "https://pravo.ru/news/267167/"
+    ]
+   ],
+   "sum": "505,5 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67214388",
+   "title": "Владелица Finn Flare готова продать 50% компании",
+   "date": "2026-12-10",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/vladelica-finn-flare-gotova-prodat-50-kompanii/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d36588114",
+   "title": "Парень купил подарок кошке и испортил праздник всей семье",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/11/paren-kupil-podarok-koshke-i-isportil-prazdnik-vsey-semie/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/11/paren-kupil-podarok-koshke-i-isportil-prazdnik-vsey-semie/"
+     ]
+    }
+   ],
+   "buyer_name": "Парень",
+   "asset": "подарок кошке и испортил праздник всей семье",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Парень",
+    "asset": "подарок кошке и испортил праздник всей семье",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d44902585",
+   "title": "Finn Flare ищет стратегического инвестора на фоне финансовых проблем 🟡 Статус сделки: поиск инвестора. Объект сделки Finn Flare — российский fashion-бизнес по производству и продаже одежды под брендом",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7685"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Владелица Finn Flare готова продать 50% компании» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d81351715",
+   "title": "От Кубани до Шампани. Какое игристое купить к Новому году: большой обзор от 600 рублей до 40 тысяч за бутылку",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/food/2026/12/11/76821287/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "resolved": [
+  {
+   "key": "https://1prime.ru/20261210/plate-875914472.html::g8aebdb28",
+   "candidate_id": "g8aebdb28",
+   "verdict": "same_fact",
+   "reasoning": "Та же аукционная продажа платья принцессы Дианы, что и в кандидате; сам кандидат снят из очереди как не сделка (предмет коллекционирования, российской стороны нет), нового факта для базы нет."
+  },
+  {
+   "key": "https://t.me/alumnipartnerslawfirm/2923::gmru-vim-poklonka",
+   "candidate_id": "gmru-vim-poklonka",
+   "verdict": "enrich",
+   "reasoning": "Сообщение юрфирмы ALUMNI Partners о той же закрытой покупке «Поклонки плейс» фондом «ВИМ Недвижимость»: событие то же, новый факт один — юридический консультант покупателя и состав его команды.",
+   "field_fixes": [
+    {
+     "field": "src",
+     "new": [
+      "ALUMNI Partners (Telegram)",
+      "https://t.me/alumnipartnerslawfirm/2923"
+     ],
+     "quote": "Ключевыми участниками команды ALUMNI Partners выступили партнер Рустам Алиев и советник Дмитрий Ильин",
+     "why": "источник сведений о консультанте покупателя"
+    }
+   ]
+  }
+ ]
+}

@@ -208659,6 +208659,10 @@
     [
      "Ведомости",
      "https://www.vedomosti.ru/realty/articles/2026/12/01/1416881-kompaniya-vim-sberezheniya"
+    ],
+    [
+     "ALUMNI Partners (Telegram)",
+     "https://t.me/alumnipartnerslawfirm/2923"
     ]
    ],
    "from_ingest": true,
@@ -208681,6 +208685,11 @@
       "Консультант сделки",
       "NF Group",
       "Названа консультантом сделки; чью сторону вела, источники не говорят. Источник: https://www.vedomosti.ru/realty/articles/2026/12/01/1416881-kompaniya-vim-sberezheniya"
+     ],
+     [
+      "Юридический консультант покупателя (ЗПИФ «ВИМ Недвижимость»)",
+      "ALUMNI Partners",
+      "Готовила и согласовывала документы сделки, участвовала в переговорах с командой продавца. Команда: партнер Рустам Алиев и советник Дмитрий Ильин (по сообщению фирмы). Источник: https://t.me/alumnipartnerslawfirm/2923"
      ]
     ],
     "terms": "—"
@@ -208864,6 +208873,25 @@
      "url": "https://www.vedomosti.ru/realty/articles/2026/12/01/1416881-kompaniya-vim-sberezheniya",
      "by": "reread_2026_12_03_a_oneoff",
      "date": "2026-12-03"
+    },
+    {
+     "field": "law.adv",
+     "new": [
+      [
+       "Консультант сделки",
+       "NF Group",
+       "Названа консультантом сделки; чью сторону вела, источники не говорят. Источник: https://www.vedomosti.ru/realty/articles/2026/12/01/1416881-kompaniya-vim-sberezheniya"
+      ],
+      [
+       "Юридический консультант покупателя (ЗПИФ «ВИМ Недвижимость»)",
+       "ALUMNI Partners",
+       "Готовила и согласовывала документы сделки, участвовала в переговорах с командой продавца. Команда: партнер Рустам Алиев и советник Дмитрий Ильин (по сообщению фирмы). Источник: https://t.me/alumnipartnerslawfirm/2923"
+      ]
+     ],
+     "quote": "ALUMNI Partners выступила юридическим консультантом ЗПИКФ «ВИМ Недвижимость» под управлением УК «ВИМ Сбережения» в сделке по приобретению делового квартала «Поклонка Плейс»",
+     "url": "https://t.me/alumnipartnerslawfirm/2923",
+     "by": "fixes_oneoff_gmru_vim_poklonka_alumni_2026_12_11",
+     "date": "2026-12-11"
     }
    ],
    "accepted_notes": {
@@ -344071,6 +344099,16 @@
      "source": [
       "Ведомости",
       "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+     ],
+     "sources": [
+      [
+       "Ведомости",
+       "https://www.vedomosti.ru/realty/articles/2026/12/09/1419108-gruppa-lsr-priobrela-zdanie-minmontazhspetsstroya"
+      ],
+      [
+       "РИА Недвижимость",
+       "https://realty.ria.ru/20261209/zdanie-2137149473.html"
+      ]
      ]
     }
    ],
