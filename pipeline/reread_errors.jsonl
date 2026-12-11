@@ -5327,3 +5327,19 @@
 {"id": "g511a2f75", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "9731151925", "tag": "r1211a"}
 {"id": "g8af13b96", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "7707411150", "tag": "r1211a"}
 {"id": "gedd90fbf", "field": "profile.inn", "class": "profile_wrong_inn", "was": "ИНН не установлен", "now": "7713282047", "tag": "r1211a"}
+{"id": "g15e1807a", "field": "title", "class": "title_standard", "was": "«Экспанта» купила 15% ИТ-компании «Ирактис»", "now": "«Экспанта» купила 15% «Ирактиса»", "tag": "r1211b"}
+{"id": "g15e1807a", "field": "date", "class": "wrong_date", "was": "2026", "now": "2026-07-07 (ЕГРЮЛ)", "tag": "r1211b"}
+{"id": "g15e1807a", "field": "seller", "class": "wrong_seller", "was": "пусто", "now": "Роман Третьяков и Иван Машинцев (ЕГРЮЛ: доли 50% → 42,5%)", "tag": "r1211b"}
+{"id": "g15e1807a", "field": "eco.rationale", "class": "language", "was": "По словам Измайлова", "now": "По словам управляющего директора «Экспанты» Ильи Измайлова", "tag": "r1211b"}
+{"id": "g15e1807a", "field": "eco.target_fin", "class": "other", "was": "год основания и реестр ПО в «Показателях»", "now": "перенесено в «Контекст»", "tag": "r1211b"}
+{"id": "g15e1807a", "field": "events.0.note", "class": "unsupported_claim", "was": "Механизм сделки и сумма не раскрыты", "now": "по ЕГРЮЛ 15% от основателей", "tag": "r1211b"}
+{"id": "g6fe89f91", "field": "law.struct", "class": "other", "was": "рост доли в ноябре 2024 года в «Как устроена сделка»", "now": "перенесено в «Контекст»", "tag": "r1211b"}
+{"id": "g6fe89f91", "field": "eco.context", "class": "other", "was": "—", "now": "+ 29.11.2026 наблюдение в деле о банкротстве ООО «Автостэлс» (ЕГРЮЛ)", "tag": "r1211b"}
+{"id": "g4d2a7b61", "field": "eco.share", "class": "wrong_share", "was": "—", "now": "50% доли в ООО «Каширская ГРЭС»", "tag": "r1211b"}
+{"id": "g4d2a7b61", "field": "title", "class": "title_standard", "was": "«Интер РАО» купила у «НордЭнергоГрупп» 50% «Каширской ГРЭС»", "now": "«Интер РАО» купил 50% «Каширской ГРЭС»", "tag": "r1211b"}
+{"id": "g4d2a7b61", "field": "law.struct", "class": "other", "was": "99,99% / 0,01%", "now": "99,999% / 0,001% (ЕГРЮЛ)", "tag": "r1211b"}
+{"id": "g5e31a7f2", "field": "seller", "class": "wrong_seller", "was": "Александр Егоров", "now": "пусто (ЕГРЮЛ: доли всех участников уменьшились в одной пропорции)", "tag": "r1211b"}
+{"id": "g5e31a7f2", "field": "eco.share", "class": "wrong_share", "was": "40% «Рексофта»; у Александра Егорова и менеджмента осталось больше половины бизнеса.", "now": "20% доли в ООО «Группа Рексофт»", "tag": "r1211b"}
+{"id": "g5e31a7f2", "field": "date", "class": "wrong_date", "was": "2022", "now": "2022-08-03 (ЕГРЮЛ)", "tag": "r1211b"}
+{"id": "g5e31a7f2", "field": "eco.rationale", "class": "unsupported_claim", "was": "цель «собрать крупнейшего…» приписана Батехину", "now": "слова Батехина и цель соглашения сторон раздельно", "tag": "r1211b"}
+{"id": "g5e31a7f2", "field": "eco.sum", "class": "other", "was": "—", "now": "Не раскрыта", "tag": "r1211b"}
