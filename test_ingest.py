@@ -13443,6 +13443,18 @@ def test_prose_gate_sees_english_numbers_before_units_but_not_names():
     assert "800" not in nums
 
 
+def test_prose_gate_sees_numbers_before_lowercase_foreign_words():
+    """11 декабря 2026, ЛУКОЙЛ / Fieldwood Mexico: сумма сделки стояла только в
+    испанском сообщении покупателя бирже («US$600 Millones», «12 meses»,
+    «19 de enero de 2026», «2025 la producción») — проверка ее не видела и
+    называла «числом вне цитат». Именем считается только слово с заглавной."""
+    import prose_gate
+    nums = prose_gate._numbers("US$600 Millones de Dólares, U$75 millones en 12 meses; a 19 de enero de 2026. "
+                               "Al cierre de 2025 la producción; 30 a 45 metros; 800 Degrees")
+    assert {"600", "75", "12", "19", "2026", "2025", "30", "45"} <= nums
+    assert "800" not in nums
+
+
 def test_date_check_accepts_digits_and_english_but_not_other_days():
     """26 ноября 2026: даты из реестра («2026-07-07»), с нулем («02 декабря»),
     цифрами («02.12.2025») и из английских отчетов («31 May», «August 3») не
