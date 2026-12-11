@@ -1,0 +1,312 @@
+[
+ {
+  "field": "seller",
+  "fact": "Продавец — The Bank of New York Mellon (BNY), депозитарий прекращенных программ расписок российских эмитентов; продает акции, лежащие в основе расписок",
+  "quote": "The Bank of New York Mellon (“BNY”), as depositary for the following terminated Depositary Receipt (“DR”) programs of Russian-incorporated issuers, recently entered into definitive agreements to sell the shares underlying each of these terminated DR programs",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "seller",
+  "fact": "BNY заключил договоры о продаже акций российских эмитентов, лежащих в основе депозитарных расписок",
+  "quote": "The Bank of New York Mellon (BNY) заключил договоры о продаже акций российских эмитентов, лежащих в основе депозитарных расписок (АДР).",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "date",
+  "fact": "Сообщение BNY клиентам появилось на сайте депозитария 3 декабря 2026; дата самих соглашений не названа («recently»)",
+  "quote": "Такое сообщение для клиентов появилось на сайте депозитария банка 3 декабря, обратили внимание «РБК Инвестиции».",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "date",
+  "fact": "Frank Media: сообщение депозитария от 3 декабря 2026 года, соглашения по 30 прекращенным программам",
+  "quote": "Об этом пишут «РБК инвестиции» со ссылкой на сообщение депозитария от 3 декабря 2026 года. Он заключил соглашения о продаже акций, лежащих в основе 30 прекращенных программ расписок.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "status",
+  "fact": "Соглашения окончательные (definitive agreements) подписаны; сделки не закрыты",
+  "quote": "recently entered into definitive agreements to sell the shares underlying each of these terminated DR programs",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "status",
+  "fact": "Пока заключены договоры, сделки не завершены",
+  "quote": "Пока речь идет лишь о заключении договоров, а не о завершении сделок.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "status",
+  "fact": "BNY обещает сообщать о ходе продаж; дата начала выплат не раскрыта",
+  "quote": "Цена продажи, сумма выплаты на одну расписку и дата начала выплат пока не раскрыты. || «BNY будет информировать о ходе этих продаж по мере возможности», — резюмировали в депозитарии.",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731",
+  "speech": "BNY будет информировать о ходе этих продаж по мере возможности"
+ },
+ {
+  "field": "target",
+  "fact": "Полный перечень из уведомления BNY (30 программ, 15 наименований эмитентов): «Черкизово» (144A, Reg S), «Энел Россия» (Reg S), ФСК (144A, Reg S), «Газпром» (2), «Газпром нефть», «Интер РАО» (144A, Reg S), «Мосэнерго» (3), «Норникель», ПИК (144A, Reg S), «Полюс» (3), Приморское морское пароходство, «Россети» (обыкн. и прив., 144A и Reg S — 4), «Русгидро» (2), «Сургутнефтегаз» (обыкн. и прив.), ВТБ (144A, Reg S); с CUSIP и ISIN базовых акций",
+  "quote": "The Bank of New York Mellon (“BNY”), as depositary for the following terminated Depositary Receipt (“DR”) programs of Russian-incorporated issuers, recently entered into definitive agreements to sell the shares underlying each of these terminated DR programs in accordance with the terms of each of the relevant Deposit Agreement(s) and pursuant to OFAC authorization: DR Name - CUSIP - Underlying ISIN - PJSC Cherkizovo Group – Rule 144A 164145104 RU000A0JL4R1 - PJSC Cherkizovo Group – Reg S 164145203 RU000A0JL4R1 - Enel Russia – Reg S 29268L109 RU000A0F5UN3 - Federal Grid Company – Rule 144A 313354102 RU000A0JPNN9 - Federal Grid Company – Reg S 313354201 RU000A0JPNN9 - PJSC Gazprom 368287207 RU0007661625 - PJSC Gazprom – Rule 144A 368287108 RU0007661625 - Gazprom Neft PJSC 36829G107 RU0009062467 PJSC - Inter RAO UES – Rule 144A 48335N105 RU000A0JPNM1 PJSC - Inter RAO UES – Reg S 45835N204 RU000A0JPNM1 - Mosenergo 037376308 RU0008958863 Mosenergo – Rule 144A 61954Q100 RU0008958863 - Mosenergo – Reg S 61954Q209 RU0008958863 - PJSC MMC Norilsk Nickel 55315J102 RU0007288411 - PJSC PIK Group – Rule 144A 69338N107 RU000A0JP7J7 - PJSC PIK Group – Reg S 69338N206 RU000A0JP7J7 - PJSC Polyus 73181P102 RU000A0JNAA8 - PJSC Polyus – Rule 144A 73181M109 RU000A0JNAA8 - PJSC Polyus – Reg S 73181M117 RU000A0JNAA8 - Primorsk Shipping Corporation 741625107 RU0009084487 - PJSC Rosseti – Rule 144A - Ordinary 69343X108 RU000A0JPNN9 - PJSC Rosseti – Reg S - Ordinary 69343X207 RU000A0JPNN9 - PJSC Rosseti – Rule 144A - Preferred 69343X306 RU000A0JPNN9 - PJSC Rosseti – Reg S - Preferred 69343X405 RU000A0JPNN9 - RusHydro 782183404 RU000A0JPKH7 - RusHydro – Rule 144A 782183503 RU000A0JPKH7 - Surgutneftegas PJSC - Common 868861204 RU0008926258 - Surgutneftegas PJSC – Preferred 868861105 RU0009029524 - JSC VTB Bank – Rule 144A 46630Q103 RU000A0JP5V6 JSC - VTB Bank – Reg S 46630Q202 RU000A0JP5V6",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "target",
+  "fact": "30 выпусков расписок; названы «Газпром», «Газпром нефть», «Норникель», «Полюс», «Сургутнефтегаз», ВТБ, «Интер РАО», «Черкизово», «Россети», «РусГидро»",
+  "quote": "Всего в уведомлении перечислены 30 выпусков, включая расписки на акции «Газпрома», «Газпром нефти», «Норникеля», «Полюса», «Сургутнефтегаза», ВТБ, «Интер РАО», «Черкизово», «Россетей», «РусГидро».",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "target",
+  "fact": "Перечень по Frank Media: «Газпром», «Газпром нефть», «Норникель», «Полюс», «Сургутнефтегаз», ВТБ, «Интер РАО», «Черкизово», «Россети», «Русгидро»",
+  "quote": "В перечень вошли бумаги «Газпрома», «Газпром нефти», «Норникеля», «Полюса», «Сургутнефтегаза», ВТБ, «Интер РАО», «Черкизово», «Россетей» и «Русгидро».",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "target",
+  "fact": "В перечне также ПИК (по пересказу уведомления)",
+  "quote": "В перечень вошли бумаги Газпрома, Норникеля, Полюса, ВТБ, Черкизово, Интер РАО, ПИК, РусГидро, Сургутнефтегаза и других компаний.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1384409.php"
+ },
+ {
+  "field": "buyer",
+  "fact": "Покупатель не раскрыт",
+  "quote": "Информация о покупателе также не раскрывается.",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "sum",
+  "fact": "Цена сделки, выплата на одну расписку и покупатель не раскрыты",
+  "quote": "Цена сделки, размер выплаты на одну расписку и имя покупателя пока не раскрываются.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.share",
+  "fact": "Число продаваемых акций и доли в капитале эмитентов не раскрыты; предмет — акции, лежащие в основе каждой из 30 прекращенных программ",
+  "quote": "to sell the shares underlying each of these terminated DR programs",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "eco.val",
+  "fact": "Оценка замгендиректора «Финама» Дмитрия Леснова: стоимость пакета — несколько сотен миллиардов рублей (оценка эксперта, не цена сделки)",
+  "quote": "Заместитель гендиректора «Финама» Дмитрий Леснов уверен, что внебиржевая сделка на котировки не повлияет, поскольку права переходят напрямую, минуя биржевой стакан. Стоимость пакета, по его оценке, может составлять несколько сотен миллиардов рублей.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.val",
+  "fact": "Ожидаемый дисконт — до 70% (оценка юриста АБ NSP Глеба Бойко; не условие сделки)",
+  "quote": "Юрист адвокатского бюро NSP Глеб Бойко также оценивает возможный дисконт в 70%",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.val",
+  "fact": "Пересказ РБК: стоимость пакетов — несколько сотен млрд руб., дисконт может достигать 70% (оценки экспертов)",
+  "quote": "По оценкам экспертов, стоимость реализуемых пакетов может составлять несколько сотен миллиардов рублей, а дисконт при продаже достигать 70%.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1386193.php"
+ },
+ {
+  "field": "eco.val",
+  "fact": "Эксперты ждут дисконт до 70% к цене на Мосбирже, как у JPMorgan летом",
+  "quote": "Эксперты ждут повторения сценария летней продажи акций «Сбера» и «Роснефти» от JPMorgan с дисконтом до 70% к цене на Мосбирже",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.fin",
+  "fact": "После закрытия расчетов BNY распределит выручку между держателями расписок за вычетом комиссий и расходов",
+  "quote": "После закрытия расчетов BNY распределит выручку между держателями расписок за вычетом комиссий и иных расходов.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.fin",
+  "fact": "Выручка — держателям оставшихся (неконвертированных) расписок, за вычетом комиссий и расходов",
+  "quote": "После закрытия сделок BNY планирует распределить между держателями оставшихся расписок выручку от продажи акций за вычетом комиссий и иных расходов, отмечается в сообщении.",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "law.struct",
+  "fact": "Продажа по условиям депозитарных соглашений каждой программы; отдельные соглашения по каждой из прекращенных программ",
+  "quote": "in accordance with the terms of each of the relevant Deposit Agreement(s) and pursuant to OFAC authorization",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "law.struct",
+  "fact": "Сделка внебиржевая: права переходят напрямую, минуя биржевой стакан (Леснов, «Финам»)",
+  "quote": "внебиржевая сделка на котировки не повлияет, поскольку права переходят напрямую, минуя биржевой стакан",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "law.struct",
+  "fact": "Сделки — в рамках ликвидации программ расписок на основании разрешения OFAC",
+  "quote": "Сделки осуществляются в рамках ликвидации программ депозитарных расписок на основании разрешения американского регулятора OFAC.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1386193.php"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Продажа — по разрешению OFAC (pursuant to OFAC authorization)",
+  "quote": "pursuant to OFAC authorization",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/bny-liquidated-its-russia-depositary.html"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Frank Media: сделки согласованы с OFAC",
+  "quote": "Сделки согласованы с американским Управлением по контролю за иностранными активами (OFAC).",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Закрытие зависит от стандартных условий, оформления документов и регуляторных разрешений, включая согласование OFAC (пересказ уведомления BNY)",
+  "quote": "Закрытие сделок зависит от выполнения стандартных условий, оформления документов и получения необходимых регуляторных разрешений, включая согласование OFAC.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1384409.php"
+ },
+ {
+  "field": "law.appr",
+  "fact": "То же у Т-Инвестиций: завершение зависит от регуляторных разрешений, в том числе OFAC",
+  "quote": "Завершение продажи зависит от выполнения стандартных условий, оформления документов и получения необходимых регуляторных разрешений, в том числе согласования Управления по контролю за иностранными активами Минфина США (OFAC).",
+  "source": "Т-Инвестиции (на elitetrader.ru)",
+  "url": "https://elitetrader.ru/792583-bank-of-new-york-mellon-prodast-akcii-rossijskih-kompanij-lezhavshie-v-osnove-depozitarnyh-raspisok.html"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Юрист NSP Глеб Бойко: нужны разрешения не только американских, но и российских регуляторов (мнение юриста, получены ли — не сказано)",
+  "quote": "напоминает, что для продажи потребуются разрешения не только американских, но и российских регуляторов",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Ирина Ротачкова (BGP Litigation): сделка стала возможной после конца программы конвертации (до 20 сентября 2024) и получения лицензии OFAC",
+  "quote": "По оценке руководителя направления разблокировки активов BGP Litigation Ирины Ротачковой, сделка стала возможной после завершения программы конвертации, которая работала до 20 сентября 2024 года, и получения лицензии OFAC.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Ротачкова: вывод акций на российские торги ограничен, нужно отдельное одобрение Банка России",
+  "quote": "Ротачкова добавляет, что вывод акций на российские торги ограничен и потребует отдельного одобрения Банка России.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "law.appr",
+  "fact": "Для перепродажи акций на российском рынке могут понадобиться отдельные разрешения российских регуляторов, они вправе ограничить продажу",
+  "quote": "для их последующей реализации на российском рынке могут потребоваться отдельные разрешения российских регуляторов, которые вправе установить ограничения на продажу бумаг",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1386193.php"
+ },
+ {
+  "field": "law.terms",
+  "fact": "Распределение выручки зависит от применимого законодательства и последствий принудительной и автоматической конвертации расписок (пересказ уведомления BNY)",
+  "quote": "Распределение средств также будет зависеть от применимого законодательства и последствий принудительной и автоматической конвертации расписок.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1384409.php"
+ },
+ {
+  "field": "law.terms",
+  "fact": "Чистая выручка — держателям расписок за вычетом предусмотренных комиссий и расходов",
+  "quote": "После завершения сделок BNY планирует распределить чистую выручку между держателями расписок за вычетом предусмотренных комиссий и расходов.",
+  "source": "Smart-Lab",
+  "url": "https://smart-lab.ru/blog/news/1384409.php"
+ },
+ {
+  "field": "eco.rationale",
+  "fact": "BNY закрывает историю с российскими расписками; для держателей, не успевших конвертировать, — возврат части вложений",
+  "quote": "Американский The Bank of New York Mellon (BNY) закрывает многолетнюю историю с российскими депозитарными расписками || Для инвесторов, которые не успели конвертировать расписки, это шанс вернуть часть вложений, но, скорее всего, в заметно меньшем объеме.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.rationale",
+  "fact": "Базовые акции остались у депозитариев, потому что часть инвесторов не смогла конвертировать расписки из-за санкционных и инфраструктурных ограничений",
+  "quote": "из-за санкционных и инфраструктурных ограничений часть инвесторов не смогла провести конвертацию. В таких случаях базовые акции оставались у банков-депозитариев, которые теперь могут продавать их и распределять выручку между держателями расписок.",
+  "source": "Т-Инвестиции (на elitetrader.ru)",
+  "url": "https://elitetrader.ru/792583-bank-of-new-york-mellon-prodast-akcii-rossijskih-kompanij-lezhavshie-v-osnove-depozitarnyh-raspisok.html"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Прецедент: JPMorgan летом 2026 — в июне акции «Сбера» с дисконтом 70%, позднее «Роснефть» со скидкой более 56%",
+  "quote": "Опрошенные эксперты полагают, что схема повторит операции депозитария JPMorgan летом 2026 года. В июне акции «Сбера» продали с дисконтом 70% к реальной стоимости, позднее бумаги «Роснефти» ушли со скидкой более 56%.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.context",
+  "fact": "РБК: JPMorgan летом 2026 — «Сбер» с дисконтом 70%, «Роснефть» почти 60%",
+  "quote": "JPMorgan — летом 2026 года с акциями «Сбера », которые были проданы с дисконтом 70%, и акциями «Роснефти» , дисконт по которым составил почти 60%",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Программа конвертации BNY: запущена в 2022, около 20 компаний, возобновлена в 2024, операции до 20 сентября 2024",
+  "quote": "The Bank of New York Mellon в 2022 году запускал программу конвертации российских депозитарных расписок на акции, которые торговались на биржах РФ. Всего было включено около 20 компаний. В 2024 году программа была возобновлена, и транзакции можно было совершать до 20 сентября 2024 года.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Риск навеса: Олег Абелев («Риком-Траст») — отложенный фактор давления, зависит от того, разрешат ли покупателю перепродавать бумаги в России",
+  "quote": "Начальник аналитического отдела «Риком-Траст» Олег Абелев считает продажу отложенным фактором давления, итог которого зависит от того, разрешат ли покупателю перепродавать бумаги в России.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920"
+ },
+ {
+  "field": "eco.context",
+  "fact": "РБК: эксперты допускают навес предложения и давление на котировки отдельных компаний",
+  "quote": "эксперты допустили, что на российском рынке может возникнуть навес предложения, из-за чего котировки отдельных компаний могут оказаться под давлением",
+  "source": "РБК Инвестиции",
+  "url": "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Илья Жарский (Veta): частному инвестору не паниковать, следить за условиями регулятора",
+  "quote": "«Для частного инвестора это не повод паниковать или срочно продавать бумаги из списка, а повод внимательно следить за условиями регулятора», – подытожил управляющий партнер экспертной группы Veta Илья Жарский.",
+  "source": "Frank Media",
+  "url": "https://frankmedia.ru/320920",
+  "speech": "Для частного инвестора это не повод паниковать или срочно продавать бумаги из списка, а повод внимательно следить за условиями регулятора"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Закон № 114-ФЗ (апрель 2022) обязал российские компании прекратить обращение расписок за рубежом",
+  "quote": "В апреле 2022 года вступил в силу закон № 114-ФЗ, который обязал российские компании прекратить обращение депозитарных расписок на свои ценные бумаги на иностранных площадках.",
+  "source": "Т-Инвестиции (на elitetrader.ru)",
+  "url": "https://elitetrader.ru/792583-bank-of-new-york-mellon-prodast-akcii-rossijskih-kompanij-lezhavshie-v-osnove-depozitarnyh-raspisok.html"
+ },
+ {
+  "field": "eco.context",
+  "fact": "До декабря 2026 BNY не продавал ни одной российской программы, в отличие от JPMorgan (состояние на август 2026)",
+  "quote": "But as of today, BNYM did not sell any of its Russian programs, in contrast to JPM.",
+  "source": "Magenta Legal",
+  "url": "https://www.magenta.legal/en/news/ADRGDR-Conversion-for-Gazprom-and-Sberbank-Holders-Whats-Actually-Possible-Today"
+ },
+ {
+  "field": "eco.context",
+  "fact": "Параллельно: Citibank ликвидировал акции под расписками «Лукойла», разрешения в России получены; EAHCISS ждет выплату около 30% цены акций на Мосбирже",
+  "quote": "Lukoil also confirmed this transaction was allowed under the depositary receipts agreement for the Lukoil ADR program and that relevant permissions were obtained in Russia. This confirms that Citibank has liquidated the shares underlying Lukoil depositary receipts. || EAHCISS expects the cash distribution to amount to approximately 30% of the value of Lukoil shares on the MOEX (Moscow stock exchange).",
+  "source": "EAHCISS",
+  "url": "https://news.eahciss.org/2026/12/lukoil-confirmed-that-there-are-nearly.html"
+ }
+]

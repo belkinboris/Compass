@@ -758,5 +758,35 @@
   "verdict": "enrich",
   "candidate_id": "gmru-vim-poklonka",
   "day": "2026-12-11"
+ },
+ "https://tass.ru/ekonomika/28407005::pending-2": {
+  "verdict": "same_fact",
+  "candidate_id": "pending-2",
+  "day": "2026-12-11"
+ },
+ "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj::ge816c5b4": {
+  "verdict": "separate",
+  "candidate_id": "ge816c5b4",
+  "day": "2026-12-11"
+ },
+ "https://www.kommersant.ru/doc/9168617::g758cbc3f": {
+  "verdict": "enrich",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://tass.ru/ekonomika/28407005::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://1prime.ru/20261211/lukojl-875947155.html::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
+ },
+ "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/::g758cbc3f": {
+  "verdict": "same_fact",
+  "candidate_id": "g758cbc3f",
+  "day": "2026-12-11"
  }
 }

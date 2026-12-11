@@ -22,6 +22,50 @@
      "why": "источник сведений о консультанте покупателя"
     }
    ]
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28407005::pending-2",
+   "candidate_id": "pending-2",
+   "verdict": "same_fact",
+   "reasoning": "Сообщение ТАСС о том же закрытии покупки Fieldwood Mexico группой Grupo Carso у ЛУКОЙЛа, что и карточка g758cbc3f в очереди; нового факта сверх нее нет, сумма $600 млн вносится из «Коммерсанта»."
+  },
+  {
+   "key": "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj::ge816c5b4",
+   "candidate_id": "ge816c5b4",
+   "verdict": "separate",
+   "reasoning": "Разные предметы: черновик — покупка лесозаготовительного ООО «Кириши Леспром» структурами ГК «Сетново», кандидат — покупка НКО «Вестерн Юнион ДП Восток» компанией «Софтэкс». Совпало только слово «дочка» в кавычках."
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9168617::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "verdict": "enrich",
+   "reasoning": "То же закрытие сделки Grupo Carso и ЛУКОЙЛа по Fieldwood Mexico; «Коммерсант» называет сумму, которой в карточке нет.",
+   "field_fixes": [
+    {
+     "field": "sum",
+     "new": "$600 млн",
+     "quote": "Сумма составила $600 млн: $525 млн выплачены при закрытии, еще $75 млн будут перечислены через год",
+     "why": "цена сделки названа источником, в карточке суммы не было"
+    }
+   ]
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28407005::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "verdict": "same_fact",
+   "reasoning": "ТАСС пересказывает то же закрытие покупки Fieldwood Mexico группой Grupo Carso у ЛУКОЙЛа; нового сверх карточки и суммы из «Коммерсанта» нет."
+  },
+  {
+   "key": "https://1prime.ru/20261211/lukojl-875947155.html::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "verdict": "same_fact",
+   "reasoning": "ПРАЙМ сообщает о том же закрытии покупки 100% Fieldwood Mexico группой Grupo Carso у структур ЛУКОЙЛа; это то же событие, что уже стоит в карточке, детали дочитываются при сборке карточки."
+  },
+  {
+   "key": "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "verdict": "same_fact",
+   "reasoning": "АБН пересказывает то же закрытие покупки мексиканского актива ЛУКОЙЛа группой Карлоса Слима за $600 млн; нового события нет."
   }
  ]
 }

@@ -164,7 +164,7 @@
     "draft_id": "d13566390",
     "title": "«Черкизово» может купить производителя колбасы «Останкино» за 50 млрд рублей"
    },
-   "asset": "Останкинский мясоперерабатывающий комбинат",
+   "asset": "АО «Останкинский мясоперерабатывающий комбинат»",
    "seller": "Михаил Попов",
    "reviewed": "2026-12-11",
    "proofread_absorbed": {
@@ -222,70 +222,6 @@
    "post_draft_sent": true,
    "post_preview": "<b>«Черкизово» может купить Останкинский мясокомбинат</b>\n\n<b>Покупатель:</b> Черкизово — агропромышленный холдинг: производство мяса птицы, свинины, комбикормов и мясных полуфабрикатов.\n<b>Продавец:</b> Михаил Попов\n<b>Предмет:</b> Останкинский мясоперерабатывающий комбинат\n<b>Сумма:</b> 40–50 млрд ₽ (по оценке)\n<b>Статус:</b> Обсуждается\n<b>Отрасль:</b> Пищепром и напитки\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9167503\">Коммерсантъ</a>\nЕще 3 источника — в карточке сделки\n\n#потребрынок #пищепром #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gb8e42aa0\">карточке сделки</a>",
    "held": true
-  },
-  {
-   "id": "gd82b6d50",
-   "date": "2026-12-10",
-   "title": "Музей моды в Чили приобрел «платье мести» принцессы Дианы",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "ПРАЙМ",
-     "https://1prime.ru/20261210/muzej-875941949.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Музей моды в Чили",
-   "asset": "«платье мести» принцессы Дианы",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-10",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "ПРАЙМ",
-      "https://1prime.ru/20261210/muzej-875941949.html"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Музей моды в Чили",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261210/muzej-875941949.html"
-     }
-    ],
-    "target": [
-     {
-      "value": "«платье мести» принцессы Дианы",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261210/muzej-875941949.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-11T05:53:30+00:00"
   },
   {
    "id": "g758cbc3f",
@@ -349,7 +285,9 @@
      }
     ]
    },
-   "pending_since": "2026-12-11T05:53:30+00:00"
+   "pending_since": "2026-12-11T05:53:30+00:00",
+   "sum": "$600 млн",
+   "reviewed": "2026-12-11"
   },
   {
    "id": "gcce4a133",
@@ -405,16 +343,16 @@
    "pending_since": "2026-12-11T05:53:30+00:00"
   },
   {
-   "id": "gfb2198d4",
-   "date": "2026-12-10",
-   "title": "Венгерская MOL достигла договоренностей о выкупе российской доли в сербской NIS",
+   "id": "g5a625326",
+   "date": "2026-12-11",
+   "title": "Бывшая «дочка» финско-шведской Stora Enso в РФ купила «Кириши Леспром»",
    "ind": "Не определена",
    "type": "M&A",
-   "status": "Обсуждается",
+   "status": "Закрыта",
    "src": [
     [
-     "Интерфакс",
-     "https://www.interfax.ru/business/1134725"
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
     ]
    ],
    "from_ingest": true,
@@ -434,11 +372,39 @@
     "adv": [],
     "terms": "—"
    },
-   "pending_since": "2026-12-11T05:59:26+00:00",
-   "from_raw": {
-    "draft_id": "d48954977",
-    "title": "Венгерская MOL достигла договоренностей о выкупе российской доли в сербской NIS"
-   }
+   "buyer_name": "Бывшая «дочка» финско-шведской Stora Enso в РФ",
+   "asset": "«Кириши Леспром»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Бывшая «дочка» финско-шведской Stora Enso в РФ",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
+     }
+    ],
+    "target": [
+     {
+      "value": "«Кириши Леспром»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/11/bivshaja-dochka-finsko-shvedskoj"
+     }
+    ]
+   },
+   "pending_since": "2026-12-11T06:25:46+00:00"
   }
  ]
 }

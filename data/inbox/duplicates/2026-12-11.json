@@ -126,6 +126,174 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9168617::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "reason": "общие редкие слова: мексик, проект",
+   "draft": {
+    "draft_id": "d50139103",
+    "title": "Миллиардер Карлос Слимом выкупил долю «ЛУКОЙЛА» в проектах в Мексике",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9168617"
+     ]
+    ],
+    "sum": "$600 млн",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Мексиканский конгломерат Grupo Carso, контролируемый миллиардером Карлосом Слимом, завершил сделку по приобретению 100% акций Fieldwood Mexico у LUKOIL International. Сумма составила $600 млн: $525 млн выплачены при закрытии, еще $75 млн будут перечислены…",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9168617"
+      ]
+     }
+    ],
+    "buyer_name": "Миллиардер Карлос Слимом",
+    "asset": "«ЛУКОЙЛА» в проектах в Мексике",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Миллиардер Карлос Слимом",
+     "asset": "«ЛУКОЙЛА» в проектах в Мексике",
+     "seller": null
+    },
+    "ind": "Нефть и газ",
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28407005::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "reason": "общие слова заголовка: 4",
+   "draft": {
+    "draft_id": "d16327779",
+    "title": "Богатейший бизнесмен Мексики купил долю «Лукойла» в проекте в стране",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28407005"
+     ]
+    ],
+    "sum": "$600 млн",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Сумма сделки составила $600 млн",
+      "source": [
+       "web:tass.ru",
+       "https://tass.ru/ekonomika/28407005"
+      ]
+     }
+    ],
+    "buyer_name": "Богатейший бизнесмен Мексики",
+    "asset": "«Лукойла» в проекте в стране",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Богатейший бизнесмен Мексики",
+     "asset": "«Лукойла» в проекте в стране",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
+  },
+  {
+   "key": "https://1prime.ru/20261211/lukojl-875947155.html::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "reason": "по всей базе: та же сторона и редкое слово: мексик",
+   "draft": {
+    "draft_id": "d96081987",
+    "title": "Мексиканская Grupo Carso завершила покупку Fieldwood Mexico у структур «Лукойла»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261211/lukojl-875947155.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261211/lukojl-875947155.html"
+      ]
+     }
+    ],
+    "buyer_name": "Мексиканская Grupo Carso",
+    "asset": "Fieldwood Mexico",
+    "seller": "«Лукойла»",
+    "parsed_parties": {
+     "buyer": "Мексиканская Grupo Carso",
+     "asset": "Fieldwood Mexico",
+     "seller": "«Лукойла»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
+  },
+  {
+   "key": "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/::g758cbc3f",
+   "candidate_id": "g758cbc3f",
+   "reason": "по всей базе: та же сторона и редкое слово: мексик",
+   "draft": {
+    "draft_id": "d76207045",
+    "title": "Группа Карлоса Слима купила у «Лукойла» мексиканский актив за $600 млн",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/"
+     ]
+    ],
+    "sum": "$600 млн",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Мексиканская Grupo Carso миллиардера Карлоса Слима закрыла сделку по приобретению у «Лукойла» компании Fieldwood Mexico. Об этом говорится в сообщении самой группы. Общая стоимость сделки составила $600 млн. При закрытии покупатель выплатил $525 млн…",
+      "source": [
+       "web:abn.agency",
+       "https://abn.agency/2026/12/11/gruppa-karlosa-slima-kupila-u-lukojla-meksikanskij-aktiv-za-600-mln/"
+      ]
+     }
+    ],
+    "buyer_name": "Карлоса Слима",
+    "asset": "мексиканский актив",
+    "seller": "«Лукойла»",
+    "parsed_parties": {
+     "buyer": "Карлоса Слима",
+     "asset": "мексиканский актив",
+     "seller": "«Лукойла»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
