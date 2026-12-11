@@ -378,6 +378,48 @@
     "needs_review": true
    },
    "queued": "2026-12-11"
+  },
+  {
+   "key": "https://abn.agency/2026/12/11/cherkizovo-zakrylo-sdelku-po-pokupke-proizvoditelya-kolbas-ostankino/::gb8e42aa0",
+   "candidate_id": "gb8e42aa0",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d45064669",
+    "title": "«Черкизово» закрыло сделку по покупке производителя колбас «Останкино»",
+    "date": "2026-12-11",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/11/cherkizovo-zakrylo-sdelku-po-pokupke-proizvoditelya-kolbas-ostankino/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-11",
+      "title": "Сделка завершена",
+      "note": "Группа «Черкизово» завершила покупку компании «Останкино», выпускающей мясную продукцию под брендами «Папа может» и «Останкино». В рамках сделки входящее в группу ООО «ТД Черкизово» стало владельцем 100% АО УК «ОМПК», которому принадлежат производственные и…",
+      "source": [
+       "web:abn.agency",
+       "https://abn.agency/2026/12/11/cherkizovo-zakrylo-sdelku-po-pokupke-proizvoditelya-kolbas-ostankino/"
+      ]
+     }
+    ],
+    "buyer_name": "«Черкизово»",
+    "asset": "производитель колбас «Останкино»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Черкизово»",
+     "asset": "производитель колбас «Останкино»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-11"
   }
  ]
 }
