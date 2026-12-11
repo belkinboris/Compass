@@ -851,7 +851,7 @@
   {
    "id": "g348802f3",
    "date": "2026-12-11",
-   "title": "В Подмосковье продали усадьбу Гончаровых",
+   "title": "Усадьбу Гончаровых в Яропольце купил на торгах ДОМ.РФ предприниматель Борис Павлов за 168,1 млн ₽",
    "ind": "Недвижимость",
    "type": "M&A",
    "status": "Закрыта",
@@ -859,11 +859,23 @@
     [
      "РИА Недвижимость",
      "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+    ],
+    [
+     "РИА Недвижимость, «„Дом.РФ“ выставил на торги усадьбу Гончаровых под Волоколамском» (01.12.2026)",
+     "https://realty.ria.ru/20261201/jaropolets-2135064554.html"
+    ],
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/culture/1132492"
+    ],
+    [
+     "Фонтанка",
+     "https://www.fontanka.ru/2026/12/01/76802719/"
     ]
    ],
    "from_ingest": true,
    "eco": {
-    "sum": "—",
+    "sum": "168,1 млн ₽",
     "share": "—",
     "val": "—",
     "target_fin": "—",
@@ -878,7 +890,7 @@
     "adv": [],
     "terms": "—"
    },
-   "asset": "усадьба Гончаровых",
+   "asset": "Усадьба Гончаровых в селе Ярополец",
    "events": [
     {
      "kind": "closed",
@@ -894,9 +906,25 @@
    "party_evidence": {
     "target": [
      {
-      "value": "усадьба Гончаровых",
+      "value": "Усадьба Гончаровых в селе Ярополец",
       "field": "asset",
-      "method": "explicit_news_title",
+      "method": "human_review",
+      "url": "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "ДОМ.РФ",
+      "field": "seller",
+      "method": "human_review",
+      "url": "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
+     }
+    ],
+    "buyer": [
+     {
+      "value": "Борис Павлов",
+      "field": "buyer_name",
+      "method": "human_review",
       "url": "https://realty.ria.ru/20261211/jaropolets-2137803612.html"
      }
     ]
@@ -905,7 +933,14 @@
    "from_raw": {
     "draft_id": "d79371968",
     "title": "В Подмосковье продали усадьбу Гончаровых"
-   }
+   },
+   "seller": "ДОМ.РФ",
+   "buyer_name": "Борис Павлов",
+   "sum": "168,1 млн ₽",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "reviewed": "2026-12-11"
   }
  ]
 }
