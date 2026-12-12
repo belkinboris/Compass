@@ -348,6 +348,34 @@ REGISTRY += [
      "date": '2026-12-12'},
 ]
 
+# Приемка карточки ge5894f78 — 2026-12-12 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gbac7e01d', "decision": "confirmed", "inn": '7714218220',
+     "reason": 'Приемка карточки ge5894f78 (2026-12-12): юрлицо АО «Новая столица» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-12'},
+]
+
+# Приемка карточки ge5894f78 — 2026-12-12 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g3ea88d24', "decision": "confirmed", "inn": '3900036492',
+     "reason": 'Приемка карточки ge5894f78 (2026-12-12): юрлицо МКАО «Дамате» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-12'},
+]
+
+# Приемка карточки g9ee462fd — 2026-12-12 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gd6af51f8', "decision": "confirmed", "inn": '7715904744',
+     "reason": 'Приемка карточки g9ee462fd (2026-12-12): юрлицо ООО «Икселерейт» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-12'},
+]
+
+# Приемка карточки g4ac1f541 — 2026-12-12 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g61871336', "decision": "confirmed", "inn": '3459068062',
+     "reason": 'Приемка карточки g4ac1f541 (2026-12-12): юрлицо ООО «Стереотек» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-12'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
