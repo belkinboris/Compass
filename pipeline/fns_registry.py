@@ -316,6 +316,13 @@ REGISTRY += [
      "date": '2026-12-11'},
 ]
 
+# Вычитка r1212a — 2026-12-12 (pipeline/archive/2026-12/reread_r1212a.py).
+REGISTRY += [
+    {"company_id": 'gf730ca1e', "decision": "confirmed", "inn": '7708274185',
+     "reason": 'Вычитка r1212a (2026-12-12): ООО «Уайклаентс» (ОГРН 5157746100716, регистрация 27.11.2015) — юрлицо YClients по Интерфаксу 951796 и CNews; API-ФНС: участники — основатели, которых называет vc.ru, с 2018 года «Пелетино Лимитед» (как в CNews), с 27.12.2023 ООО «Компания ВК»; OpenSanctions ru-inn-7708274185 — то же общество.',
+     "date": '2026-12-12'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
