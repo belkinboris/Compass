@@ -626,240 +626,6 @@
    ]
   },
   {
-   "draft_id": "d88037168",
-   "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9148266"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент России Владимир Путин разрешил ПАО «ЛУКОЙЛ» и связанным с ним лицам выкупить у Lukoil International GmbH пакет из 133,75 тыс. акций АО «Каспийский трубопроводный консорциум-Р». Соответствующее распоряжение размещено на портале официального…",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9148266"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d27410600",
-   "title": "Путин разрешил покупку ЛУКОЙЛом акций КТК и 49% в «дочке»",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/02/12/2026/6b103862f5ac525b63457907"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "Президент Владимир Путин разрешил&nbsp;ЛУКОЙЛу и подконтрольным ему компаниям приобрести 49% ООО &laquo;Лукойл-АИК&raquo; и 133 750 акций АО &laquo;Каспийский трубопроводный консорциум-Р&raquo; (КТК-Р).",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/business/02/12/2026/6b103862f5ac525b63457907"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g2d90c4d5 (общие редкие слова: покупк, разреш) — проверьте, не дубль ли",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d83396265",
-   "title": "Путин разрешил «Лукойлу» выкупить у иностранной «дочки» акции «КТК-Р»",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/02/putin-razreshil-lukojlu-vikupit"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d49700680",
-   "title": "Путин разрешил «Лукойлу» приобрести всю долю своей зарубежной «дочки» в КТК",
-   "date": "2026-12-02",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261202/putin-2135636820.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-02",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261202/putin-2135636820.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d64992779",
-   "title": "Силуанов: государство в 2027 году продаст часть пакетов «Аэрофлота» и «Совкомфлота»",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-03",
-     "title": "Переговоры",
-     "note": "Государство планирует в следующем году сократить долю в «Аэрофлоте» и «Совкомфлоте» через SPO. Об этом вице-премьер — министр финансов Антон Силуанов заявил в интервью телеканалу РБК. По его словам, в «Аэрофлоте» долю снизят до 50% плюс 1 акция, в…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/03/siluanov-gosudarstvo-v-2027-godu-prodast-chast-paketov-aeroflota-i-sovkomflota/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "часть пакетов «Аэрофлота» и «Совкомфлота»",
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку g3dcf441e (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d51272458",
-   "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28379855"
-    ]
-   ],
-   "sum": "210 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Разработчик сервиса для финансовых консультантов",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Разработчик сервиса для финансовых консультантов",
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -899,45 +665,6 @@
    ]
   },
   {
-   "draft_id": "d67445912",
-   "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "Два исторических здания в Екатеринбурге, которые продавала корпорация «Дом.рф», приобрела компания бизнесмена Сергея Флеганова. Об этом говорится в тендерной документации.",
-     "source": [
-      "web:eanews.ru",
-      "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "в Екатеринбурге два исторических здания",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "в Екатеринбурге два исторических здания",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d54237724",
    "title": "Путин разрешил Global Development купить бизнес нидерландской ING",
    "date": "2026-12-07",
@@ -974,7 +701,8 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "похоже на уже описанную сделку g3691b03e (общие редкие слова: путин, разреш) — проверьте, не дубль ли"
    ]
   },
   {
@@ -1020,76 +748,6 @@
    ]
   },
   {
-   "draft_id": "d43753974",
-   "title": "Путин разрешил купить акции российской «дочки» ING Bank",
-   "date": "2026-12-08",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Согласование получено",
-   "events": [
-    {
-     "kind": "approval",
-     "date": "2026-12-08",
-     "title": "Президент разрешил сделку",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ge816c5b4 (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Путин разрешил Global Development купить бизнес нидерландско» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d21082154",
-   "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS",
-   "date": "2026-12-10",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28405123"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d99235538",
    "title": "Венгерская MOL завершила переговоры о покупке контрольного пакета акций NIS",
    "date": "2026-12-10",
@@ -1124,50 +782,10 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "та же новость, что «Компания MOL сообщила о завершении переговоров о покупке рос» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d13628009",
-   "title": "Прочитал закон о делистинге ЛСР: кто купил после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-   "date": "2026-12-11",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1386148.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-11",
-     "title": "Сделка завершена",
-     "note": "9 декабря акции ЛСР на пике выросли на 36%, до 1 150 ₽, а 10 декабря ходили от 883 до 1 100 ₽. При этом 28 декабря собрание решает, уходить ли компании с биржи, и несогласным предложен выкуп всего по 710,2 ₽. Я разобрал закон об АО и посчитал голоса. Выкуп…",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1386148.php"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "после 6 декабря, не получит ни голоса, ни выкупа по 710 ₽",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "похоже на уже описанную сделку gdcc00e0c (общие слова заголовка: 4) — проверьте, не дубль ли"
    ]
   },
   {
@@ -1195,6 +813,62 @@
      ]
     }
    ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09761530",
+   "title": "Бывший министр обороны Бельгии сравнила закупку F-35 с покупкой игрушек",
+   "date": "2026-12-12",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261212/ministr-2137966677.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d57539021",
+   "title": "Экс-министр обороны Бельгии сравнила заказ на миллиарды евро с покупкой игрушек",
+   "date": "2026-12-12",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/12/eks-ministr-oborony-belgii-sravnila-zakaz-na-milliardy-evro-s-pokupkoy-igrushek/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
