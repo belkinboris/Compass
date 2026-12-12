@@ -550,11 +550,19 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/9168560"
+    ],
+    [
+     "Коммерсантъ, «Инвесторов приманили колбасой» (11.12.2026)",
+     "https://www.kommersant.ru/doc/9168454"
+    ],
+    [
+     "Агроинвестор",
+     "https://www.agroinvestor.ru/markets/news/46965-egorevskaya-kolbasnaya-fabrika-mozhet-byt-prodana-za-1-8-3-mlrd-rubley/"
     ]
    ],
    "from_ingest": true,
    "eco": {
-    "sum": "3 млрд ₽",
+    "sum": "1,8–3,1 млрд ₽ (по оценке)",
     "share": "—",
     "val": "—",
     "target_fin": "—",
@@ -569,7 +577,7 @@
     "adv": [],
     "terms": "—"
    },
-   "sum": "3 млрд ₽",
+   "sum": "1,8–3,1 млрд ₽ (по оценке)",
    "events": [
     {
      "kind": "negotiations",
@@ -586,19 +594,26 @@
    "from_raw": {
     "draft_id": "d87997258",
     "title": "Егорьевскую колбасно-гастрономическую фабрику могут продать за 1,8–3 млрд рублей"
-   }
+   },
+   "asset": "Егорьевская колбасная фабрика",
+   "buyer_name": "ГК «Дамате»",
+   "reviewed": "2026-12-12"
   },
   {
    "id": "g4ac1f541",
-   "date": "2026-12-11",
+   "date": "2026-12-07",
    "title": "Российский стартап «Стереотек» привлек 40 млн рублей от фонда «Лобачевский» Разработчик 5D-принтеров «Стереотек» подписал инвестиционное соглашение о привлечении 40 млн рублей от университетского венч",
    "ind": "Не определена",
    "type": "Инвестиция",
-   "status": "Обсуждается",
+   "status": "Подписана",
    "src": [
     [
      "Телеграм-канал: Русский Венчур",
      "https://t.me/rusven/7903"
+    ],
+    [
+     "Сноб",
+     "https://snob.ru/news/fond-lobachevskii-stal-investorom-tekhnologicheskoi-kompanii-stereotek/"
     ]
    ],
    "from_ingest": true,
@@ -619,13 +634,21 @@
     "terms": "—"
    },
    "sum": "40 млн ₽",
-   "asset": "Российский стартап «Стереотек»",
+   "asset": "«Стереотек»",
    "party_evidence": {
     "target": [
      {
-      "value": "Российский стартап «Стереотек»",
+      "value": "«Стереотек»",
       "field": "asset",
-      "method": "explicit_news_title",
+      "method": "human_review",
+      "url": "https://t.me/rusven/7903"
+     }
+    ],
+    "buyer": [
+     {
+      "value": "Венчурный фонд «Лобачевский»",
+      "field": "buyer_name",
+      "method": "human_review",
       "url": "https://t.me/rusven/7903"
      }
     ]
@@ -634,7 +657,10 @@
    "from_raw": {
     "draft_id": "d09739708",
     "title": "Российский стартап «Стереотек» привлек 40 млн рублей от фонда «Лобачевский» Разработчик 5D-принтеров «Стереотек» подписал инвестиционное соглашение о привлечении 40 млн рублей от университетского венч"
-   }
+   },
+   "buyer_name": "Венчурный фонд «Лобачевский»",
+   "date_basis": "signing",
+   "reviewed": "2026-12-12"
   },
   {
    "id": "g9ee462fd",
@@ -647,6 +673,14 @@
     [
      "Frank Media",
      "https://frankmedia.ru/321168"
+    ],
+    [
+     "Интерфакс (12.12.2026)",
+     "https://www.interfax.ru/russia/1135167"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9183011"
     ]
    ],
    "from_ingest": true,
@@ -687,11 +721,13 @@
     "draft_id": "d27478131",
     "title": "Оператора дата-центров IXcellerate могут передать во временное управление — «Интерфакс»"
    },
-   "no_parties": "Временное управление вводится указом Президента: собственник не меняется, покупателя и продавца нет. По сообщению источника, передача IXcellerate во временное управление пока только обсуждается."
+   "no_parties": "Временное управление вводится указом Президента: собственник не меняется, покупателя и продавца нет. По сообщению источника, передача IXcellerate во временное управление пока только обсуждается.",
+   "asset": "IXcellerate",
+   "reviewed": "2026-12-12"
   },
   {
    "id": "ga60008a8",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "title": "Суд обратил в доход государства гостиницу бывшего судьи в станице Кущевской",
    "ind": "Гостиницы и туризм",
    "type": "M&A",
@@ -700,6 +736,22 @@
     [
      "Abnews.ru",
      "https://abnews.ru/ug/news/krasnodar/2026/12/12/sud-obratil-v-dohod-gosudarstva-gostiniczu-byvshego-sudi-v-stanicze-kushhevskoj"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9182956"
+    ],
+    [
+     "Лента.ру",
+     "https://lenta.ru/news/2026/12/11/rossiyskiy-sudya-zarabatyval-v-gostinitse/"
+    ],
+    [
+     "ТАСС (в перепечатке Новости Mail)",
+     "https://news.mail.ru/society/73445747/"
+    ],
+    [
+     "Утренний Юг",
+     "https://utyug.info/new/genprokuratura-podala-isk-ob-izyatii-imushchestva-eks-sudi-kubani-77920/"
     ]
    ],
    "from_ingest": true,
@@ -719,12 +771,13 @@
     "adv": [],
     "terms": "—"
    },
-   "sum": "200 млн ₽",
    "pending_since": "2026-12-12T11:06:05+00:00",
    "from_raw": {
     "draft_id": "d41524782",
     "title": "Суд обратил в доход государства гостиницу бывшего судьи в станице Кущевской"
-   }
+   },
+   "asset": "Гостиничный комплекс «Отель на Пушкинской» в станице Кущевской",
+   "reviewed": "2026-12-12"
   }
  ]
 }
