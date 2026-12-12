@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-12"
+  },
+  {
+   "key": "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html::gb8e42aa0",
+   "candidate_id": "gb8e42aa0",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d87819721",
+    "title": "«Черкизово» купила производителя колбас и сосисок «Папа может» и «Останкино»",
+    "date": "2026-12-12",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-12",
+      "title": "Сделка завершена",
+      "note": "В состав приобретенного бизнеса вошли четыре мясоперерабатывающих завода",
+      "source": [
+       "web:sostav.ru",
+       "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html"
+      ]
+     }
+    ],
+    "buyer_name": "«Черкизово»",
+    "asset": "производитель колбас и сосисок «Папа может» и «Останкино»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Черкизово»",
+     "asset": "производитель колбас и сосисок «Папа может» и «Останкино»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-12"
   }
  ]
 }

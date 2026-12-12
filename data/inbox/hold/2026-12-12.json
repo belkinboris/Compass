@@ -1415,45 +1415,6 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "та же новость, что «Оператора дата-центров IXcellerate могут передать во временн» — второе издание, в группу не шлем"
    ]
-  },
-  {
-   "draft_id": "d65462319",
-   "title": "Россияне назвали финансовые цели на 2027 год: среди них — регулярные накопления, инвестиции и экономия на покупках",
-   "date": "2026-12-12",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/rossiyane-nazvali-finansovye-celi-na-2027-god-sredi-nih-regulyarnye-nakopleniya-investicii-i-ekonomiya-na-pokupkah/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-12",
-     "title": "Переговоры",
-     "note": "В 2027 году россияне хотят изменить подход к накоплениям и повседневным расходам, говорится в исследовании Альфа-Денег, с которым ознакомился Russian Business. Чаще всего опрошенные планируют регулярно откладывать часть дохода и быстрее достигать финансовых…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/rossiyane-nazvali-finansovye-celi-na-2027-god-sredi-nih-regulyarnye-nakopleniya-investicii-i-ekonomiya-na-pokupkah/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
