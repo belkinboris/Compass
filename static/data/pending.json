@@ -778,6 +778,197 @@
    },
    "asset": "Гостиничный комплекс «Отель на Пушкинской» в станице Кущевской",
    "reviewed": "2026-12-12"
+  },
+  {
+   "id": "g3691b03e",
+   "date": "2026-12-02",
+   "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р",
+   "ind": "Нефть и газ",
+   "type": "M&A",
+   "status": "Согласование получено",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9148266"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-02",
+     "title": "Президент разрешил сделку",
+     "note": "Президент России Владимир Путин разрешил ПАО «ЛУКОЙЛ» и связанным с ним лицам выкупить у Lukoil International GmbH пакет из 133,75 тыс. акций АО «Каспийский трубопроводный консорциум-Р». Соответствующее распоряжение размещено на портале официального…",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9148266"
+     ]
+    }
+   ],
+   "pending_since": "2026-12-12T11:53:46+00:00",
+   "from_raw": {
+    "draft_id": "d88037168",
+    "title": "Путин разрешил ЛУКОЙЛу выкупить у австрийской «дочки» долю в КТК-Р"
+   }
+  },
+  {
+   "id": "gb2be981d",
+   "date": "2026-12-03",
+   "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей",
+   "ind": "ИТ и интернет",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/ekonomika/28379855"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "210 млн ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "210 млн ₽",
+   "asset": "Разработчик сервиса для финансовых консультантов",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "Разработчик сервиса для финансовых консультантов",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/ekonomika/28379855"
+     }
+    ]
+   },
+   "pending_since": "2026-12-12T11:53:46+00:00",
+   "from_raw": {
+    "draft_id": "d51272458",
+    "title": "Разработчик сервиса для финансовых консультантов привлек 210 млн рублей"
+   }
+  },
+  {
+   "id": "g5253dc2a",
+   "date": "2026-12-03",
+   "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "asset": "в Екатеринбурге два исторических здания",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "Два исторических здания в Екатеринбурге, которые продавала корпорация «Дом.рф», приобрела компания бизнесмена Сергея Флеганова. Об этом говорится в тендерной документации.",
+     "source": [
+      "Eanews.ru",
+      "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "в Екатеринбурге два исторических здания",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://eanews.ru/ekaterinburg/20261203162603/vladelets-megapolisa-i-siti-tsentra-kupil-v-ekaterinburge-dva-istoricheskih-zdaniya"
+     }
+    ]
+   },
+   "pending_since": "2026-12-12T11:53:46+00:00",
+   "from_raw": {
+    "draft_id": "d67445912",
+    "title": "Владелец «Мегаполиса» и «Сити-центра» купил в Екатеринбурге два исторических здания"
+   }
+  },
+  {
+   "id": "gdcc00e0c",
+   "date": "2026-12-10",
+   "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/mezhdunarodnaya-panorama/28405123"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "pending_since": "2026-12-12T11:53:46+00:00",
+   "from_raw": {
+    "draft_id": "d21082154",
+    "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS"
+   }
   }
  ]
 }
