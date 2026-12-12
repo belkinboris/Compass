@@ -1,0 +1,471 @@
+{
+ "made": "2026-12-12",
+ "drafts": [
+  {
+   "draft_id": "d69040782",
+   "title": "IXcellerate опровергла сообщения о возможной передаче под временное управление",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9183011"
+    ]
+   ],
+   "sum": null,
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87997258",
+   "title": "Егорьевскую колбасно-гастрономическую фабрику могут продать за 1,8–3 млрд рублей",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9168560"
+    ]
+   ],
+   "sum": "3 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Активы Егорьевской колбасно-гастрономической фабрики (ЕКГФ) готовятся к продаже, рассказали два источника “Ъ” на инвестиционном рынке. Один из них говорит, что о покупке бизнеса уже договорилась ГК «Дамате».",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9168560"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d11473463",
+   "title": "Что получит «Черкизово» от покупки колбасных заводов у «Останкино»",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-11",
+     "title": "Сделка завершена",
+     "note": "ГК «Черкизово» закрыла сделку по покупке производителя колбас «Останкино». Через ООО «ТД Черкизово» группа стала владельцем 100% АО УК «ОМПК», которому принадлежат активы «Останкино». Об этом говорится в сообщении покупателя, опубликованном 11 декабря.",
+     "source": [
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76754160",
+   "title": "В ГД предложили создать аналог «Пушкинской карты» для покупки книг",
+   "date": "2026-12-12",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28410681"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d45180786",
+   "title": "Владелица Finn Flare может продать половину компании инвестору",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/11/vladelica-finn-flare-mozhet"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/11/vladelica-finn-flare-mozhet"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d22038566",
+   "title": "СМИ: Польша купит 15 миллионов противопехотных мин для восточной границы",
+   "date": "2026-12-12",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261212/polsha-2137899440.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "15 миллионов противопехотных мин для восточной границы",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "15 миллионов противопехотных мин для восточной границы",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d23188785",
+   "title": "Ксения Рясова рассматривает продажу доли в Finn Flare | New Retail",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/vladelitsa_finn_flare_rassmatrivaet_prodazhu_doli_v_kompanii/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Владелица российской сети магазинов одежды Finn Flare Ксения Рясова рассматривает возможность продажи до 50% бизнеса стратегическому инвестору.",
+     "source": [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/vladelitsa_finn_flare_rassmatrivaet_prodazhu_doli_v_kompanii/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Владелица Finn Flare может продать половину компании инвесто» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d15479204",
+   "title": "«Дамате» стала основным претендентом на покупку Егорьевской колбасно-гастрономической фабрики | New Retail",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/damate_stala_osnovnym_pretendentom_na_pokupku_egorevskoy_kolbasno_gastronomicheskoy_fabriki/"
+    ]
+   ],
+   "sum": "3,1 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d27478131",
+   "title": "Оператора дата-центров IXcellerate могут передать во временное управление — «Интерфакс»",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/321168"
+    ]
+   ],
+   "sum": null,
+   "type": "Временное управление",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-11",
+     "title": "Президент разрешил сделку",
+     "note": "Причиной стало несоблюдение условий нового указа президента о резервировании мощностей Сообщение Оператора дата-центров IXcellerate могут передать во временное управление &#8212; &#171;Интерфакс&#187; появилось сначала на Frank Media .",
+     "source": [
+      "web:frankmedia.ru",
+      "https://frankmedia.ru/321168"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «IXcellerate опровергла сообщения о возможной передаче под вр» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d09739708",
+   "title": "Российский стартап «Стереотек» привлек 40 млн рублей от фонда «Лобачевский» Разработчик 5D-принтеров «Стереотек» подписал инвестиционное соглашение о привлечении 40 млн рублей от университетского венч",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "tg:rusven",
+     "https://t.me/rusven/7903"
+    ]
+   ],
+   "sum": "40 млн ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Российский стартап «Стереотек»",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Российский стартап «Стереотек»",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d64586859",
+   "title": "Суд обратил в доход государства имущество бывшего судьи Кущевского районного суда Ленинградский районный суд рассмотрел гражданское дело по иску в рамках законодательства о противодействии коррупции. ",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "tg:LawFirms",
+     "https://t.me/LawFirms/11789"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84374756",
+   "title": "В России начали продавать «бензин со спиртом» — в чем его минус",
+   "date": "2026-12-11",
+   "src": [
+    [
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/auto/2026/12/12/76826424/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d85154067",
+   "title": "Одна вложила 1,5 миллиона в подвал, другая отдала квартиру за офисы. Как сибирячки хотели инвестиций, а получили неликвид",
+   "date": "2026-12-12",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/realty/2026/12/12/76822767/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "неликвид",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "неликвид",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  }
+ ]
+}
