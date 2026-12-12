@@ -538,6 +538,59 @@
    "shown_hash": "e6a6d38f34c3.7e2127",
    "post_draft_sent": true,
    "post_preview": "<b>Chevron покупает долю ЛУКОЙЛа в «Западной Курне — 2»</b>\n\n<b>Покупатель:</b> Chevron — международная нефтегазовая компания со штаб-квартирой в США.\n<b>Продавец:</b> ЛУКОЙЛ\n<b>Предмет:</b> Западная Курна — 2\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1134979\">Интерфакс</a>\nЕще 8 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g9f87ccde\">карточке сделки</a>"
+  },
+  {
+   "id": "g4dc0fe37",
+   "date": "2026-12-12",
+   "title": "Резиденты петербургской ОЭЗ вложили в производства 185,5 млрд рублей за 20 лет",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/12/rezidenty-peterburgskoj-oez-vlozhili-v-proizvodstva-1855-mlrd-rublej-za-20-let/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "185,5 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "185,5 млрд ₽",
+   "buyer_name": "Резиденты петербургской ОЭЗ",
+   "asset": "производства 185,5 млрд рублей",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Резиденты петербургской ОЭЗ",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/12/rezidenty-peterburgskoj-oez-vlozhili-v-proizvodstva-1855-mlrd-rublej-za-20-let/"
+     }
+    ],
+    "target": [
+     {
+      "value": "производства 185,5 млрд рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/12/rezidenty-peterburgskoj-oez-vlozhili-v-proizvodstva-1855-mlrd-rublej-za-20-let/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-12T09:53:36+00:00"
   }
  ]
 }
