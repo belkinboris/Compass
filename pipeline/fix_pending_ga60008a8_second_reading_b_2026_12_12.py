@@ -25,3 +25,21 @@ if c['eco'].get('fin_context') != F_NEW:
 print('правок:', n)
 if n and '--write' in sys.argv:
     json.dump(data, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('записано')
+
+# отпечатки прежних записей FIXES на эти поля — в proofread_absorbed (docs/card_editing.md)
+sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'ingest'))
+import review
+data = json.load(open(PENDING, encoding='utf-8'))
+c = {x['id']: x for x in data['cards']}['ga60008a8']
+m = 0
+for field in ('eco.fin_context', 'law.appr'):
+    marks = c.setdefault('proofread_absorbed', {}).setdefault(field, [])
+    for f in review.FIXES:
+        if f.get('id') == 'ga60008a8' and f.get('field') == field and f.get('new') is not None \
+                and not review.already_applied(f, c, {}):
+            fp = review.fix_fingerprint(f['new'])
+            if fp not in marks:
+                marks.append(fp); m += 1
+print('отпечатков:', m)
+if m and '--write' in sys.argv:
+    json.dump(data, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('записано')
