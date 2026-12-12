@@ -1228,6 +1228,54 @@
     "draft_id": "d21082154",
     "title": "Компания MOL сообщила о завершении переговоров о покупке российской доли в NIS"
    }
+  },
+  {
+   "id": "g11d3ff3a",
+   "date": "2026-12-11",
+   "title": "Ксения Рясова рассматривает продажу доли в Finn Flare | New Retail",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "New Retail",
+     "https://new-retail.ru/novosti/retail/vladelitsa_finn_flare_rassmatrivaet_prodazhu_doli_v_kompanii/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-11",
+     "title": "Переговоры",
+     "note": "Владелица российской сети магазинов одежды Finn Flare Ксения Рясова рассматривает возможность продажи до 50% бизнеса стратегическому инвестору.",
+     "source": [
+      "New Retail",
+      "https://new-retail.ru/novosti/retail/vladelitsa_finn_flare_rassmatrivaet_prodazhu_doli_v_kompanii/"
+     ]
+    }
+   ],
+   "pending_since": "2026-12-12T12:59:35+00:00",
+   "from_raw": {
+    "draft_id": "d23188785",
+    "title": "Ксения Рясова рассматривает продажу доли в Finn Flare | New Retail"
+   }
   }
  ]
 }
