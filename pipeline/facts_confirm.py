@@ -136,6 +136,19 @@ def _urls(card) -> list[str]:
     return [str(s[1]) for s in card.get('src') or [] if isinstance(s, list) and len(s) > 1 and str(s[1]).startswith('http')]
 
 
+def settled_by_multiple_reading(f: dict) -> bool:
+    """Сделку уже прочитали двое по вопросам очереди multiple, и карточка с тех пор не
+    менялась: периметр (его спрашивает только эта очередь) решен, цена прочитана и не
+    устарела. Мультипликатор все равно может быть не принят — периметр опровергнут,
+    доли в источниках нет, смены контроля нет, — но это ответ чтения, а не пробел:
+    повторное чтение того же текста даст то же. Без этого фильтра очередь каждый день
+    начиналась с одних и тех же сделок (12–13 декабря 2026). Правка карточки делает
+    факт stale — и сделка возвращается в очередь сама. Спорный периметр (disputed) —
+    тоже ответ: его смотрит человек, а не третье чтение."""
+    return (f.get('target', {}).get('perimeter') in ('verified', 'refuted', 'disputed')
+            and f.get('price', {}).get('basis') in ('read', 'verified', 'disputed'))
+
+
 def build_queue(metric: str, limit: int, base, ctx, ids: list[str] | None = None) -> list[dict]:
     deals = {d['id']: d for d in base['deals']}
     reg = ctx['registry']
@@ -151,7 +164,7 @@ def build_queue(metric: str, limit: int, base, ctx, ids: list[str] | None = None
         banks = {c for c, r in reg.items() if r['decision'] == 'bank'}
         for did, d in deals.items():
             cand, _ = dm.admission(dict(d, id=did), confirmed, banks, ctx['lot_ids'])
-            if cand and d['facts']['reasons']['multiple_text'] != 'ok':
+            if cand and d['facts']['reasons']['multiple_text'] != 'ok' and not settled_by_multiple_reading(d['facts']):
                 rows.append(d)
     elif metric == 'top':
         for d in deals.values():

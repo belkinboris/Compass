@@ -526,3 +526,20 @@ def test_all_sums_counts_every_price_but_not_talks_or_failed():
     assert v(sum='5 млрд ₽', status='Обсуждается') is None
     assert v(sum='5 млрд ₽', status='Не состоялась') is None
     assert v(sum='Не раскрыта') is None
+
+
+def test_multiple_queue_skips_deals_already_settled_by_two_readings():
+    """Очередь multiple не возвращает сделку, которую уже прочитали по ее вопросам:
+    опровергнутый периметр — ответ чтения, а не пробел (12–13 декабря 2026 очередь
+    каждый день начиналась с одних и тех же восьми сделок). Правка карточки возвращает ее."""
+    d = _deal()
+    v = _verified(d)
+    assert fc.settled_by_multiple_reading(v)
+    refuted = dict(v, target=dict(v['target'], perimeter='refuted'))
+    assert facts.derive(dict(d, facts=refuted), CTX)['reasons']['multiple_text'] != 'ok'
+    assert fc.settled_by_multiple_reading(refuted)
+    # не читали — в очереди
+    assert not fc.settled_by_multiple_reading(facts.derive(d, CTX))
+    # карточку поправили (другая сумма) — прочитанная цена устарела, сделка снова в очереди
+    changed = dict(d, sum='2 000 млн ₽')
+    assert not fc.settled_by_multiple_reading(facts.derive(dict(changed, facts=refuted), CTX))

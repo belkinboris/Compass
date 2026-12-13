@@ -134793,26 +134793,26 @@
      "event_variants": [
       "closing"
      ],
-     "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в «Агро-Белогорье», сообщают «Ведомости» со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года.",
-     "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+     "quote": "«Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+     "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
      "verified_by": "model×2",
-     "verified_at": "2026-11-15",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": 77.5,
        "object": "«Агро-Белогорье»",
        "event": "closing",
-       "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в «Агро-Белогорье», сообщают «Ведомости» со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года.",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "quote": "«Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+       "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "value": 77.5,
-       "object": "ГК «Агро-Белогорье»",
+       "object": "«Агро-Белогорье»",
        "event": "closing",
-       "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в \"Агро-Белогорье\", сообщают \"Ведомости\" со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года.",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "quote": "Один из крупнейших российских производителей сахара, свинины и масложировой продукции – «Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+       "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
        "quote_checked": true,
        "reader": "B"
       }
@@ -134853,10 +134853,10 @@
       "fixed"
      ],
      "scope_basis": "verified",
-     "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в «Агро-Белогорье», сообщают «Ведомости» со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года. Около 6 млрд рублей составила сумма гарантийного обеспечения по возможным доначислениям налогов за 2021–2024 годы.",
-     "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+     "quote": "«Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+     "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
      "verified_by": "model×2",
-     "verified_at": "2026-11-15",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value_rub": 31000000000,
@@ -134865,9 +134865,9 @@
        "event": "closing",
        "scope": "package",
        "terms": "fixed",
-       "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в «Агро-Белогорье», сообщают «Ведомости» со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года. Около 6 млрд рублей составила сумма гарантийного обеспечения по возможным доначислениям налогов за 2021–2024 годы.",
-       "attribution_quote": "со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года.",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "quote": "«Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+       "attribution_quote": "Об этом говорится в аудированной отчетности за первое полугодие 2025 г.",
+       "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
        "quote_checked": true,
        "reader": "A"
       },
@@ -134878,9 +134878,9 @@
        "event": "closing",
        "scope": "package",
        "terms": "fixed",
-       "quote": "РУСАГРО заплатила 31 млрд рублей за 77,5% в \"Агро-Белогорье\", сообщают \"Ведомости\" со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года. Около 6 млрд рублей составила сумма гарантийного обеспечения по возможным доначислениям налогов за 2021–2024 годы.",
-       "attribution_quote": "со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "quote": "Один из крупнейших российских производителей сахара, свинины и масложировой продукции – «Русагро» заплатила 31 млрд руб. в качестве вознаграждения за 77,5% в агропромышленной группе «Агро-Белогорье».",
+       "attribution_quote": "Об этом говорится в аудированной отчетности за первое полугодие 2025 г.",
+       "source": "https://www.vedomosti.ru/business/articles/2025/09/26/1142111-rusagro-raskrila-summu-voznagrazhdeniya-za-dolyu-v-agro-belogore",
        "quote_checked": true,
        "reader": "B"
       }
@@ -134897,36 +134897,35 @@
        "Выручка отчета (463 млн ₽) на порядки меньше масштаба бизнеса, описанного источником (20 свинокомплексов, 3 комбикормовых завода, мясопереработка, оценка пакета 77,5% в 31 млрд ₽) — явный признак, что это выручка головной структуры, а не всей группы (конкретные другие юрлица источник не называет)."
       ]
      },
-     "attribution_quote": "со ссылкой на данные аудированной отчетности сельскохозяйственной и продовольственной компании за I полугодие 2025 года.",
+     "attribution_quote": "Об этом говорится в аудированной отчетности за первое полугодие 2025 г.",
      "any_rub": 31000000000.0
     },
     "date": {
      "value": "2024-11-13",
-     "meaning": "closing",
-     "basis": "disputed",
-     "card_hash": "c6f3b4b731ac",
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "3cd8a2d308e9",
      "meaning_variants": [
-      "closing"
+      "publication"
      ],
      "quote": "13 ноября ГК \"Русагро\" сообщила, что закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\".",
      "source": "https://www.interfax.ru/business/995716",
      "verified_by": "model×2",
-     "verified_at": "2026-11-15",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": "2024-11-13",
-       "meaning": "closing",
+       "meaning": "publication",
        "quote": "13 ноября ГК \"Русагро\" сообщила, что закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\".",
        "source": "https://www.interfax.ru/business/995716",
-       "notes": "В другой статье того же агентства (interfax.ru/business/991408, опубликована 12 ноября 2024) тот же факт описан с датой 12 ноября ('Москва. 12 ноября. INTERFAX.RU - ГК \"Русагро\"... закрыла сделку по консолидации 100% долей'); карточка использует 13 ноября (дата из более позднего обновления того же сюжета).",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2024-11-12",
-       "meaning": "closing",
-       "quote": "Москва. 12 ноября. INTERFAX.RU - ГК \"Русагро\" , один из ведущих агрохолдингов РФ, закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\", сообщает компания.",
-       "source": "https://www.interfax.ru/business/991408",
+       "value": "2024-11-13",
+       "meaning": "publication",
+       "quote": "13 ноября ГК \"Русагро\" сообщила, что закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\".",
+       "source": "https://www.interfax.ru/business/995716",
        "quote_checked": true,
        "reader": "B"
       }
@@ -134974,16 +134973,16 @@
      "card_hash": "425530f6d36f",
      "intragroup": false,
      "control_change_basis": "verified",
-     "quote": "13 ноября ГК \"Русагро\" сообщила, что закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\".",
-     "source": "https://www.interfax.ru/business/995716",
+     "quote": "ГК \"Русагро\" , один из ведущих агрохолдингов РФ, закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\", сообщает компания.",
+     "source": "https://www.interfax.ru/business/991408",
      "verified_by": "model×2",
-     "verified_at": "2026-11-15",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "13 ноября ГК \"Русагро\" сообщила, что закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\".",
-       "source": "https://www.interfax.ru/business/995716",
+       "quote": "ГК \"Русагро\" , один из ведущих агрохолдингов РФ, закрыла сделку по консолидации 100% долей ООО \"ГК Агро-Белогорье\", сообщает компания.",
+       "source": "https://www.interfax.ru/business/991408",
        "quote_checked": true,
        "reader": "A"
       },
@@ -135016,38 +135015,44 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "disputed",
+     "perimeter": "refuted",
      "card_hash": "83c9f58e3a0e",
-     "perimeter_entity": "ООО «ГК «Агро-Белогорье»»",
+     "perimeter_entity": "ООО \"ГК Агро-Белогорье\"",
      "perimeter_other_entities": [],
-     "quote": "В структуру группы компаний «Агро-Белогорье» входят земельный банк, 20 свинокомплексов, три комбикормовых завода и крупный мясокомбинат. Объем производства свинины составляет 250 тысяч тонн в год.",
-     "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+     "quote": "В состав ООО \"ГК Агро-Белогорье\" входит 20 свиноводческих комплексов, три комбикормовых завода, мясоперерабатывающее производство и земельный банк.",
+     "source": "https://www.interfax.ru/business/991408",
      "verified_by": "model×2",
-     "verified_at": "2026-11-12",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "ok": false,
        "covers_business": false,
-       "other_entities": [
-        "20 свиноводческих комплексов",
-        "три комбикормовых завода",
-        "мясоперерабатывающее производство"
-       ],
-       "entity": "ООО «ГК «Агро-Белогорье»»",
-       "report": null,
-       "quote": "В структуру группы компаний «Агро-Белогорье» входят земельный банк, 20 свинокомплексов, три комбикормовых завода и крупный мясокомбинат. Объем производства свинины составляет 250 тысяч тонн в год.",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "other_entities": [],
+       "entity": "ООО \"ГК Агро-Белогорье\"",
+       "report": {
+        "inn": "3123160948",
+        "year": 2023,
+        "revenue_rub": 463254000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ГК АГРО-БЕЛОГОРЬЕ\""
+       },
+       "quote": "В состав ООО \"ГК Агро-Белогорье\" входит 20 свиноводческих комплексов, три комбикормовых завода, мясоперерабатывающее производство и земельный банк.",
+       "source": "https://www.interfax.ru/business/991408",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "ok": true,
-       "covers_business": true,
+       "ok": false,
+       "covers_business": false,
        "other_entities": [],
-       "entity": "ООО «ГК Агро-Белогорье»",
-       "report": null,
-       "quote": "В структуру группы компаний «Агро-Белогорье» входят земельный банк, 20 свинокомплексов, три комбикормовых завода и крупный мясокомбинат.",
-       "source": "https://meat-expert.ru/news/19033-rusagro-zaplatila-rub31-mlrd-za-775-v-gruppe-kompanii-agro-belogore",
+       "entity": "ООО \"ГК Агро-Белогорье\"",
+       "report": {
+        "inn": "3123160948",
+        "year": 2023,
+        "revenue_rub": 463254000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ГК АГРО-БЕЛОГОРЬЕ\""
+       },
+       "quote": "В состав ООО \"ГК Агро-Белогорье\" входит 20 свиноводческих комплексов, три комбикормовых завода, мясоперерабатывающее производство и земельный банк.",
+       "source": "https://www.interfax.ru/business/991408",
        "quote_checked": true,
        "reader": "B"
       }
@@ -135091,26 +135096,32 @@
        "report не дан (ошибка подключения) — perimeter не проверялся.",
        "Дата закрытия указана по-разному: статья interfax/991408 имеет дозу депеши «Москва. 12 ноября. INTERFAX.RU», но заголовок страницы помечен «10:24, 13 ноября 2024» (вероятно, время обновления); другая статья того же агентства (995716, от 3 декабря) задним числом пишет «13 ноября ГК Русагро сообщила, что закрыла сделку». Взял дозу депеши (12 ноября) как первичную отметку времени самого сообщения. Perimeter: в задании нет данных отчета (ошибка получения отчетности)."
       ]
+     },
+     "perimeter_report": {
+      "inn": "3123160948",
+      "year": 2023,
+      "revenue_rub": 463254000.0,
+      "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ГК АГРО-БЕЛОГОРЬЕ\""
      }
     },
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "date_disputed",
-     "top_purchases": "date_disputed",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "perimeter_not_verified",
      "all_sums": "ok"
     }
    },
-   "date_basis": "closing",
+   "date_basis": "publication",
    "stake_acquired": 77.5,
    "separate_transaction_reviewed": true,
    "related_deal_ids": [
@@ -244796,32 +244807,158 @@
    "facts": {
     "stake": {
      "value": 49.0,
-     "basis": "rule",
-     "card_hash": "e8b4903b2b81"
+     "basis": "verified",
+     "card_hash": "e8b4903b2b81",
+     "object": "АО «Аэромар»",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "ПАО «Аэрофлот» выкупило 49% акций компании по производству бортового питания – АО «Аэромар».",
+     "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": 49.0,
+       "object": "АО «Аэромар»",
+       "event": "closing",
+       "quote": "ПАО «Аэрофлот» выкупило 49% акций компании по производству бортового питания – АО «Аэромар».",
+       "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 49.0,
+       "object": "АО «Аэромар»",
+       "event": "closing",
+       "quote": "ПАО «Аэрофлот» выкупило 49% акций компании по производству бортового питания – АО «Аэромар».",
+       "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": 895000000.0,
+     "value_rub": 895000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "92435c5f8530",
-     "any_rub": 895000000.0
+     "any_rub": 895000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "сказано в отчете авиаперевозчика по МСФО",
+     "scope_basis": "verified",
+     "quote": "Выкуп у структуры германской Lufthansa 49% в АО \"Аэромар\" - крупнейшей в России компании по производству бортового питания - обошелся \"Аэрофлоту\" в 895 млн рублей, сказано в отчете авиаперевозчика по МСФО.",
+     "source": "https://www.interfax.ru/business/1132293",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value_rub": 895000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Выкуп у структуры германской Lufthansa 49% в АО \"Аэромар\" - крупнейшей в России компании по производству бортового питания - обошелся \"Аэрофлоту\" в 895 млн рублей, сказано в отчете авиаперевозчика по МСФО.",
+       "source": "https://www.interfax.ru/business/1132293",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 895000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Выкуп у структуры германской Lufthansa 49% в АО \"Аэромар\" - крупнейшей в России компании по производству бортового питания - обошелся \"Аэрофлоту\" в 895 млн рублей, сказано в отчете авиаперевозчика по МСФО.",
+       "attribution_quote": "сказано в отчете авиаперевозчика по МСФО",
+       "source": "https://www.interfax.ru/business/1132293",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-09-01",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "17ffef48db61"
+     "meaning": "closing",
+     "basis": "verified",
+     "card_hash": "472d883b021f",
+     "meaning_variants": [
+      "closing"
+     ],
+     "quote": "Согласно сущфакту авиакомпании, сделка закрыта 1 сентября.",
+     "source": "https://www.interfax.ru/business/1112456",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": "2026-09-01",
+       "meaning": "closing",
+       "quote": "Согласно сущфакту авиакомпании, сделка закрыта 1 сентября.",
+       "source": "https://www.interfax.ru/business/1112456",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-09-01",
+       "meaning": "closing",
+       "quote": "Согласно сущфакту авиакомпании, сделка закрыта 1 сентября.",
+       "source": "https://www.interfax.ru/business/1112456",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Теперь «Аэрофлоту» принадлежит 100% акций «Аэромара». До этого 49% компании через дочернюю структуру Truffle 2 GmbH принадлежали немецкой LSG Group Lufthansa . 51% акций находился у «Аэрофлота» .",
+     "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Теперь «Аэрофлоту» принадлежит 100% акций «Аэромара». До этого 49% компании через дочернюю структуру Truffle 2 GmbH принадлежали немецкой LSG Group Lufthansa . 51% акций находился у «Аэрофлота» .",
+       "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "ПАО «Аэрофлот» выкупило 49% акций компании по производству бортового питания – АО «Аэромар». Об этом сообщается на ленте раскрытия информации.",
+       "source": "https://www.vedomosti.ru/business/news/2026/09/01/1225331-aeroflot-vikupil",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g40580395",
@@ -244830,23 +244967,69 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "a12a543b439b"
+     "perimeter": "verified",
+     "card_hash": "a12a543b439b",
+     "perimeter_entity": "АО \"Аэромар\"",
+     "perimeter_report": {
+      "inn": "7712045131",
+      "year": 2025,
+      "revenue_rub": 23746619000.0,
+      "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЭРОМАР\""
+     },
+     "perimeter_other_entities": [],
+     "quote": "Выкуп у структуры германской Lufthansa 49% в АО \"Аэромар\" - крупнейшей в России компании по производству бортового питания - обошелся \"Аэрофлоту\" в 895 млн рублей, сказано в отчете авиаперевозчика по МСФО.",
+     "source": "https://www.interfax.ru/business/1132293",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "АО \"Аэромар\"",
+       "report": {
+        "inn": "7712045131",
+        "year": 2025,
+        "revenue_rub": 23746619000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЭРОМАР\""
+       },
+       "quote": "Выкуп у структуры германской Lufthansa 49% в АО \"Аэромар\" - крупнейшей в России компании по производству бортового питания - обошелся \"Аэрофлоту\" в 895 млн рублей, сказано в отчете авиаперевозчика по МСФО.",
+       "source": "https://www.interfax.ru/business/1132293",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "\"Аэромар\"",
+       "report": {
+        "inn": "7712045131",
+        "year": 2025,
+        "revenue_rub": 23746619000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЭРОМАР\""
+       },
+       "quote": "По данным ЕГРЮЛ, \"Аэромар\" зарегистрирован в 1995 году, находится на территории базового для \"Аэрофлота\" аэропорта \"Шереметьево\". Выручка компании по РСБУ в 2025 году была на уровне 23,7 млрд рублей (+23%), чистый убыток превысил 946 млн рублей, что в 1,9 раза больше убытка за предыдущий год.",
+       "source": "https://www.interfax.ru/business/1132293",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },
@@ -244888,7 +245071,8 @@
      "date": "2026-11-30"
     }
    ],
-   "sum": "895 млн ₽"
+   "sum": "895 млн ₽",
+   "date_basis": "closing"
   },
   {
    "id": "g0ff8c5c4",
@@ -312500,8 +312684,8 @@
    "facts": {
     "stake": {
      "value": 50.0,
-     "basis": "stale",
-     "card_hash": "6e057872320b",
+     "basis": "verified",
+     "card_hash": "bc2679a35a2f",
      "object": "группа «Комфорт»",
      "event": "closing",
      "event_variants": [
@@ -312510,7 +312694,7 @@
      "quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК .",
      "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
      "verified_by": "model×2",
-     "verified_at": "2026-11-22",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": 50.0,
@@ -312555,12 +312739,12 @@
      "terms_variants": [
       "fixed"
      ],
-     "attribution_quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК . Об этом «Ведомостям» рассказал представитель первой организации.",
+     "attribution_quote": "Об этом «Ведомостям» рассказал представитель первой организации.",
      "scope_basis": "verified",
      "quote": "Он добавляет, что сумма сделки составила 700 млн руб.",
      "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
      "verified_by": "model×2",
-     "verified_at": "2026-11-22",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value_rub": 700000000,
@@ -312570,7 +312754,7 @@
        "scope": "package",
        "terms": "fixed",
        "quote": "Он добавляет, что сумма сделки составила 700 млн руб.",
-       "attribution_quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК . Об этом «Ведомостям» рассказал представитель первой организации.",
+       "attribution_quote": "Об этом «Ведомостям» рассказал представитель первой организации.",
        "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
        "quote_checked": true,
        "reader": "A"
@@ -312583,7 +312767,7 @@
        "scope": "package",
        "terms": "fixed",
        "quote": "Он добавляет, что сумма сделки составила 700 млн руб.",
-       "attribution_quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК . Об этом «Ведомостям» рассказал представитель первой организации.",
+       "attribution_quote": "Об этом «Ведомостям» рассказал представитель первой организации.",
        "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
        "quote_checked": true,
        "reader": "B"
@@ -312601,7 +312785,7 @@
      "quote": "По данным «СПАРК-Интерфакса», она была закрыта еще 14 сентября.",
      "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
      "verified_by": "model×2",
-     "verified_at": "2026-11-22",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": "2026-09-14",
@@ -312635,7 +312819,7 @@
      "quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК .",
      "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
      "verified_by": "model×2",
-     "verified_at": "2026-11-22",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "control_change": true,
@@ -312662,8 +312846,60 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "bd5d6d8712af"
+     "perimeter": "refuted",
+     "card_hash": "bd5d6d8712af",
+     "perimeter_entity": "группа «Комфорт»",
+     "perimeter_report": {
+      "inn": "7706724054",
+      "year": 2025,
+      "revenue_rub": 3727289000.0,
+      "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВК КОМФОРТ\""
+     },
+     "perimeter_other_entities": [
+      "ООО «Группа Комфорт»"
+     ],
+     "quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК .",
+     "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «Группа Комфорт»"
+       ],
+       "entity": "группа «Комфорт»",
+       "report": {
+        "inn": "7706724054",
+        "year": 2025,
+        "revenue_rub": 3727289000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВК КОМФОРТ\""
+       },
+       "quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК .",
+       "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «Группа Комфорт»"
+       ],
+       "entity": "группа «Комфорт»",
+       "report": {
+        "inn": "7706724054",
+        "year": 2025,
+        "revenue_rub": 3727289000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВК КОМФОРТ\""
+       },
+       "quote": "Группа «К+» стала единственным владельцем группы «Комфорт», она выкупила 50% долей в ней у ГК ФСК .",
+       "source": "https://www.vedomosti.ru/realty/articles/2026/11/10/1243876-fsk-vishla-iz-kapitala",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
@@ -312678,7 +312914,7 @@
      "industry": "ok",
      "purchase_sums": "ok",
      "top_purchases": "ok",
-     "multiple_text": "stale",
+     "multiple_text": "perimeter_not_verified",
      "all_sums": "ok"
     }
    },
@@ -322035,7 +322271,7 @@
      "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс»",
      "source": "https://bdaily.ru/delta-plaza/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": 100.0,
@@ -322050,7 +322286,7 @@
        "value": 100.0,
        "object": "ООО «Интерпродресурс»",
        "event": "closing",
-       "quote": "приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза»",
+       "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза» общей площадью более 25 тыс. кв. м.",
        "source": "https://bdaily.ru/delta-plaza/",
        "quote_checked": true,
        "reader": "B"
@@ -322058,10 +322294,10 @@
      ]
     },
     "price": {
-     "value_rub": 6700000000.0,
+     "value_rub": 6700000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "disputed",
+     "scope": "equity",
+     "basis": "verified",
      "card_hash": "50fecef97bf3",
      "disputed": [
       {
@@ -322091,21 +322327,21 @@
        "reader": "B"
       }
      ],
-     "quote": "Сумма сделки составила 6,7 млрд рублей.",
-     "source": "https://t.me/alumnipartnerslawfirm/2334",
+     "quote": "Новым владельцем офисного комплекса у Курского вокзала за ₽6,7 млрд станет ЗПИФ под управлением «ВИМ Сбережений».",
+     "source": "https://investfunds.ru/news/171527/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value_rub": 6700000000,
-       "meaning": "reported",
-       "attribution": "adviser",
+       "meaning": "disclosed",
+       "attribution": "parties",
        "event": "closing",
        "scope": "equity",
        "terms": "fixed",
-       "quote": "Сумма сделки составила 6,7 млрд рублей.",
-       "attribution_quote": "ALUMNI Partners выступила юридическим консультантом Accent Capital в сделке по продаже 100% долей ООО «Интерпродресурс»",
-       "source": "https://t.me/alumnipartnerslawfirm/2334",
+       "quote": "Новым владельцем офисного комплекса у Курского вокзала за ₽6,7 млрд станет ЗПИФ под управлением «ВИМ Сбережений».",
+       "attribution_quote": "Об этом РБК рассказали в пресс-службе компании.",
+       "source": "https://investfunds.ru/news/171527/",
        "quote_checked": true,
        "reader": "A"
       },
@@ -322116,20 +322352,62 @@
        "event": "closing",
        "scope": "equity",
        "terms": "fixed",
-       "quote": "Сумма сделки купли-продажи составила 6,7 млрд рублей.",
-       "attribution_quote": "прокомментировала Марина Харитонова, генеральный директор Accent Capital",
-       "source": "https://bdaily.ru/delta-plaza/",
+       "quote": "Сумма сделки составила 6,7 млрд руб., рассказали РБК стороны сделки.",
+       "attribution_quote": "рассказали РБК стороны сделки",
+       "source": "https://investfunds.ru/news/171527/",
        "quote_checked": true,
        "reader": "B"
       }
      ],
-     "any_rub": 6700000000.0
+     "any_rub": 6700000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Об этом РБК рассказали в пресс-службе компании.",
+     "scope_basis": "verified"
     },
     "date": {
      "value": "2025-12-04",
      "meaning": "registry",
-     "basis": "rule",
-     "card_hash": "f2229e5cc9a7"
+     "basis": "verified",
+     "card_hash": "f2229e5cc9a7",
+     "meaning_variants": [
+      "registry"
+     ],
+     "quote": "2025-12-04 | было: Самонов Александр Васильевич (ИНН 770404121678) 100% | стало: ПИФ под управлением ООО ВИМ СБЕРЕЖЕНИЯ (ИНН 7722270922) 100%",
+     "source": "https://projectcompass.ru/api/companies/gedd90fbf/fns",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": "2025-12-04",
+       "meaning": "registry",
+       "quote": "2025-12-04 | было: Самонов Александр Васильевич (ИНН 770404121678) 100% | стало: ПИФ под управлением ООО ВИМ СБЕРЕЖЕНИЯ (ИНН 7722270922) 100%",
+       "source": "https://projectcompass.ru/api/companies/gedd90fbf/fns",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2025-12-04",
+       "meaning": "registry",
+       "quote": "2025-12-04 | было: Самонов Александр Васильевич (ИНН 770404121678) 100% | стало: ПИФ под управлением ООО ВИМ СБЕРЕЖЕНИЯ (ИНН 7722270922) 100%",
+       "source": "https://projectcompass.ru/api/companies/gedd90fbf/fns",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -322141,19 +322419,27 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "read",
-     "quote": "«ВИМ Сбережения» и ООО «Акцент Капитал» закрыли сделку купли-продажи 100% долей в уставном капитале ООО «Интерпродресурс»",
+     "control_change_basis": "verified",
+     "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза»",
      "source": "https://bdaily.ru/delta-plaza/",
-     "verified_by": "model×1",
-     "verified_at": "2026-11-20",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "«ВИМ Сбережения» и ООО «Акцент Капитал» закрыли сделку купли-продажи 100% долей в уставном капитале ООО «Интерпродресурс»",
+       "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза»",
        "source": "https://bdaily.ru/delta-plaza/",
        "quote_checked": true,
        "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза» общей площадью более 25 тыс. кв. м.",
+       "source": "https://bdaily.ru/delta-plaza/",
+       "quote_checked": true,
+       "reader": "B"
       }
      ]
     },
@@ -322164,23 +322450,69 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "9c8962d6797a"
+     "perimeter": "verified",
+     "card_hash": "9c8962d6797a",
+     "perimeter_entity": "ООО «Интерпродресурс»",
+     "perimeter_report": {
+      "inn": "7713282047",
+      "year": 2024,
+      "revenue_rub": 852107000.0,
+      "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ИНТЕРПРОДРЕСУРС\""
+     },
+     "perimeter_other_entities": [],
+     "quote": "В соглашение вошли 100% долей в компании «Интерпродресурс», на чьем балансе и находится офисный комплекс, уточнили они.",
+     "source": "https://investfunds.ru/news/171527/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО «Интерпродресурс»",
+       "report": {
+        "inn": "7713282047",
+        "year": 2024,
+        "revenue_rub": 852107000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ИНТЕРПРОДРЕСУРС\""
+       },
+       "quote": "В соглашение вошли 100% долей в компании «Интерпродресурс», на чьем балансе и находится офисный комплекс, уточнили они.",
+       "source": "https://investfunds.ru/news/171527/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО «Интерпродресурс»",
+       "report": {
+        "inn": "7713282047",
+        "year": 2024,
+        "revenue_rub": 852107000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ИНТЕРПРОДРЕСУРС\""
+       },
+       "quote": "Инвестиционный комбинированный фонд «ВИМ Недвижимость», находящийся под управлением «ВИМ Сбережения», приобрел у ООО «Акцент Капитал» 100% долей ООО «Интерпродресурс», на балансе которой находится БЦ «Дельта Плаза» общей площадью более 25 тыс. кв. м.",
+       "source": "https://bdaily.ru/delta-plaza/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
-     "multiple_text": false,
+     "purchase_sums": true,
+     "top_purchases": true,
+     "multiple_text": true,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_disputed",
-     "top_purchases": "price_disputed",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "ok",
      "all_sums": "ok"
     }
    },
@@ -322930,7 +323262,8 @@
     "eco.context": []
    },
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g82d2175e",
@@ -322947,6 +323280,10 @@
     [
      "Ведомости",
      "https://www.vedomosti.ru/business/articles/2022/11/28/952334-izrailskaya-on-clinic-international-ushla-iz-rossii"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Медикал Он Груп Инвестиции»",
+     "https://projectcompass.ru/api/companies/g1c65032d/fns"
     ]
    ],
    "from_ingest": true,
@@ -323160,7 +323497,8 @@
    "reread_scope": "short",
    "reread_note": "статьи: 2",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g9a4c7065",
@@ -323201,6 +323539,14 @@
     [
      "Коммерсантъ (июнь 2025)",
      "https://www.kommersant.ru/doc/7797322"
+    ],
+    [
+     "Фармвестник",
+     "https://pharmvestnik.ru/content/news/medisorb-priobrel-gk-permhim-dlya-razvitiya-proizvodstva-substancii.html"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Пермхим»",
+     "https://projectcompass.ru/api/companies/g04e61bce/fns"
     ]
    ],
    "from_ingest": true,
@@ -323438,7 +323784,8 @@
    "reread_hash": "2573e22b18d6.2a6e3b",
    "reread_scope": "short",
    "reread_note": "статьи: 5",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g15e1807a",
@@ -323459,6 +323806,10 @@
     [
      "ЕГРЮЛ (DataNewton): участники ООО «Ирактис Трекер»",
      "https://datanewton.ru/api/v2/history?ogrn=1251600041230&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "ComNews",
+     "https://www.comnews.ru/content/248239/2026-11-05/2026-w45/1010/ekspanta-voshla-kapital-iraktis-treker"
     ]
    ],
    "from_ingest": true,
@@ -323898,7 +324249,8 @@
    ],
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g6fe89f91",
@@ -324084,7 +324436,8 @@
    "reread_note": "статьи: 1",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g4d2a7b61",
@@ -324193,22 +324546,139 @@
    "facts": {
     "stake": {
      "value": 50.0,
-     "basis": "rule",
-     "card_hash": "0fb6b6b3a969"
+     "basis": "verified",
+     "card_hash": "0fb6b6b3a969",
+     "object": "ООО \"Каширская ГРЭС\"",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+     "source": "https://www.interfax.ru/business/948278",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": 50.0,
+       "object": "ООО \"Каширская ГРЭС\"",
+       "event": "closing",
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 50.0,
+       "object": "ООО \"Каширская ГРЭС\"",
+       "event": "closing",
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": 6400000000.0,
+     "value_rub": 6400000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "94f6f9a62595",
-     "any_rub": 6400000000.0
+     "any_rub": 6400000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "говорится в отчете \"Интер РАО\"",
+     "scope_basis": "verified",
+     "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+     "source": "https://www.interfax.ru/business/948278",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value_rub": 6400000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 6400000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "attribution_quote": "говорится в отчете \"Интер РАО\"",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2024-02-01",
      "meaning": "registry",
-     "basis": "rule",
-     "card_hash": "c16d32aadcec"
+     "basis": "disputed",
+     "card_hash": "c16d32aadcec",
+     "disputed": [
+      {
+       "value": "2024-02-01",
+       "meaning": "registry",
+       "quote": "2024-02-01 | было: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 50%; ООО \"НОРДЭНЕРГОГРУПП\" (ИНН 7713466301) 50% | стало: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 99,999%; ООО \"АКТИВ-ЭНЕРГИЯ\" (ИНН 7704477508) 0,001%",
+       "source": "https://projectcompass.ru/api/companies/g703ff351/fns",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2024-02-02",
+       "meaning": "publication",
+       "quote": "Москва. 2 февраля. INTERFAX.RU - ООО \"Интер РАО - Электрогенерация\" (входит в ПАО \"Интер РАО\" ) стало собственником 99,99% долей ООО \"Каширская ГРЭС\", владельцем оставшихся 0,01% также является структура \"Интер РАО\" - ООО \"Актив-энергия\", следует из данных ЕГРЮЛ.",
+       "source": "https://www.interfax.ru/business/944337",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "quote": "2024-02-01 | было: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 50%; ООО \"НОРДЭНЕРГОГРУПП\" (ИНН 7713466301) 50% | стало: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 99,999%; ООО \"АКТИВ-ЭНЕРГИЯ\" (ИНН 7704477508) 0,001%",
+     "source": "https://projectcompass.ru/api/companies/g703ff351/fns",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": "2024-02-01",
+       "meaning": "registry",
+       "quote": "2024-02-01 | было: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 50%; ООО \"НОРДЭНЕРГОГРУПП\" (ИНН 7713466301) 50% | стало: АО \"ИНТЕР РАО-ЭЛЕКТРОГЕНЕРАЦИЯ\" (ИНН 7704784450) 99,999%; ООО \"АКТИВ-ЭНЕРГИЯ\" (ИНН 7704477508) 0,001%",
+       "source": "https://projectcompass.ru/api/companies/g703ff351/fns",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2024-02-02",
+       "meaning": "publication",
+       "quote": "Москва. 2 февраля. INTERFAX.RU - ООО \"Интер РАО - Электрогенерация\" (входит в ПАО \"Интер РАО\" ) стало собственником 99,99% долей ООО \"Каширская ГРЭС\", владельцем оставшихся 0,01% также является структура \"Интер РАО\" - ООО \"Актив-энергия\", следует из данных ЕГРЮЛ.",
+       "source": "https://www.interfax.ru/business/944337",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -324218,7 +324688,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+     "source": "https://www.interfax.ru/business/948278",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "ПАО \"Интер РАО\" в феврале 2024 года приобрело у ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) 50% ООО \"Каширская ГРЭС\" за 6,4 млрд рублей, говорится в отчете \"Интер РАО\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g703ff351",
@@ -324227,8 +324721,54 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "67cb25279ceb"
+     "perimeter": "verified",
+     "card_hash": "67cb25279ceb",
+     "perimeter_entity": "ООО \"Каширская ГРЭС\"",
+     "perimeter_report": {
+      "inn": "5045067325",
+      "year": 2023,
+      "revenue_rub": 2674562000.0,
+      "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"КАШИРСКАЯ ГРЭС\""
+     },
+     "perimeter_other_entities": [],
+     "quote": "ООО \"Каширская ГРЭС\" было создано в 2021 году \"Интер РАО\" и ООО \"Нордэнергогрупп\" для реализации проекта модернизации Каширской ГРЭС с использованием оборудования АО \"Силовые машины\".",
+     "source": "https://www.interfax.ru/business/948278",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО \"Каширская ГРЭС\"",
+       "report": {
+        "inn": "5045067325",
+        "year": 2023,
+        "revenue_rub": 2674562000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"КАШИРСКАЯ ГРЭС\""
+       },
+       "quote": "ООО \"Каширская ГРЭС\" было создано в 2021 году \"Интер РАО\" и ООО \"Нордэнергогрупп\" для реализации проекта модернизации Каширской ГРЭС с использованием оборудования АО \"Силовые машины\".",
+       "source": "https://www.interfax.ru/business/948278",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО \"Каширская ГРЭС\"",
+       "report": {
+        "inn": "5045067325",
+        "year": 2023,
+        "revenue_rub": 2674562000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"КАШИРСКАЯ ГРЭС\""
+       },
+       "quote": "ООО \"Каширская ГРЭС\" было создано в 2021 году \"Интер РАО\" и ООО \"Нордэнергогрупп\" (структура Алексея Мордашова) для реализации проекта модернизации Каширской ГРЭС с использованием оборудования АО \"Силовые машины\".",
+       "source": "https://www.interfax.ru/business/944337",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
@@ -324241,9 +324781,9 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "date_disputed",
+     "top_purchases": "date_disputed",
+     "multiple_text": "date_disputed",
      "all_sums": "ok"
     }
    },
@@ -324296,7 +324836,8 @@
     "Консолидация доли"
    ],
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-13"
   },
   {
    "id": "g0d873779",
@@ -326301,7 +326842,7 @@
      "value": 100.0,
      "basis": "verified",
      "card_hash": "0b99286b1ace",
-     "object": "группа компаний YCLIENTS (ООО «Уайклаентс»)",
+     "object": "группа компаний YCLIENTS",
      "event": "closing",
      "event_variants": [
       "closing"
@@ -326309,11 +326850,11 @@
      "quote": "VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
      "source": "https://www.interfax.ru/business/937269",
      "verified_by": "model×2",
-     "verified_at": "2026-11-21",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": 100.0,
-       "object": "группа компаний YCLIENTS (ООО «Уайклаентс»)",
+       "object": "группа компаний YCLIENTS",
        "event": "closing",
        "quote": "VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
        "source": "https://www.interfax.ru/business/937269",
@@ -326324,7 +326865,7 @@
        "value": 100.0,
        "object": "группа компаний YCLIENTS",
        "event": "closing",
-       "quote": "VK приобрел 100% долей в группе компаний YCLIENTS",
+       "quote": "VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
        "source": "https://www.interfax.ru/business/937269",
        "quote_checked": true,
        "reader": "B"
@@ -326334,7 +326875,7 @@
     "price": {
      "value_rub": 3940000000,
      "meaning": "disclosed",
-     "scope": "unknown",
+     "scope": "equity",
      "basis": "verified",
      "card_hash": "2cfa76afe85f",
      "any_rub": 3940000000.0,
@@ -326349,13 +326890,12 @@
      "event_variants": [
       "closing"
      ],
-     "terms": "disputed",
+     "terms": "includes_contingent",
      "terms_variants": [
-      "fixed",
       "includes_contingent"
      ],
      "attribution_quote": "сообщается в финансовой отчетности VK",
-     "scope_basis": "disputed",
+     "scope_basis": "verified",
      "scope_variants": [
       "equity",
       "unknown"
@@ -326363,17 +326903,16 @@
      "quote": "Сумма сделки по покупке интернет-холдингом VK ООО \"Уайклаентс\" (YClients, разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг) составляет 3,94 млрд рублей, сообщается в финансовой отчетности VK.",
      "source": "https://www.interfax.ru/business/951796",
      "verified_by": "model×2",
-     "verified_at": "2026-11-21",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value_rub": 3940000000,
        "meaning": "disclosed",
        "attribution": "filing",
        "event": "closing",
-       "scope": "unknown",
-       "terms": "fixed",
+       "scope": "equity",
+       "terms": "includes_contingent",
        "quote": "Сумма сделки по покупке интернет-холдингом VK ООО \"Уайклаентс\" (YClients, разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг) составляет 3,94 млрд рублей, сообщается в финансовой отчетности VK.",
-       "attribution_quote": "сообщается в финансовой отчетности VK",
        "source": "https://www.interfax.ru/business/951796",
        "quote_checked": true,
        "reader": "A"
@@ -326388,7 +326927,6 @@
        "quote": "Сумма сделки по покупке интернет-холдингом VK ООО \"Уайклаентс\" (YClients, разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг) составляет 3,94 млрд рублей, сообщается в финансовой отчетности VK.",
        "attribution_quote": "сообщается в финансовой отчетности VK",
        "source": "https://www.interfax.ru/business/951796",
-       "notes": "в феврале 2024 VK погасила отложенное вознаграждение 1,2 млрд руб. в рамках этой суммы — возможно includes_contingent",
        "quote_checked": true,
        "reader": "B"
       }
@@ -326396,21 +326934,20 @@
     },
     "date": {
      "value": "2023-12-20",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "8543a7eb20f5",
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "fdeb2087cd1b",
      "meaning_variants": [
-      "announcement",
-      "closing"
+      "publication"
      ],
      "quote": "Москва. 20 декабря. INTERFAX.RU - VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
      "source": "https://www.interfax.ru/business/937269",
      "verified_by": "model×2",
-     "verified_at": "2026-11-21",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "value": "2023-12-20",
-       "meaning": "closing",
+       "meaning": "publication",
        "quote": "Москва. 20 декабря. INTERFAX.RU - VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
        "source": "https://www.interfax.ru/business/937269",
        "quote_checked": true,
@@ -326418,7 +326955,7 @@
       },
       {
        "value": "2023-12-20",
-       "meaning": "announcement",
+       "meaning": "publication",
        "quote": "Москва. 20 декабря. INTERFAX.RU - VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
        "source": "https://www.interfax.ru/business/937269",
        "quote_checked": true,
@@ -326441,7 +326978,7 @@
      "quote": "VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
      "source": "https://www.interfax.ru/business/937269",
      "verified_by": "model×2",
-     "verified_at": "2026-11-21",
+     "verified_at": "2026-12-13",
      "readings": [
       {
        "control_change": true,
@@ -326454,7 +326991,7 @@
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "VK приобрел 100% долей в группе компаний YCLIENTS",
+       "quote": "VK приобрел 100% долей в группе компаний YCLIENTS (разработчик платформы онлайн-записи и автоматизации бизнеса в сфере услуг), говорится в сообщении холдинга.",
        "source": "https://www.interfax.ru/business/937269",
        "quote_checked": true,
        "reader": "B"
@@ -326468,8 +327005,84 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "73b2c88bbd8a"
+     "perimeter": "disputed",
+     "card_hash": "73b2c88bbd8a",
+     "disputed": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "компании группы YCLIENTS (продукты Арника, Дента, SQNS, YPLACES)"
+       ],
+       "entity": "группа компаний YCLIENTS",
+       "report": {
+        "inn": "7708274185",
+        "year": 2022,
+        "revenue_rub": 822765000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"УАЙКЛАЕНТС\""
+       },
+       "quote": "Группа компаний YCLIENTS разрабатывает облачные продукты для автоматизации бизнеса сферы услуг: Арника, Дента, SQNS, а также крупнейшую платформу YCLIENTS и мобильное приложение для онлайн-записи YPLACES.",
+       "source": "https://vk.company/ru/press/releases/11670/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО \"Уайклаентс\"",
+       "report": {
+        "inn": "7708274185",
+        "year": 2022,
+        "revenue_rub": 822765000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"УАЙКЛАЕНТС\""
+       },
+       "quote": "ООО \"Уайклаентс\" зарегистрировано в ноябре 2015 года, уставный капитал - 22,4 тыс. рублей. По итогам 2022 года выручка компании составила 822,8 млн рублей, чистый убыток - 51,4 млн рублей.",
+       "source": "https://www.interfax.ru/business/951796",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "quote": "Группа компаний YCLIENTS разрабатывает облачные продукты для автоматизации бизнеса сферы услуг: Арника, Дента, SQNS, а также крупнейшую платформу YCLIENTS и мобильное приложение для онлайн-записи YPLACES.",
+     "source": "https://vk.company/ru/press/releases/11670/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "компании группы YCLIENTS (продукты Арника, Дента, SQNS, YPLACES)"
+       ],
+       "entity": "группа компаний YCLIENTS",
+       "report": {
+        "inn": "7708274185",
+        "year": 2022,
+        "revenue_rub": 822765000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"УАЙКЛАЕНТС\""
+       },
+       "quote": "Группа компаний YCLIENTS разрабатывает облачные продукты для автоматизации бизнеса сферы услуг: Арника, Дента, SQNS, а также крупнейшую платформу YCLIENTS и мобильное приложение для онлайн-записи YPLACES.",
+       "source": "https://vk.company/ru/press/releases/11670/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": true,
+       "covers_business": true,
+       "other_entities": [],
+       "entity": "ООО \"Уайклаентс\"",
+       "report": {
+        "inn": "7708274185",
+        "year": 2022,
+        "revenue_rub": 822765000.0,
+        "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"УАЙКЛАЕНТС\""
+       },
+       "quote": "ООО \"Уайклаентс\" зарегистрировано в ноябре 2015 года, уставный капитал - 22,4 тыс. рублей. По итогам 2022 года выручка компании составила 822,8 млн рублей, чистый убыток - 51,4 млн рублей.",
+       "source": "https://www.interfax.ru/business/951796",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
@@ -326484,7 +327097,7 @@
      "industry": "ok",
      "purchase_sums": "ok",
      "top_purchases": "ok",
-     "multiple_text": "price_scope_unknown",
+     "multiple_text": "perimeter_not_verified",
      "all_sums": "ok"
     }
    },
@@ -346359,22 +346972,126 @@
    "facts": {
     "stake": {
      "value": 100.0,
-     "basis": "rule",
-     "card_hash": "1bd7aedf71e0"
+     "basis": "verified",
+     "card_hash": "1bd7aedf71e0",
+     "object": "АО УК \"ОМПК\"",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "Согласно условиям подписанного соглашения, ООО \"ТД Черкизово\" (входит в группу \"Черкизово\") стало владельцем 100% АО УК \"ОМПК\", которому принадлежат активы \"Останкино\".",
+     "source": "https://www.interfax.ru/business/1135053",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": 100.0,
+       "object": "АО УК \"ОМПК\"",
+       "event": "closing",
+       "quote": "Согласно условиям подписанного соглашения, ООО \"ТД Черкизово\" (входит в группу \"Черкизово\") стало владельцем 100% АО УК \"ОМПК\", которому принадлежат активы \"Останкино\".",
+       "source": "https://www.interfax.ru/business/1135053",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 100.0,
+       "object": "АО УК «ОМПК»",
+       "event": "closing",
+       "quote": "Согласно условиям соглашения, ООО «ТД Черкизово», входящее в группу, стало владельцем 100% акций АО УК «ОМПК», которому принадлежат активы «Останкино».",
+       "source": "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": 37440000000.0,
+     "value_rub": 37436800000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "equity",
+     "basis": "verified",
      "card_hash": "5cce50c0d734",
-     "any_rub": 37440000000.0
+     "any_rub": 37436800000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "disputed",
+     "attribution_variants": [
+      "filing",
+      "parties"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Покупка позволит компании укрепить позиции на российском рынке колбасных изделий, сообщили в пресс-службе группы.",
+     "scope_basis": "verified",
+     "quote": "Сумма сделки в пресс-релизе не раскрывается. Согласно вышедшему позже сущфакту компании, она составила 37 млрд 436,8 млн рублей.",
+     "source": "https://www.interfax.ru/business/1135053",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value_rub": 37436800000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "closing",
+       "scope": "equity",
+       "terms": "fixed",
+       "quote": "Сумма сделки в пресс-релизе не раскрывается. Согласно вышедшему позже сущфакту компании, она составила 37 млрд 436,8 млн рублей.",
+       "source": "https://www.interfax.ru/business/1135053",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 37440000000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "equity",
+       "terms": "fixed",
+       "quote": "Стоимость сделки составила 37,44 млрд рублей.",
+       "attribution_quote": "Покупка позволит компании укрепить позиции на российском рынке колбасных изделий, сообщили в пресс-службе группы.",
+       "source": "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-11",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "8d840d7ebf72"
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "9ba8780452a2",
+     "meaning_variants": [
+      "closing",
+      "publication"
+     ],
+     "quote": "Группа «Черкизово» 11 декабря завершила покупку компании «Останкино» и стала владельцем 100% управляющей компании Останкинского мясоперерабатывающего комбината.",
+     "source": "https://www.beloud.com/news/151940105",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "value": "2026-12-11",
+       "meaning": "closing",
+       "quote": "Группа «Черкизово» 11 декабря завершила покупку компании «Останкино» и стала владельцем 100% управляющей компании Останкинского мясоперерабатывающего комбината.",
+       "source": "https://www.beloud.com/news/151940105",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-11",
+       "meaning": "publication",
+       "quote": "Об этом говорится в сообщении покупателя, опубликованном 11 декабря.",
+       "source": "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -346384,7 +347101,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Согласно условиям подписанного соглашения, ООО \"ТД Черкизово\" (входит в группу \"Черкизово\") стало владельцем 100% АО УК \"ОМПК\", которому принадлежат активы \"Останкино\".",
+     "source": "https://www.interfax.ru/business/1135053",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Согласно условиям подписанного соглашения, ООО \"ТД Черкизово\" (входит в группу \"Черкизово\") стало владельцем 100% АО УК \"ОМПК\", которому принадлежат активы \"Останкино\".",
+       "source": "https://www.interfax.ru/business/1135053",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Согласно условиям соглашения, ООО «ТД Черкизово», входящее в группу, стало владельцем 100% акций АО УК «ОМПК», которому принадлежат активы «Останкино».",
+       "source": "https://www.sostav.ru/publication/cherkizovo-kupila-proizvoditelya-kolbas-papa-mozhet-i-ostankino-89417.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "gf7c665bf",
@@ -346393,8 +347134,71 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "b321b56236e6"
+     "perimeter": "refuted",
+     "card_hash": "b321b56236e6",
+     "perimeter_entity": "АО УК «ОМПК»",
+     "perimeter_report": {
+      "inn": "7715034360",
+      "year": 2025,
+      "revenue_rub": 90762442000.0,
+      "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ОСТАНКИНСКИЙ МЯСОПЕРЕРАБАТЫВАЮЩИЙ КОМБИНАТ\""
+     },
+     "perimeter_other_entities": [
+      "АО УК «ОМПК»",
+      "ООО «Останкино-Ступино»",
+      "ООО «Гагарин-Останкино»",
+      "ООО «Останкино-Новый стандарт»",
+      "торговые дома ОМПК"
+     ],
+     "quote": "Согласно данным «СПАРК», АО УК «ОМПК» принадлежит 13 компаний, в числе которых ООО «Останкино-Ступино», ООО «Гагарин-Останкино», московские АО «ОМПК» и ООО «Останкино-Новый стандарт».",
+     "source": "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-13",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "АО УК «ОМПК»",
+        "ООО «Останкино-Ступино»",
+        "ООО «Гагарин-Останкино»",
+        "ООО «Останкино-Новый стандарт»",
+        "торговые дома ОМПК"
+       ],
+       "entity": "АО УК «ОМПК»",
+       "report": {
+        "inn": "7715034360",
+        "year": 2025,
+        "revenue_rub": 90762442000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ОСТАНКИНСКИЙ МЯСОПЕРЕРАБАТЫВАЮЩИЙ КОМБИНАТ\""
+       },
+       "quote": "Согласно данным «СПАРК», АО УК «ОМПК» принадлежит 13 компаний, в числе которых ООО «Останкино-Ступино», ООО «Гагарин-Останкино», московские АО «ОМПК» и ООО «Останкино-Новый стандарт».",
+       "source": "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "АО УК «ОМПК»",
+        "ООО «Останкино-Ступино»",
+        "ООО «Гагарин-Останкино»",
+        "ООО «Останкино-Новый стандарт»"
+       ],
+       "entity": "АО УК «ОМПК»",
+       "report": {
+        "inn": "7715034360",
+        "year": 2025,
+        "revenue_rub": 90762442000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ОСТАНКИНСКИЙ МЯСОПЕРЕРАБАТЫВАЮЩИЙ КОМБИНАТ\""
+       },
+       "quote": "Согласно данным «СПАРК», АО УК «ОМПК» принадлежит 13 компаний, в числе которых ООО «Останкино-Ступино», ООО «Гагарин-Останкино», московские АО «ОМПК» и ООО «Останкино-Новый стандарт».",
+       "source": "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
@@ -346407,12 +347211,13 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "price_author_unknown",
+     "top_purchases": "price_author_unknown",
+     "multiple_text": "price_author_unknown",
      "all_sums": "ok"
     }
-   }
+   },
+   "date_basis": "publication"
   },
   {
    "id": "g758cbc3f",
