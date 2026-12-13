@@ -2069,6 +2069,21 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
         out.append(('share_form', 'eco.share %r — предмет пишется долей в обществе: «100%% доли в %s» '
                     '(несколько ООО — «долей в ООО «А» и ООО «Б»», АО — «N%% акций АО «X»»), описание — в контекст'
                     % (share_v[:80], tgt['legal_short'])))
+    # ОБЩЕСТВО ИЗ «ПРЕДМЕТА / ДОЛИ» ОБЯЗАНО ДОЙТИ ДО ПОСТА (владелец, 13 декабря 2026, Finn Flare
+    # g11d3ff3a: «если ты нашел, что за ООО или АО продается, почему это в предмете не написано?
+    # Мы договаривались»). eco.share называл оба общества, а пост печатал «Предмет: Finn Flare»:
+    # сборка строки брала запись доли только короче 100 знаков и с цифры, и никто этого не видел.
+    if has(share_v) and SHARE_FORM_RE.match(share_v) and not card.get('post_override') \
+            and 'post_subject_entity' not in checked:
+        try:
+            subj = [l for l in format_post.render(card, comps_).splitlines() if 'Предмет:' in l[:20]]
+        except Exception:
+            subj = []
+        if subj and not format_post.LEGAL_FORM_IN_SHARE.search(subj[0]):
+            out.append(('post_subject_entity', 'пост печатает %r, а eco.share называет общество (%r): первое '
+                        'предложение eco.share — сама доля в обществе, коротко («До 50%% долей в ООО «А» и ООО «Б»»), '
+                        'пояснения — вторым предложением (docs/channel_post_lines.md)'
+                        % (re.sub(r'<[^>]+>', '', subj[0]), share_v[:70])))
     # СТОРОНЫ С ПРАВОВОЙ ФОРМОЙ (владелец, 2 ноября 2026: «тремя разными
     # способами написаны стороны»): у российского юрлица с ИНН в реестре —
     # `legal_short` профиля (pipeline/party_legal_names.py).
