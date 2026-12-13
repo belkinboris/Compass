@@ -854,6 +854,35 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d38555281",
+   "title": "Контроль над зерновым терминалом Тамань перешел к «Деметра-Холдинг»",
+   "date": "2026-12-13",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b1eede27cf4a1c37abf26dc"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ga5e0b137 (общее название в кавычках и общие слова: 2) — проверьте, не дубль ли"
+   ]
   }
  ]
 }
