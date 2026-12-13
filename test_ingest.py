@@ -10915,6 +10915,26 @@ def test_acceptance_holds_a_new_card_whose_title_breaks_the_standard():
     assert "title_standard" not in [c for c, _t in accept_card.findings(old, posted)]
 
 
+def test_word_share_in_title_is_caught_before_any_company_word():
+    """Доля в заголовке — числом (владелец, 10 ноября 2026). 13 декабря 2026 «Половина сети
+    одежды Finn Flare выставлена на продажу» прошла приемку: проверка знала только «половину
+    акций / доли / капитала». Партнер прочитал заголовок как «часть магазинов». Теперь словесная
+    доля ловится перед любым словом, кроме части объекта, и правило стоит в RULES пишущего."""
+    import accept_card
+    import title_standard as ts
+    rx = accept_card.WORD_SHARE_TITLE
+    for bad in ("Половина сети одежды Finn Flare выставлена на продажу",
+                "Холдинг VK купил четверть акций «Р7»",
+                "«ПромИнвест» купил четверть Ключевского завода ферросплавов",
+                "X может купить треть компании Y"):
+        assert rx.search(bad), bad
+    for ok in ("«Брусника» купила у Level Group половину проекта на Перовском шоссе",
+               "НПО «РТС» купило на торгах треть здания бывшего ЦНТИ в Челябинске",
+               "50% Finn Flare выставлены на продажу"):
+        assert not rx.search(ok), ok
+    assert "50% Finn Flare выставлены на продажу" in ts.RULES
+
+
 def test_title_standard_knows_a_seller_who_walked_away_and_a_free_transfer():
     """6 ноября 2026: у сорвавшейся сделки отказаться может и продавец — Flowwow
     не устроили условия «Яндекса» (g718e3d0e): «Z отказался продать Y X». Доля,
