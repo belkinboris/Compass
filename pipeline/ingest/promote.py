@@ -1315,8 +1315,12 @@ _DEAL_WORDS = {'прод', 'прода', 'торг', 'торги', 'торга',
 
 
 def _content_shared(shared, names):
-    """Общие слова за вычетом самого имени из кавычек и общих слов о сделках."""
-    return {w for w in shared if w not in _DEAL_WORDS and not any(n.startswith(w) for n in names)}
+    """Общие слова за вычетом самого имени из кавычек и общих слов о сделках.
+
+    Слово — любая часть имени, не только начало: 13 декабря 2026 у «Деметра-Холдинг»
+    вторая половина имени («холди») сошла за общее слово по существу, и переход
+    контроля в терминале Тамань ушел в дубли опровержения о «Волжском пароходстве»."""
+    return {w for w in shared if w not in _DEAL_WORDS and not any(w in n for n in names)}
 
 
 def raw_same_news(title, known_titles, min_shared=3, min_jaccard=0.5):

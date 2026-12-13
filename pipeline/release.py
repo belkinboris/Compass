@@ -88,6 +88,10 @@ def main(write: bool) -> int:
         print("\n(сухой прогон; чтобы выложить — --write)")
         return 0
 
+    # Новая сессия рутины получает неполную копию истории: без общего предка
+    # слияние падает «refusing to merge unrelated histories» (11 декабря 2026).
+    if git("rev-parse", "--is-shallow-repository") == "true":
+        git("fetch", "--unshallow", "origin", "main", "release")
     was = git("rev-parse", "--abbrev-ref", "HEAD")
     git("checkout", "-B", "release", "origin/release")
     try:
