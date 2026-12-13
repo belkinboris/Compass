@@ -854,64 +854,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
-  },
-  {
-   "draft_id": "d46155470",
-   "title": "Контроль в зерновом терминале Тамань перешел к «Деметра-Холдинг»",
-   "date": "2026-12-13",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9183889"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d52220523",
-   "title": "Партнеры перегрузили доли // Контроль в зерновом терминале Тамань перешел к «Деметра-Холдинг»",
-   "date": "2026-12-13",
-   "src": [
-    [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9183785"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Контроль в зерновом терминале Тамань перешел к «Деметра-Холд» — второе издание, в группу не шлем"
-   ]
   }
  ]
 }
