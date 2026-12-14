@@ -2,62 +2,6 @@
  "made": "2026-12-14",
  "drafts": [
   {
-   "draft_id": "d71087835",
-   "title": "ТГК-1 утвердила цену размещения закрытой допэмиссии в 0,01 рубля за акцию",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28415377"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d57273489",
-   "title": "Совет директоров ТГК-1 установил цену допэмиссии в 0,01 рубля за акцию",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/14/sovet-direktorov-tgk-1-ustanovil-czenu-dopemissii-v-001-rublya-za-akcziyu/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -97,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d81100442",
-   "title": "«Дом.РФ»: продажи новостроек в России снизятся по итогам года на 10%",
+   "draft_id": "d65216530",
+   "title": "Продажи новостроек по договорам долевого участия в России сократятся на 10%",
    "date": "2026-12-14",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261214/dom-2138290147.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261214/prodazhi-875995304.html"
     ]
    ],
    "sum": null,
@@ -119,6 +63,102 @@
     "seller": null
    },
    "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72635292",
+   "title": "Модный дом Giorgio Armani может продать 15% компании до конца года — долю оценивают в €1 млрд",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/modnyj-dom-giorgio-armani-mozhet-prodat-15-kompanii-do-konca-goda-dolyu-ocenivayut-v-1-mlrd/"
+    ]
+   ],
+   "sum": "€1 млрд",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "Итальянский модный дом Giorgio Armani может заключить сделку по продаже 15% акций до конца 2026 года, сообщает Reuters со ссылкой на два осведомлённых источника. Участники переговоров рассчитывают согласовать оставшиеся условия до 25 декабря. Продажу части…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/modnyj-dom-giorgio-armani-mozhet-prodat-15-kompanii-do-konca-goda-dolyu-ocenivayut-v-1-mlrd/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d96779054",
+   "title": "Насколько Гелендваген выгоднее как инвестиция по сравнению в отечественным автопромом?",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1387362.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58922983",
+   "title": "🔥 Сделки прошлой недели. Покупки под пассивный доход. Выпуск №274",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1387231.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"

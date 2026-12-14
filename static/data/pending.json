@@ -988,6 +988,122 @@
    "shown_hash": "683f85d8ea69.b5cdad",
    "post_draft_sent": true,
    "post_preview": "<b>«Деметра-Холдинг» купил у «Доставки морем» 1% зернового терминала «Тамань»</b>\n\n<b>Покупатель:</b> Деметра-Холдинг — зерновой холдинг: экспорт зерна, портовая перевалка и железнодорожная логистика.\n<b>Продавец:</b> Доставка морем\n<b>Предмет:</b> Зерновой терминальный комплекс «Тамань»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Порты и инфраструктура\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9183889\">Коммерсантъ</a>\nЕще 5 источников — в карточке сделки\n\n#инфраструктура #порты #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/ga5e0b137\">карточке сделки</a>"
+  },
+  {
+   "id": "g984757b2",
+   "date": "2026-12-14",
+   "title": "Группа S7 выкупила товарные знаки обанкротившейся авиакомпании «Трансаэро»",
+   "ind": "Транспорт и логистика",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Ведомости",
+     "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "S7",
+   "asset": "товарные знаки обанкротившейся авиакомпании «Трансаэро»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-14",
+     "title": "Сделка завершена",
+     "note": "Группа компаний S7 в начале декабря стала владельцем пяти товарных знаков, связанных с брендом прекратившей деятельность авиакомпании «Трансаэро», следует из данных «СПАРК-Интерфакс». Эту информацию «Ведомостям» подтвердил представитель S7, воздержавшись от…",
+     "source": [
+      "Ведомости",
+      "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "S7",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+     }
+    ],
+    "target": [
+     {
+      "value": "товарные знаки обанкротившейся авиакомпании «Трансаэро»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+     }
+    ]
+   },
+   "pending_since": "2026-12-14T14:24:54+00:00"
+  },
+  {
+   "id": "g01ddb9cd",
+   "date": "2026-12-14",
+   "title": "Петербургский инвестор покупает аутлет Zsar в Финляндии",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/14/peterburgskij-investor-pokupaet"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Петербургский инвестор",
+   "asset": "аутлет Zsar в Финляндии",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Петербургский инвестор",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/14/peterburgskij-investor-pokupaet"
+     }
+    ],
+    "target": [
+     {
+      "value": "аутлет Zsar в Финляндии",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/14/peterburgskij-investor-pokupaet"
+     }
+    ]
+   },
+   "pending_since": "2026-12-14T14:24:54+00:00"
   }
  ]
 }
