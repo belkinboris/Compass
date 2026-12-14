@@ -727,6 +727,27 @@ def _strip_registry_ids(text):
 LEGAL_FORM_IN_SHARE = re.compile(r'(?:ООО|АО|ПАО|НАО|ЗАО|ОАО|МКПАО|МКАО)\s+«')
 
 
+SHARE_HEAD = re.compile(r'(?i)^(?:(?:до\s+)?\d+(?:[.,]\d+)?\s*%|доля|доли|акции|пакет\s+акций|контрольн\w+|'
+                        r'блокирующ\w+|миноритарн\w+)')
+
+
+def subject_share_head(share):
+    """Первое предложение `eco.share`, если оно — доля в названном обществе («До 50% долей в
+    ООО «А» и ООО «Б»», «Доля в ООО «X»»), иначе ''. Его печатает строка «Предмет» поста, и по
+    нему же приемка проверяет, что общество до поста дошло (`post_subject_entity`)."""
+    share = str(share or '').strip()
+    first = re.split(r'(?<=[»\w)])[.;](?:\s|$)', share, maxsplit=1)[0].strip()
+    # пояснение после тире, двоеточия или в скобках — не предмет: «… — одним лотом», «…: по 10% у…»
+    for cut in (' — ', ': ', ' ('):
+        head = first.split(cut)[0].strip()
+        if head != first and LEGAL_FORM_IN_SHARE.search(head) and head.count('«') == head.count('»') \
+                and not re.search(r'\s(?:и|или|а)$', head):
+            first = head
+    if first and len(first) <= 160 and SHARE_HEAD.match(first) and LEGAL_FORM_IN_SHARE.search(first):
+        return first
+    return ''
+
+
 def _subject_detail(deal, companies, reference, limit=2, max_chars=260):
     """Дословные предложения о ПРЕДМЕТЕ сделки — точное юрлицо/доля и род
     занятий — с новизной к `reference` (заголовок + уже показанное имя).
@@ -767,6 +788,16 @@ def _subject_detail(deal, companies, reference, limit=2, max_chars=260):
     share = str(eco.get('share') or '').strip()
     if has(share) and len(share) <= 100 and re.match(r'\d', share):
         sources.append((share, None, 1))
+    else:
+        # ЗАПИСЬ ДОЛИ С ОБЩЕСТВОМ — В «ПРЕДМЕТ» ВСЕГДА (владелец, 13 декабря 2026, Finn Flare:
+        # «если ты нашел, что за ООО или АО продается, почему это в предмете не написано?»).
+        # Раньше бралась только вся запись короче 100 знаков, начинающаяся с цифры; «До 50%
+        # долей в ООО …. В обоих…» и «Доля в ООО «X». …» молча давали голое имя. Теперь первое
+        # предложение записи, если оно — доля в названном обществе.
+        first = subject_share_head(share)
+        if first:
+            share = first
+            sources.append((share, None, 1))
 
     picked, ref = [], reference
     for src, drop, per_source in sources:
