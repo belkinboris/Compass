@@ -13709,6 +13709,28 @@ def test_enrich_does_not_write_second_talks_stage_after_the_deal_moved_on():
     assert not any(p[0] in ("event", "event_source") for p in enrich.proposals(deal, item, {}, {}))
 
 
+def test_enrich_does_not_write_second_talks_stage_while_card_is_still_in_talks():
+    """14 декабря 2026, Finn Flare (g11d3ff3a): карточка «Обсуждается» с записью
+    «Переговоры» 10 декабря («Ведомости»), New Retail 11-го пересказал то же заявление —
+    в ходе сделки встали вторые «Переговоры». Такая статья — второй источник записи."""
+    import enrich
+    ved = ["Ведомости", "https://www.vedomosti.ru/business/articles/2026/12/10/x"]
+    deal = {"id": "g1", "title": "50% Finn Flare выставлены на продажу", "type": "M&A",
+            "status": "Обсуждается", "date": "2026-12-09", "src": [ved],
+            "events": [{"kind": "negotiations", "date": "2026-12-10", "title": "Переговоры", "source": ved}]}
+    item = {"title": "Ксения Рясова рассматривает продажу доли в Finn Flare",
+            "summary": "Владелица Finn Flare рассматривает возможность продажи до 50% бизнеса инвестору.",
+            "date": "2026-12-11", "url": "https://new-retail.ru/novosti/retail/x/", "source_id": "web:new-retail.ru"}
+    assert enrich.draft.guess_event(item)["kind"] == "negotiations"
+    props = enrich.proposals(deal, item, {}, {})
+    assert not any(p[0] == "event" for p in props), props
+    stage_src = [p for p in props if p[0] == "event_source"]
+    assert stage_src and stage_src[0][1]["date"] == "2026-12-10", props
+    enrich.apply_props(deal, props)
+    assert len(deal["events"]) == 1 and len(deal["events"][0]["sources"]) == 2
+    assert not any(p[0] in ("event", "event_source") for p in enrich.proposals(deal, item, {}, {}))
+
+
 def test_seizure_post_has_no_buyer_and_seller_lines(base):
     """28.11.2026, владелец о посте g93c93cbc: «Какой покупатель, продавец, когда в доход
     государства? Стыдно». 85 из 99 постов об изъятиях несли «Покупатель: не раскрыт /

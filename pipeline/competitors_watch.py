@@ -36,6 +36,11 @@ TARGETS = [
     {'id': 'burakova', 'name': 'Навигатор Анны Бураковой (@burakovainvest)',
      'pages': ['https://t.me/s/burakovainvest',
                'https://burakovainvest-navigator.website.yandexcloud.net/']},
+    # 14 декабря 2026: владелец прислал «трекер» hh-ma-tracker — это раздел открытой базы
+    # ncma.ru советника Novus Capital (5 167 сделок с 2018 года, обновление по понедельникам).
+    {'id': 'ncma', 'name': 'База сделок ncma.ru (Novus Capital)',
+     'pages': ['https://ncma.ru/', 'https://ncma.ru/hh/',
+               'https://hh-ma-tracker-production.up.railway.app/api/stats']},
 ]
 
 

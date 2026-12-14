@@ -856,16 +856,16 @@
    ]
   },
   {
-   "draft_id": "d89519770",
-   "title": "Ротация долга // Инвесторы продают IG Bond и уходят в UST",
+   "draft_id": "d23670052",
+   "title": "ABC: похищенные при кибератаках в Австралии данные продают за $115 тыс.",
    "date": "2026-12-14",
    "src": [
     [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9183779"
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28414047"
     ]
    ],
-   "sum": null,
+   "sum": "$115 тыс",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -880,24 +880,34 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d21565758",
-   "title": "В Петербурге создали экспертную платформу по нейронаукам",
+   "draft_id": "d23387199",
+   "title": "BP договорилась о продаже своего бизнеса в Северном море за $3,6 млрд",
    "date": "2026-12-14",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/nauka/28413755"
+     "web:1prime.ru",
+     "https://1prime.ru/20261214/bp-875979392.html"
     ]
    ],
-   "sum": null,
+   "sum": "$3,6 млрд",
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261214/bp-875979392.html"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -906,24 +916,24 @@
     "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d09503436",
-   "title": "Дмитриев об инвестициях в российскую экономику",
+   "draft_id": "d63448666",
+   "title": "В Тюмени продают общежитие за 200 миллионов",
    "date": "2026-12-14",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2218820/video/dmitriev-ob-investitciiakh-v-rossiiskuiu-ekonomiku"
+     "web:72.ru",
+     "https://72.ru/text/realty/2026/12/14/76830299/"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,

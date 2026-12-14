@@ -539,8 +539,12 @@ def proposals(deal, item, names, comps, match_keys=None):
         # статьи не получает («Черкизово»/«Останкино», `gb8e42aa0`, 11 декабря
         # 2026: после закрытия в ходе сделки встали «Переговоры» 9-го и 10-го).
         # Статья — еще один источник уже записанных переговоров.
+        # То же у карточки, которая в переговорах еще стоит: пересказ
+        # вчерашней новости другим изданием давал вторые «Переговоры» днем
+        # позже (Finn Flare, `g11d3ff3a`, 14 декабря 2026: «Ведомости» 10-го
+        # и New Retail 11-го об одном и том же заявлении владелицы).
         past_talks = None
-        if event_key[0] == 'negotiations' and (STAGE_RANK.get(STAGE_KIND.get(deal.get('status'))) or 0) > 0:
+        if event_key[0] == 'negotiations':
             talks = [e for e in existing_events if str(e.get('kind') or '') == 'negotiations']
             past_talks = max(talks, key=lambda e: str(e.get('date') or '')) if talks else None
         # Размещение закрывается в день размещения: карточка IPO уже стоит в
