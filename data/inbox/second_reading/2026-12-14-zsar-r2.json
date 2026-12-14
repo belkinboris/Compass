@@ -1,0 +1,28 @@
+[
+ {
+  "id": "g01ddb9cd",
+  "fields": {
+   "title": "ok",
+   "asset": "ok",
+   "eco.share": "ok",
+   "eco.val": "ok",
+   "eco.target_fin": "ok",
+   "eco.rationale": "ok",
+   "eco.context": "ok",
+   "law.struct": "«Договор, по неофициальным данным, подписан 14 декабря» — без года, а абзацем выше стоит «в конце ноября 2025 года» и в контексте «планировали в декабре 2025 года»: читается как 14 декабря 2025. Должно быть «14 декабря 2026 года» (ДП, 14.12.2026: «Договор был заключён в понедельник, 14 декабря»).",
+   "law.appr": "ok",
+   "extra": "«Игнатьев действует по той же схеме, что и в Петербурге» — какая схема, в карточке не сказано, читателю приходится догадываться. Нужно назвать ее своими словами: покупает недооцененные объекты с торгов и потом меняет их концепцию (ДП, 14.12.2026: «приобретение недооценённых объектов с торгов с их последующей реконцепцией. Туда просто перенесли ту же схему, по которой работают в Петербурге»)."
+  },
+  "general": {
+   "verbatim": "ok",
+   "parties": "Продавец записан как Zsar Oy, но сама карточка в «Как устроена сделка» говорит, что недвижимость принадлежит дочерней East Gate Development, а Zsar Oy была только оператором. Продавец недвижимости — East Gate Development Oy (или обе конкурсные массы: Zsar Oy и East Gate Development Oy), то же в строке «Продавец» поста. Yle, 17.10.2022: «Kauppakeskusta operoi emoyhtiö Zsar ja ostoskylän omistaa sen tytäryhtiö, kiinteistöyhtiö East Gate Development»; MTV, 03.03.2026: «Omistus on näin ollen yhä Zsar Oy:n ja East Gate Development Oy:n konkurssipesällä».",
+   "status_date": "ok",
+   "post": "ok",
+   "language": "ok",
+   "modality": "ok",
+   "coherent": "ok",
+   "party_words": "ok"
+  },
+  "verdict": "fix"
+ }
+]
