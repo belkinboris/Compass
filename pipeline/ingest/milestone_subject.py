@@ -12,9 +12,15 @@ def snapshot_subject(card, companies):
     БГ» — именем профиля, а не обществом и долей. Порядок: запись доли,
     называющая общество (`eco.share`), затем `asset`, если он называет
     общество, затем имя профиля предмета, затем `asset` как есть."""
-    share = str((card.get('eco') or {}).get('share') or '').strip()
-    if share and len(share) <= 120 and _LEGAL_ENTITY_IN_TEXT.search(share):
-        return share
+    # Запись доли — по тому же правилу, что строка «Предмет» основного поста (deal_lines,
+    # ревизия 14 декабря 2026): раньше здесь было свое правило — вся запись до 120 знаков.
+    import os
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'publish'))
+    import deal_lines
+    head = deal_lines.deal_subject_head(card)
+    if head:
+        return head
     asset = str(card.get('asset') or '').strip()
     if asset and _LEGAL_ENTITY_IN_TEXT.search(asset):
         return re.sub(r'\s*\([^()]*\)\s*$', '', asset)

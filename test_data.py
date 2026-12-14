@@ -2369,3 +2369,63 @@ def test_sum_over_billion_in_mlrd(deals):
            for f, v in (("sum", d.get("sum")), ("eco.sum", (d.get("eco") or {}).get("sum")))
            if isinstance(v, str) and SUM_THOUSANDS_MLN.search(v)]
     assert not bad, f"сумма от миллиарда в миллионах: {bad[:5]}"
+
+
+# ---------- готовый пост: строки сторон и предмета (ревизия 14 декабря 2026) ----------
+
+def _post_modules():
+    import sys
+    for sub in ("pipeline/publish", "pipeline", "pipeline/ingest"):
+        p = str(ROOT / sub)
+        if p not in sys.path:
+            sys.path.insert(0, p)
+    import format_post
+    import deal_lines
+    return format_post, deal_lines
+
+
+def test_every_post_prints_parties_and_subject_by_the_owner_rules(base):
+    """Пост КАЖДОЙ карточки базы и очереди собирается и не нарушает правил строк сторон и
+    предмета: «Предмет» печатает общество и долю из записи доли; у актива на продаже и у лота
+    на торгах нет «Покупатель: не раскрыт». Проверяется ГОТОВЫЙ текст тем же модулем
+    (`deal_lines.post_line_problems`), что держит приемку новой карточки.
+
+    Зачем: 13–14 декабря 2026 три правила владельца, записанные словами, печатались иначе
+    (Finn Flare — «Предмет: Finn Flare» при двух ООО; «Западная Курна — 2» без 75%;
+    «не раскрыт» у актива, который только выставлен на продажу), и ни одна проверка этого
+    не видела: тесты были на частные случаи, а не на всю базу. Пост с ручным текстом
+    владельца (`post_override`) не проверяется — это его текст."""
+    format_post, deal_lines = _post_modules()
+    pending = json.loads((ROOT / "static" / "data" / "pending.json").read_text(encoding="utf-8"))
+    comps = base["companies"]
+    bad = []
+    for card in base["deals"] + pending["cards"]:
+        if card.get("post_override"):
+            continue
+        try:
+            html = format_post.render(card, comps)
+        except Exception as e:                                        # noqa: BLE001
+            bad.append("%s: пост не собирается: %s" % (card["id"], e))
+            continue
+        jv = format_post.deal_kind(card) == "jv"
+        bad += ["%s: %s" % (card["id"], t) for _c, t in deal_lines.post_line_problems(card, html, jv=jv)]
+    assert not bad, "\n".join(bad[:20])
+
+
+def test_every_milestone_post_has_the_right_absent_buyer(base):
+    """Пост об этапе пишет отсутствующего покупателя по тому же правилу, что основной пост
+    (deal_lines.absent_buyer_text по карточке «на момент этапа», format_post.milestone_view):
+    ОТП Банк (gd937c845) — актив на продаже, и его этап «OTP Group рассматривает продажу…»
+    печатал «Покупатель: не раскрыт»."""
+    format_post, deal_lines = _post_modules()
+    bad = []
+    for card in base["deals"]:
+        for ev in card.get("events") or []:
+            if not ev.get("snapshot"):
+                continue
+            html = format_post.render_milestone(card, ev)
+            line = deal_lines.post_line(html, "Покупатель")
+            want = deal_lines.absent_buyer_text(format_post.milestone_view(card, ev))
+            if line and line.endswith(": не раскрыт") and want != "не раскрыт":
+                bad.append("%s (%s): «%s», а должно быть «%s»" % (card["id"], ev.get("date"), line, want))
+    assert not bad, "\n".join(bad[:20])

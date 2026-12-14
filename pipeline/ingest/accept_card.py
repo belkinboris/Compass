@@ -2073,17 +2073,21 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
     # g11d3ff3a: «если ты нашел, что за ООО или АО продается, почему это в предмете не написано?
     # Мы договаривались»). eco.share называл оба общества, а пост печатал «Предмет: Finn Flare»:
     # сборка строки брала запись доли только короче 100 знаков и с цифры, и никто этого не видел.
-    if has(share_v) and SHARE_FORM_RE.match(share_v) and not card.get('post_override') \
-            and 'post_subject_entity' not in checked:
+    # Проверка ГОТОВОГО поста — тем же модулем, что его собирает (deal_lines, ревизия 14 декабря
+    # 2026). Раньше условие было уже правила сборки (72 карточки из 80 не проверялись), а сбой
+    # сборки молча выключал проверку: теперь сбой — сам по себе находка.
+    if not card.get('post_override'):
         try:
-            subj = [l for l in format_post.render(card, comps_).splitlines() if 'Предмет:' in l[:20]]
-        except Exception:
-            subj = []
-        if subj and not format_post.LEGAL_FORM_IN_SHARE.search(subj[0]):
-            out.append(('post_subject_entity', 'пост печатает %r, а eco.share называет общество (%r): первое '
-                        'предложение eco.share — сама доля в обществе, коротко («До 50%% долей в ООО «А» и ООО «Б»»), '
-                        'пояснения — вторым предложением (docs/channel_post_lines.md)'
-                        % (re.sub(r'<[^>]+>', '', subj[0]), share_v[:70])))
+            post_html = format_post.render(card, comps_)
+        except Exception as e:                                  # noqa: BLE001
+            post_html = None
+            out.append(('post_broken', 'пост не собирается: %s: %s' % (type(e).__name__, e)))
+        if post_html is not None:
+            import deal_lines
+            for code, text in deal_lines.post_line_problems(card, post_html,
+                                                            jv=format_post.deal_kind(card) == 'jv'):
+                if code not in checked:
+                    out.append((code, text))
     # СТОРОНЫ С ПРАВОВОЙ ФОРМОЙ (владелец, 2 ноября 2026: «тремя разными
     # способами написаны стороны»): у российского юрлица с ИНН в реестре —
     # `legal_short` профиля (pipeline/party_legal_names.py).
