@@ -5,14 +5,7 @@
   "profiles": [
    {
     "role": "buyer",
-    "name": "DatatriumNord",
-    "ind": "Недвижимость",
-    "desc": "Финская компания для владения недвижимостью и управления розничной торговлей. Создана в конце ноября 2025 года, принадлежит эстонской Datatrium OÜ, которой полностью владеет петербургский инвестор Виктор Игнатьев. Юрлицо — DatatriumNord Oy.",
-    "match_keys": [
-     "datatriumnord",
-     "datatriumnord oy",
-     "datatrium nord"
-    ]
+    "id": "g3f9fb093"
    }
   ],
   "no_profile": {
@@ -38,16 +31,6 @@
    "static/data/deals_promoted.json: профилей по словам zsar, datatrium, игнатьев, east gate, говорова, итр инвест нет"
   ],
   "title": "DatatriumNord покупает из конкурсной массы финский аутлет Zsar Outlet Village",
-  "src_add": [
-   [
-    "Yle (18.12.2025)",
-    "https://yle.fi/a/74-20200552"
-   ],
-   [
-    "Yle (30.12.2025)",
-    "https://yle.fi/a/74-20201861"
-   ]
-  ],
   "checklist": {
    "sources": true,
    "parties": true,
