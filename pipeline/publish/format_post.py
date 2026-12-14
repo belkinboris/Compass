@@ -827,6 +827,16 @@ def _subject_detail(deal, companies, reference, limit=2, max_chars=260):
 
     picked, ref = [], reference
     for src, drop, per_source in sources:
+        if src is share:
+            # ЗАПИСЬ ДОЛИ НЕ ПРОХОДИТ ОТСЕВ «НЕТ НОВЫХ СЛОВ К ЗАГОЛОВКУ» (14 декабря 2026, Chevron /
+            # ЛУКОЙЛ g9f87ccde): в заголовок добавили «75% проекта … в Ираке», и строка «Предмет»
+            # молча вернулась к голому имени — все слова доли уже стояли в заголовке. «Предмет» —
+            # юрлицо и доля всегда, повтор с заголовком здесь не дефект.
+            one = _strip_registry_ids(share)
+            if one:
+                picked.append(one)
+                ref = ref + ' ' + one
+            continue
         if len(picked) >= limit:
             break
         budget = max_chars - sum(len(s) for s in picked)
