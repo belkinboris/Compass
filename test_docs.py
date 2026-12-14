@@ -463,3 +463,19 @@ def test_ui_tests_do_not_rewrite_the_live_queue_file():
         if re.search(r'Path\(\s*["\']static/data/pending\.json["\']\s*\)', src):
             bad.append(os.path.basename(path))
     assert not bad, f"тест открывает настоящую очередь как файл: {bad} — используйте serve_pending"
+
+
+def test_rules_registry_matches_the_code():
+    """Реестр правил владельца (pipeline/rules_registry.py) сходится с кодом: правило со статусом
+    «действует» ссылается на существующую находку приемки, вопрос второго читателя или функцию и
+    на существующий тест; каждая находка приемки и проверки готового поста записана в реестре.
+
+    Зачем (ревизия 14 декабря 2026): 20 из 70 правил о заголовке и посте жили только словами, и
+    ошибки, на которые жаловался владелец, были ровно ими. Правило без проверки теперь видно
+    (`python3 pipeline/rules_registry.py`), а назвать его действующим без проверки нельзя."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    import rules_registry
+    bad = rules_registry.problems()
+    assert not bad, "\n".join(bad)
+
