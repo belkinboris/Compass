@@ -16,7 +16,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PENDING = os.path.join(ROOT, 'static', 'data', 'pending.json')
 OLD = 'Chevron покупает долю ЛУКОЙЛа в «Западной Курне — 2»'
-NEW = 'Chevron покупает у ЛУКОЙЛа 75% проекта «Западная Курна — 2»'
+MID = 'Chevron покупает у ЛУКОЙЛа 75% проекта «Западная Курна — 2»'   # первый вариант этого же дня
+# Владелец, 14 декабря 2026: «тут тоже круто написать, что Курна в Ираке» — страна в заголовке, как
+# «в Мексике» у Grupo Carso / ЛУКОЙЛ: имя проекта без страны читателю ничего не говорит.
+NEW = 'Chevron покупает у ЛУКОЙЛа 75% проекта «Западная Курна — 2» в Ираке'
 
 
 def main(write):
@@ -25,9 +28,9 @@ def main(write):
     if card['title'] == NEW:
         print('g9f87ccde title: уже актуально')
         return
-    assert card['title'] == OLD, card['title']
+    assert card['title'] in (OLD, MID), card['title']
     assert str((card.get('eco') or {}).get('share') or '').startswith('75% в проекте'), card.get('eco')
-    print('g9f87ccde title: %r -> %r' % (OLD, NEW))
+    print('g9f87ccde title: %r -> %r' % (card['title'], NEW))
     if write:
         card['title'] = NEW
         json.dump(data, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
