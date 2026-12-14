@@ -10489,12 +10489,46 @@ def test_discard_drops_fix_files_only_about_that_card(tmp_path):
         " {'id': 'g0000bbbb', 'field': 'sum', 'old': None, 'new': '2 млрд ₽'}]\n",
         encoding='utf-8')
     dry = fix_files.drop_fixes_for('g0000aaaa', folder=str(tmp_path), write=False)
-    assert [os.path.basename(p) for p in dry] == ['written_g0000aaaa_2026_10_31.py']
+    assert sorted(os.path.basename(p) for p in dry) == ['batch_2026_10_31.py', 'written_g0000aaaa_2026_10_31.py']
     assert (tmp_path / 'written_g0000aaaa_2026_10_31.py').exists(), 'сухой прогон не удаляет'
+    assert "g0000aaaa" in (tmp_path / 'batch_2026_10_31.py').read_text(encoding='utf-8'), 'сухой прогон не пишет'
     fix_files.drop_fixes_for('g0000aaaa', folder=str(tmp_path))
     assert not (tmp_path / 'written_g0000aaaa_2026_10_31.py').exists()
-    assert (tmp_path / 'batch_2026_10_31.py').exists(), 'смешанный файл партии остается'
+    # С 14 декабря 2026 смешанный файл партии остается, но без записей выкинутой карточки:
+    # запись без карточки роняет test_review_table_is_applied_and_not_pending (IXcellerate).
+    ns = {}
+    exec((tmp_path / 'batch_2026_10_31.py').read_text(encoding='utf-8'), ns)
+    assert [f['id'] for f in ns['FIXES']] == ['g0000bbbb']
     assert fix_files.drop_fixes_for('g0000zzzz', folder=str(tmp_path)) == []
+
+
+def test_discard_cuts_records_given_through_variables_and_helpers(tmp_path):
+    """14 декабря 2026: IXcellerate (g9ee462fd) выкинута, а ее записи в смешанном файле
+    партии остались — они были заданы через помощник `src('g9ee462fd', ...)` и через
+    переменную, и текстовый поиск их не видел; main был красным час. Запись ищется по
+    вычисленному значению, остальные записи файла не меняются."""
+    import fix_files
+    (tmp_path / '__init__.py').write_text('')
+    (tmp_path / 'zzz0_intake_2026_12_12_four_cards.py').write_text(
+        "_IX = 'g0000aaaa'\n"
+        "Q = 'цитата'\n"
+        "def src(i, name, url, quote, why):\n"
+        "    return {'id': i, 'field': 'src', 'old': None, 'new': [name, url], 'quote': quote, 'why': why}\n"
+        "FIXES = [\n"
+        " src('g0000bbbb', 'РБК', 'https://example.org/1', Q, 'источник'),\n"
+        " src(_IX, 'Интерфакс', 'https://example.org/2', Q, 'источник'),\n"
+        " {'id': _IX, 'field': 'asset', 'old': None, 'new': 'X', 'quote': Q, 'why': 'предмет'},\n"
+        " {'id': 'g0000bbbb', 'field': 'asset', 'old': None, 'new': 'Y', 'quote': Q, 'why': 'предмет'},\n"
+        "]\n"
+        "FIXES = [f for f in FIXES if f['quote']]\n", encoding='utf-8')
+    path = tmp_path / 'zzz0_intake_2026_12_12_four_cards.py'
+    ns = {}
+    exec(path.read_text(encoding='utf-8'), ns)
+    others = [f for f in ns['FIXES'] if f['id'] != 'g0000aaaa']
+    fix_files.drop_fixes_for('g0000aaaa', folder=str(tmp_path))
+    ns = {}
+    exec(path.read_text(encoding='utf-8'), ns)
+    assert ns['FIXES'] == others
 
 
 def test_auction_starting_price_is_not_a_deal_sum():

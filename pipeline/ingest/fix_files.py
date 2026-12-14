@@ -110,16 +110,92 @@ def drop_archived_fixes_for(deal_ids, archive=None, write=True):
     return out
 
 
+def mixed_files_mentioning(deal_id, folder=None):
+    """Прочие файлы партии (не `written_*`), где записи карточки лежат рядом с
+    чужими: `zzz0_intake_<день>_four_cards.py` и подобные.
+
+    ЗАЧЕМ (14 декабря 2026). До этого дня такие файлы не трогали — запись
+    выкинутой карточки считалась «безвредной». Но `test_review_table_is_applied_
+    and_not_pending` требует, чтобы у каждой записи была карточка, и выкинутая
+    IXcellerate (g9ee462fd) из смешанного файла партии на час уронила main:
+    шесть красных прогонов CI, письмо владельцу на каждый."""
+    folder = folder or FIXES_DIR
+    out = []
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith('.py') or name == '__init__.py' or name.startswith('written_'):
+            continue
+        path = os.path.join(folder, name)
+        ids = _ids_in(path)
+        if deal_id in ids and ids != {deal_id}:
+            out.append(path)
+    return out
+
+
+def _cut_entries(path, deal_id):
+    """Вырезать записи карточки из списка `FIXES = [...]` файла, остальное не трогать.
+
+    Запись ищется не по тексту, а по смыслу: каждый элемент списка вычисляется в
+    пространстве имен самого файла. Так находятся и `{'id': _ID, ...}`, и вызовы
+    помощников вроде `src('g9ee462fd', ...)` — именно такие записи IXcellerate
+    текстовый поиск `remove_fixes_for_id.py` не видел. Возвращает новый текст; после
+    правки файл обязан исполняться и не содержать записей карточки — иначе
+    исключение, а не тихий пропуск."""
+    import ast
+    text = open(path, encoding='utf-8').read()
+    ns = {}
+    exec(compile(text, path, 'exec'), ns)                  # noqa: S102
+    tree = ast.parse(text)
+    lines = text.splitlines(keepends=True)
+    starts = [0]
+    for ln in lines:
+        starts.append(starts[-1] + len(ln))
+
+    def off(lineno, col):
+        # col_offset у ast — в байтах UTF-8; переводим в символы строки
+        line = lines[lineno - 1]
+        return starts[lineno - 1] + len(line.encode('utf-8')[:col].decode('utf-8', 'ignore'))
+
+    cuts = []
+    for node in tree.body:
+        if not (isinstance(node, ast.Assign) and isinstance(node.value, ast.List)
+                and any(isinstance(t, ast.Name) and t.id == 'FIXES' for t in node.targets)):
+            continue
+        for elt in node.value.elts:
+            try:
+                val = eval(compile(ast.Expression(elt), path, 'eval'), dict(ns))   # noqa: S307
+            except Exception:                                                   # noqa: BLE001
+                continue
+            if isinstance(val, dict) and val.get('id') == deal_id:
+                cuts.append((off(elt.lineno, elt.col_offset), off(elt.end_lineno, elt.end_col_offset)))
+    import sys
+    sys.path.insert(0, os.path.dirname(HERE))
+    import remove_fixes_for_id as rf
+    for a, b in sorted(cuts, reverse=True):
+        text = rf.strip_entry(text, a, b)
+    ast.parse(text)
+    ns2 = {}
+    exec(compile(text, path, 'exec'), ns2)                 # noqa: S102
+    left = [f for f in (ns2.get('FIXES') or []) if isinstance(f, dict) and f.get('id') == deal_id]
+    if left:
+        raise RuntimeError('%s: осталось %d записей %s, которые не удалось найти в списке FIXES — '
+                           'снимите их руками' % (os.path.basename(path), len(left), deal_id))
+    return text
+
+
 def drop_fixes_for(deal_id, folder=None, write=True):
     """Снять правки выкинутой карточки: файлы только о ней — удалить, дневные
-    файлы write_card — переписать без нее, JSON-архив — тоже без нее.
-    Возвращает список путей тронутых файлов."""
+    файлы write_card — переписать без нее, смешанные файлы партии — вырезать
+    ее записи, JSON-архив — тоже без нее. Возвращает список путей тронутых файлов."""
     paths = files_only_about(deal_id, folder)
     daily = daily_files_mentioning(deal_id, folder)
+    mixed = mixed_files_mentioning(deal_id, folder)
+    new_texts = {p: _cut_entries(p, deal_id) for p in mixed}   # сначала все проверить, потом писать
     archived = drop_archived_fixes_for(deal_id, None if folder is None else os.path.join(folder, '..', 'fixes_archive'), write)
     if write:
         for p in paths:
             os.remove(p)
         for p in daily:
             _rewrite_daily_without(p, deal_id)
-    return paths + daily + sorted(archived)
+        for p, text in new_texts.items():
+            open(p, 'w', encoding='utf-8').write(text)
+    return paths + daily + mixed + sorted(archived)
