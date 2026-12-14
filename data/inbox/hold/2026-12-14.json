@@ -789,187 +789,6 @@
    ]
   },
   {
-   "draft_id": "d14929835",
-   "title": "Middle East Eye: Турция договорилась о продаже С-400 Индонезии",
-   "date": "2026-12-12",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28411649"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-12",
-     "title": "Переговоры",
-     "note": "По данным издания, в рамках сделки Джакарта также получит самолет Airbus ACJ340-500",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/mezhdunarodnaya-panorama/28411649"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88215723",
-   "title": "Турция перепродаст С-400 Индонезии, утверждают СМИ",
-   "date": "2026-12-12",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261212/turtsiya-2137990042.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d92725080",
-   "title": "АЛРУД сообщает: фирма сопровождала продажу «Останкино» Группе «Черкизово» Команда АЛРУД выступила юридическим консультантом всех продавцов в одной из наиболее значимых M&A-сделок на российском продово",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "tg:LawFirms",
-     "https://t.me/LawFirms/11794"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d74790076",
-   "title": "Красноярский край обошел регионы СФО по инвестициям в нацпроекты",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261214/natsproekty-2138209105.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d69457486",
-   "title": "В Челябинске продают бизнес на сухарях за 16 млн",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053152716"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d38908066",
-   "title": "В Санкт-Петербурге рассказали, где купить новогоднюю елку в 2026 году",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/14/v-sankt-peterburge-rasskazali-gde-kupit-novogodnyuyu-elku-v-2026-godu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d03404362",
    "title": "Организация сделок M&A через ОАЭ: возможности и риски (см. файл) Станислав Кравцов, управляющий партнер DSK Law https://t.me/dsklaw/62",
    "date": "2026-12-14",
@@ -981,36 +800,6 @@
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «АЛРУД сообщает: фирма сопровождала продажу «Останкино» Групп» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d65535195",
-   "title": "#мнение Мария Горбунова, партнер инвестиционного фонда Mira I Capital, о перспективах инвестиций в развитие рынка долголетия: Рынок долголетия - одно из наиболее интересных направлений для инвестиций.",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7908"
-    ]
-   ],
-   "sum": "20 млрд ₽",
-   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -1051,11 +840,126 @@
    },
    "ind": "Агро",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «АЛРУД сообщает: фирма сопровождала продажу «Останкино» Групп» — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d99951501",
+   "title": "Сделка по продаже 15% Armani может быть заключена до конца года",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1135450"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d79755402",
+   "title": "Во Франции произошел общенациональный сбой в системе продажи ж/д билетов",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/proisshestviya/28414533"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d59467381",
+   "title": "Астрономы рассказали о следах слияния галактик в скоплении Печи",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2218933/astronomy-rasskazali-o-sledakh-sliianiia-galaktik-v-skoplenii-pechi-izi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d54775667",
+   "title": "ALUMNI Partners консультировала группу «Черкизово в сделке по приобретению 100% акций Останкинского мясоперерабатывающего комбината   💼 ALUMNI Partners консультировала группу «Черкизово» (МОЕХ: GCHE) ",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7697"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Агро",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb8e42aa0 (общее название в кавычках и общие слова: 3) — проверьте, не дубль ли",
+    "та же новость, что ««Черкизово» приобретает «Останкино»: экономика одной из круп» — второе издание, в группу не шлем"
    ]
   }
  ]
