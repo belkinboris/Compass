@@ -388870,7 +388870,8 @@
   "g758cbc3f": 319,
   "g11d3ff3a": 320,
   "g39731a2d": null,
-  "g4ac1f541": null
+  "g4ac1f541": null,
+  "g9f87ccde": 321
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -394513,6 +394514,26 @@
      "kind": "negotiations"
     }
    ]
+  },
+  "g9f87ccde": {
+   "buyer": "gfdac4593",
+   "seller": "ЛУКОЙЛ",
+   "target": "g9c6ce494",
+   "asset": "доля в проекте «Западная Курна — 2»",
+   "status": "Согласование получено",
+   "title": "Chevron покупает у ЛУКОЙЛа 75% проекта «Западная Курна — 2» в Ираке",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "approval"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -394942,5 +394963,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-14T07:06:35+00:00"
+ "telegram_last_post_at": "2026-12-14T15:11:41+00:00"
 }
