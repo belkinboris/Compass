@@ -188,6 +188,48 @@
     "needs_review": true
    },
    "queued": "2026-12-14"
+  },
+  {
+   "key": "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/::ga7bf6be1",
+   "candidate_id": "ga7bf6be1",
+   "reason": "общее название в кавычках и общие слова: 2",
+   "draft": {
+    "draft_id": "d33380111",
+    "title": "«Магнит» продаст владельца 30% своих акций",
+    "date": "2026-12-14",
+    "src": [
+     [
+      "web:retailer.ru",
+      "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Обсуждается",
+    "events": [
+     {
+      "kind": "negotiations",
+      "date": "2026-12-14",
+      "title": "Переговоры",
+      "note": "«Магнит» договорился о продаже компании «Магнит альянс», которой принадлежит 29,7% его акций. Сообщение «Магнит» продаст владельца 30% своих акций появились сначала на RETAILER.ru .",
+      "source": [
+       "web:retailer.ru",
+       "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "владельца 30% своих акций",
+    "seller": "«Магнит»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "владельца 30% своих акций",
+     "seller": "«Магнит»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-14"
   }
  ]
 }
