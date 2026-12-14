@@ -92,6 +92,19 @@ rule('post_buyer_absent', 'пост', 'Покупателя нет: лот — �
      ['test_every_post_prints_parties_and_subject_by_the_owner_rules', 'test_every_milestone_post_has_the_right_absent_buyer'],
      owner='28 октября и 14 декабря 2026: «с какой стати покупатель „не раскрыт“? Его же еще нет»',
      doc='docs/channel_post_lines.md')
+rule('post_fields', 'пост', 'Явные поля строк поста главнее угадывания: «Предмет» печатает post_subject, вместо '
+     'покупателя — buyer_absent; поле короткое, числа — из карточки',
+     [('finding', 'post_subject_field'), ('finding', 'post_buyer_field'), ('finding', 'post_subject_bad'),
+      ('finding', 'buyer_absent_bad'), ('code', 'deal_lines.field_problems')],
+     ['test_explicit_post_fields_beat_guessing_and_acceptance_asks_for_them',
+      'test_every_post_prints_parties_and_subject_by_the_owner_rules'],
+     owner='14 декабря 2026: шаг 5 ревизии «поля вместо прозы»', doc='docs/channel_post_lines.md')
+rule('post_fields_asked', 'пост', 'Приемка спрашивает поле, где угадывание ненадежно: общество в записи доли не дошло '
+     'до «Предмета»; «не раскрыт» у неподписанной сделки — покупатель скрыт или его еще нет',
+     [('finding', 'subject_field_needed'), ('finding', 'buyer_absent_needed'), ('code', 'deal_lines.field_questions')],
+     ['test_explicit_post_fields_beat_guessing_and_acceptance_asks_for_them'],
+     owner='13–14 декабря 2026, Finn Flare: «если ты нашел, что за ООО или АО продается, почему это в предмете '
+     'не написано?»; «с какой стати покупатель „не раскрыт“? Его же еще нет»', doc='docs/card_acceptance.md')
 rule('post_broken', 'пост', 'Пост каждой карточки собирается', [('finding', 'post_broken')],
      ['test_every_post_prints_parties_and_subject_by_the_owner_rules'], doc='docs/channel_post_lines.md')
 rule('post_parties_block', 'пост', 'Блок «Покупатель / Продавец / Предмет» в этом порядке, у покупки — всегда',
@@ -206,7 +219,7 @@ def finding_codes():
     codes |= set(re.findall(r"out\.append\(\(\s*'([a-z_]+)(?::|')", src))
     codes |= set(re.findall(r"\(\s*'([a-z_]+)'\s*\+\s*", src))
     src = open(os.path.join(ROOT, 'pipeline', 'publish', 'deal_lines.py'), encoding='utf-8').read()
-    codes |= set(re.findall(r"\('(post_[a-z_]+)'", src))
+    codes |= set(re.findall(r"out\.append\(\(\s*'([a-z_]+)'", src))
     return codes
 
 

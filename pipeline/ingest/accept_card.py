@@ -2084,8 +2084,10 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
             out.append(('post_broken', 'пост не собирается: %s: %s' % (type(e).__name__, e)))
         if post_html is not None:
             import deal_lines
-            for code, text in deal_lines.post_line_problems(card, post_html,
-                                                            jv=format_post.deal_kind(card) == 'jv'):
+            jv_ = format_post.deal_kind(card) == 'jv'
+            for code, text in (deal_lines.post_line_problems(card, post_html, jv=jv_)
+                               + deal_lines.field_problems(card)
+                               + deal_lines.field_questions(card, post_html, jv=jv_)):
                 if code not in checked:
                     out.append((code, text))
     # СТОРОНЫ С ПРАВОВОЙ ФОРМОЙ (владелец, 2 ноября 2026: «тремя разными
@@ -2471,6 +2473,23 @@ def check_answer(ans, card, base):
             + ' ' + ' '.join(str(_text(card, f) or '') for f in PROSE_FIELDS)
         for n in proofread.numbers(share) - proofread.numbers(card_blob):
             bad.append('share: числа %r нет в карточке' % n)
+    # Явные поля строк поста (deal_lines, шаг 5 ревизии 14 декабря 2026): числа строки
+    # «Предмет» — из карточки, формула вместо покупателя — короткая, со строчной.
+    if ans.get('post_subject') or ans.get('buyer_absent'):
+        import deal_lines
+        trial = dict(card)
+        for k in ('post_subject', 'buyer_absent'):
+            if ans.get(k):
+                trial[k] = ans[k]
+        bad += ['%s: %s' % (code, text) for code, text in deal_lines.field_problems(trial)]
+        ps = ans.get('post_subject')
+        if ps:
+            card_blob = ' '.join(str(card.get(k) or '') for k in ('title', 'sum', 'asset', 'extra')) \
+                + ' ' + ' '.join(str(_text(card, f) or '') for f in PROSE_FIELDS)
+            for n in proofread.numbers(ps) - proofread.numbers(card_blob):
+                bad.append('post_subject: числа %r нет в карточке' % n)
+            if '"' in ps:
+                bad.append('post_subject: прямые кавычки')
     status = ans.get('status')
     if status and status not in review.STATUS_WORDS:
         bad.append('status: %r не из списка статусов' % status)
@@ -2577,6 +2596,10 @@ def apply_answer(ans, card, base, day=None, registry=None, registry_path=None, f
     if ans.get('share'):
         card.setdefault('eco', {})['share'] = ans['share']
         lines.append('eco.share -> %r' % ans['share'])
+    for k in ('post_subject', 'buyer_absent'):
+        if ans.get(k) and card.get(k) != ans[k]:
+            lines.append('%s: %r -> %r' % (k, card.get(k), ans[k]))
+            card[k] = ans[k]
     for s in ans.get('src_add') or []:
         label = s[0] if has(s[0]) and not re.match(r'^(tg|web):', str(s[0])) else source_names.edition_label(s[1])
         card.setdefault('src', []).append([label, s[1]])

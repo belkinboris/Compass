@@ -1505,8 +1505,13 @@ def render(deal, companies, updates=(), today=None, fin=None):
     # предмет из двух обществ: описание одного профиля к двум не подходит
     detail = '' if (jv or has(deal.get('target_label'))) else _join_subject_sentences(
         _subject_detail(deal, companies, reference + (' ' + asset if asset else '')))
-    if detail and (LEGAL_FORM_IN_SHARE.search(detail)
-                   or (SHARE_PCT_HEAD.match(detail) and not (asset and has_novelty(asset, detail)))):
+    explicit_subject = str(deal.get('post_subject') or '').strip()
+    if explicit_subject:
+        # Явное поле строки «Предмет» (шаг 5 ревизии, 14 декабря 2026): записано чтением или
+        # приемкой — печатается как есть, без угадывания по записи доли (deal_lines).
+        add('%s %s' % (_lab(subject_label), esc(_drop_final_dot(explicit_subject))))
+    elif detail and (LEGAL_FORM_IN_SHARE.search(detail)
+                     or (SHARE_PCT_HEAD.match(detail) and not (asset and has_novelty(asset, detail)))):
         # запись, начинающаяся с процента и называющая предмет («75% в проекте «Западная Курна — 2»»),
         # стоит одна; не называет («7,52% голосующих ценных бумаг») — имя остается впереди
         # «100% доли в ООО «Город Лефортово»» сама называет общество — имя
@@ -1752,6 +1757,10 @@ def milestone_view(deal, event):
     snap = event.get('snapshot') or {}
     view = {'type': snap.get('type') or deal.get('type'), 'status': snap.get('status'),
             'title': snap.get('title') or deal.get('title')}
+    # явное поле «вместо покупателя» относится к сделке, а не к моменту — но не к закрытию:
+    # к закрытию покупатель уже есть, и «пока не определен» было бы неправдой
+    if deal.get('buyer_absent') and view['status'] in ('Обсуждается', 'Объявлена', None, ''):
+        view['buyer_absent'] = deal['buyer_absent']
     if buyer_not_yet(deal) and view['status'] in ('Обсуждается', 'Объявлена'):
         view['title'] = deal.get('title')
     return view

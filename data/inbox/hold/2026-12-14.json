@@ -789,131 +789,183 @@
    ]
   },
   {
-   "draft_id": "d71087835",
-   "title": "ТГК-1 утвердила цену размещения закрытой допэмиссии в 0,01 рубля за акцию",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28415377"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d52759028",
-   "title": "Продажи новых электромобилей в России обновили рекорд",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261214/rossija-876000251.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d63375345",
-   "title": "Распродажа по дешевке: Запад скупает украинские недра за бесценок, пишет RT",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261214/ukraina-875999359.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24890862",
-   "title": "Жидков: частные инвесторы вложили почти 2 трлн рублей в облигации на Мосбирже",
+   "draft_id": "d96862858",
+   "title": "«Магнит» договорился о продаже структуры с 29,7% собственных акций",
    "date": "2026-12-14",
    "src": [
     [
      "web:abn.agency",
-     "https://abn.agency/2026/12/14/zhidkov-chastnye-investory-vlozhili-pochti-2-trln-rublej-v-obligaczii-na-mosbirzhe/"
+     "https://abn.agency/2026/12/14/magnit-dogovorilsya-o-prodazhe-struktury-s-297-sobstvennyh-akczij/"
     ]
    ],
-   "sum": "308 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": null,
+   "type": "IPO",
+   "status": "Согласование получено",
+   "events": [
+    {
+     "kind": "approval",
+     "date": "2026-12-14",
+     "title": "Президент разрешил сделку",
+     "note": "«Магнит» заключил соглашения с АО «Статус капитал», предусматривающие продажу 100% долей в ООО «Магнит Альянс» и уступку покупателю права требования всей задолженности этой структуры перед ритейлером. Документы подписаны 14 декабря 2026 года «Магнитом» и его…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/14/magnit-dogovorilsya-o-prodazhe-struktury-s-297-sobstvennyh-akczij/"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": "облигации на Мосбирже",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "облигации на Мосбирже",
+    "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Ритейл",
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках и общие слова: 1) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d09956318",
-   "title": "В Нижнем Новгороде купить новогодние ели можно будет на 29 площадках",
+   "draft_id": "d21175838",
+   "title": "«Магнит» договорился о продаже владельца 30% своих акций",
    "date": "2026-12-14",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/14/v-nizhnem-novgorode-kupit-novogodnie-eli-mozhno-budet-na-29-ploshhadkah"
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/14/12/2026/6b200dd9e335625fbb96ae90"
     ]
    ],
    "sum": null,
    "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "«Статус капитал» купит компанию, владеющую 29,7% акций «Магнита», — «Магнит Альянс». Соглашения предусматривают платежи почти на ₽80 млрд.",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/business/14/12/2026/6b200dd9e335625fbb96ae90"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ge1dd9e0f (общее название в кавычках и общие слова: 2) — проверьте, не дубль ли",
+    "та же новость, что ««Магнит» договорился о продаже структуры с 29,7% собственных» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d89291235",
+   "title": "«Магнит» намерен продать 100% долей в ООО «Магнит альянс»",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28416479"
+    ]
+   ],
+   "sum": "47,7 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "До закрытия сделки по продаже долей \"Статус капитал\" заплатит \"Магниту\" около 47,7 млрд рублей в счет цены уступки",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28416479"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ga7bf6be1 (общее название в кавычках) — проверьте, не дубль ли",
+    "та же новость, что ««Магнит» договорился о продаже структуры с 29,7% собственных» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d05854439",
+   "title": "Музыкальный журналист назвал ИИ-музыку шансом для андеграунда",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/radio/14/12/2026/6b1ff5af6987efdd1fe2ed76"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d97281470",
+   "title": "Покупку криптовалюты дешевле рынка предложили облагать НДФЛ независимо от продавца",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1135592"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-14",
+     "title": "Сделка завершена",
+     "note": "Минфин РФ предложил обязать граждан, которые купили криптовалюту по цене ниже рыночной, платить НДФЛ с материальной выгоды, даже если продавец не является взаимозависимым лицом, сообщил в ходе заседания комитета Госдумы по бюджету и налогам замминистра…",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1135592"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -929,19 +981,30 @@
    ]
   },
   {
-   "draft_id": "d12643514",
-   "title": "В Уфе купить новогодние елки можно будет во всех районах города",
+   "draft_id": "d55156565",
+   "title": "«Магнит» намерен продать дочернюю компанию «Магнит Альянс»",
    "date": "2026-12-14",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/bashkortostan/2026/12/14/v-ufe-kupit-novogodnie-elki-mozhno-budet-vo-vseh-rajonah-goroda"
+     "web:ria.ru",
+     "https://ria.ru/20261214/magnit-2138359119.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261214/magnit-2138359119.html"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -952,8 +1015,11 @@
    },
    "ind": null,
    "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку ga7bf6be1 (общее название в кавычках) — проверьте, не дубль ли",
+    "та же новость, что ««Магнит» договорился о продаже структуры с 29,7% собственных» — второе издание, в группу не шлем"
    ]
   }
  ]

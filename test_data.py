@@ -2408,7 +2408,8 @@ def test_every_post_prints_parties_and_subject_by_the_owner_rules(base):
             bad.append("%s: пост не собирается: %s" % (card["id"], e))
             continue
         jv = format_post.deal_kind(card) == "jv"
-        bad += ["%s: %s" % (card["id"], t) for _c, t in deal_lines.post_line_problems(card, html, jv=jv)]
+        bad += ["%s: %s" % (card["id"], t) for _c, t in deal_lines.post_line_problems(card, html, jv=jv)
+                + deal_lines.field_problems(card)]
     assert not bad, "\n".join(bad[:20])
 
 

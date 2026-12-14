@@ -10371,7 +10371,8 @@
    },
    "reread": "2026-11-02",
    "reread_hash": "3793d30b0b68.adbe37",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "separate_transaction_reviewed": true
   },
   {
    "id": "g4e692f4b",
@@ -324909,6 +324910,10 @@
     [
      "Ведомости (6 апреля 2022)",
      "https://www.vedomosti.ru/business/news/2022/04/06/916920-kerimov-lishilsya-kontrolya"
+    ],
+    [
+     "Интерфакс (6 апреля 2022)",
+     "https://www.interfax.ru/business/833481"
     ]
    ],
    "from_ingest": true,
@@ -325116,6 +325121,10 @@
     [
      "Коммерсантъ (1 октября 2024)",
      "https://www.kommersant.ru/doc/7197151"
+    ],
+    [
+     "ComNews",
+     "https://www.comnews.ru/content/219943/2022-04-22/2022-w16/interros-reksoftilsya"
     ]
    ],
    "from_ingest": true,
@@ -325369,7 +325378,8 @@
     "seller": [
      "Александр Егоров"
     ]
-   }
+   },
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gba225690",
@@ -325398,6 +325408,10 @@
     [
      "Коммерсантъ (14 сентября 2026)",
      "https://www.kommersant.ru/doc/8953728"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Хайпер»",
+     "https://projectcompass.ru/api/companies/gd77e7db8/fns"
     ]
    ],
    "from_ingest": true,
@@ -325605,6 +325619,14 @@
     [
      "Интерфакс (10 октября 2024)",
      "https://www.interfax.ru/business/986137"
+    ],
+    [
+     "Neftegaz.RU (23 января 2025)",
+     "https://neftegaz.ru/news/companies/876534-nornikel-i-rosatom-dokapitalizirovali-sp-polyarnyy-litiy-do-4-8-mlrd-rub/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Полярный литий»",
+     "https://projectcompass.ru/api/companies/gc732246a/fns"
     ]
    ],
    "from_ingest": true,
@@ -325986,7 +326008,8 @@
    "reread_hash": "123657b39c10.e02ac8",
    "reread_note": "статьи: 4",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gbdd5b031",
@@ -326197,7 +326220,8 @@
    "reread_note": "статьи: 1",
    "sum_basis": "estimate",
    "date_basis": "publication",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "ge42606a4",
@@ -326214,6 +326238,10 @@
     [
      "ЕГРЮЛ (DataNewton): участники ООО «Твинби»",
      "https://datanewton.ru/api/v2/history?ogrn=1237700441285&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Твинби»",
+     "https://projectcompass.ru/api/companies/gf547e855/fns"
     ]
    ],
    "from_ingest": true,
@@ -326406,7 +326434,8 @@
    "reread_note": "статьи: 1",
    "post_approved": true,
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g562fa11c",
@@ -326596,7 +326625,8 @@
    "reread_hash": "0e02a9483ab6.a3cb8b",
    "reread_note": "статьи: 2",
    "no_post": true,
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g877b247a",
@@ -326770,7 +326800,8 @@
    "reread_hash": "5f126bddc3d4.ef4605",
    "reread_scope": "short",
    "reread_note": "статьи: 4",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g09089c32",
@@ -326803,6 +326834,14 @@
     [
      "VK",
      "https://vk.company/ru/press/releases/11670/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Уайклаентс»",
+     "https://projectcompass.ru/api/companies/gf730ca1e/fns"
+    ],
+    [
+     "AK&M",
+     "https://www.akm.ru/news/vk_opublikovala_nekotorye_dannye_m_a_za_2023_god/"
     ]
    ],
    "from_ingest": true,
@@ -327162,7 +327201,8 @@
      "by": "вычитка r1212a, 12.12.2026",
      "date": "2026-12-12"
     }
-   ]
+   ],
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g9018f8c8",
@@ -327203,6 +327243,10 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/6028195"
+    ],
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2024/12/02/lenta-kupila-ulibku-radugi"
     ]
    ],
    "from_ingest": true,
@@ -327361,7 +327405,8 @@
    "reread": "2026-12-12",
    "reread_hash": "54650832cce3.0cbe59",
    "reread_note": "статьи: 8",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g8bfb96cd",
@@ -327559,7 +327604,8 @@
      "by": "вычитка r1212b",
      "date": "2026-12-12"
     }
-   ]
+   ],
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g47d8e3bd",
@@ -327723,7 +327769,8 @@
    "reread_hash": "2cb52f2c358d.35643a",
    "reread_scope": "short",
    "reread_note": "статьи: 3",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g26687d3e",
@@ -327904,7 +327951,8 @@
    "reread": "2026-12-12",
    "reread_hash": "3f0f602ffd9c.7716d5",
    "reread_note": "статьи: 6",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gd0ec0056",
@@ -327929,6 +327977,10 @@
     [
      "GxP News",
      "https://gxpnews.net/2025/06/v-priobretennoj-permskim-medisorbom-laboratorii-smenilos-rukovodstvo/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Кинетик-Фарм»",
+     "https://projectcompass.ru/api/companies/g294fdbc3/fns"
     ]
    ],
    "from_ingest": true,
@@ -328075,7 +328127,8 @@
    "reread_hash": "82f42b27de92.037ac9",
    "reread_note": "статьи: 4",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g87170cbc",
@@ -328412,7 +328465,8 @@
    "reread_hash": "d1c2ec267ec7.3d524a",
    "reread_note": "статьи: 3",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "geb51344d",
@@ -328433,6 +328487,10 @@
     [
      "saby.ru",
      "https://saby.ru/profile/1644047000-772801001"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Тота Системс»",
+     "https://projectcompass.ru/api/companies/g60c46a69/fns"
     ]
    ],
    "from_ingest": true,
@@ -328578,7 +328636,8 @@
    "reread_hash": "340a64b4e2a2.e8c189",
    "reread_note": "статьи: 2",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gcc6afd66",
@@ -328806,7 +328865,8 @@
    "reread_note": "статьи: 6",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gacef0a9d",
@@ -328835,6 +328895,10 @@
     [
      "АБН24 (20.03.2024)",
      "https://abnews.ru/center/news/msk/2024/3/20/gruppa-cherkizovo-kupila-zavod-kombikormov-pod-orenburgom"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «СГЦ «Вишневский»»",
+     "https://projectcompass.ru/api/companies/gfef6f5e0/fns"
     ]
    ],
    "from_ingest": true,
@@ -329035,7 +329099,8 @@
    "reread_note": "статьи: 4",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g0a1f1895",
@@ -329064,6 +329129,10 @@
     [
      "Oborot.ru (19.06.2025)",
      "https://oborot.ru/news/akcioner-krupnejshego-prodavca-odezhdy-na-marketplejsah-nachal-ekspansiyu-svoih-magazinov-hoztovarov-v-armeniyu-kazahstan-i-drugie-strany-sng-i246333.html"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Моди»",
+     "https://projectcompass.ru/api/companies/g7fda8253/fns"
     ]
    ],
    "from_ingest": true,
@@ -329301,7 +329370,8 @@
    "reread_note": "статьи: 4",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "g627ecd3f",
@@ -329556,7 +329626,8 @@
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
    "proofread": "2026-11-26",
-   "date_basis": "registry"
+   "date_basis": "registry",
+   "followup_researched": "2026-12-14"
   },
   {
    "id": "gde2618e8",
@@ -329851,6 +329922,10 @@
     [
      "Коммерсантъ, «Ольга Белявцева осталась акционером липецкого «Прогресса»» (02.11.2024)",
      "https://www.kommersant.ru/doc/7281348"
+    ],
+    [
+     "Коммерсантъ, «Сделки года»",
+     "https://kommersant.ru/doc/9063896"
     ]
    ],
    "from_ingest": true,
@@ -330198,6 +330273,10 @@
     [
      "BFM.ru, «Никакой политики: «Доширак» просто покупает Gallina Blanca» (26.10.2022)",
      "https://www.bfm.ru/news/511714"
+    ],
+    [
+     "Российская газета",
+     "https://rg.ru/2022/11/01/reg-pfo/smena-vseh.html"
     ]
    ],
    "from_ingest": true,
@@ -344718,7 +344797,8 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "post_approved": true
+   "post_approved": true,
+   "weekly_researched": "2026-12-14"
   },
   {
    "id": "ga37b2764",
@@ -344739,6 +344819,10 @@
     [
      "ЕГРЮЛ: история участников ООО «Западнодвинская ЛК»",
      "https://projectcompass.ru/api/companies/g522d0d81/fns"
+    ],
+    [
+     "AK&M",
+     "https://www.akm.ru/news/a_gribanov_i_r_pryanikov_prodali_po_40_zapadnodvinskoy_lk/"
     ]
    ],
    "from_ingest": true,
@@ -348812,6 +348896,10 @@
     [
      "Агроинвестор",
      "https://www.agroinvestor.ru/markets/news/46965-egorevskaya-kolbasnaya-fabrika-mozhet-byt-prodana-za-1-8-3-mlrd-rubley/"
+    ],
+    [
+     "New Retail",
+     "https://new-retail.ru/novosti/retail/damate_stala_osnovnym_pretendentom_na_pokupku_egorevskoy_kolbasno_gastronomicheskoy_fabriki/"
     ]
    ],
    "from_ingest": true,
@@ -354738,11 +354826,12 @@
   "g7aef0917": {
    "name": "ООО «Магнит Альянс»",
    "ind": "Ритейл",
-   "desc": "100%-я дочка ПАО «Магнит»; в 2023 году через нее «Магнит» выкупал собственные акции у иностранных инвесторов и держателей GDR с дисконтом.",
+   "desc": "100%-я дочка ПАО «Магнит»; в 2023 году через нее «Магнит» выкупал собственные акции у иностранных инвесторов и держателей GDR с дисконтом. Юрлицо — ООО «Магнит Альянс».",
    "kpi": [
     "Профиль",
     "Автоматический"
-   ]
+   ],
+   "legal_short": "ООО «Магнит Альянс»"
   },
   "g3239f553": {
    "name": "Efes Breweries International",
@@ -380169,6 +380258,13 @@
    "kpi": [],
    "group": true,
    "legal_short": "ЗАО «Группа компаний С 7»"
+  },
+  "g2b4f6c5a": {
+   "name": "Статус капитал",
+   "ind": "Холдинги",
+   "desc": "Акционерное общество, принадлежащее закрытому паевому фонду «Консорциум Инвест». Юрлицо — АО «Статус капитал», зарегистрировано в Москве в октябре 2026 года с уставным капиталом 50 тыс. ₽; фондом управляет управляющая компания «Градиент».",
+   "kpi": [],
+   "legal_short": "АО «Статус капитал»"
   }
  },
  "match_keys": {
@@ -387396,6 +387492,9 @@
    "группа компаний s7",
    "группа компаний с7",
    "группа компаний с 7"
+  ],
+  "g2b4f6c5a": [
+   "статус капитал"
   ]
  },
  "merged": {

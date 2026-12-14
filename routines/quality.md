@@ -109,6 +109,10 @@
    --days 14 --write`: применённые партии `fixes/*.py` старше двух недель
    уезжают в `fixes_archive/<месяц>.json` (`docs/card_editing.md`, раздел
    «Архив партий правок и fixes_compact»); `git add -A pipeline/ingest`.
+   Тем же шагом — разовые скрипты (дата в имени) старше двух недель:
+   `python3 pipeline/scripts_archive.py --days 14 --write` (уезжают в
+   `pipeline/archive/<месяц>/`, ссылки документов переписываются сами;
+   остается то, от чего зависит живой код); `git add -A pipeline docs known_issues`.
 7. **Документы.** `python3 pipeline/docs_budget.py --stats`: у файла стоит ⚠️
    — сдвинуть журнал (`python3 pipeline/roadmap_archive.py --journal
    --write`) или разделить документ по темам. Не удалять знание, чтобы
