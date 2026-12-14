@@ -817,16 +817,128 @@
    ]
   },
   {
-   "draft_id": "d41944895",
-   "title": "Александр Свергин увеличил долю в «Энерготехсервисе» до 51%",
+   "draft_id": "d52759028",
+   "title": "Продажи новых электромобилей в России обновили рекорд",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261214/rossija-876000251.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d63375345",
+   "title": "Распродажа по дешевке: Запад скупает украинские недра за бесценок, пишет RT",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261214/ukraina-875999359.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d24890862",
+   "title": "Жидков: частные инвесторы вложили почти 2 трлн рублей в облигации на Мосбирже",
    "date": "2026-12-14",
    "src": [
     [
      "web:abn.agency",
-     "https://abn.agency/2026/12/14/aleksandr-svergin-uvelichil-dolyu-v-energotehservise-do-51/"
+     "https://abn.agency/2026/12/14/zhidkov-chastnye-investory-vlozhili-pochti-2-trln-rublej-v-obligaczii-na-mosbirzhe/"
     ]
    ],
-   "sum": "35,7 млн ₽",
+   "sum": "308 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "облигации на Мосбирже",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "облигации на Мосбирже",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d09956318",
+   "title": "В Нижнем Новгороде купить новогодние ели можно будет на 29 площадках",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/14/v-nizhnem-novgorode-kupit-novogodnie-eli-mozhno-budet-na-29-ploshhadkah"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12643514",
+   "title": "В Уфе купить новогодние елки можно будет во всех районах города",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/bashkortostan/2026/12/14/v-ufe-kupit-novogodnie-elki-mozhno-budet-vo-vseh-rajonah-goroda"
+    ]
+   ],
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
