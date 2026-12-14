@@ -724,54 +724,11 @@ def _strip_registry_ids(text):
     return re.sub(r'\s{2,}', ' ', out).strip(' ,;—–-')
 
 
-LEGAL_FORM_IN_SHARE = re.compile(r'(?:ООО|АО|ПАО|НАО|ЗАО|ОАО|МКПАО|МКАО)\s+«')
-
-
-_ABBR_END = re.compile(r'(?:\b[A-Za-zА-Яа-я]\.[A-Za-zА-Яа-я]{1,3}|\b(?:Ltd|Inc|Corp|Plc|Co|LLC|LLP|S\.A|B\.V|N\.V|S\.r\.l|S\.p\.A|кв\. м|руб|долл))\.$')
-
-
-def _drop_final_dot(text):
-    """Точка в конце строки поста не нужна, но «B.V.», «Ltd.», «S.r.l.» — часть имени."""
-    text = str(text or '').strip()
-    return text if _ABBR_END.search(text) else text.rstrip('.')
-
-
-SHARE_PCT_HEAD = re.compile(r'(?i)^(?:до\s+|около\s+|более\s+)?\d+(?:[.,]\d+)?\s*%')
-FOR_SALE_TITLE = re.compile(r'(?i)выставлен[аоы]?\s+на\s+продажу')
-
-
-def buyer_not_yet(deal):
-    """Продажа без покупателя, сделки еще нет: стандарт заголовка для нее — «Y выставлен на
-    продажу» (title_standard), статус — не закрыта и не подписана. Покупатель тогда «пока не
-    определен»; «не раскрыт» — только когда покупатель есть, но его не назвали."""
-    return str(deal.get('status') or '') in ('Обсуждается', 'Объявлена') \
-        and bool(FOR_SALE_TITLE.search(str(deal.get('title') or '')))
-
-
-SHARE_HEAD = re.compile(r'(?i)^(?:(?:до\s+)?\d+(?:[.,]\d+)?\s*%|доля|доли|акции|пакет\s+акций|контрольн\w+|'
-                        r'блокирующ\w+|миноритарн\w+)')
-
-
-def subject_share_head(share):
-    """Первое предложение `eco.share`, если оно — доля в названном обществе («До 50% долей в
-    ООО «А» и ООО «Б»», «Доля в ООО «X»»), иначе ''. Его печатает строка «Предмет» поста, и по
-    нему же приемка проверяет, что общество до поста дошло (`post_subject_entity`)."""
-    share = str(share or '').strip()
-    first = re.split(r'(?<=[»\w)])[.;](?:\s|$)', share, maxsplit=1)[0].strip()
-    # пояснение после тире, двоеточия или в скобках — не предмет: «… — одним лотом», «…: по 10% у…»
-    for cut in (' — ', ': ', ' ('):
-        head = first.split(cut)[0].strip()
-        if head != first and LEGAL_FORM_IN_SHARE.search(head) and head.count('«') == head.count('»') \
-                and not re.search(r'\s(?:и|или|а)$', head):
-            first = head
-    if first and len(first) <= 160 and SHARE_HEAD.match(first) and LEGAL_FORM_IN_SHARE.search(first):
-        return first
-    # Доля в проекте или активе без общества («75% в проекте «Западная Курна — 2» в Ираке») — тоже
-    # предмет: число есть, а строка печатала голое имя (владелец, 14 декабря 2026, g9f87ccde,
-    # Chevron / ЛУКОЙЛ). Только запись, начинающаяся с процента, и короткая.
-    if first and len(first) <= 100 and SHARE_PCT_HEAD.match(first):
-        return first
-    return ''
+# Правила строк сторон и предмета живут в одном модуле — deal_lines (ревизия 14 декабря 2026):
+# их же зовут пост об этапе, консоль и приемка. Имена ниже оставлены для старых вызовов.
+from deal_lines import (LEGAL_FORM_IN_SHARE, SHARE_HEAD, SHARE_PCT_HEAD, FOR_SALE_TITLE,  # noqa: E402,F401
+                        subject_share_head, buyer_not_yet, absent_buyer_text)
+from deal_lines import drop_final_dot as _drop_final_dot  # noqa: E402,F401
 
 
 def _subject_detail(deal, companies, reference, limit=2, max_chars=260):
@@ -1532,17 +1489,10 @@ def render(deal, companies, updates=(), today=None, fin=None):
         buyer_detail = _after_dash(buyer_detail)
         add('%s %s%s' % (_lab(buyer_label), esc(_drop_repeated_group(buyer, buyer_detail)),
                          (' — %s' % esc(buyer_detail)) if buyer_detail else ''))
-    elif 'buyer' in required and is_listing(deal):
-        # Торги еще не прошли — покупателя нет не потому, что его скрыли
-        # (28 октября 2026: «Покупатель: не раскрыт» стояло у шести лотов).
-        add('%s определится на торгах' % _lab(buyer_label))
-    elif 'buyer' in required and buyer_not_yet(deal):
-        # Актив только выставлен на продажу — покупателя еще нет, а не «его скрыли»
-        # (владелец, 14 декабря 2026, Finn Flare: «если она только думает продать долю,
-        # то с какой стати покупатель „не раскрыт“? Его же еще нет»).
-        add('%s пока не определен' % _lab(buyer_label))
     elif 'buyer' in required:
-        add('%s не раскрыт' % _lab(buyer_label))
+        # Лот на торгах — «определится на торгах» (28 октября 2026), актив только выставлен на
+        # продажу — «пока не определен» (14 декабря 2026), иначе «не раскрыт»: deal_lines.
+        add('%s %s' % (_lab(buyer_label), absent_buyer_text(deal)))
 
     if seller:
         add('%s %s' % (_lab(seller_label), esc(seller)))
@@ -1764,7 +1714,8 @@ def owner_text_as_html(text):
 def is_listing(deal):
     """Лот на торгах без покупателя — еще не сделка (владелец, 3 октября 2026):
     в посте его цена подписывается «Начальная цена лота», а не «Сумма»."""
-    return str(deal.get('type') or '') == 'Продажа с торгов' and deal.get('status') != 'Закрыта'
+    import deal_lines
+    return deal_lines.is_listing(deal)
 
 
 def render_buttons(deal):
@@ -1791,6 +1742,19 @@ def buttons_preview(deal_or_buttons):
         return ''
     items = ['%s — %s' % (b['text'], b['url']) for row in buttons['inline_keyboard'] for b in row]
     return 'Кнопки под постом: ' + ' · '.join(items)
+
+
+def milestone_view(deal, event):
+    """Карточка «как на момент этапа» для правил строк сторон (deal_lines): тип, статус и
+    заголовок из снимка этапа. Если сама карточка — актив на продаже без покупателя, а этап не
+    закрытие, то и на момент этапа покупателя еще не было, как бы ни звучал заголовок этапа
+    (ОТП Банк gd937c845: «OTP Group рассматривает продажу…» — тот же поиск покупателя)."""
+    snap = event.get('snapshot') or {}
+    view = {'type': snap.get('type') or deal.get('type'), 'status': snap.get('status'),
+            'title': snap.get('title') or deal.get('title')}
+    if buyer_not_yet(deal) and view['status'] in ('Обсуждается', 'Объявлена'):
+        view['title'] = deal.get('title')
+    return view
 
 
 def render_milestone(deal, event):
@@ -1829,6 +1793,9 @@ def render_milestone(deal, event):
                                (snap.get('asset'), subject_label, 'subject')):
         if has(value):
             card.append('%s %s' % (_lab(label), esc(value)))
+        elif role == 'buyer' and role in required:
+            # то же правило, что у обычного поста (deal_lines.absent_buyer_text), по снимку этапа
+            card.append('%s %s' % (_lab(label), esc(absent_buyer_text(milestone_view(deal, event)))))
         elif role in required:
             card.append('%s не раскрыт' % _lab(label))
 

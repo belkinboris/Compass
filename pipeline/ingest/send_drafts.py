@@ -151,7 +151,8 @@ def card_message(card, companies=None):
     seller, asset, buyer = format_post.party_names(card, companies or {})
     # «Предмет» в консоли — тот же, что в посте: общество и доля из eco.share (владелец,
     # 13 декабря 2026, Finn Flare: карточка в консоли показывала «Предмет: Finn Flare»).
-    asset = format_post.subject_share_head((card.get('eco') or {}).get('share')) or asset
+    import deal_lines
+    asset = deal_lines.deal_subject_head(card) or asset
     sides = field('Покупатель', buyer) + field('Продавец', seller) + field('Предмет', asset)
     if format_post.deal_kind(card) == 'jv':
         # У СП нет покупателя: участники равноправны (Яндекс/VK, 8 октября 2026).
