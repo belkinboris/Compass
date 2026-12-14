@@ -2,6 +2,34 @@
  "updated": "2026-12-14",
  "signals": [
   {
+   "id": "sf15461e5f",
+   "company_id": "gbac7e01d",
+   "date": "2026-12-11",
+   "kind": "for_sale",
+   "summary": "Егорьевская колбасно-гастрономическая фабрика — обсуждается продажа компании или доли; возможный покупатель — Дамате",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9168560"
+   ],
+   "origin": "card",
+   "deal_id": "ge5894f78",
+   "strength": "strong"
+  },
+  {
+   "id": "s46fb044fb",
+   "company_id": "g3ea88d24",
+   "date": "2026-12-11",
+   "kind": "buy",
+   "summary": "Дамате — обсуждается покупка: Егорьевская колбасно-гастрономическая фабрика",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9168560"
+   ],
+   "origin": "card",
+   "deal_id": "ge5894f78",
+   "strength": "normal"
+  },
+  {
    "id": "s2728905df",
    "company_id": "gedd0f52d",
    "date": "2026-12-11",
