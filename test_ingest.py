@@ -10934,6 +10934,12 @@ def test_post_subject_prints_the_entity_named_in_the_share_record():
             'eco': {'share': 'До 50% долей в ООО «Ньюфэшн» и ООО «ФФ Стайл». Эти общества ведут бизнес Finn Flare.'}}
     line = [l for l in format_post.render(card, {}).splitlines() if 'Предмет:' in l][0]
     assert 'ООО «Ньюфэшн» и ООО «ФФ Стайл»' in line, line
+    # Актив только выставлен на продажу — покупателя еще нет (владелец, 14 декабря 2026: «с какой
+    # стати покупатель „не раскрыт“? Его же еще нет»); у закрытой сделки без имени — «не раскрыт».
+    post = format_post.render(card, {})
+    assert 'Покупатель:</b> пока не определен' in post and 'не раскрыт' not in post.split('Продавец')[0], post
+    closed = dict(card, status='Закрыта', title='Ксения Рясова продала 50% Finn Flare')
+    assert 'Покупатель:</b> не раскрыт' in format_post.render(closed, {})
 
 
 def test_word_share_in_title_is_caught_before_any_company_word():
