@@ -22481,7 +22481,8 @@
   "d65216530": "auto-drop",
   "d96779054": "auto-drop",
   "d58922983": "auto-drop",
-  "d72635292": "auto-drop"
+  "d72635292": "auto-drop",
+  "d41944895": "take"
  },
  "enrich_log": {
   "d00507147": {
@@ -29838,7 +29839,7 @@
   "насколькогелендвагенвыгоднеекакинвестицияпосравнениювотечественнымавтопромом": "auto-drop",
   "сделкипрошлойнеделипокупкиподпассивныйдоходвыпуск274": "auto-drop",
   "модныйдомgiorgioarmaniможетпродать15компаниидоконцагодадолюоцениваютв1млрд": "auto-drop",
-  "александрсвергинувеличилдолювэнерготехсервиседо51": "sent"
+  "александрсвергинувеличилдолювэнерготехсервиседо51": "take"
  },
  "take_log": {
   "d40795102": {
@@ -30206,6 +30207,12 @@
    "card": "ga5e0b137",
    "title": "Контроль в зерновом терминале Тамань перешел к «Деметра-Холдинг»",
    "url": "https://www.kommersant.ru/doc/9183889"
+  },
+  "d41944895": {
+   "at": "2026-12-14T15:05:51+00:00",
+   "card": "g2c03cb08",
+   "title": "Александр Свергин увеличил долю в «Энерготехсервисе» до 51%",
+   "url": "https://abn.agency/2026/12/14/aleksandr-svergin-uvelichil-dolyu-v-energotehservise-do-51/"
   }
  },
  "discarded_urls": {
@@ -34286,6 +34293,61 @@
    "by": "routine",
    "reason": "не сделка для базы: иностранная покупка без российской стороны — британская BP продала месторождения в Северном море британской Serica Energy",
    "at": "2026-12-14T11:25:13+00:00"
+  },
+  "https://frankmedia.ru/321168": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.interfax.ru/russia/1135167": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.kommersant.ru/doc/9183011": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://interfax.ru/business/1133927": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://ppt.ru/news/infrastruktura/tsod-bez-rezerva-moshchnostey-mogut-peredat-vo-vremennoe-upravlenie": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.kommersant.ru/doc/9183001": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.kommersant.ru/doc/9095494": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://1prime.ru/20261112/tsod-875150838.html": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.comnews.ru/content/218447/2022-01-25/2022-w04/mubadala-sber-i-rfpi-stali-investorami-seti-data-centrov-ixcellerate": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://www.comnews.ru/content/242968/2025-12-15/2025-w51/1018/ixcellerate-prodolzhaet-ekspansiyu-moskovskom-regione-provayder-zapuskaet-novyy-kampus-130-mvt": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
+  },
+  "https://find-and-update.company-information.service.gov.uk/company/07265372/persons-with-significant-control": {
+   "id": "g9ee462fd",
+   "title": "IXcellerate может перейти под временное управление государства",
+   "at": "2026-12-14T15:05:51+00:00"
   }
  }
 }
