@@ -51,8 +51,24 @@ def subject_share_head(share):
     return ''
 
 
+# ЯВНЫЕ ПОЛЯ СТРОК ПОСТА (ревизия 14 декабря 2026, шаг 5 «поля вместо прозы»). Пост больше не
+# обязан угадывать по тексту: чтение или приемка записывают, что печатать.
+#   post_subject  — строка «Предмет» целиком: «Почти 20% акций ПАО «Детский мир»»;
+#   buyer_absent  — что стоит вместо покупателя, когда его нет в карточке: «не раскрыт»
+#                   (есть, но не назван), «пока не определен» (его еще нет: актив ищет
+#                   покупателя), «определится на торгах» (лот) или короткая своя формула
+#                   («инвесторы на бирже» у размещения акций).
+# Поле главнее угадывания; угадывание остается правилом для карточек без поля, а приемка
+# новой карточки спрашивает поле там, где угадывание ненадежно (field_questions).
+BUYER_ABSENT_STANDARD = ('не раскрыт', 'пока не определен', 'определится на торгах')
+FIELD_MAX = 160
+
+
 def deal_subject_head(deal):
-    """Запись доли карточки для строки «Предмет» — '' если ее нет."""
+    """Что печатает строка «Предмет»: явное поле `post_subject`, иначе запись доли — '' если нет."""
+    explicit = str(deal.get('post_subject') or '').strip()
+    if explicit:
+        return drop_final_dot(explicit)
     return subject_share_head((deal.get('eco') or {}).get('share'))
 
 
@@ -73,6 +89,9 @@ def absent_buyer_text(deal):
     """Что пишется в строке покупателя, когда его нет в карточке:
     лот на торгах — «определится на торгах»; актив только выставлен на продажу —
     «пока не определен»; иначе — «не раскрыт» (покупатель есть, но не назван)."""
+    explicit = str(deal.get('buyer_absent') or '').strip()
+    if explicit:
+        return explicit
     if is_listing(deal):
         return 'определится на торгах'
     if buyer_not_yet(deal):
@@ -116,10 +135,70 @@ def post_line_problems(deal, post_html, jv=False):
         out.append(('post_subject_entity',
                     'строка «%s», а запись доли (eco.share) начинается с «%s» — «Предмет» печатает общество и '
                     'долю (docs/channel_post_lines.md)' % (subj, head)))
+    explicit = str(deal.get('post_subject') or '').strip()
+    if explicit and subj is not None and _norm(subj) != _norm('Предмет: ' + explicit):
+        out.append(('post_subject_field',
+                    'строка «%s», а поле post_subject — «%s»: пост печатает поле' % (subj, explicit)))
     buyer = post_line(post_html, 'Покупатель')
     want = absent_buyer_text(deal)
-    if buyer is not None and buyer.endswith(': не раскрыт') and want != 'не раскрыт':
+    if buyer is not None and str(deal.get('buyer_absent') or '').strip() \
+            and not buyer.startswith('Покупатель: ' + want) and _norm(buyer) != _norm('Покупатель: ' + want):
+        out.append(('post_buyer_field',
+                    'строка «%s», а поле buyer_absent — «%s»: пост печатает поле' % (buyer, want)))
+    elif buyer is not None and buyer.endswith(': не раскрыт') and want != 'не раскрыт':
         out.append(('post_buyer_absent',
                     'строка «%s», а у карточки покупателя еще нет — «Покупатель: %s» '
                     '(docs/channel_post_lines.md)' % (buyer, want)))
+    return out
+
+
+_ENTITY = re.compile(r'(?:ООО|АО|ПАО|НАО|ЗАО|ОАО|МКПАО|МКАО)\s+«((?:[^«»]|«[^«»]*»)+)»')
+
+
+def field_problems(deal):
+    """Поля строк поста записаны правильно — список (код, текст). Для приемки и теста по базе."""
+    out = []
+    subj = str(deal.get('post_subject') or '').strip()
+    if 'post_subject' in deal and not subj:
+        out.append(('post_subject_bad', 'поле post_subject пустое — снимите его или запишите строку'))
+    elif subj and (len(subj) > FIELD_MAX or '\n' in subj):
+        out.append(('post_subject_bad', 'поле post_subject длиннее %d знаков или в несколько строк' % FIELD_MAX))
+    absent = str(deal.get('buyer_absent') or '').strip()
+    if 'buyer_absent' in deal and not absent:
+        out.append(('buyer_absent_bad', 'поле buyer_absent пустое'))
+    elif absent and (len(absent) > 40 or absent[:1].isupper() or absent.endswith('.')):
+        out.append(('buyer_absent_bad', 'buyer_absent — короткая формула со строчной, без точки: «%s»' % absent))
+    return out
+
+
+def field_questions(deal, post_html, jv=False):
+    """Где угадывание строки ненадежно и нужно явное поле — список (код, текст) для приемки.
+
+    subject_field_needed: запись доли называет общество, но первое предложение не читается как
+      «доля в обществе», и в собранной строке «Предмет» общества нет (база на 14 декабря 2026:
+      48 таких карточек — «Почти 20% акций ПАО «Детский мир»», «Все доли ООО «Понссе»» печатались
+      брендом). Ответ — `post_subject` или отметка в `checked`, что предмет — не общество
+      (имущество, проект).
+    buyer_absent_needed: пост печатает «Покупатель: не раскрыт» у сделки, которая еще не
+      подписана, — покупатель скрыт или его еще нет? Это знает читатель статьи, а не заголовок
+      (Finn Flare, 14 декабря 2026). Ответ — `buyer_absent`."""
+    out = []
+    share = str((deal.get('eco') or {}).get('share') or '')
+    subj = post_line(post_html, 'Предмет')
+    if (not deal.get('post_subject') and not deal.get('target_label') and not jv and subj is not None
+            and LEGAL_FORM_IN_SHARE.search(share) and not subject_share_head(share)):
+        # общество с формой собственности целиком: «Предмет: Магнит» при записи «акций ПАО «Магнит»»
+        # называет бренд, а не общество
+        names = [m.group(0) for m in _ENTITY.finditer(share)]
+        if names and not any(_norm(n) in _norm(subj) for n in names):
+            out.append(('subject_field_needed',
+                        'запись доли называет %s, а строка «%s» — нет: запишите post_subject '
+                        '(общество и доля) или отметьте в checked, что предмет — не общество'
+                        % (', '.join(names[:3]), subj)))
+    buyer = post_line(post_html, 'Покупатель')
+    if (buyer is not None and buyer.endswith(': не раскрыт') and not deal.get('buyer_absent')
+            and str(deal.get('status') or '') in ('', 'Обсуждается', 'Объявлена')):
+        out.append(('buyer_absent_needed',
+                    'сделка не подписана, пост пишет «Покупатель: не раскрыт» — покупатель скрыт или его еще '
+                    'нет? Запишите buyer_absent: «не раскрыт» / «пока не определен» / своя короткая формула'))
     return out

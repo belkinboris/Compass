@@ -479,3 +479,61 @@ def test_rules_registry_matches_the_code():
     bad = rules_registry.problems()
     assert not bad, "\n".join(bad)
 
+
+
+def test_no_stale_one_off_scripts_in_working_folders():
+    """Разовый скрипт (дата в имени) после работы уезжает в
+    `pipeline/archive/<месяц>/`. 1 ноября 2026 перенос сделали руками один
+    раз, и к 14 декабря в рабочих папках снова лежало 185 таких скриптов.
+    Теперь это шаг рутины качества (`scripts_archive.py --days 14 --write`),
+    а здесь потолок с запасом: старше 30 дней в рабочих папках остается
+    только то, от чего зависит живой код."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    import scripts_archive as sa
+    move, _ = sa.plan(30)
+    assert not move, (
+        "в рабочих папках лежат отработавшие разовые скрипты — "
+        "python3 pipeline/scripts_archive.py --days 14 --write:\n  "
+        + "\n  ".join(old for old, _ in move))
+
+
+def test_scripts_archive_keeps_what_live_code_needs_and_rewrites_doc_links(tmp_path):
+    """Инструмент переноса: живая зависимость держит скрипт на месте, а
+    цепочка разовых скриптов (один импортирует другой) — нет; ссылка в
+    документе переписывается на новый путь, архивные тексты не трогаются."""
+    import sys
+    from datetime import date
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    import scripts_archive as sa
+    root = tmp_path
+    for d in ("pipeline/ingest/fixes", "pipeline/archive", "docs/archive", "routines", "app"):
+        (root / d).mkdir(parents=True)
+    w = lambda p, t: (root / p).write_text(t, encoding="utf-8")
+    w("pipeline/old_a_2026_10_01.py", "x = 1\n")
+    w("pipeline/old_b_2026_10_02.py", "import old_a_2026_10_01\n")   # цепочка
+    w("pipeline/needed_2026_10_03.py", "y = 2\n")
+    w("pipeline/live_tool.py", "from needed_2026_10_03 import y\n")  # живой код
+    w("pipeline/fresh_2026_12_10.py", "z = 3\n")
+    w("pipeline/ingest/fixes_oneoff_gx_2026_10_05.py", "\n")
+    w("pipeline/ingest/fixes/zzz_batch_2026_10_06.py",
+      '"""см. fixes_oneoff_gx_2026_10_05.py"""\nFIXES = []\n')     # партия — не живой код
+    w("pipeline/ingest/enrich.py", "\n")
+    w("docs/topic.md", "Образец — `pipeline/old_a_2026_10_01.py`.\n")
+    w("docs/archive/old.md", "`pipeline/old_a_2026_10_01.py`\n")
+    move, keep = sa.plan(14, today=date(2026, 12, 14), root=str(root))
+    moved = dict(move)
+    assert moved == {
+        "pipeline/old_a_2026_10_01.py": "pipeline/archive/2026-10/old_a_2026_10_01.py",
+        "pipeline/old_b_2026_10_02.py": "pipeline/archive/2026-10/old_b_2026_10_02.py",
+        "pipeline/ingest/fixes_oneoff_gx_2026_10_05.py":
+            "pipeline/archive/2026-10/fixes_oneoff_gx_2026_10_05.py",
+    }
+    kept = dict(keep)
+    assert kept["pipeline/needed_2026_10_03.py"].startswith("нужен живому коду: pipeline/live_tool.py")
+    assert kept["pipeline/fresh_2026_12_10.py"].startswith("моложе")
+    assert sa.rewrite_docs(move, root=str(root), write=True) == [("docs/topic.md", 1)]
+    assert "`pipeline/archive/2026-10/old_a_2026_10_01.py`" in (root / "docs/topic.md").read_text(encoding="utf-8")
+    assert (root / "docs/archive/old.md").read_text(encoding="utf-8") == "`pipeline/old_a_2026_10_01.py`\n"
+    # повторный проход по уже переписанной ссылке ничего не меняет
+    assert sa.rewrite_docs(move, root=str(root), write=True) == []

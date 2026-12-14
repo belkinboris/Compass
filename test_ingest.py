@@ -10991,6 +10991,51 @@ def test_post_subject_prints_the_entity_named_in_the_share_record():
     assert 'Покупатель:</b> не раскрыт' in format_post.render(closed, {})
 
 
+def test_explicit_post_fields_beat_guessing_and_acceptance_asks_for_them():
+    """Шаг 5 ревизии (14 декабря 2026): «Предмет» и «вместо покупателя» — явные поля карточки,
+    пост печатает поле, а не угадывает по тексту. По базе 48 карточек называли общество в записи
+    доли так, что разбор его не находил («Почти 20% акций ПАО «Детский мир»», «Все доли ООО
+    «Понссе»»), и пост печатал бренд; «не раскрыт» стоял у неподписанных сделок, где покупателя,
+    может быть, еще нет. Приемка теперь спрашивает поле там, где угадывание ненадежно."""
+    import format_post, deal_lines, accept_card
+    card = {'id': 'gtest0003', 'type': 'M&A', 'status': 'Обсуждается', 'date': '2026-12-14',
+            'title': '«Магнит» продаст почти 30% своих акций', 'asset': 'Магнит', 'seller': '«Магнит»',
+            'sum': 'Не раскрыта', 'ind': 'Ритейл', 'src': [['Коммерсантъ', 'https://example.org/m']],
+            'eco': {'share': 'Почти 30% акций ПАО «Магнит» через ООО «Магнит Альянс». Покупатель не выбран.'}}
+    html = format_post.render(card, {})
+    jv = False
+    codes = {c for c, _ in deal_lines.field_questions(card, html, jv=jv)}
+    assert codes == {'subject_field_needed', 'buyer_absent_needed'}, (codes, html)
+    done = dict(card, post_subject='100% долей ООО «Магнит Альянс», владельца 29,7% акций ПАО «Магнит».',
+                buyer_absent='пока не определен')
+    html = format_post.render(done, {})
+    assert '<b>Предмет:</b> 100% долей ООО «Магнит Альянс», владельца 29,7% акций ПАО «Магнит»\n' in html + '\n', html
+    assert '<b>Покупатель:</b> пока не определен' in html, html
+    assert not deal_lines.field_questions(done, html) and not deal_lines.post_line_problems(done, html)
+    assert not deal_lines.field_problems(done)
+    # пост, который не печатает поле, — нарушение (тест по базе ловит его тем же модулем)
+    stale = html.replace('пока не определен', 'не раскрыт')
+    assert 'post_buyer_field' in {c for c, _ in deal_lines.post_line_problems(done, stale)}
+    # формула вместо покупателя — короткая, со строчной; пустое поле — ошибка
+    assert deal_lines.field_problems(dict(card, buyer_absent='Пока не определен.'))
+    assert deal_lines.field_problems(dict(card, post_subject=''))
+    # закрытая сделка без имени покупателя — «не раскрыт» без вопроса: покупатель есть, но скрыт
+    closed = dict(card, status='Закрыта', title='«Магнит» продал почти 30% своих акций')
+    assert 'buyer_absent_needed' not in {c for c, _ in deal_lines.field_questions(
+        closed, format_post.render(closed, {}))}
+    # пост об этапе-закрытии не тянет «пока не определен» из поля сделки
+    view = format_post.milestone_view(done, {'snapshot': {'status': 'Закрыта', 'title': 'X купил Y'}})
+    assert deal_lines.absent_buyer_text(view) == 'не раскрыт'
+    view = format_post.milestone_view(done, {'snapshot': {'status': 'Обсуждается', 'title': 'Y ищет покупателя'}})
+    assert deal_lines.absent_buyer_text(view) == 'пока не определен'
+    # ответ приемки: числа строки «Предмет» — из карточки
+    base = {'companies': {}, 'deals': []}
+    bad = accept_card.check_answer({'id': card['id'], 'post_subject': '45% акций ПАО «Магнит»'}, card, base)
+    assert any('45' in b for b in bad), bad
+    bad = accept_card.check_answer({'id': card['id'], 'buyer_absent': 'Пока не определен'}, card, base)
+    assert any('buyer_absent_bad' in b for b in bad), bad
+
+
 def test_word_share_in_title_is_caught_before_any_company_word():
     """Доля в заголовке — числом (владелец, 10 ноября 2026). 13 декабря 2026 «Половина сети
     одежды Finn Flare выставлена на продажу» прошла приемку: проверка знала только «половину
