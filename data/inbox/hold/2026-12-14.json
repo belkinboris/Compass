@@ -1,0 +1,295 @@
+{
+ "made": "2026-12-14",
+ "drafts": [
+  {
+   "draft_id": "d94702218",
+   "title": "Инвесторы продают облигации IG Bond и уходят в госдолг США",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:kommersant.ru/daily",
+     "https://www.kommersant.ru/doc/9183918"
+    ]
+   ],
+   "sum": "$6,3 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d89519770",
+   "title": "Ротация долга // Инвесторы продают IG Bond и уходят в UST",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:kommersant.ru/business",
+     "https://www.kommersant.ru/doc/9183779"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Инвесторы продают облигации IG Bond и уходят в госдолг США» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d10868281",
+   "title": "Franklin Templeton намерена расширять инвестиционную деятельность в Казахстане",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1135383"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "Американская инвестиционная компания Franklin Templeton выразила заинтересованность в расширении инвестиционной деятельности в Казахстане, сообщила пресс-служба президента по итогам встречи в США главы государства Касым-Жомарта Токаева с главным…",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1135383"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d10686867",
+   "title": "Ставка на микроэлектронику: резиденты ОЭЗ «Технополис Москва» вложили в отрасль более 160 млрд руб. с начала 2026 года",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-14_stavka_na_mikroelektroniku"
+    ]
+   ],
+   "sum": "160 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "отрасль более 160 млрд руб. с начала 2026 года",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "отрасль более 160 млрд руб. с начала 2026 года",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d62238609",
+   "title": "Дмитриев заявил об интересе многих стран к совместным инвестициям в экономику РФ",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28413791"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01797219",
+   "title": "Многие страны интересуются инвестициями в России, заявил Дмитриев",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261214/dmitriev-2138178803.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d81818246",
+   "title": "Мосбиржа в 2027 году начнет выдавать золото физлицам и запустит IPO паев ПИФов",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/321225"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-14",
+     "title": "Переговоры",
+     "note": "Минимальный вес слитка пока не определен, а обратный выкуп биржа не планирует Сообщение Мосбиржа в 2027 году начнет выдавать золото физлицам и запустит IPO паев ПИФов появилось сначала на Frank Media .",
+     "source": [
+      "web:frankmedia.ru",
+      "https://frankmedia.ru/321225"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d48895563",
+   "title": "В Москве пытаются продать офис «раскулаченного» челябинского олигарха",
+   "date": "2026-12-14",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053152642"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}
