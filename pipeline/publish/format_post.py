@@ -727,6 +727,16 @@ def _strip_registry_ids(text):
 LEGAL_FORM_IN_SHARE = re.compile(r'(?:ООО|АО|ПАО|НАО|ЗАО|ОАО|МКПАО|МКАО)\s+«')
 
 
+_ABBR_END = re.compile(r'(?:\b[A-Za-zА-Яа-я]\.[A-Za-zА-Яа-я]{1,3}|\b(?:Ltd|Inc|Corp|Plc|Co|LLC|LLP|S\.A|B\.V|N\.V|S\.r\.l|S\.p\.A|кв\. м|руб|долл))\.$')
+
+
+def _drop_final_dot(text):
+    """Точка в конце строки поста не нужна, но «B.V.», «Ltd.», «S.r.l.» — часть имени."""
+    text = str(text or '').strip()
+    return text if _ABBR_END.search(text) else text.rstrip('.')
+
+
+SHARE_PCT_HEAD = re.compile(r'(?i)^(?:до\s+|около\s+|более\s+)?\d+(?:[.,]\d+)?\s*%')
 FOR_SALE_TITLE = re.compile(r'(?i)выставлен[аоы]?\s+на\s+продажу')
 
 
@@ -755,6 +765,11 @@ def subject_share_head(share):
                 and not re.search(r'\s(?:и|или|а)$', head):
             first = head
     if first and len(first) <= 160 and SHARE_HEAD.match(first) and LEGAL_FORM_IN_SHARE.search(first):
+        return first
+    # Доля в проекте или активе без общества («75% в проекте «Западная Курна — 2» в Ираке») — тоже
+    # предмет: число есть, а строка печатала голое имя (владелец, 14 декабря 2026, g9f87ccde,
+    # Chevron / ЛУКОЙЛ). Только запись, начинающаяся с процента, и короткая.
+    if first and len(first) <= 100 and SHARE_PCT_HEAD.match(first):
         return first
     return ''
 
@@ -812,6 +827,16 @@ def _subject_detail(deal, companies, reference, limit=2, max_chars=260):
 
     picked, ref = [], reference
     for src, drop, per_source in sources:
+        if src is share:
+            # ЗАПИСЬ ДОЛИ НЕ ПРОХОДИТ ОТСЕВ «НЕТ НОВЫХ СЛОВ К ЗАГОЛОВКУ» (14 декабря 2026, Chevron /
+            # ЛУКОЙЛ g9f87ccde): в заголовок добавили «75% проекта … в Ираке», и строка «Предмет»
+            # молча вернулась к голому имени — все слова доли уже стояли в заголовке. «Предмет» —
+            # юрлицо и доля всегда, повтор с заголовком здесь не дефект.
+            one = _strip_registry_ids(share)
+            if one:
+                picked.append(one)
+                ref = ref + ' ' + one
+            continue
         if len(picked) >= limit:
             break
         budget = max_chars - sum(len(s) for s in picked)
@@ -1530,10 +1555,13 @@ def render(deal, companies, updates=(), today=None, fin=None):
     # предмет из двух обществ: описание одного профиля к двум не подходит
     detail = '' if (jv or has(deal.get('target_label'))) else _join_subject_sentences(
         _subject_detail(deal, companies, reference + (' ' + asset if asset else '')))
-    if detail and LEGAL_FORM_IN_SHARE.search(detail):
+    if detail and (LEGAL_FORM_IN_SHARE.search(detail)
+                   or (SHARE_PCT_HEAD.match(detail) and not (asset and has_novelty(asset, detail)))):
+        # запись, начинающаяся с процента и называющая предмет («75% в проекте «Западная Курна — 2»»),
+        # стоит одна; не называет («7,52% голосующих ценных бумаг») — имя остается впереди
         # «100% доли в ООО «Город Лефортово»» сама называет общество — имя
         # перед ней было бы повтором (13 ноября 2026).
-        add('%s %s' % (_lab(subject_label), esc(detail.rstrip('.'))))
+        add('%s %s' % (_lab(subject_label), esc(_drop_final_dot(detail))))
     elif asset and detail and not has_novelty(asset, detail) and (
             _starts_with_name(asset, detail) or _starts_with_name(asset, SHARE_LEAD.sub('', detail))):
         # Деталь начинается с доли, а за ней имя предмета («100% LUKOIL International

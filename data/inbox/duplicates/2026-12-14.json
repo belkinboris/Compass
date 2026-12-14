@@ -42,6 +42,79 @@
     "needs_review": true
    },
    "queued": "2026-12-14"
+  },
+  {
+   "key": "https://t.me/alumnipartnerslawfirm/2928::gb8e42aa0",
+   "candidate_id": "gb8e42aa0",
+   "reason": "общее название в кавычках и общие слова: 3",
+   "draft": {
+    "draft_id": "d09651905",
+    "title": "ALUMNI Partners консультировала группу «Черкизово» в сделке по приобретению 100% акций Останкинского мясоперерабатывающего комбината   💼 ALUMNI Partners консультировала группу «Черкизово» (МОЕХ: GCHE)",
+    "date": "2026-12-14",
+    "src": [
+     [
+      "tg:alumnipartnerslawfirm",
+      "https://t.me/alumnipartnerslawfirm/2928"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": null,
+    "seller": null,
+    "parsed_parties": {
+     "buyer": null,
+     "asset": null,
+     "seller": null
+    },
+    "ind": "Агро",
+    "needs_review": true
+   },
+   "queued": "2026-12-14"
+  },
+  {
+   "key": "https://mergers.ru/news/Novyj-vladelec-Lesty-priobrel-kompaniyu-Ajti-Tehnologii-87887::gbdbb72e9",
+   "candidate_id": "gbdbb72e9",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d77765615",
+    "title": "Новый владелец «Лесты» приобрел компанию «Айти Технологии»",
+    "date": "2026-12-07",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Novyj-vladelec-Lesty-priobrel-kompaniyu-Ajti-Tehnologii-87887"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-07",
+      "title": "Сделка завершена",
+      "note": "«Лесту» передали под управление АО «Айти Технологии», которое возглавил бывший гендиректор VK Борис Добродеев. Осенью 2026 года стало известно, что готовится продажа «Лесты» неназванному инвестору, Forbes писал, что им может стать экс-пилот «Формулы-1» Никита…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Novyj-vladelec-Lesty-priobrel-kompaniyu-Ajti-Tehnologii-87887"
+      ]
+     }
+    ],
+    "buyer_name": "Новый владелец «Лесты»",
+    "asset": "компания «Айти Технологии»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новый владелец «Лесты»",
+     "asset": "компания «Айти Технологии»",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-14"
   }
  ]
 }
