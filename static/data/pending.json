@@ -991,8 +991,8 @@
   },
   {
    "id": "g984757b2",
-   "date": "2026-12-14",
-   "title": "Группа S7 выкупила товарные знаки обанкротившейся авиакомпании «Трансаэро»",
+   "date": "2026",
+   "title": "S7 купила пять товарных знаков «Трансаэро» у компании «Ирмет»",
    "ind": "Транспорт и логистика",
    "type": "M&A",
    "status": "Закрыта",
@@ -1000,6 +1000,14 @@
     [
      "Ведомости",
      "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+    ],
+    [
+     "PROбанкротство (07.07.2022)",
+     "https://probankrotstvo.ru/news/tovarnyi-znak-transaero-prodaiut-vsego-za-584-tys-rublei-146"
+    ],
+    [
+     "Домодедово.РФ (15.01.2024)",
+     "https://domodedovod.ru/domodedovo/transaero-zhivi-znamenityj-brend-poluchit-novuyu-zhizn/"
     ]
    ],
    "from_ingest": true,
@@ -1024,9 +1032,9 @@
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-14",
+     "date": "2026",
      "title": "Сделка завершена",
-     "note": "Группа компаний S7 в начале декабря стала владельцем пяти товарных знаков, связанных с брендом прекратившей деятельность авиакомпании «Трансаэро», следует из данных «СПАРК-Интерфакс». Эту информацию «Ведомостям» подтвердил представитель S7, воздержавшись от…",
+     "note": "По данным «СПАРК-Интерфакс», в начале декабря 2026 года пять товарных знаков бренда «Трансаэро» перешли к группе S7. Представитель S7 это подтвердил, подробностей не привел.",
      "source": [
       "Ведомости",
       "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
@@ -1049,9 +1057,20 @@
       "method": "explicit_news_title",
       "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
      }
+    ],
+    "seller": [
+     {
+      "value": "Ирмет",
+      "field": "seller",
+      "method": "human_review",
+      "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila"
+     }
     ]
    },
-   "pending_since": "2026-12-14T14:24:54+00:00"
+   "pending_since": "2026-12-14T14:24:54+00:00",
+   "seller": "Ирмет",
+   "reviewed": "2026-12-14",
+   "deep_researched": "2026-12-14"
   },
   {
    "id": "g01ddb9cd",
