@@ -41,17 +41,45 @@
    ]
   },
   {
-   "draft_id": "d33581330",
-   "title": "Инвестиции в ИИ могут затормозить мировую экономику",
+   "draft_id": "d27100102",
+   "title": "Елецкая площадка ОЭЗ «Липецк» за 10 лет привлекла 21 млрд рублей инвестиций",
    "date": "2026-12-15",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/15/investicii-v-ii-mogut-zatormozit"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120266-eletskaya-ploshchadka-oez-lipetsk-za-10-let-privlekla-21-mlrd-rubley-investitsiy/"
+    ]
+   ],
+   "sum": "21 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Елецкая площадка ОЭЗ «Липецк»",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Елецкая площадка ОЭЗ «Липецк»",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d28985814",
+   "title": "«Почта России» распродает недвижимость в Черноземье",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120262-pochta-rossii-rasprodaet-nedvizhimost-v-chernozeme/"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -62,21 +90,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Искусственный интеллект",
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d89142039",
-   "title": "Нижегородцы смогут купить новогоднюю ель за 1 тысячу рублей",
+   "draft_id": "d10426551",
+   "title": "ФНС через суд требует продать имущество липецкого ЗСК за долг 146 млн рублей",
    "date": "2026-12-15",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/15/nizhegorodczy-smogut-kupit-novogodnyuyu-el-za-1-tysyachu-rublej"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120250-fns-cherez-sud-trebuet-prodat-imushchestvo-lipetskogo-zsk-za-dolg-146-mln-rubley/"
     ]
    ],
    "sum": null,
@@ -98,13 +125,98 @@
    ]
   },
   {
-   "draft_id": "d05651129",
-   "title": "В Уфе купить живую елку на базарах можно от 1,3 тысячи рублей",
+   "draft_id": "d86169156",
+   "title": "«Т-Технологии» запустят программу выкупа акций на 2027 год объемом до 5%",
    "date": "2026-12-15",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/bashkortostan/2026/12/15/v-ufe-kupit-zhivuyu-elku-na-bazarah-mozhno-ot-13-tysyachi-rublej"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120247-t-tekhnologii-zapustyat-programmu-vykupa-aktsiy-na-2027-god-obemom-do-5/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51889570",
+   "title": "Комитет Госдумы рекомендовал отклонить законопроект о продаже пива на стадионах | New Retail",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/komitet_gosdumy_rekomendoval_otklonit_zakonoproekt_o_prodazhe_piva_na_stadionakh/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d50553607",
+   "title": "Пермячки готовы продать золотые украшения, подаренные бывшими",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153204"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d93698377",
+   "title": "Где в Самаре купить новогоднюю елку: адреса базаров",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:63.ru",
+     "https://63.ru/text/gorod/2026/12/15/76834652/"
     ]
    ],
    "sum": null,
