@@ -2,45 +2,6 @@
  "made": "2026-12-15",
  "drafts": [
   {
-   "draft_id": "d51162889",
-   "title": "«Дорожное дело» на Кубани: часть изъятых государством строительных фирм продали новым владельцам — рассказываем кому",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:93.ru",
-     "https://93.ru/text/business/2026/12/15/76831729/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "Некоторые компании пока остаются у Росимущества",
-     "source": [
-      "web:93.ru",
-      "https://93.ru/text/business/2026/12/15/76831729/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "новым",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "новым",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -80,301 +41,13 @@
    ]
   },
   {
-   "draft_id": "d66843019",
-   "title": "Nvidia инвестировала в Perplexity",
+   "draft_id": "d44489630",
+   "title": "Комитет ГД рекомендовал отклонить законопроект о продаже пива на стадионах",
    "date": "2026-12-15",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/nvidia-investirovala-v-perplexity-89477.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": "Nvidia",
-   "asset": "Perplexity",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Nvidia",
-    "asset": "Perplexity",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d25385817",
-   "title": "Продажи вторички в Москве за 11 месяцев остались на уровне прошлого года",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261215/chislo-2138412676.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d36116366",
-   "title": "Как инсайдеры продавали 🛴WHOOSH после IPO…",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1387629.php"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "После IPO менеджмент и первоначальные инвесторы постепенно продавали акции. Но в чем причина? Были более важные покупки, или не было веры в успех? ВИМ Инвестиции, один из ранних инвесторов, полностью вышел из капитала. Доля сократилась с 11,8% до нуля. Тут…",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1387629.php"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d12397486",
-   "title": "В Индонезии прокомментировали слухи о покупке С-400 у Турции",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/15/v-indonezii-prokommentirovali-sluhi-o-pokupke-s-400-u-turtsii/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d55210219",
-   "title": "Елочные базары открыли в Кургане: где купить новогоднее дерево",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053153038"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19320944",
-   "title": "В Петербурге рассказали, где дешевле купить новогодние подарки",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/15/v-peterburge-rasskazali-gde-deshevle-kupit-novogodnie-podarki"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26582658",
-   "title": "В Индонезии не подтвердили информацию о планах купить у Турции российские С-400",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185255"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "Власти Индонезии не принимали никаких решений о покупке у Турции российских зенитных ракетных систем С-400. Об этом газете Jakarta Globe заявил официальный представитель Минобороны республики Рико Рикардо Сирайт.",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9185255"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d47989948",
-   "title": "Совет директоров «Т-Технологий» утвердил программу выкупа акций на 2027 год",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185246"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "Совет директоров МКПАО «Т-Технологии» утвердил программу обратного выкупа акций (buyback) на 2027 год. По ней компания планирует выкупить с рынка до 5% от текущего количества акций (эквивалентно примерно 10% общего объема free-float «Т-Технологий»).",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9185246"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d73251065",
-   "title": "«Т-технологии» запускают программу выкупа акций на 2027 год",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28417827"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Совет директоров «Т-Технологий» утвердил программу выкупа ак» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d00724796",
-   "title": "Продажи субсидированных авиабилетов на рейсы внутри ДФО откроют в декабре",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28417717"
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/komitet-876019659.html"
     ]
    ],
    "sum": null,
@@ -419,24 +92,22 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Совет директоров «Т-Технологий» утвердил программу выкупа ак» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d70189263",
-   "title": "Инвестиции в разведку углеводородов в Казахстане выросли на 42%",
+   "draft_id": "d12241907",
+   "title": "СП «Потудань» возместило 2 млн рублей ущерба почвам в Воронежской области",
    "date": "2026-12-15",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261215/investitsii-876018002.html"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120233-sp-potudan-vozmestilo-2-mln-rubley-ushcherba-pochvam-v-voronezhskoy-oblasti/"
     ]
    ],
-   "sum": null,
-   "type": "Инвестиция",
+   "sum": "2 млн ₽",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -450,91 +121,21 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d90274896",
-   "title": "Оператор гибких офисов Aspace стал владельцем сети коворкингов Multispace",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261215/operator--2138426344.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": "Оператор гибких офисов Aspace",
-   "asset": "сети коворкингов Multispace",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Оператор гибких офисов Aspace",
-    "asset": "сети коворкингов Multispace",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
-    "похоже на уже описанную сделку gcd8fe39c (по всей базе: совпали две стороны (asset, buyer)) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d33080342",
-   "title": "«Магнит Альянс» могут продать структуре, связанной с Marathon Group",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/15/magnit-alyans-mogut-prodat-strukture-svyazannoj-s-marathon-group/"
-    ]
-   ],
-   "sum": "65,9 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "У «Магнита» может появиться новый крупный акционер. ПАО «Магнит» намерено продать 100% своей дочерней компании ООО «Магнит Альянс», которой принадлежит 29,7% акций ритейлера. Покупателем выступит АО «Статус капитал», следует из раскрытия информации, обратил…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/15/magnit-alyans-mogut-prodat-strukture-svyazannoj-s-marathon-group/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Фармацевтика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d16926380",
-   "title": "В США украинца обвинили в хищении под видом инвестиций в биткоин",
+   "draft_id": "d62959642",
+   "title": "Комитет ГД предложил отклонить проект о продаже пива на стадионах",
    "date": "2026-12-15",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261215/ssha-2138421426.html"
+     "https://ria.ru/20261215/pivo-2138426960.html"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -547,162 +148,67 @@
    },
    "ind": null,
    "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d91490434",
+   "title": "«Т-Технологии» могут направить на обратный выкуп акций около 37 млрд рублей в 2027 году",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/freedom_finance_global/blog/1387691.php"
+    ]
+   ],
+   "sum": "37 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "та же новость, что ««Т-Технологии» утвердили программу выкупа акций с рынка на 2» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d64486882",
-   "title": "Ozon: половина россиян покупает новогодние подарки онлайн | New Retail",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/ozon_polovina_rossiyan_pokupaet_novogodnie_podarki_onlayn/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "новогодние подарки онлайн | New Retail",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "новогодние подарки онлайн | New Retail",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d87784606",
-   "title": "В российском городе выставили на продажу Toyota RAV4 по цене нового кроссовера",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/15/v-rossiyskom-gorode-prodayut-toyota-rav4-po-tsene-novogo-krossovera/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d02419959",
-   "title": "В Мурманске рассказали, где можно выгодно купить подарки",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/murmansk/2026/12/15/v-murmanske-rasskazali-gde-mozhno-vygodno-kupit-podarki"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d14807223",
-   "title": "В Калининграде рассказали, где дешевле купить новогодние подарки",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/kaliningrad/2026/12/15/v-kaliningrade-rasskazali-gde-deshevle-kupit-novogodnie-podarki"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23469989",
-   "title": "#новыйфонд Brainbox и Product Radar запускают фонд предпосевных инвестиций  Экосистема Brainbox и платформа Product Radar договорились  создани совместного фонда Brainbox Start для инвестиций в россий",
+   "draft_id": "d38619668",
+   "title": "Компания ClickHouse, ранее связанная с «Яндексом», привлекла $500 млн при оценке в $25 млрд Сервис для управления базами данных ClickHouse привлек $500 млн. Раунд Е возглавило венчурное подразделение ",
    "date": "2026-12-15",
    "src": [
     [
      "tg:rusven",
-     "https://t.me/rusven/7910"
+     "https://t.me/rusven/7911"
     ]
    ],
-   "sum": "100 млн ₽",
+   "sum": "$500 млн",
    "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "#новыйфонд Brainbox и Product Radar запускают фонд предпосевных инвестиций Экосистема Brainbox и платформа Product Radar договорились создани совместного фонда Brainbox Start для инвестиций в российские стартапы на предпосевной стадии. В течение ближайших…",
-     "source": [
-      "tg:rusven",
-      "https://t.me/rusven/7910"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "ClickHouse, ранее связанная с «Яндексом»",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "ClickHouse, ранее связанная с «Яндексом»",
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g93a5e014 (общие редкие слова: brainb, платфо) — проверьте, не дубль ли"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
