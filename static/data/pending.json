@@ -674,6 +674,71 @@
     ]
    },
    "pending_since": "2026-12-15T09:54:37+00:00"
+  },
+  {
+   "id": "g65eabc89",
+   "date": "2026-12-15",
+   "title": "ЦБ Австралии продал золото из резервов впервые за 30 лет",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Интерфакс",
+     "https://www.interfax.ru/world/1135715"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "ЦБ Австралии",
+   "asset": "золото из резервов впервые",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-15",
+     "title": "Сделка завершена",
+     "note": "Резервный банк Австралии (RBA) продал почти половину запасов золота, направив поступления на пополнение валютных резервов.",
+     "source": [
+      "Интерфакс",
+      "https://www.interfax.ru/world/1135715"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "золото из резервов впервые",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.interfax.ru/world/1135715"
+     }
+    ],
+    "seller": [
+     {
+      "value": "ЦБ Австралии",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.interfax.ru/world/1135715"
+     }
+    ]
+   },
+   "pending_since": "2026-12-15T10:55:21+00:00"
   }
  ]
 }
