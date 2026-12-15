@@ -3319,7 +3319,7 @@ def test_feed_search_suggests_by_first_letters_and_hides_filters_behind_a_button
         items = [x.inner_text() for x in page.locator("#coac .ac-item").all()]
         assert items and any("Магнит" in x for x in items), items
         assert not any("сделка ·" in x for x in items), items  # это компании, не карточки сделок
-        assert not any("0 сделок" in x for x in items), items  # без сделок — «компания», а не «0 сделок»
+        assert not any(re.search(r"(?<!\d)0 сделок", x) for x in items), items  # без сделок — «компания», а не «0 сделок» («10 сделок» — не оно)
         assert any("Магнит" in x and "сделок" in x for x in items), items  # id компании — ключ словаря, не поле профиля
         page.locator("#coac .ac-item").first.dispatch_event("mousedown")
         page.wait_for_timeout(500)
