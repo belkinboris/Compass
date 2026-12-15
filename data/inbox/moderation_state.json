@@ -22732,7 +22732,8 @@
   "d29149988": "auto-drop",
   "d47955837": "auto-drop",
   "d48548412": "auto-drop",
-  "d85570314": "auto-drop"
+  "d85570314": "auto-drop",
+  "d22190709": "take"
  },
  "enrich_log": {
   "d00507147": {
@@ -30260,7 +30261,7 @@
   "судпрекратилспоропродажекалужскогозаводаvolkswagen": "auto-drop",
   "трампанонсировалинвестициив350млнотказахстанаиузбекистанавинфраструктурувдольtripp": "auto-drop",
   "судпрекратилспоропродажезаводаvolkswagenроссийскойкомпаниикредиторбольшенетребуетотменысделки": "auto-drop",
-  "татьянафилевавышлаизсоставаакционеровs7group": "sent",
+  "татьянафилевавышлаизсоставаакционеровs7group": "take",
   "asstripeshowsnosignsofaniposequoiaraisesmassivenewstripeonlyfund": "auto-drop",
   "увременногоуправляющегоактивамиjapantobaccoсменилсяруководитель": "auto-drop",
   "гендиректоромвременногоуправляющеготабачнойгруппыjtiсталказбекгуцаев": "auto-drop"
@@ -30661,6 +30662,12 @@
    "card": "g1aca92fd",
    "title": "«Магнит Альянс» могут продать структуре, связанной с Marathon Group",
    "url": "https://abn.agency/2026/12/15/magnit-alyans-mogut-prodat-strukture-svyazannoj-s-marathon-group/"
+  },
+  "d22190709": {
+   "at": "2026-12-15T19:54:49+00:00",
+   "card": "g15971164",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "url": "https://www.vedomosti.ru/business/news/2026/12/15/1421107-fileva-vishla-iz-s7"
   }
  },
  "discarded_urls": {
