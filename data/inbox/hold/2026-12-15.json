@@ -2,73 +2,6 @@
  "made": "2026-12-15",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71233245",
-   "title": "По спору о продаже завода Volkswagen в Калуге прекратили производство",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28418267"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d19967757",
    "title": "Продажа аутлета «Царь» закроет дыру в бюджете приграничного района Финляндии",
    "date": "2026-12-15",
@@ -97,13 +30,41 @@
    ]
   },
   {
-   "draft_id": "d98209657",
-   "title": "В Иране заявили, что проблем с продажей нефти нет",
+   "draft_id": "d63734540",
+   "title": "Клиенты Сбербанка теперь могут оплачивать покупки в Танзании по QR-коду",
    "date": "2026-12-15",
    "src": [
     [
      "web:1prime.ru",
-     "https://1prime.ru/20261215/iran-876026731.html"
+     "https://1prime.ru/20261215/qr-kod-876028723.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d56831844",
+   "title": "Индия готова продавать в России больше лекарств, заявила бизнес-посол",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/indija-876028614.html"
     ]
    ],
    "sum": null,
@@ -125,17 +86,17 @@
    ]
   },
   {
-   "draft_id": "d06506503",
-   "title": "«Подошли к этой сделке как к партнёрству»: как покупка «Монетки» изменила подход «Ленты» к развитию бизнеса",
+   "draft_id": "d79526178",
+   "title": "Россиянам раскрыли признаки обмана при покупке жилья",
    "date": "2026-12-15",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/interview/lenta-strategiya/"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/15/rossiyanam-raskryli-priznaki-obmana-pri-pokupke-zhilya/"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -146,7 +107,74 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Ритейл",
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29681938",
+   "title": "Одна из стран G20 продала золото впервые за 30 лет",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/15/odna-iz-stran-g20-prodala-zoloto-vpervye-za-30-let/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-15",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/15/odna-iz-stran-g20-prodala-zoloto-vpervye-za-30-let/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "золото впервые",
+   "seller": "Одна из стран G20",
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "золото впервые",
+    "seller": "Одна из стран G20"
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d56739725",
+   "title": "Шохин предложил направить 70 трлн рублей накоплений россиян на покупку акций",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/15/shohin-predlozhil-napravit-70-trln-rublej-nakoplenij-rossiyan-na-pokupku-akczij"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
