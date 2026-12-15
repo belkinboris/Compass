@@ -41,13 +41,42 @@
    ]
   },
   {
-   "draft_id": "d60996457",
-   "title": "Сайты по продаже «Инфернального феминизма» заблокировали за пропаганду смены пола",
+   "draft_id": "d33581330",
+   "title": "Инвестиции в ИИ могут затормозить мировую экономику",
    "date": "2026-12-15",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28419325"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/15/investicii-v-ii-mogut-zatormozit"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d89142039",
+   "title": "Нижегородцы смогут купить новогоднюю ель за 1 тысячу рублей",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/15/nizhegorodczy-smogut-kupit-novogodnyuyu-el-za-1-tysyachu-rublej"
     ]
    ],
    "sum": null,
@@ -69,42 +98,31 @@
    ]
   },
   {
-   "draft_id": "d38603808",
-   "title": "Sun Pharma закрыла сделку по покупке американской Organon за $11,75 млрд",
+   "draft_id": "d05651129",
+   "title": "В Уфе купить живую елку на базарах можно от 1,3 тысячи рублей",
    "date": "2026-12-15",
    "src": [
     [
-     "web:vademec.ru",
-     "https://vademec.ru/news/2026/12/15/sun-pharma-zakryla-sdelku-po-pokupke-amerikanskoy-organon-za-11-75-mlrd/"
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/bashkortostan/2026/12/15/v-ufe-kupit-zhivuyu-elku-na-bazarah-mozhno-ot-13-tysyachi-rublej"
     ]
    ],
-   "sum": "$11,75 млрд",
+   "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "Индийская компания Sun Pharmaceutical Industries сообщила о завершении покупки американской Organon, в 2021 году отделившейся от MSD. Приобретенная структура специализируется на репродуктивной медицине, контрацепции, психиатрии, заместительной гормональной…",
-     "source": [
-      "web:vademec.ru",
-      "https://vademec.ru/news/2026/12/15/sun-pharma-zakryla-sdelku-po-pokupke-amerikanskoy-organon-za-11-75-mlrd/"
-     ]
-    }
-   ],
-   "buyer_name": "Sun Pharma",
-   "asset": "американской Organon",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Sun Pharma",
-    "asset": "американской Organon",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
