@@ -390415,7 +390415,8 @@
   "ga2768fca": null,
   "gfbd30e67": null,
   "g7cc7660e": null,
-  "gd5a7c34e": 322
+  "gd5a7c34e": 322,
+  "g4cda1bff": null
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -390592,7 +390593,8 @@
   "g89b4c747": 91,
   "gff8d6ce7": 92,
   "gb2fc85d3": 94,
-  "g35a99cfa": 95
+  "g35a99cfa": 95,
+  "g4cda1bff": 96
  },
  "telegram_post_state": {
   "ga525c46b": {
@@ -395710,7 +395712,7 @@
   },
   "gd1bf6d5e": {
    "sum": "Не раскрыта",
-   "buyer_name": "Леван Назаров, «Атон»",
+   "buyer_name": "ООО «Технологии недвижимости», «Атон холдинг»",
    "seller": "Дмитрий Крюков, Дмитрий Демин и Максим Мельников",
    "target": "g163cfc8b",
    "asset": "52% голосующих акций МКПАО «Циан»",
@@ -396104,6 +396106,26 @@
    "events": [
     {
      "kind": "signed"
+    }
+   ]
+  },
+  "g4cda1bff": {
+   "sum": "950 млн ₽",
+   "buyer": "g349764ab",
+   "seller": "ООО «Складской Комплекс «Стиль»",
+   "asset": "низкотемпературный складской комплекс класса «А» «Круглый год»",
+   "status": "Закрыта",
+   "title": "«Группа ФОР» купила на торгах складской комплекс «Круглый год» под Петербургом за 950 млн ₽",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "closed"
     }
    ]
   }
@@ -396535,5 +396557,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-15T07:11:29+00:00"
+ "telegram_last_post_at": "2026-12-15T13:11:22+00:00"
 }
