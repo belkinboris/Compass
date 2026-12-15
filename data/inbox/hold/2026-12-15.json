@@ -2,119 +2,6 @@
  "made": "2026-12-15",
  "drafts": [
   {
-   "draft_id": "d37571737",
-   "title": "Сделка по продаже автозавода Volkswagen в Калуге больше не оспаривается",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185112"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Автопром",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d79211685",
-   "title": "Рынок перепродажи одежды в 2026 году может вырасти на 8–10%",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185091"
-    ]
-   ],
-   "sum": "280 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50276604",
-   "title": "Владелец «Коломенского»: этой осенью продажи хлеба в рознице не росли",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9184801"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d91358772",
-   "title": "Акционеры Trump Media одобрили слияние с разработчиком термоядерных реакторов",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185049"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
    "draft_id": "d52884266",
    "title": "Кредитор включил заднюю // Сделка по продаже автозавода Volkswagen в Калуге больше не оспаривается",
    "date": "2026-12-15",
@@ -138,24 +25,22 @@
    },
    "ind": "Автопром",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Сделка по продаже автозавода Volkswagen в Калуге больше не о» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d86867685",
-   "title": "Жилье вступило в классовую борьбу // Продажи бизнес-новостроек в Москве впервые обогнали массовый сегмент",
+   "draft_id": "d38291633",
+   "title": "Инвестиции в нефтегазовую разведку Казахстана за девять месяцев выросли на 42% до $241 млн",
    "date": "2026-12-15",
    "src": [
     [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9184922"
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1135655"
     ]
    ],
-   "sum": "558,2 млрд ₽",
-   "type": "M&A",
+   "sum": "$241 млн",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -166,105 +51,77 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d81041026",
-   "title": "Оператор Aspace выкупил сеть гибких офисов Multispace",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/realty/articles/2026/12/15/1420780-aspace-vikupil-set-multispace"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "Сеть гибких офисов Aspace закрыла сделку по приобретению коворкингов Multispace. Об этом «Ведомостям» сообщил представитель покупателя и подтвердили два консультанта, работавших с данными компаниями. По их словам, в портфель Aspace вошли четыре новые площадки…",
-     "source": [
-      "web:vedomosti.ru/articles",
-      "https://www.vedomosti.ru/realty/articles/2026/12/15/1420780-aspace-vikupil-set-multispace"
-     ]
-    }
-   ],
-   "buyer_name": "Оператор Aspace",
-   "asset": "сеть гибких офисов Multispace",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Оператор Aspace",
-    "asset": "сеть гибких офисов Multispace",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
-    "похоже на уже описанную сделку gcd8fe39c (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d71900986",
-   "title": "В Забайкальском крае купили самую дорогую искусственную елку",
+   "draft_id": "d88052780",
+   "title": "Индонезия опровергла планы по покупке российских С-400 у Турции",
    "date": "2026-12-15",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/obschestvo/28417565"
+     "https://tass.ru/mezhdunarodnaya-panorama/28417577"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "Стоимость дерева составила 108 тыс. рублей",
+     "title": "Переговоры",
+     "note": "Официальный представитель Минобороны азиатской республики Рико Рикардо Сирайт заявил, что индийские власти на данный момент не принимали никаких решений и не утверждали планов по приобретению зенитных ракетных систем РФ у турецкой стороны",
      "source": [
       "web:tass.ru",
-      "https://tass.ru/obschestvo/28417565"
+      "https://tass.ru/mezhdunarodnaya-panorama/28417577"
      ]
     }
    ],
-   "buyer_name": null,
-   "asset": "самая дорогая искусственная ёлка",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "самая дорогая искусственная ёлка",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d99765144",
-   "title": "Мурадов заявил о стремлении Запада интернационализировать ВСУ",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28417321"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -303,48 +160,18 @@
    },
    "ind": "Недвижимость",
    "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Оператор Aspace выкупил сеть гибких офисов Multispace» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d85444442",
-   "title": "39% жителей Петербурга готовы переехать в другой регион ради покупки квартиры",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/15/39-zhitelej-peterburga-gotovi"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d08808568",
-   "title": "Новосаратовка обошла Мурино и Новоселье по продажам жилья в Ленобласти",
+   "draft_id": "d69237151",
+   "title": "Новак назвал приоритеты по перезапуску инвестиционного цикла в России",
    "date": "2026-12-15",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/14/novosaratovka-oboshla-murino"
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/novak-876013666.html"
     ]
    ],
    "sum": null,
@@ -366,166 +193,13 @@
    ]
   },
   {
-   "draft_id": "d47339476",
-   "title": "Акции «Магнита» подскочили почти на 10% после новостей о продаже пакета акций",
+   "draft_id": "d23305227",
+   "title": "«Авито Авто»: серый — самый популярный цвет на вторичном рынке, а зеленые машины продаются быстрее",
    "date": "2026-12-15",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/aktsii-magnita-podskochili-pochti-na-10-posle-novostej-o-prodazhe-paketa-aktsij-89466.html"
-    ]
-   ],
-   "sum": "79,9 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "Ретейлер договорился о продаже компании, владеющей 29,7% его акций, за 79,9 млрд рублей",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/aktsii-magnita-podskochili-pochti-na-10-posle-novostej-o-prodazhe-paketa-aktsij-89466.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d25644324",
-   "title": "Россияне рассказали об обмане на ноябрьских распродажах",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/14/29962627.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d05714965",
-   "title": "Необычная находка на распродаже развеселила пользователей сети",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/15/neobychnaya-nahodka-na-rasprodazhe-razveselila-polzovateley-seti/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d94388308",
-   "title": "В Перми продают за десятки миллионов рублей VIP-коттедж в элитном поселке. Фото",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053152868"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24335567",
-   "title": "В Кургане продают коттедж со спальней-обсерваторией с панорамным видом на лес. Фото",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053152851"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50727009",
-   "title": "Билеты на «Щелкунчика» продают по новой рекордной цене",
-   "date": "2026-12-14",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053152942"
+     "web:retail.ru",
+     "https://www.retail.ru/news/avito-avto-seryy-samyy-populyarnyy-tsvet-na-vtorichnom-rynke-a-zelenye-mashiny-p-15-dekabrya-2026-285627/"
     ]
    ],
    "sum": null,
@@ -581,107 +255,20 @@
    },
    "ind": "Ритейл",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках и общие слова: 1) — проверьте, не дубль ли",
-    "та же новость, что «Акции «Магнита» подскочили почти на 10% после новостей о про» — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках и общие слова: 1) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d03868736",
-   "title": "Алексей Тулупов владелец Sminex и Холдинга «Коломенский» об M&A девелоперских и производственных Активов SMINEX Ingrad — В чем был смысл покупки этого актива? «Мы покупали Ingrad, чтобы заработать ден",
+   "draft_id": "d32397876",
+   "title": "«Обижаются и годами не разговаривают»: как в России устроены конкурсы красоты изнутри и можно ли купить победу",
    "date": "2026-12-15",
    "src": [
     [
-     "tg:dealsma",
-     "https://t.me/dealsma/7705"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Ingrad, чтобы заработать ден",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Ingrad, чтобы заработать ден",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d66087158",
-   "title": "«Мама попросила купить»: на Красном проспекте 19-летнего парня задержан при попытке поджога полицейской машины",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/criminal/2026/12/15/76833416/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d81894669",
-   "title": "«От безысходности выставили квартиру на продажу». Жители Ключ-Камышенского плато годами жалуются на странный дым: откуда он идет",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/gorod/2026/12/15/76826284/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d61825306",
-   "title": "Как у Шварценеггера: в Новосибирске продают редкий американский внедорожник за 7 миллионов рублей",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/auto/2026/12/15/76830564/"
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/style/2026/12/15/76831739/"
     ]
    ],
    "sum": null,
@@ -739,34 +326,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d10516569",
-   "title": "Аналитики назвали долю опрошенных россиян, готовых к переезду ради покупки жилья",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28417287"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
