@@ -2,27 +2,27 @@
  "made": "2026-12-15",
  "drafts": [
   {
-   "draft_id": "d10585859",
-   "title": "В Иране заявили об отсутствии проблем с продажей нефти",
-   "date": "2026-12-15",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28418961"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "Также в республике намерены довести добычу газа до максимально возможного уровня и обеспечить его бесперебойные поставки населению",
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
      "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28418961"
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
      ]
     }
    ],
@@ -41,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d84009739",
-   "title": "Пискарев: Запад никогда не получит контроль над территориями РФ",
+   "draft_id": "d71233245",
+   "title": "По спору о продаже завода Volkswagen в Калуге прекратили производство",
    "date": "2026-12-15",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/politika/28418773"
+     "https://tass.ru/ekonomika/28418267"
     ]
    ],
    "sum": null,
@@ -97,30 +97,19 @@
    ]
   },
   {
-   "draft_id": "d03931231",
-   "title": "Sminex планирует вложить 60 млрд рублей в покупку площадок под застройку",
+   "draft_id": "d98209657",
+   "title": "В Иране заявили, что проблем с продажей нефти нет",
    "date": "2026-12-15",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261215/sminex-2138489915.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/iran-876026731.html"
     ]
    ],
-   "sum": "60 млрд ₽",
+   "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:realty.ria.ru",
-      "https://realty.ria.ru/20261215/sminex-2138489915.html"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -129,7 +118,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
@@ -158,62 +147,6 @@
     "seller": null
    },
    "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59623024",
-   "title": "Продажи электромобилей в России обновили рекорд — за неделю зарегистрировали почти 1,3 тыс. новых машин",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/prodazhi-elektromobilej-v-rossii-obnovili-rekord-za-nedelyu-zaregistrirovali-pochti-13-tys-novyh-mashin/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d31664244",
-   "title": "Квартиры в центре Екатеринбурга продают в полтора раза дороже, чем в других районах",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053153121"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
