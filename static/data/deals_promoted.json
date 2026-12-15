@@ -330893,7 +330893,8 @@
    "reread_note": "статьи: 4",
    "proofread": "2026-11-19",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-15"
   },
   {
    "id": "g9878a8ba",
@@ -331110,7 +331111,8 @@
     "Правкомиссия / указ президента"
    ],
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-15"
   },
   {
    "id": "g0966b2e2",
@@ -331131,6 +331133,10 @@
     [
      "ЕГРЮЛ (DataNewton): участники ООО «Джонс Лэнг ЛаСаль»",
      "https://datanewton.ru/api/v2/history?ogrn=1037739102279&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Айбиси Реал Эстейт»",
+     "https://projectcompass.ru/api/companies/g7e554284/fns"
     ]
    ],
    "from_ingest": true,
@@ -331475,7 +331481,8 @@
    },
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-15"
   },
   {
    "id": "gbb89fc13",
@@ -345518,7 +345525,8 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "no_post": true
+   "no_post": true,
+   "weekly_researched": "2026-12-15"
   },
   {
    "id": "gb2fc85d3",
@@ -345722,7 +345730,8 @@
      "multiple_text": "no_target",
      "all_sums": "price_not_disclosed"
     }
-   }
+   },
+   "weekly_researched": "2026-12-15"
   },
   {
    "id": "gde506a90",
@@ -349230,7 +349239,8 @@
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
-   }
+   },
+   "deep_researched": "2026-12-15"
   },
   {
    "id": "ge5894f78",
@@ -349781,7 +349791,8 @@
      "multiple_text": "not_control_change",
      "all_sums": "price_not_disclosed"
     }
-   }
+   },
+   "deep_researched": "2026-12-15"
   },
   {
    "id": "gd5a7c34e",
