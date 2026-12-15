@@ -1341,9 +1341,17 @@ def _send_queue_batch(chat_id, kind: str, thread=None) -> int:
             # выйти не могли и на подтверждение не приходили.
             items = [c for c in not_held if _card_state(c) == "shown"]
             waiting = _waiting_posts()
+            # Карточка с уже нажатым решением приходит в списке с пометкой «решение
+            # записано», но в число «еще не ответили» не входит: 15 декабря 2026
+            # владелец одобрил «Деметру» и тут же увидел «не ответили: карточек 3»
+            # над ней же с отметкой «одобрена». Решение ждет ближайшей публикации.
+            done = sum(1 for c in items if str(c.get("id")) in answered)
             head = ("🗂 <b>Вы еще не ответили: карточек %d, постов %d</b>\nКарточка без ответа "
                     "без вашего решения не выйдет; через сутки напомним в личку. Пост без кнопки тоже не выйдет."
-                    % (len(items), len(waiting)))
+                    % (len(items) - done, len(waiting)))
+            if done:
+                head += ("\n\nЕще %d вы уже решили — решения записаны и применятся при ближайшей "
+                         "публикации (в течение часа днем, утром — если ночью)." % done)
 
     thread_kw = {"message_thread_id": thread} if thread else {}
     notification_service.tg_api("sendMessage", chat_id=chat_id, text=head,

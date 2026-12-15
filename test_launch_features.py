@@ -5516,6 +5516,9 @@ def test_queue_hides_raw_the_owner_already_answered_and_names_second_reading(mon
     main._send_queue_batch(-100, "soon")
     msg = next(kw for _m, kw in sent if "gs2" in kw.get("text", ""))
     assert "решение записано" in msg["text"] and "reply_markup" not in msg
+    # …и в шапке «еще не ответили» не считается (15 декабря 2026, «Деметра»).
+    head = next(kw["text"] for _m, kw in sent if "Вы еще не ответили" in kw.get("text", ""))
+    assert "карточек 0" in head and "Еще 1 вы уже решили" in head, head
 
 
 def test_telegram_poll_retries_within_seconds_not_a_minute():
