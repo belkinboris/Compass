@@ -439,6 +439,13 @@ REGISTRY += [
      "date": '2026-12-14'},
 ]
 
+# Приемка карточки g4acdaa64 — 2026-12-15 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g891d1ed1', "decision": "confirmed", "inn": '9703070343',
+     "reason": 'Приемка карточки g4acdaa64 (2026-12-15): юрлицо ООО «Стройэнергоактив» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-15'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
