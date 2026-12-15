@@ -2,6 +2,45 @@
  "made": "2026-12-15",
  "drafts": [
   {
+   "draft_id": "d08881037",
+   "title": "Sminex направит 60 млрд руб. на покупку площадок в Москве",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9185338"
+    ]
+   ],
+   "sum": "60 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-15",
+     "title": "Переговоры",
+     "note": "Девелопер высокобюджетных новостроек Sminex намерен приобрести новые площадки в столице и направить на это 60 млрд руб. в 2027 году. Об этом в интервью «Ъ» заявил владелец Sminex и холдинга «Коломенский» Алексей Тулупов По его словам, к запуску готовятся…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9185338"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -41,13 +80,13 @@
    ]
   },
   {
-   "draft_id": "d73251065",
-   "title": "«Т-технологии» запускают программу выкупа акций на 2027 год",
+   "draft_id": "d71233245",
+   "title": "По спору о продаже завода Volkswagen в Калуге прекратили производство",
    "date": "2026-12-15",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28417827"
+     "https://tass.ru/ekonomika/28418267"
     ]
    ],
    "sum": null,
@@ -66,6 +105,35 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d00623253",
+   "title": "Как менялись покупки в 2026 году: в «Магнит Плюс» рассказали о привычках покупателей",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/kak-menyalis-pokupki-v-2026-godu-89365.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
    ]
   },
   {
@@ -92,52 +160,21 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Т-технологии» запускают программу выкупа акций на 2027 год» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d32775889",
-   "title": "Акции «Магнита» выросли на 7,4% после сделки по продаже пакета",
+   "draft_id": "d23003364",
+   "title": "В России поставили рекорд по продажам одного вида автомобилей",
    "date": "2026-12-15",
    "src": [
     [
-     "web:retailer.ru",
-     "https://retailer.ru/akcii-magnita-vyrosli-na-7-4-posle-sdelki-po-prodazhe-paketa/"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/15/v-rossii-postavili-rekord-po-prodazham-odnogo-vida-avtomobiley/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d93011324",
-   "title": "Рынок перепродажи одежды увеличится на 8–10% за 2026 год",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:retailer.ru",
-     "https://retailer.ru/rynok-pereprodazhi-odezhdy-uvelichitsja-na-8-10-za-2026-god/"
-    ]
-   ],
-   "sum": "280 млрд ₽",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -153,35 +190,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d38619668",
-   "title": "Компания ClickHouse, ранее связанная с «Яндексом», привлекла $500 млн при оценке в $25 млрд Сервис для управления базами данных ClickHouse привлек $500 млн. Раунд Е возглавило венчурное подразделение ",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7911"
-    ]
-   ],
-   "sum": "$500 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ClickHouse, ранее связанная с «Яндексом»",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ClickHouse, ранее связанная с «Яндексом»",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
