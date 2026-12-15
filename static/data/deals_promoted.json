@@ -389994,7 +389994,8 @@
   "g2fef089c": null,
   "ga2768fca": null,
   "gfbd30e67": null,
-  "g7cc7660e": null
+  "g7cc7660e": null,
+  "gd5a7c34e": 322
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -392442,13 +392443,13 @@
    "title": "«Гранель» купила у «Консоли» строящийся жилой проект на юге Москвы"
   },
   "gcd8fe39c": {
-   "sum": "800–950 млн ₽ (по оценке)",
+   "sum": "2–2,5 млрд ₽ (по оценке)",
    "buyer": "g6f14b502",
    "seller": "ООО «Флекс Капитал»",
    "target": "gd6a56998",
-   "asset": "сеть гибких офисов Multispace (4 коворкинга в Москве)",
-   "status": "Обсуждается",
-   "title": "Aspace может купить Multispace",
+   "asset": "сеть гибких офисов Multispace (4 коворкинга)",
+   "status": "Закрыта",
+   "title": "Aspace купила сеть коворкингов Multispace",
    "law": {
     "adv": []
    },
@@ -392456,7 +392457,14 @@
     "target_fin": "—",
     "finadv": "—"
    },
-   "events": []
+   "events": [
+    {
+     "kind": "negotiations"
+    },
+    {
+     "kind": "closed"
+    }
+   ]
   },
   "g3dcf441e": {
    "sum": "Не раскрыта",
@@ -395657,6 +395665,27 @@
      "kind": "approval"
     }
    ]
+  },
+  "gd5a7c34e": {
+   "sum": "79,9 млрд ₽",
+   "buyer": "g2b4f6c5a",
+   "seller": "«Магнит»",
+   "target": "g7aef0917",
+   "asset": "ООО «Магнит Альянс»",
+   "status": "Подписана",
+   "title": "«Статус капитал» покупает владельца 29,7% акций «Магнита»",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "По данным ГИР БО, выручка ООО «Магнит Альянс» за 2025 год — 0 ₽ (за 2024 год — 18,1 млрд ₽), чистый убыток — 53,0 млрд ₽ (за 2024 год — убыток 34,2 млрд ₽).",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "signed"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -396086,5 +396115,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-14T15:11:41+00:00"
+ "telegram_last_post_at": "2026-12-15T07:11:29+00:00"
 }
