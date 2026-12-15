@@ -41,97 +41,13 @@
    ]
   },
   {
-   "draft_id": "d44489630",
-   "title": "Комитет ГД рекомендовал отклонить законопроект о продаже пива на стадионах",
+   "draft_id": "d73251065",
+   "title": "«Т-технологии» запускают программу выкупа акций на 2027 год",
    "date": "2026-12-15",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261215/komitet-876019659.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88211730",
-   "title": "«Т-Технологии» утвердили программу выкупа акций с рынка на 2027 год",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261215/t-tehnologija-876018255.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d12241907",
-   "title": "СП «Потудань» возместило 2 млн рублей ущерба почвам в Воронежской области",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120233-sp-potudan-vozmestilo-2-mln-rubley-ushcherba-pochvam-v-voronezhskoy-oblasti/"
-    ]
-   ],
-   "sum": "2 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d62959642",
-   "title": "Комитет ГД предложил отклонить проект о продаже пива на стадионах",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261215/pivo-2138426960.html"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28417827"
     ]
    ],
    "sum": null,
@@ -179,7 +95,64 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Т-Технологии» утвердили программу выкупа акций с рынка на 2» — второе издание, в группу не шлем"
+    "та же новость, что ««Т-технологии» запускают программу выкупа акций на 2027 год» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d32775889",
+   "title": "Акции «Магнита» выросли на 7,4% после сделки по продаже пакета",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/akcii-magnita-vyrosli-na-7-4-posle-sdelki-po-prodazhe-paketa/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d93011324",
+   "title": "Рынок перепродажи одежды увеличится на 8–10% за 2026 год",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/rynok-pereprodazhi-odezhdy-uvelichitsja-na-8-10-za-2026-god/"
+    ]
+   ],
+   "sum": "280 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
