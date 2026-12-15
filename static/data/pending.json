@@ -608,6 +608,72 @@
    "shown_hash": "9e18ad8d4dad.f3d129",
    "post_draft_sent": true,
    "post_preview": "<b>«Стройэнергоактив» купил на торгах семь изъятых дорожных компаний Кубани</b>\n\n<b>Покупатель:</b> Стройэнергоактив — московская компания, зарегистрирована в 2022 году; владеет долями в строительных и производственных компаниях.\n<b>Продавец:</b> Росимущество\n<b>Предмет:</b> 100% долей в семи дорожно-строительных ООО Краснодарского края\n<b>Сумма:</b> 3,9 млрд ₽\n<b>Статус:</b> Закрыта · ноябрь 2026\n<b>Отрасль:</b> Строительство\n\n<b>Источник:</b> <a href=\"https://93.ru/text/business/2026/12/15/76831729/\">93.ru</a>\nЕще 7 источников — в карточке сделки\n\n#недвижимость #девелопмент #торги\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g4acdaa64\">карточке сделки</a>"
+  },
+  {
+   "id": "g4cda1bff",
+   "date": "2026-12-15",
+   "title": "Склады в промзоне Горелово под Петербургом продали почти за 1 млрд рублей",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/15/skladi-v-promzone-gorelovo"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "1 млрд ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "1 млрд ₽",
+   "seller": "Склады в промзоне Горелово под Петербургом",
+   "asset": "почти",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-15",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/15/skladi-v-promzone-gorelovo"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "почти",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/15/skladi-v-promzone-gorelovo"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Склады в промзоне Горелово под Петербургом",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/15/skladi-v-promzone-gorelovo"
+     }
+    ]
+   },
+   "pending_since": "2026-12-15T09:54:37+00:00"
   }
  ]
 }

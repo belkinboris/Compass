@@ -2,45 +2,6 @@
  "made": "2026-12-15",
  "drafts": [
   {
-   "draft_id": "d08881037",
-   "title": "Sminex направит 60 млрд руб. на покупку площадок в Москве",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9185338"
-    ]
-   ],
-   "sum": "60 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "Девелопер высокобюджетных новостроек Sminex намерен приобрести новые площадки в столице и направить на это 60 млрд руб. в 2027 году. Об этом в интервью «Ъ» заявил владелец Sminex и холдинга «Коломенский» Алексей Тулупов По его словам, к запуску готовятся…",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9185338"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -65,6 +26,34 @@
      ]
     }
    ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90925025",
+   "title": "Тирасполь обвинил Кишинев в срыве очередного раунда переговоров",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1135703"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -108,13 +97,41 @@
    ]
   },
   {
-   "draft_id": "d00623253",
-   "title": "Как менялись покупки в 2026 году: в «Магнит Плюс» рассказали о привычках покупателей",
+   "draft_id": "d92214309",
+   "title": "AstraZeneca приобретает американскую биофармацевтическую Rhythm за $10,1 млрд",
    "date": "2026-12-15",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/kak-menyalis-pokupki-v-2026-godu-89365.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/astrazeneca-876022808.html"
+    ]
+   ],
+   "sum": "$10,1 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "AstraZeneca",
+   "asset": "американскую биофармацевтическую Rhythm",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "AstraZeneca",
+    "asset": "американскую биофармацевтическую Rhythm",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d60015564",
+   "title": "Юрист рассказала о рисках покупки квартиры у вдовцов",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261215/vdovtsy-2138453938.html"
     ]
    ],
    "sum": null,
@@ -133,45 +150,17 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd5a7c34e (общее название в кавычках) — проверьте, не дубль ли"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d91490434",
-   "title": "«Т-Технологии» могут направить на обратный выкуп акций около 37 млрд рублей в 2027 году",
+   "draft_id": "d67046334",
+   "title": "Песков прокомментировал вопрос российских С-400, приобретенных Турцией",
    "date": "2026-12-15",
    "src": [
     [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/company/freedom_finance_global/blog/1387691.php"
-    ]
-   ],
-   "sum": "37 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23003364",
-   "title": "В России поставили рекорд по продажам одного вида автомобилей",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/15/v-rossii-postavili-rekord-po-prodazham-odnogo-vida-avtomobiley/"
+     "web:ria.ru",
+     "https://ria.ru/20261215/peskov-2138461069.html"
     ]
    ],
    "sum": null,
