@@ -69,30 +69,19 @@
    ]
   },
   {
-   "draft_id": "d29149988",
-   "title": "Суд прекратил спор о продаже завода Volkswagen российской компании — кредитор больше не требует отмены сделки",
+   "draft_id": "d47955837",
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
    "date": "2026-12-15",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/sud-prekratil-spor-o-prodazhe-zavoda-volkswagen-rossijskoj-kompanii-kreditor-bolshe-ne-trebuet-otmeny-sdelki/"
+     "web:techcrunch.com",
+     "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-15",
-     "title": "Сделка завершена",
-     "note": "АО «Камея» отозвала заявление об оспаривании продажи бывшего завода Volkswagen в Калуге российскому «АГР Холдингу». Ранее компания выкупила долг немецкого автоконцерна перед автозаводом НАЗ на 16,9 млрд рублей. , сообщает «Коммерсант». Согласно определению…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/sud-prekratil-spor-o-prodazhe-zavoda-volkswagen-rossijskoj-kompanii-kreditor-bolshe-ne-trebuet-otmeny-sdelki/"
-     ]
-    }
-   ],
+   "type": "IPO",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -104,7 +93,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   }
  ]
