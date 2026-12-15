@@ -69,17 +69,17 @@
    ]
   },
   {
-   "draft_id": "d47955837",
-   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "draft_id": "d48548412",
+   "title": "У временного управляющего активами Japan Tobacco сменился руководитель",
    "date": "2026-12-15",
    "src": [
     [
-     "web:techcrunch.com",
-     "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9185948"
     ]
    ],
    "sum": null,
-   "type": "IPO",
+   "type": "Временное управление",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -95,6 +95,34 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d85570314",
+   "title": "Гендиректором временного управляющего табачной группы JTI стал Казбек Гуцаев",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261215/kompanija-876046326.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
