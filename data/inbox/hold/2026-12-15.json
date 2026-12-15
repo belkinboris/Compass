@@ -41,41 +41,13 @@
    ]
   },
   {
-   "draft_id": "d51808319",
-   "title": "Трамп анонсировал инвестиции в $350 млн от Казахстана и Узбекистана в инфраструктуру вдоль TRIPP",
+   "draft_id": "d22190709",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
    "date": "2026-12-15",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1135811"
-    ]
-   ],
-   "sum": "$350 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d20361592",
-   "title": "Суд прекратил спор о продаже калужского завода Volkswagen",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/news/267243/"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/15/1421107-fileva-vishla-iz-s7"
     ]
    ],
    "sum": null,
@@ -90,11 +62,49 @@
     "asset": null,
     "seller": null
    },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29149988",
+   "title": "Суд прекратил спор о продаже завода Volkswagen российской компании — кредитор больше не требует отмены сделки",
+   "date": "2026-12-15",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/sud-prekratil-spor-o-prodazhe-zavoda-volkswagen-rossijskoj-kompanii-kreditor-bolshe-ne-trebuet-otmeny-sdelki/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-15",
+     "title": "Сделка завершена",
+     "note": "АО «Камея» отозвала заявление об оспаривании продажи бывшего завода Volkswagen в Калуге российскому «АГР Холдингу». Ранее компания выкупила долг немецкого автоконцерна перед автозаводом НАЗ на 16,9 млрд рублей. , сообщает «Коммерсант». Согласно определению…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/sud-prekratil-spor-o-prodazhe-zavoda-volkswagen-rossijskoj-kompanii-kreditor-bolshe-ne-trebuet-otmeny-sdelki/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
