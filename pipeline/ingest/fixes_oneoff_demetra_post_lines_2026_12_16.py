@@ -5,7 +5,8 @@
 Пост печатал «Продавец: Доставка морем» (имя профиля группы) при записанном продавце
 ООО «Терминал ДМ» и «Предмет: Доля в МКООО …, которое владеет ЗТКТ» (сокращение без
 расшифровки). Продавец — юрлицо с пояснением, чье оно; предмет — доля и общество с тем,
-чем оно владеет; первое предложение записи доли — тем же языком.
+чем оно владеет. Запись доли (eco.share) не тронута: это слова «Коммерсанта»,
+и ее ведет таблица правок (fixes/written_2026_12_13_vm.py).
 
     python3 pipeline/ingest/fixes_oneoff_demetra_post_lines_2026_12_16.py           # план
     python3 pipeline/ingest/fixes_oneoff_demetra_post_lines_2026_12_16.py --write
@@ -20,8 +21,6 @@ sys.path[:0] = [os.path.join(ROOT, 'pipeline', 'publish'), os.path.join(ROOT, 'p
 PATH = os.path.join(ROOT, 'static', 'data', 'deals_promoted.json')
 CID = 'ga5e0b137'
 OLD_SHARE_HEAD = 'Доля в МКООО «Тамань Грейн Терминал Холдингс», которое владеет ЗТКТ.'
-NEW_SHARE_HEAD = ('1% в МКООО «Тамань Грейн Терминал Холдингс», головной компании зернового '
-                  'терминала «Тамань» (ООО «ЗТКТ»).')
 POST_SELLER = 'ООО «Терминал ДМ» (холдинг «Доставка морем», экспортер зерна)'
 POST_SUBJECT = '1% в МКООО «Тамань Грейн Терминал Холдингс» — головной компании зернового терминала «Тамань»'
 
@@ -38,15 +37,13 @@ def main(write):
     trial = dict(c, post_seller=POST_SELLER, post_subject=POST_SUBJECT)
     bad = [t for _k, t in deal_lines.field_problems(trial)]
     blob = json.dumps(c, ensure_ascii=False)
-    for text in (POST_SELLER, POST_SUBJECT, NEW_SHARE_HEAD):
+    for text in (POST_SELLER, POST_SUBJECT):
         bad += ['числа %r нет в карточке' % n for n in proofread.numbers(text) - proofread.numbers(blob)]
     assert not bad, '\n'.join(bad)
     c['post_seller'] = POST_SELLER
     c['post_subject'] = POST_SUBJECT
-    c['eco']['share'] = NEW_SHARE_HEAD + share[len(OLD_SHARE_HEAD):]
     print('post_seller :', POST_SELLER)
     print('post_subject:', POST_SUBJECT)
-    print('eco.share   :', c['eco']['share'])
     if write:
         with open(PATH, 'w', encoding='utf-8') as f:
             json.dump(base, f, ensure_ascii=False, indent=1)
