@@ -13304,11 +13304,11 @@
      "card_hash": "3f0c29f49279"
     },
     "price": {
-     "value_rub": 10130000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "c8a1ce978f00",
+     "value_rub": null,
+     "meaning": "foreign_currency",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "fc64fd250ba2",
      "disputed": [
       {
        "value_rub": 10130000000,
@@ -13335,66 +13335,84 @@
        "reader": "B"
       }
      ],
-     "quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC). Таврин совершил сделку через принадлежащую ему российскую компанию «Кисмет кэпитал груп». Продавцом выступил фонд « Эльбрус капитал ». Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
-     "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию. Данные условия сделки предполагают ее полную стоимость на уровне 147,3 млн долл.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value_rub": 10130000000,
-       "meaning": "disclosed",
+       "value_rub": null,
+       "meaning": "foreign_currency",
        "attribution": "filing",
        "event": "closing",
        "scope": "package",
        "terms": "fixed",
-       "quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC). Таврин совершил сделку через принадлежащую ему российскую компанию «Кисмет кэпитал груп». Продавцом выступил фонд « Эльбрус капитал ». Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
-       "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию. Данные условия сделки предполагают ее полную стоимость на уровне 147,3 млн долл.",
+       "attribution_quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "value_rub": null,
-       "meaning": "undisclosed",
-       "attribution": "unknown",
-       "event": "announcement",
+       "meaning": "foreign_currency",
+       "attribution": "filing",
+       "event": "closing",
        "scope": "package",
-       "terms": "unknown",
-       "quote": "Затем HeadHunter сообщил, что Kismet стала владельцем 22,68% рекрутингового сервиса. Продавцом доли выступила Highworld Investments Limited, связанная с Elbrus Capital, финансовые условия сделки не раскрываются.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "terms": "fixed",
+       "quote": "Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
+       "attribution_quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC).",
+       "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
        "quote_checked": true,
        "reader": "B"
       }
      ],
      "stale_from": "disputed",
-     "any_rub": 10130000000.0
-    },
-    "date": {
-     "value": "2023-01-11",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "570d1193a047",
+     "any_rub": 10355219460,
      "meaning_variants": [
-      "announcement",
+      "foreign_currency"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "closing",
+     "event_variants": [
       "closing"
      ],
-     "quote": "11.01.2023 в 14:23 Kismet Capital Group Ивана Таврина стала владельцем более 20% в HeadHunter (обновлено) Это второй крупный интернет-актив, вошедший в портфель KCG 1 UPD. Инвестиционная компания Highworld Investments Limited, связанная с Elbrus Capital, завершила сделку по продаже 22,68% акций HeadHunter группе Kismet.",
-     "source": "https://www.sostav.ru/publication/kismet-capital-group-58523.html",
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки",
+     "scope_basis": "verified"
+    },
+    "date": {
+     "value": "2023-01-10",
+     "meaning": "closing",
+     "basis": "verified",
+     "card_hash": "4de7a97d546f",
+     "meaning_variants": [
+      "closing"
+     ],
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value": "2023-01-11",
+       "value": "2023-01-10",
        "meaning": "closing",
-       "quote": "11.01.2023 в 14:23 Kismet Capital Group Ивана Таврина стала владельцем более 20% в HeadHunter (обновлено) Это второй крупный интернет-актив, вошедший в портфель KCG 1 UPD. Инвестиционная компания Highworld Investments Limited, связанная с Elbrus Capital, завершила сделку по продаже 22,68% акций HeadHunter группе Kismet.",
-       "source": "https://www.sostav.ru/publication/kismet-capital-group-58523.html",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2023-01-11",
-       "meaning": "announcement",
-       "quote": "Москва. 11 января. INTERFAX.RU - Kismet Capital Group Ивана Таврина стала владельцем более 20% рекрутингового сервиса HeadHunter , сообщил РБК со ссылкой на собственные источники.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "value": "2023-01-10",
+       "meaning": "closing",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "B"
       }
@@ -13411,25 +13429,25 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "При этом сделка не изменяет положение локальных инвесторов.",
-     "source": "https://www.interfax.ru/digital/880290",
+     "control_change_basis": "verified",
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "При этом сделка не изменяет положение локальных инвесторов.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "При этом сделка не изменяет положение локальных инвесторов. \"Мы остаемся публичной компанией с листингом в том числе на Московской бирже и рассматриваем возможности для увеличения локальной ликвидности, а также разблокировке позиций инвесторов на СПБ бирже\", - добавил представитель рекрутингового сервиса.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки по приобретению крупного миноритарного пакета акций HeadHunter.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "B"
       }
@@ -13456,8 +13474,8 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -227777,11 +227795,11 @@
      "card_hash": "1edfb64c19c2"
     },
     "price": {
-     "value_rub": 10000000000.0,
-     "meaning": "disclosed",
+     "value_rub": null,
+     "meaning": "undisclosed",
      "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "655c36402a0c",
+     "basis": "verified",
+     "card_hash": "c22efc030a0d",
      "disputed": [
       {
        "value_rub": 10000000000,
@@ -227810,67 +227828,86 @@
        "reader": "B"
       }
      ],
-     "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер",
-     "source": "https://www.interfax.ru/business/903649",
+     "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+     "source": "https://investfunds.ru/news/166107/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value_rub": 10000000000,
-       "meaning": "disclosed",
-       "attribution": "parties",
-       "event": "announcement",
+       "value_rub": null,
+       "meaning": "undisclosed",
+       "attribution": "unknown",
+       "event": "closing",
        "scope": "unknown",
        "terms": "unknown",
-       "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер",
-       "attribution_quote": "сообщил девелопер",
-       "source": "https://www.interfax.ru/business/903649",
+       "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+       "attribution_quote": null,
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value_rub": 10000000000,
-       "meaning": "not_a_price",
-       "attribution": "parties",
-       "event": "announcement",
+       "value_rub": null,
+       "meaning": "undisclosed",
+       "attribution": "unknown",
+       "event": "closing",
        "scope": "unknown",
        "terms": "unknown",
-       "quote": "Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года",
-       "attribution_quote": "Совет директоров \"Самолета\" принял решение",
-       "source": "https://www.interfax.ru/business/903649",
+       "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+       "attribution_quote": null,
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "B"
       }
      ],
-     "any_rub": 10000000000.0,
-     "stale_from": "disputed"
+     "any_rub": null,
+     "stale_from": "disputed",
+     "meaning_variants": [
+      "undisclosed"
+     ],
+     "attribution": "unknown",
+     "attribution_variants": [
+      "unknown"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "unknown",
+     "terms_variants": [
+      "unknown"
+     ],
+     "scope_basis": "unknown",
+     "scope_variants": [
+      "unknown"
+     ]
     },
     "date": {
-     "value": "2023-05-29",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "c0eb13cf60c2",
+     "value": "2023-12-31",
+     "meaning": "closing",
+     "basis": "verified",
+     "card_hash": "b8dd344544e0",
      "meaning_variants": [
-      "announcement"
+      "closing"
      ],
-     "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолет\"",
-     "source": "https://www.interfax.ru/business/903649",
+     "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+     "source": "https://investfunds.ru/news/166107/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value": "2023-05-29",
-       "meaning": "announcement",
-       "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолет\"",
-       "source": "https://www.interfax.ru/business/903649",
+       "value": "2023-12-31",
+       "meaning": "closing",
+       "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2023-05-29",
-       "meaning": "announcement",
-       "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций",
-       "source": "https://www.interfax.ru/business/903649",
+       "value": "2023-12-31",
+       "meaning": "closing",
+       "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "B"
       }
@@ -227887,16 +227924,16 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей",
+     "control_change_basis": "verified",
+     "quote": "овет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
      "source": "https://www.interfax.ru/business/903649",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей",
+       "quote": "овет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
        "source": "https://www.interfax.ru/business/903649",
        "quote_checked": true,
        "reader": "A"
@@ -227904,7 +227941,7 @@
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "Выкуп будет осуществляться дочерней компанией группы, приобретенные акции в дальнейшем будут использованы в общекорпоративных целях.",
+       "quote": "INTERFAX.RU - Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
        "source": "https://www.interfax.ru/business/903649",
        "quote_checked": true,
        "reader": "B"
@@ -227927,15 +227964,15 @@
      "purchase_sums": false,
      "top_purchases": false,
      "multiple_text": false,
-     "all_sums": true
+     "all_sums": false
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "not_control_change",
-     "all_sums": "ok"
+     "all_sums": "price_not_disclosed"
     }
    },
    "followup_researched": "2026-09-11",
@@ -228035,7 +228072,7 @@
    "reread": "2026-11-22",
    "reread_hash": "57a51ede01ce.fa0626",
    "reread_note": "статьи: 4",
-   "date_basis": "announcement",
+   "date_basis": "closing",
    "retracted": {
     "sum": [
      "10 млрд ₽"
@@ -343232,18 +343269,92 @@
      "card_hash": "f4d391172524"
     },
     "price": {
-     "value_rub": 9300000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
-     "card_hash": "d08911c94965",
-     "any_rub": null
+     "value_rub": null,
+     "meaning": "estimate",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "7b44f0752799",
+     "any_rub": null,
+     "meaning_variants": [
+      "estimate"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "unknown",
+     "terms_variants": [
+      "unknown"
+     ],
+     "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов.",
+     "scope_basis": "verified",
+     "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+     "source": "https://www.kommersant.ru/doc/9145350",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value_rub": 9300000000,
+       "meaning": "estimate",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+       "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов.",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 9300000000,
+       "meaning": "estimate",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+       "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-11-29",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "31497bd03a11"
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "9a419b82936c",
+     "meaning_variants": [
+      "announcement"
+     ],
+     "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44 На рынке коммерческой недвижимости готовится дебютная сделка",
+     "source": "https://www.kommersant.ru/doc/9145350",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value": "2026-11-29",
+       "meaning": "announcement",
+       "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44 На рынке коммерческой недвижимости готовится дебютная сделка",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-11-29",
+       "meaning": "announcement",
+       "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -343253,7 +343364,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "6558175a595e"
+     "card_hash": "6558175a595e",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+     "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+       "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+       "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -343276,13 +343411,15 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "no_target",
      "all_sums": "talks"
     }
    },
-   "weekly_researched": "2026-12-07"
+   "weekly_researched": "2026-12-07",
+   "sum_basis": "estimate",
+   "date_basis": "announcement"
   },
   {
    "id": "g1c67696d",
@@ -350077,7 +350214,7 @@
    },
    "extra": "На новости о сделке акции «Магнита» на вечерних торгах 14 декабря подорожали почти на 10%, до 1759 ₽.",
    "deep_researched": "2026-12-14",
-   "date_basis": "signing",
+   "date_basis": "announcement",
    "target": "g7aef0917",
    "buyer": "g2b4f6c5a",
    "accepted_notes": {
@@ -350114,28 +350251,127 @@
      "card_hash": "262458d600cd"
     },
     "price": {
-     "value_rub": 79900000000.0,
+     "value_rub": 79900000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "ev",
+     "basis": "verified",
      "card_hash": "4a6cb2b14695",
-     "any_rub": 79900000000.0
+     "any_rub": 79900000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "signing",
+     "event_variants": [
+      "signing"
+     ],
+     "terms": "includes_contingent",
+     "terms_variants": [
+      "includes_contingent"
+     ],
+     "attribution_quote": "Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+     "scope_basis": "verified",
+     "quote": "В рамках сделки компания рассчитывает получить 79,9 млрд рублей. Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+     "source": "https://www.business-gazeta.ru/news/718158",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value_rub": 79900000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "ev",
+       "terms": "includes_contingent",
+       "quote": "В рамках сделки компания рассчитывает получить 79,9 млрд рублей. Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+       "attribution_quote": null,
+       "source": "https://www.business-gazeta.ru/news/718158",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 79900000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "ev",
+       "terms": "includes_contingent",
+       "quote": "Ретейлер «Магнит» договорился о продаже дочерней компании «Магнит Альянс», которой принадлежит 29,7% его акций. В рамках сделки компания рассчитывает получить 79,9 млрд рублей.",
+       "attribution_quote": "Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+       "source": "https://www.business-gazeta.ru/news/718158",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-14",
-     "meaning": "signing",
-     "basis": "rule",
-     "card_hash": "08bd90b4bcc0"
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "400a86d5162a",
+     "meaning_variants": [
+      "announcement",
+      "signing"
+     ],
+     "quote": "19:53, 14 декабря 2026 Магнит Ритейлер «Магнит» договорился о продаже компании «Магнит альянс», которой принадлежит 29,7% его акций.",
+     "source": "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value": "2026-12-14",
+       "meaning": "announcement",
+       "quote": "19:53, 14 декабря 2026 Магнит Ритейлер «Магнит» договорился о продаже компании «Магнит альянс», которой принадлежит 29,7% его акций.",
+       "source": "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-14",
+       "meaning": "signing",
+       "quote": "«Магнит и его дочерние общества 14 декабря 2026 г. заключили с покупателем [АО «Статус капитал»] соглашения, предусматривающие продажу 100% долей в Магнит Альянс после выполнения отлагательных условий",
+       "source": "https://www.vedomosti.ru/business/news/2026/12/14/1420729-magnit-prodazhe",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "5a74000c030e"
+     "card_hash": "5a74000c030e",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Как сообщила компания в понедельник вечером, \"Магнит\" договорился о продаже 100% в ООО \"Магнит Альянс\", владеющем около 29,7% акций ПАО.",
+     "source": "https://www.interfax.ru/business/1135564",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Как сообщила компания в понедельник вечером, \"Магнит\" договорился о продаже 100% в ООО \"Магнит Альянс\", владеющем около 29,7% акций ПАО.",
+       "source": "https://www.interfax.ru/business/1135564",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "ПАО \"Магнит\" продает квазиказначейский пакет акций, сформированный в результате выкупа долей у иностранных совладельцев в 2023 году.",
+       "source": "https://www.interfax.ru/business/1135564",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g7aef0917",
@@ -350150,17 +350386,17 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },

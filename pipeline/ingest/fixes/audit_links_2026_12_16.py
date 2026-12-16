@@ -9,6 +9,9 @@ g1b5e8ab8  — предмет «АО «Райффайзенбанк»» → пр
 Запуск: python3 pipeline/ingest/fixes/audit_links_2026_12_16.py [--write]
 """
 
+CARDS = []
+FIXES = []  # правок текста нет; ссылки ставит _oneoff_apply
+
 LINKS = [
     ('mercedes', 'seller', 'Mercedes-Benz Group', 'seller_id', 'g1eafcea0'),
     ('g1b5e8ab8', 'asset', 'АО «Райффайзенбанк»', 'target', 'g39cb6128'),
