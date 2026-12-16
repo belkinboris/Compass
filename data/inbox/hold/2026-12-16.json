@@ -98,41 +98,13 @@
    ]
   },
   {
-   "draft_id": "d77457513",
-   "title": "Путин продлил на год срок продажи доли Exxon в «Сахалине-1»",
+   "draft_id": "d58456945",
+   "title": "Все тайное остается тайным // FIFA отказалась от независимого расследования планов по «продаже чемпионатов мира»",
    "date": "2026-12-16",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9186632"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d76524052",
-   "title": "CNN сообщил о планах администрации США продать Ливии военно-транспортные самолеты",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1136058"
+     "web:kommersant.ru/daily",
+     "https://www.kommersant.ru/doc/9186730"
     ]
    ],
    "sum": null,
@@ -143,10 +115,10 @@
      "kind": "negotiations",
      "date": "2026-12-16",
      "title": "Переговоры",
-     "note": "Администрация США предлагает продать властям Ливии десяток военно-транспортных самолетов, однако возможный контракт вызвал вопросы в Конгрессе, сообщает CNN, который ознакомился с этими планами.",
+     "note": "Международная федерация футбола (FIFA) отвергла призывы к проведению независимого расследования в отношении проекта, летом расколовшего футбольное сообщество. Речь о плане продать долю коммерческих прав на чемпионаты мира частным инвесторам. На претензии…",
      "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/world/1136058"
+      "web:kommersant.ru/daily",
+      "https://www.kommersant.ru/doc/9186730"
      ]
     }
    ],
@@ -165,13 +137,13 @@
    ]
   },
   {
-   "draft_id": "d90764391",
-   "title": "Минэнерго представило модель возврата инвестиций в проекты ГЭС",
+   "draft_id": "d90583764",
+   "title": "Минэнерго предложило трехэтапную модель возврата инвестиций в строительство ГЭС",
    "date": "2026-12-16",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1136051"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/16/1421422-trehetapnuyu-model"
     ]
    ],
    "sum": null,
@@ -193,13 +165,13 @@
    ]
   },
   {
-   "draft_id": "d77077219",
-   "title": "Путин продлил срок продажи доли иностранных партнеров в операторе «Сахалина-1» до 2028 года",
+   "draft_id": "d99175237",
+   "title": "Масштабы завышения цен в объявлениях о продаже «вторички» оценили",
    "date": "2026-12-16",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/16/putin-prodlil-srok-prodazhi-doli-inostrannyh-partnerov-v-operatore-sahalina-1-do-2028-goda/"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/16/masshtaby-zavysheniya-tsen-v-ob-yavleniyah-o-prodazhe-vtorichki-otsenili/"
     ]
    ],
    "sum": null,
@@ -218,6 +190,103 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76887233",
+   "title": "В Тюменской области продают нефтебазу с жестким условием для покупателя",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153604"
+    ]
+   ],
+   "sum": "83 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d50911271",
+   "title": "Пышная ель или стойкая сосна: какое дерево лучше купить на Новый год",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153606"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d23522212",
+   "title": "Роман Прудентов прокомментировал для РБК смену акционеров «Циана» Смена ключевых акционеров «Циана» и возможная последующая перепродажа приобретённых пакетов привлекли внимание рынка. В частности, уча",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "tg:stonebridge_legal",
+     "https://t.me/stonebridge_legal/479"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-16",
+     "title": "Переговоры",
+     "note": "Роман Прудентов прокомментировал для РБК смену акционеров «Циана» Смена ключевых акционеров «Циана» и возможная последующая перепродажа приобретённых пакетов привлекли внимание рынка. В частности, участники обсуждают перспективы сделки с «Т-Технологиями» и…",
+     "source": [
+      "tg:stonebridge_legal",
+      "https://t.me/stonebridge_legal/479"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g9b48b9ac (общие редкие слова: акцион, частно) — проверьте, не дубль ли"
    ]
   }
  ]

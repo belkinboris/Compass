@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-16",
+ "items": [
+  {
+   "key": "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb::g3dcf8852",
+   "candidate_id": "g3dcf8852",
+   "reason": "общие редкие слова: спутни, украин",
+   "draft": {
+    "draft_id": "d84387249",
+    "title": "Спутниковый оператор Eutelsat продал Украине все мощности сети OneWeb",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:iz.ru",
+      "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "Французский спутниковый оператор Eutelsat продал Украине доступ к своей спутниковой сети OneWeb. Об этом 16 декабря сообщает агентство Reuters . «[Генеральный директор компании Жан-Франсуа] Фаллаше сообщил, что компания Eutelsat предоставила Украине все свои…",
+      "source": [
+       "web:iz.ru",
+       "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "Украине все мощности сети OneWeb",
+    "seller": "Спутниковый оператор Eutelsat",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "Украине все мощности сети OneWeb",
+     "seller": "Спутниковый оператор Eutelsat"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-16"
+  }
+ ]
+}
