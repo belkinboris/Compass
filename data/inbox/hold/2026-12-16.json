@@ -98,30 +98,19 @@
    ]
   },
   {
-   "draft_id": "d53485406",
-   "title": "Вода протекает в экономику // Минэнерго дорабатывает модель возврата инвестиций в строительство ГЭС",
+   "draft_id": "d98157601",
+   "title": "Россиянам рассказали, как купить качественную красную икру онлайн",
    "date": "2026-12-16",
    "src": [
     [
-     "web:kommersant.ru/daily",
-     "https://www.kommersant.ru/doc/9186893"
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/ikra-876088919.html"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-16",
-     "title": "Переговоры",
-     "note": "В качестве модели возврата инвестиций в строительство ГЭС и ГАЭС Минэнерго предлагает крупным потребителям авансировать 30% проекта. Еще 20% вложений вернутся инвесторам без учета нормы доходности, 50% будут оплачены за счет договоров на поставку мощности…",
-     "source": [
-      "web:kommersant.ru/daily",
-      "https://www.kommersant.ru/doc/9186893"
-     ]
-    }
-   ],
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -130,23 +119,23 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Энергетика",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d93005344",
-   "title": "Сестры заработали $340 тыс. на перепродаже значков Disney и превратили хобби в семейный бизнес",
+   "draft_id": "d79081371",
+   "title": "В Госдуме рассказали, как купить красную икру онлайн",
    "date": "2026-12-16",
    "src": [
     [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/sestry-zarabotali-340-tys-na-pereprodazhe-znachkov-disney-i-prevratili-hobbi-v-semejnyj-biznes/"
+     "web:ria.ru",
+     "https://ria.ru/20261216/gosduma-2138966510.html"
     ]
    ],
-   "sum": "$340 тыс",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -161,36 +150,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d88060084",
-   "title": "Модный дом Giorgio Armani продаст 15% акций L'Oreal",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/dom-876085248.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "15% акций L'Oreal",
-   "seller": "Модный дом Giorgio Armani",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "15% акций L'Oreal",
-    "seller": "Модный дом Giorgio Armani"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

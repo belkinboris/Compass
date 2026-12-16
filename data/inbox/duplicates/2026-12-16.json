@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-16"
+  },
+  {
+   "key": "https://1prime.ru/20261216/faberzhe-876087219.html::g75633e89",
+   "candidate_id": "g75633e89",
+   "reason": "общие редкие слова: миллио, продал",
+   "draft": {
+    "draft_id": "d30719832",
+    "title": "Работы Фаберже продали на аукционе в США за 3,3 миллиона долларов",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261216/faberzhe-876087219.html"
+     ]
+    ],
+    "sum": null,
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261216/faberzhe-876087219.html"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "на аукционе в США",
+    "seller": "Работы Фаберже",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "на аукционе в США",
+     "seller": "Работы Фаберже"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-16"
   }
  ]
 }

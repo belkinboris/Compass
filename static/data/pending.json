@@ -879,6 +879,75 @@
     ]
    },
    "pending_since": "2026-12-16T18:54:14+00:00"
+  },
+  {
+   "id": "g091759ee",
+   "date": "2026-12-16",
+   "title": "Самовар Александра III продали на торгах в Нью-Йорке за $384 тыс.",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/obschestvo/28425125"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$384 тыс",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$384 тыс",
+   "seller": "Самовар Александра III",
+   "asset": "на торгах в Нью-Йорке",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Он был заказан у ювелирной фирмы \"Никольс и Плинке\" в 1866 году",
+     "source": [
+      "ТАСС",
+      "https://tass.ru/obschestvo/28425125"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "на торгах в Нью-Йорке",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/obschestvo/28425125"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Самовар Александра III",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/obschestvo/28425125"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T19:54:01+00:00"
   }
  ]
 }
