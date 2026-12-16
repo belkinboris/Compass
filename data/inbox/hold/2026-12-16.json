@@ -1,0 +1,513 @@
+{
+ "made": "2026-12-16",
+ "drafts": [
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d55623973",
+   "title": "Крупнейший производитель фортепиано в России сменил владельца",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9185951"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d61563077",
+   "title": "Дума приняла закон, который должен повысить эффективность инвестиций в ОЭЗ",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9185931"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04724862",
+   "title": "Владелец бренда фарингосепт приобрел американскую Organon",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/business/articles/2026/12/16/1421143-faringosept-priobrel-amerikanskuyu-organon"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Индийский фармпроизводитель Sun Pharma 11 декабря завершил покупку американской фармацевтической организации Organon &amp; Co., следует из сообщения покупателя. При объявлении сделки 26 апреля стороны оценили бизнес американской компании в $11,75 млрд с…",
+     "source": [
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/business/articles/2026/12/16/1421143-faringosept-priobrel-amerikanskuyu-organon"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "американскую Organon",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "американскую Organon",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d85244962",
+   "title": "«Т-технологии» выкупят с рынка до 5% акций в 2027 году",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/investments/articles/2026/12/16/1421130-t-tehnologii-vikupyat-do-5-aktsii"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-16",
+     "title": "Переговоры",
+     "note": "Совет директоров «Т-технологий» утвердил программу выкупа собственных акций с рынка на 2027 г., сообщила группа 15 декабря. Компания может приобрести до 5% от общего количества бумаг, это около 10% акций в свободном обращении. По данным Мосбиржи, free-float…",
+     "source": [
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/investments/articles/2026/12/16/1421130-t-tehnologii-vikupyat-do-5-aktsii"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d48260461",
+   "title": "FT: Imperial Brands отклонила предложение конкурентов о поглощении",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28421985"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Пищепром и напитки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d10958020",
+   "title": "«Бриз» направит около 5 млрд рублей на покупку земли в Петербурге",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/16/briz-napravit-okolo-5-mlrd"
+    ]
+   ],
+   "sum": "5 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d83808757",
+   "title": "Портфель лучших облигаций под пассивный доход на 16 декабря. Новые покупки",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1388078.php"
+    ]
+   ],
+   "sum": "3,512 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78062468",
+   "title": "Россиянам объяснили, на сколько завышены цены в объявлениях о продаже квартир",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/15/29973961.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d38844914",
+   "title": "Россиянам объяснили, что делать, если ИИ купил товар дороже согласованного",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/15/29973901.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Если покупатель поручил ИИ-помощнику купить технику за сумму до 30 тыс. рублей, а тот оформил заказ на 38 тыс., стоит сохранить исходное поручение, чек и уведомление банка. Эти документы помогут показать, какой лимит был задан и ...",
+     "source": [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/15/29973901.shtml"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "товар дороже согласованного",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "товар дороже согласованного",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d46561577",
+   "title": "Где купить елку: в Екатеринбурге назвали адреса 12 елочных базаров",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153338"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67377279",
+   "title": "В Челябинске продали ночной клуб криминальных авторитетов, цена вопроса — 143,7 млн рублей",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153336"
+    ]
+   ],
+   "sum": "143,7 млн ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "В Челябинске состоялись торги по продаже развлекательного клуба «Галактика развлечений», ранее принадлежавшего ОПГ «Махонинские»*. Новым владельцем стала Ирина Горбунова, выложившая свыше 143 млн рублей.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053153336"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "ночной клуб криминальных авторитетов, цена вопроса — 143,7 млн рублей",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "ночной клуб криминальных авторитетов, цена вопроса — 143,7 млн рублей",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d46271604",
+   "title": "За что челябинцы готовы доплачивать при покупке автомобиля: перечень опций",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153073"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d38975134",
+   "title": "Трамп: США получают большие деньги от продажи оружия в Европе для Украины",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153306"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58519272",
+   "title": "Сила тока. Спрос на электрокары из-за бензинового кризиса установил новый рекорд — что покупают водители",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:74.ru",
+     "https://74.ru/text/auto/2026/12/16/76833596/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "водители",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "водители",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d97223113",
+   "title": "Ключи отдала жена: приставы забрали у новосибирца автомобиль за долг больше миллиона",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/criminal/2026/12/16/76836150/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
+    "похоже на уже описанную сделку pending-2 (общие редкие слова: больше, миллио) — проверьте, не дубль ли"
+   ]
+  }
+ ]
+}

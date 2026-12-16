@@ -709,6 +709,135 @@
     "draft_id": "d22190709",
     "title": "Татьяна Филева вышла из состава акционеров S7 Group"
    }
+  },
+  {
+   "id": "g164e9c07",
+   "date": "2026-12-16",
+   "title": "Четверть россиян покупает новогодние подарки в кредит",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Четверть россиян",
+   "asset": "новогодние подарки в кредит",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-16",
+     "title": "Переговоры",
+     "note": "Более четверти опрошенных россиян (27%) намерены воспользоваться заемными деньгами при покупке подарков к Новому году. Так, 16% респондентов планируют расплачиваться кредитными картами, 8% — приобретать товары в рассрочку, а 3% ...",
+     "source": [
+      "Gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Четверть россиян",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
+     }
+    ],
+    "target": [
+     {
+      "value": "новогодние подарки в кредит",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T05:55:15+00:00"
+  },
+  {
+   "id": "g75633e89",
+   "date": "2026-12-16",
+   "title": "Больше не является частью вселенной. «Галактику развлечений» продали за 143,7 миллиона рублей",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "74.RU",
+     "https://74.ru/text/business/2026/12/16/76668553/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Больше не является частью вселенной. «Галактику развлечений»",
+   "asset": "за 143,7 миллиона рублей",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Кому достался один из старейших центров Челябинска",
+     "source": [
+      "74.RU",
+      "https://74.ru/text/business/2026/12/16/76668553/"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "за 143,7 миллиона рублей",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://74.ru/text/business/2026/12/16/76668553/"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Больше не является частью вселенной. «Галактику развлечений»",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://74.ru/text/business/2026/12/16/76668553/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T05:55:15+00:00"
   }
  ]
 }
