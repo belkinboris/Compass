@@ -750,6 +750,71 @@
     ]
    },
    "pending_since": "2026-12-16T09:53:58+00:00"
+  },
+  {
+   "id": "g3dcf8852",
+   "date": "2026-12-16",
+   "title": "Reuters: Украина выкупила спутниковую связь у Франции",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "URA.RU",
+     "https://ura.news/news/1053153586"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Франции",
+   "asset": "спутниковая связь",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Французский оператор Eutelsat передал Украине всю емкость своей сети OneWeb и продолжает поставлять терминалы связи.",
+     "source": [
+      "URA.RU",
+      "https://ura.news/news/1053153586"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "спутниковая связь",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ura.news/news/1053153586"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Франции",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ura.news/news/1053153586"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T14:16:17+00:00"
   }
  ]
 }
