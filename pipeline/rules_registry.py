@@ -86,6 +86,12 @@ rule('post_subject_entity', 'пост', '«Предмет» — общество
       'test_post_subject_is_entity_and_share_without_profile_description'],
      owner='12 ноября 2026: «с названием общества корректным и количеством доли/акций»; 13 декабря 2026, Finn Flare',
      doc='docs/channel_post_lines.md')
+rule('post_seller_entity', 'пост', '«Продавец» — юрлицо, а не имя группы: явное поле post_seller, иначе '
+     'продавец-юрлицо из карточки главнее имени привязанного профиля',
+     [('code', 'deal_lines.seller_text'), ('finding', 'post_seller_bad')],
+     ['test_post_seller_prints_the_legal_entity_not_the_group_name'],
+     owner='16 декабря 2026, «Деметра»: «Мы обсуждали, что нельзя бренд писать. Непонятно, доставка морем — '
+     'это что вообще»', doc='docs/channel_post_lines.md')
 rule('post_buyer_absent', 'пост', 'Покупателя нет: лот — «определится на торгах», актив на продаже — «пока не '
      'определен», иначе «не раскрыт»; так же в посте об этапе',
      [('finding', 'post_buyer_absent'), ('code', 'deal_lines.absent_buyer_text')],

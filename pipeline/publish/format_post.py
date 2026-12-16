@@ -727,7 +727,7 @@ def _strip_registry_ids(text):
 # Правила строк сторон и предмета живут в одном модуле — deal_lines (ревизия 14 декабря 2026):
 # их же зовут пост об этапе, консоль и приемка. Имена ниже оставлены для старых вызовов.
 from deal_lines import (LEGAL_FORM_IN_SHARE, SHARE_HEAD, SHARE_PCT_HEAD, FOR_SALE_TITLE,  # noqa: E402,F401
-                        subject_share_head, buyer_not_yet, absent_buyer_text)
+                        subject_share_head, buyer_not_yet, absent_buyer_text, seller_text)
 from deal_lines import drop_final_dot as _drop_final_dot  # noqa: E402,F401
 
 
@@ -1494,6 +1494,8 @@ def render(deal, companies, updates=(), today=None, fin=None):
         # продажу — «пока не определен» (14 декабря 2026), иначе «не раскрыт»: deal_lines.
         add('%s %s' % (_lab(buyer_label), absent_buyer_text(deal)))
 
+    if seller and not jv:
+        seller = seller_text(deal, seller)
     if seller:
         add('%s %s' % (_lab(seller_label), esc(seller)))
     elif 'seller' in required:
