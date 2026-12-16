@@ -98,62 +98,6 @@
    ]
   },
   {
-   "draft_id": "d30832778",
-   "title": "Срок продажи невостребованной доли иностранцев в проекте «Сахалин-1» продлили",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/srok-876070359.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88814609",
-   "title": "Путин продлил срок продажи невостребованной доли иностранцев в «Сахалине-1»",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261216/putin-2138853308.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d77457513",
    "title": "Путин продлил на год срок продажи доли Exxon в «Сахалине-1»",
    "date": "2026-12-16",
@@ -177,77 +121,18 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Путин продлил срок продажи невостребованной доли иностранцев» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d33276585",
-   "title": "Розничные продажи в США в ноябре остались на уровне октября",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/prodazhi-876074417.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d64922152",
-   "title": "В Крыму национализировали имущество семьи экс-соратника Януковича",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/krym-876072980.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d02210812",
-   "title": "CNN: США рассматривают план продажи Ливии самолетов на шесть миллиардов долларов",
+   "draft_id": "d76524052",
+   "title": "CNN сообщил о планах администрации США продать Ливии военно-транспортные самолеты",
    "date": "2026-12-16",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/ssha-876071149.html"
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1136058"
     ]
    ],
    "sum": null,
@@ -258,10 +143,10 @@
      "kind": "negotiations",
      "date": "2026-12-16",
      "title": "Переговоры",
-     "note": "",
+     "note": "Администрация США предлагает продать властям Ливии десяток военно-транспортных самолетов, однако возможный контракт вызвал вопросы в Конгрессе, сообщает CNN, который ознакомился с этими планами.",
      "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261216/ssha-876071149.html"
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1136058"
      ]
     }
    ],
@@ -280,13 +165,41 @@
    ]
   },
   {
-   "draft_id": "d73172452",
-   "title": "В Крыму национализировали имущество семьи экс-соратника Януковича",
+   "draft_id": "d90764391",
+   "title": "Минэнерго представило модель возврата инвестиций в проекты ГЭС",
    "date": "2026-12-16",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261216/krym-2138868409.html"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1136051"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Энергетика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d77077219",
+   "title": "Путин продлил срок продажи доли иностранных партнеров в операторе «Сахалина-1» до 2028 года",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/16/putin-prodlil-srok-prodazhi-doli-inostrannyh-partnerov-v-operatore-sahalina-1-do-2028-goda/"
     ]
    ],
    "sum": null,
@@ -305,63 +218,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d68166322",
-   "title": "Австралия повторяет ошибку Гордона Брауна: ЦБ слил почти половину золота в разгар сильнейшей распродажи за 30 лет",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1388375.php"
-    ]
-   ],
-   "sum": "$4,6 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d81276996",
-   "title": "DST Global инвестировал в новозеландский стартап Halter  DST Global Юрия Мильнера вложился в новозеландский стартап Halter . Раунд на $255 млн возглавил ранний инвестор Blackbird при участии Iconiq, S",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7915"
-    ]
-   ],
-   "sum": "$255 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": "DST Global",
-   "asset": "новозеландский стартап Halter DST Global Юрия Мильнера вложился в новозеландский стартап Halter . Ра",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "DST Global",
-    "asset": "новозеландский стартап Halter DST Global Юрия Мильнера вложился в новозеландский стартап Halter . Ра",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
    ]
   }
  ]
