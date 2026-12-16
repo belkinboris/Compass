@@ -98,13 +98,13 @@
    ]
   },
   {
-   "draft_id": "d31930616",
-   "title": "В Крыму национализировали бывшую дачу экс-президента Украины Януковича",
+   "draft_id": "d72746104",
+   "title": "Путин продлил срок оценки и продажи доли иностранцев в «Сахалине-1»",
    "date": "2026-12-16",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28423139"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/16/1421351-doli-inostrantsev"
     ]
    ],
    "sum": null,
@@ -126,13 +126,13 @@
    ]
   },
   {
-   "draft_id": "d46036081",
-   "title": "В Крыму национализировали имущество Януковича, Умерова и жены боксера Усика",
+   "draft_id": "d04741982",
+   "title": "В Крыму национализировали более 6 100 объектов",
    "date": "2026-12-16",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9186424"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423755"
     ]
    ],
    "sum": null,
@@ -154,13 +154,13 @@
    ]
   },
   {
-   "draft_id": "d39494035",
-   "title": "В ФИФА отвергли призывы к независимому расследованию о возможной продаже доли прав на ЧМ",
+   "draft_id": "d78591734",
+   "title": "Более трети опрошенных в России водителей допускают покупку нового авто в ближайшее время",
    "date": "2026-12-16",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/sport/28423637"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/40-oproshennykh-voditelej-v-rossii-rassmatrivayut-pokupku-novogo-avto-v-blizhajshem-budushchem-89539.html"
     ]
    ],
    "sum": null,
@@ -182,16 +182,160 @@
    ]
   },
   {
-   "draft_id": "d66320991",
-   "title": "Reuters: спутниковая компания Eutelsat продала всю мощность своей сети Украине",
+   "draft_id": "d27413432",
+   "title": "В Крыму с 2022 года национализировали более 6,1 тыс. объектов",
    "date": "2026-12-16",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28423607"
+     "web:iz.ru",
+     "https://iz.ru/2220519/konstantinov-zaiavil-o-natcionalizatcii-bolee-61-tys-obektov-v-krymu-s-2022-goda-izi"
     ]
    ],
    "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72798278",
+   "title": "Путин продлил срок продажи иностранной доли в «Сахалин-1» до января 2028 года",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2220518/2026-12-16/putin-prodlil-srok-prodazhi-inostrannoi-doli-v-sakhalin-1-do-ianvaria-2028-goda"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d30832778",
+   "title": "Срок продажи невостребованной доли иностранцев в проекте «Сахалин-1» продлили",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/srok-876070359.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин продлил срок продажи иностранной доли в «Сахалин-1» до» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d14287725",
+   "title": "«Аэроэкспресс» поднял цены на поездки при покупке билета офлайн",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/aeroekspress-876067864.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d88814609",
+   "title": "Путин продлил срок продажи невостребованной доли иностранцев в «Сахалине-1»",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261216/putin-2138853308.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Путин продлил срок оценки и продажи доли иностранцев в «Саха» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d46372388",
+   "title": "Магнит возвращается к прибыли: что изменит сделка на 80 млрд рублей",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/t_invest/blog/1388372.php"
+    ]
+   ],
+   "sum": "32 млрд ₽",
    "type": "M&A",
    "status": "Закрыта",
    "events": [
@@ -199,35 +343,63 @@
      "kind": "closed",
      "date": "2026-12-16",
      "title": "Сделка завершена",
-     "note": "В компании затруднились ответить, используется ли сеть на поле боя",
+     "note": "Магнит объявил о продаже ООО «Магнит Альянс», на балансе которого находится 29,7% акций ритейлера, выкупленных у нерезидентов в 2023 году. Сделка укрепит финансовую устойчивость компании, однако сроки получения отложенного платежа в 32 млрд рублей остаются…",
      "source": [
-      "web:tass.ru",
-      "https://tass.ru/mezhdunarodnaya-panorama/28423607"
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/company/t_invest/blog/1388372.php"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "всю мощность своей сети Украине",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "всю мощность своей сети Украине",
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58411317",
+   "title": "Про российские IPO. Бессмысленные и беспощадные.",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1388354.php"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d00062726",
-   "title": "В Крыму национализировали имущество бывшего постпреда президента Украины",
+   "draft_id": "d41415134",
+   "title": "Пафосный лаунж-бар в историческом центре Самары выставили на продажу",
    "date": "2026-12-16",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28423453"
+     "web:63.ru",
+     "https://63.ru/text/realty/2026/12/16/76837564/"
     ]
    ],
    "sum": null,
@@ -249,13 +421,13 @@
    ]
   },
   {
-   "draft_id": "d67719679",
-   "title": "В Крыму национализировали более сотни объектов украинских физлиц и компаний",
+   "draft_id": "d59736477",
+   "title": "Нет льготной ипотеки — что делать? Эксперт о том, какие варианты покупки квартиры остались у уфимцев",
    "date": "2026-12-16",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/krym-876064201.html"
+     "web:ufa1.ru",
+     "https://ufa1.ru/text/realty/2026/12/16/76837678/"
     ]
    ],
    "sum": null,
@@ -270,120 +442,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d13982925",
-   "title": "Evolute расширит линейку автомобилей в 2027 году — в продаже появится гибридная модель i-Sky",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/evolute-rasshirit-linejku-avtomobilej-v-2027-godu-v-prodazhe-poyavitsya-gibridnaya-model-i-sky/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d34557127",
-   "title": "В Крыму национализировали имущество организаторов блокад республики",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261216/krymu-2138832007.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d72691097",
-   "title": "Россиян предупредили об измененных «схемах Долиной» при покупке жилья",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/16/rossiyan-predupredili-ob-izmenennyh-shemah-dolinoy-pri-pokupke-zhilya/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08762790",
-   "title": "«Тыкал и срывался на крик»: депутат Колесников при обсуждении бюджета перешел от критики к оскорблениям",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053153495"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
