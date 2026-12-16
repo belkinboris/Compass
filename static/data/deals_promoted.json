@@ -70800,7 +70800,7 @@
    "date": "2025-10-01",
    "title": "RBI не продал долю в российском Райффайзенбанке",
    "buyer": null,
-   "target": null,
+   "target": "g39cb6128",
    "ind": "Банки",
    "type": "M&A",
    "kind": "acquisition",
@@ -70904,14 +70904,14 @@
      "card_hash": "896bbc163dd9"
     },
     "target": {
-     "company_id": null,
+     "company_id": "g39cb6128",
      "inn": null,
      "confirmed": false,
      "bank": false,
      "lot": false,
-     "basis": "unknown",
+     "basis": "rule",
      "perimeter": "unknown",
-     "card_hash": "493dbc68fa9b"
+     "card_hash": "8bd0d5a50fb1"
     },
     "admitted": {
      "count": true,
@@ -212281,7 +212281,8 @@
    "reread": "2026-11-09",
    "reread_hash": "067deff1b2e9.ec309e",
    "reread_note": "статьи: 7",
-   "post_subject": "Доли и акции пяти компаний, в том числе АО «Мерседес-Бенц Рус» и ООО «Мерседес-Бенц Банк Рус»"
+   "post_subject": "Доли и акции пяти компаний, в том числе АО «Мерседес-Бенц Рус» и ООО «Мерседес-Бенц Банк Рус»",
+   "seller_id": "g1eafcea0"
   },
   {
    "id": "technored",
@@ -345868,6 +345869,10 @@
     [
      "Forbes Kazakhstan",
      "https://forbes.kz/articles/kak-timur-turlov-nameren-razvivat-marketpleys-c3953e"
+    ],
+    [
+     "Finratings",
+     "https://finratings.kz/news/11361-freedom-mozhet-kupit-marketpleis-rynok-gadaet-kto-stanet-tseliu-sdelki/"
     ]
    ],
    "from_ingest": true,
@@ -346163,7 +346168,8 @@
      "multiple_text": "not_control_change",
      "all_sums": "not_counted_type"
     }
-   }
+   },
+   "weekly_researched": "2026-12-16"
   },
   {
    "id": "g35a99cfa",
