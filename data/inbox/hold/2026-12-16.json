@@ -98,60 +98,30 @@
    ]
   },
   {
-   "draft_id": "d66689612",
-   "title": "НЭК приобретает «Спецэнерго»: когда технологии и компетенции определяют стратегическую ценность актива 11 декабря группа «НЭК» закрыла сделку по приобретению 100% ООО «Спецэнерго», одного из ведущих р",
+   "draft_id": "d53485406",
+   "title": "Вода протекает в экономику // Минэнерго дорабатывает модель возврата инвестиций в строительство ГЭС",
    "date": "2026-12-16",
    "src": [
     [
-     "tg:atomic_capital_channel",
-     "https://t.me/atomic_capital_channel/594"
+     "web:kommersant.ru/daily",
+     "https://www.kommersant.ru/doc/9186893"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
+   "type": "Инвестиция",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "НЭК приобретает «Спецэнерго»: когда технологии и компетенции определяют стратегическую ценность актива 11 декабря группа «НЭК» закрыла сделку по приобретению 100% ООО «Спецэнерго», одного из ведущих российских производителей мобильных и модульных…",
+     "title": "Переговоры",
+     "note": "В качестве модели возврата инвестиций в строительство ГЭС и ГАЭС Минэнерго предлагает крупным потребителям авансировать 30% проекта. Еще 20% вложений вернутся инвесторам без учета нормы доходности, 50% будут оплачены за счет договоров на поставку мощности…",
      "source": [
-      "tg:atomic_capital_channel",
-      "https://t.me/atomic_capital_channel/594"
+      "web:kommersant.ru/daily",
+      "https://www.kommersant.ru/doc/9186893"
      ]
     }
    ],
-   "buyer_name": "НЭК",
-   "asset": "«Спецэнерго»: когда технологии и компетенции определяют стратегическую ценность актива 11 декабря гр",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "НЭК",
-    "asset": "«Спецэнерго»: когда технологии и компетенции определяют стратегическую ценность актива 11 декабря гр",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
-   ]
-  },
-  {
-   "draft_id": "d39853545",
-   "title": "Altria и Japan Tobacco направили предложение о покупке Imperial Brands за $36,3 млрд",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1136096"
-    ]
-   ],
-   "sum": "$36,3 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -160,52 +130,23 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d05604780",
-   "title": "Самовар Александра III ушел с молотка в Нью-Йорке за 384 тысячи долларов",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/samovar-876084655.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Энергетика",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d63103841",
-   "title": "Anthropic ищет 17 миллиардов долларов для покупки чипов Nvidia, пишет Bloomberg",
+   "draft_id": "d93005344",
+   "title": "Сестры заработали $340 тыс. на перепродаже значков Disney и превратили хобби в семейный бизнес",
    "date": "2026-12-16",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/anthropic-876084138.html"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/sestry-zarabotali-340-tys-na-pereprodazhe-znachkov-disney-i-prevratili-hobbi-v-semejnyj-biznes/"
     ]
    ],
-   "sum": null,
+   "sum": "$340 тыс",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -225,13 +166,13 @@
    ]
   },
   {
-   "draft_id": "d65597873",
-   "title": "Онлайн-продажи продуктов по итогам года вырастут на 25%",
+   "draft_id": "d88060084",
+   "title": "Модный дом Giorgio Armani продаст 15% акций L'Oreal",
    "date": "2026-12-16",
    "src": [
     [
-     "web:retailer.ru",
-     "https://retailer.ru/onlajn-prodazhi-produktov-po-itogam-goda-vyrastut-na-25/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/dom-876085248.html"
     ]
    ],
    "sum": null,
@@ -239,74 +180,17 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
-   "seller": null,
+   "asset": "15% акций L'Oreal",
+   "seller": "Модный дом Giorgio Armani",
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
-    "seller": null
+    "asset": "15% акций L'Oreal",
+    "seller": "Модный дом Giorgio Armani"
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d49638787",
-   "title": "Где купить елку? Публикуем карту новогодних базаров и ярмарок в Екатеринбурге",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:e1.ru",
-     "https://www.e1.ru/text/gorod/2026/12/16/76837482/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71246129",
-   "title": "От Кубани до Шампани. Какое игристое купить к Новому году: большой обзор от 600 рублей до 40 000 за бутылку",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:93.ru",
-     "https://93.ru/text/food/2026/12/16/76838106/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
    ]
   }
  ]

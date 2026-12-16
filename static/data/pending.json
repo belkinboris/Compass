@@ -815,6 +815,70 @@
     ]
    },
    "pending_since": "2026-12-16T14:16:17+00:00"
+  },
+  {
+   "id": "g9937197f",
+   "date": "2026-12-16",
+   "title": "Зарубежные активы «Волга-Днепра» выкупила компания экс-футболиста сборной ОАЭ",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9186896"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Зарубежные активы «Волга-Днепра»",
+   "asset": "экс-футболист сборной ОАЭ",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "RMP Avia Group L.L.C-FZ, зарегистрированная в Дубае в феврале 2026 года, приобрела 100% нидерландской Volga-Dnepr Logistics B.V. 10 ноября, следует из имеющейся у “Ъ” выписки из реестра Торговой палаты Нидерландов.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9186896"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Зарубежные активы «Волга-Днепра»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9186896"
+     }
+    ],
+    "target": [
+     {
+      "value": "экс-футболист сборной ОАЭ",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9186896"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T18:54:14+00:00"
   }
  ]
 }
