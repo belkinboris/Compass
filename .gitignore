@@ -59,3 +59,6 @@ data/inbox/party_registry_cache.json
 
 # ответы API-ФНС для fns_owners.py: кэш сессии, в git не нужен
 data/inbox/fns_cache/
+
+# id своего замка публикации — только на этой машине (pipeline/publication_lock.py)
+data/inbox/.publication_lock_mine

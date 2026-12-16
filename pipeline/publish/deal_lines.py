@@ -54,6 +54,7 @@ def subject_share_head(share):
 # ЯВНЫЕ ПОЛЯ СТРОК ПОСТА (ревизия 14 декабря 2026, шаг 5 «поля вместо прозы»). Пост больше не
 # обязан угадывать по тексту: чтение или приемка записывают, что печатать.
 #   post_subject  — строка «Предмет» целиком: «Почти 20% акций ПАО «Детский мир»»;
+#   post_seller   — строка «Продавец» целиком: «ООО «Терминал ДМ» (холдинг «Доставка морем»)»;
 #   buyer_absent  — что стоит вместо покупателя, когда его нет в карточке: «не раскрыт»
 #                   (есть, но не назван), «пока не определен» (его еще нет: актив ищет
 #                   покупателя), «определится на торгах» (лот) или короткая своя формула
@@ -70,6 +71,32 @@ def deal_subject_head(deal):
     if explicit:
         return drop_final_dot(explicit)
     return subject_share_head((deal.get('eco') or {}).get('share'))
+
+
+_SELLER_ENTITY = re.compile(r'^(?:ООО|АО|ПАО|НАО|ЗАО|ОАО|МКООО|МКПАО|МКАО)\s+«(?:[^«»]|«[^«»]*»)+»$')
+
+
+def _plain(text):
+    return re.sub(r'[^0-9a-zа-я]', '', str(text or '').lower().replace('ё', 'е'))
+
+
+def seller_text(deal, profile_name):
+    """Что печатает строка «Продавец» (16 декабря 2026).
+
+    Явное поле `post_seller` — как есть. Иначе, если продавец записан
+    юрлицом («ООО «Терминал ДМ»»), а привязанный профиль называется другим
+    именем («Доставка морем»), печатается юрлицо: голое имя группы читается
+    как фраза, а не как компания (владелец, пост «Деметры» ga5e0b137: «Мы
+    обсуждали, что нельзя бренд писать. Непонятно, доставка морем — это что
+    вообще»). Без того и другого — имя профиля, как раньше."""
+    explicit = str(deal.get('post_seller') or '').strip()
+    if explicit:
+        return drop_final_dot(explicit)
+    text = str(deal.get('seller') or '').strip()
+    if profile_name and deal.get('seller_id') and _SELLER_ENTITY.match(text) \
+            and _plain(profile_name) not in _plain(text):
+        return text
+    return profile_name
 
 
 def is_listing(deal):
@@ -163,6 +190,11 @@ def field_problems(deal):
         out.append(('post_subject_bad', 'поле post_subject пустое — снимите его или запишите строку'))
     elif subj and (len(subj) > FIELD_MAX or '\n' in subj):
         out.append(('post_subject_bad', 'поле post_subject длиннее %d знаков или в несколько строк' % FIELD_MAX))
+    sel = str(deal.get('post_seller') or '').strip()
+    if 'post_seller' in deal and not sel:
+        out.append(('post_seller_bad', 'поле post_seller пустое — снимите его или запишите строку'))
+    elif sel and (len(sel) > FIELD_MAX or '\n' in sel):
+        out.append(('post_seller_bad', 'поле post_seller длиннее %d знаков или в несколько строк' % FIELD_MAX))
     absent = str(deal.get('buyer_absent') or '').strip()
     if 'buyer_absent' in deal and not absent:
         out.append(('buyer_absent_bad', 'поле buyer_absent пустое'))

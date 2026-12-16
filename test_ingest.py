@@ -14036,3 +14036,26 @@ def test_second_half_of_hyphenated_name_is_not_shared_content():
     volga = '«Деметра-Холдинг» опроверг сделку по покупке «Волжского пароходства»'
     assert promote.raw_same_news('Контроль в зерновом терминале Тамань перешел к «Деметра-Холдинг»', [volga]) is None
     assert promote.raw_same_news('«Деметра-Холдинг» опровергает покупку «Волжского пароходства»', [volga]) == volga
+
+
+def test_post_seller_prints_the_legal_entity_not_the_group_name():
+    """«Продавец» — юрлицо, а не имя группы (владелец, 16 декабря 2026, пост «Деметры» ga5e0b137:
+    «Мы обсуждали, что нельзя бренд писать. Непонятно, доставка морем — это что вообще»). Продавец
+    был записан как ООО «Терминал ДМ», а пост печатал имя привязанного профиля «Доставка морем».
+    Явное поле post_seller печатается как есть; без поля юрлицо из карточки главнее имени профиля."""
+    import format_post
+    import deal_lines
+    companies = {'gtestdm01': {'id': 'gtestdm01', 'name': 'Доставка морем'}}
+    card = {'id': 'gtest0003', 'type': 'M&A', 'status': 'Закрыта', 'date': '2026-12',
+            'title': '«Деметра-Холдинг» купил 1% зернового терминала «Тамань»', 'buyer_name': 'Деметра-Холдинг',
+            'seller': 'ООО «Терминал ДМ»', 'seller_id': 'gtestdm01', 'asset': 'Зерновой терминал «Тамань»',
+            'ind': 'Порты и инфраструктура', 'src': [['Коммерсантъ', 'https://example.org/c']]}
+    seller_line = lambda d: [l for l in format_post.render(d, companies).splitlines() if 'Продавец:' in l][0]
+    assert seller_line(card).endswith('ООО «Терминал ДМ»'), seller_line(card)
+    named = dict(card, post_seller='ООО «Терминал ДМ» (холдинг «Доставка морем», экспортер зерна)')
+    assert seller_line(named).endswith('ООО «Терминал ДМ» (холдинг «Доставка морем», экспортер зерна)')
+    # Юрлицо называет ту же компанию, что профиль, — имя профиля как раньше.
+    same = dict(card, seller='ООО «Доставка морем»')
+    assert seller_line(same).endswith('Доставка морем'), seller_line(same)
+    assert deal_lines.field_problems(dict(card, post_seller='')) == [
+        ('post_seller_bad', 'поле post_seller пустое — снимите его или запишите строку')]
