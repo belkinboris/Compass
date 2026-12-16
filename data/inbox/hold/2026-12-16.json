@@ -98,103 +98,6 @@
    ]
   },
   {
-   "draft_id": "d92742714",
-   "title": "Инвестиционный портфель «Кавказ.РФ» в СКФО вырос в три раза за три года",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261216/kavkaz-876081457.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d27173986",
-   "title": "Экономист назвал товары, которые выгоднее купить после Нового года",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/16/ekonomist-nazval-tovary-kotorye-vygodnee-kupit-posle-novogo-goda"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d30093749",
-   "title": "ГРУППА НЭК ПРИОБРЕЛА ПРОИЗВОДИТЕЛЯ ТРАНСФОРМАТОРНЫХ ПОДСТАНЦИЙ «СПЕЦЭНЕРГО» 🟢 Статус: сделка закрыта 11 декабря 2026 года.. Об объекте сделки 100% долей ООО «Спецэнерго» производит мобильные и модульн",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7711"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "ГРУППА НЭК ПРИОБРЕЛА ПРОИЗВОДИТЕЛЯ ТРАНСФОРМАТОРНЫХ ПОДСТАНЦИЙ «СПЕЦЭНЕРГО» 🟢 Статус: сделка закрыта 11 декабря 2026 года.. Об объекте сделки 100% долей ООО «Спецэнерго» производит мобильные и модульные трансформаторные подстанции напряжением 6–220 кВ.…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7711"
-     ]
-    }
-   ],
-   "buyer_name": "НЭК",
-   "asset": "ПРОИЗВОДИТЕЛЯ ТРАНСФОРМАТОРНЫХ ПОДСТАНЦИЙ «СПЕЦЭНЕРГО» 🟢 Статус: сделка закрыта 11 декабря 2026 года",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "НЭК",
-    "asset": "ПРОИЗВОДИТЕЛЯ ТРАНСФОРМАТОРНЫХ ПОДСТАНЦИЙ «СПЕЦЭНЕРГО» 🟢 Статус: сделка закрыта 11 декабря 2026 года",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "похоже на уже описанную сделку g1a18f52d (общие редкие слова: подста, трансф) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d66689612",
    "title": "НЭК приобретает «Спецэнерго»: когда технологии и компетенции определяют стратегическую ценность актива 11 декабря группа «НЭК» закрыла сделку по приобретению 100% ООО «Спецэнерго», одного из ведущих р",
    "date": "2026-12-16",
@@ -229,12 +132,181 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "та же новость, что «ГРУППА НЭК ПРИОБРЕЛА ПРОИЗВОДИТЕЛЯ ТРАНСФОРМАТОРНЫХ ПОДСТАНЦ» — второе издание, в группу не шлем"
+    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
+   ]
+  },
+  {
+   "draft_id": "d39853545",
+   "title": "Altria и Japan Tobacco направили предложение о покупке Imperial Brands за $36,3 млрд",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1136096"
+    ]
+   ],
+   "sum": "$36,3 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Пищепром и напитки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d05604780",
+   "title": "Самовар Александра III ушел с молотка в Нью-Йорке за 384 тысячи долларов",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/samovar-876084655.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d63103841",
+   "title": "Anthropic ищет 17 миллиардов долларов для покупки чипов Nvidia, пишет Bloomberg",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261216/anthropic-876084138.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d65597873",
+   "title": "Онлайн-продажи продуктов по итогам года вырастут на 25%",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:retailer.ru",
+     "https://retailer.ru/onlajn-prodazhi-produktov-po-itogam-goda-vyrastut-na-25/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d49638787",
+   "title": "Где купить елку? Публикуем карту новогодних базаров и ярмарок в Екатеринбурге",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/gorod/2026/12/16/76837482/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71246129",
+   "title": "От Кубани до Шампани. Какое игристое купить к Новому году: большой обзор от 600 рублей до 40 000 за бутылку",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:93.ru",
+     "https://93.ru/text/food/2026/12/16/76838106/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
