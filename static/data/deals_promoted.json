@@ -350214,7 +350214,7 @@
    },
    "extra": "На новости о сделке акции «Магнита» на вечерних торгах 14 декабря подорожали почти на 10%, до 1759 ₽.",
    "deep_researched": "2026-12-14",
-   "date_basis": "announcement",
+   "date_basis": "signing",
    "target": "g7aef0917",
    "buyer": "g2b4f6c5a",
    "accepted_notes": {
@@ -350310,7 +350310,7 @@
     "date": {
      "value": "2026-12-14",
      "meaning": "announcement",
-     "basis": "verified",
+     "basis": "stale",
      "card_hash": "400a86d5162a",
      "meaning_variants": [
       "announcement",
@@ -350337,7 +350337,8 @@
        "quote_checked": true,
        "reader": "B"
       }
-     ]
+     ],
+     "stale_from": "verified"
     },
     "nature": {
      "control_change": false,
