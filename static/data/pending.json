@@ -505,6 +505,70 @@
     ]
    },
    "pending_since": "2026-12-16T06:53:57+00:00"
+  },
+  {
+   "id": "g1a18f52d",
+   "date": "2026-12-16",
+   "title": "Московский холдинг купил завод трансформаторных подстанций во Всеволожске",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Московский холдинг",
+   "asset": "завод трансформаторных подстанций во Всеволожске",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Московский холдинг",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+     }
+    ],
+    "target": [
+     {
+      "value": "завод трансформаторных подстанций во Всеволожске",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T07:54:47+00:00"
   }
  ]
 }

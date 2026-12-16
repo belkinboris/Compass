@@ -109,34 +109,6 @@
    ]
   },
   {
-   "draft_id": "d73087200",
-   "title": "Инвестор Максим Пустовой вошел в капитал Givon AI",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-16_investor_maksim_pustovoj"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Givon AI",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Givon AI",
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d29561350",
    "title": "Татьяна Филева вышла из состава акционеров S7 Group",
    "date": "2026-12-16",
@@ -163,45 +135,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d35150926",
-   "title": "Владелец «Фарингосепта» купил американскую Organon",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/vladelets-faringosepta-kupil-amerikanskuyu-organon-89511.html"
-    ]
-   ],
-   "sum": "$11,75 млрд",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "Общая оценка бизнеса достигла $11,75 млрд",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/vladelets-faringosepta-kupil-amerikanskuyu-organon-89511.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "американскую Organon",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "американскую Organon",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
@@ -239,22 +172,48 @@
    },
    "ind": "Недвижимость",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли",
-    "та же новость, что «Владелец «Фарингосепта» купил американскую Organon» — второе издание, в группу не шлем"
+    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d88321282",
-   "title": "«Купил три случайных билета в разные дни»: водитель из Перми выиграл миллион в лотерее",
+   "draft_id": "d93856913",
+   "title": "Объем российских инвестиций в госбумаги США снизился до $24 млн в октябре",
    "date": "2026-12-16",
    "src": [
     [
-     "web:59.ru",
-     "https://59.ru/text/entertainment/2026/12/16/76836348/"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/economics/news/2026/12/16/1421190-obem-rossiiskih-investitsii"
+    ]
+   ],
+   "sum": "$24 млн",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d05583066",
+   "title": "Производитель фарингосепта купил американскую Organon",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/proizvoditel-faringosepta-kupil-amerikanskuyu-organon-16-dekabrya-2026-285682/"
     ]
    ],
    "sum": null,
@@ -265,25 +224,97 @@
      "kind": "closed",
      "date": "2026-12-16",
      "title": "Сделка завершена",
-     "note": "Он рассказал, на что потратит деньги",
+     "note": "",
      "source": [
-      "web:59.ru",
-      "https://59.ru/text/entertainment/2026/12/16/76836348/"
+      "web:retail.ru",
+      "https://www.retail.ru/news/proizvoditel-faringosepta-kupil-amerikanskuyu-organon-16-dekabrya-2026-285682/"
+     ]
+    }
+   ],
+   "buyer_name": "Производитель фарингосепта",
+   "asset": "американскую Organon",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Производитель фарингосепта",
+    "asset": "американскую Organon",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
+    "та же новость, что «Владелец Фарингосепта закрыл сделку по покупке Organon.   Ин» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d21275715",
+   "title": "От рекламного контакта до покупки: как Platforma измерила реальный эффект кампании TORNADO | New-Retail.ru",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/business/keysy/ot_reklamnogo_kontakta_do_pokupki_kak_platforma_izmerila_realnyy_effekt_kampanii_tornado5431/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-16",
+     "title": "Переговоры",
+     "note": "Как превратить посткампейн-аналитику в инструмент медиапланирования: разбираем кейс TORNADO и Platforma, где рекламные контакты связали с реальными покупками в «Магните».",
+     "source": [
+      "web:new-retail.ru",
+      "https://new-retail.ru/business/keysy/ot_reklamnogo_kontakta_do_pokupki_kak_platforma_izmerila_realnyy_effekt_kampanii_tornado5431/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "три случайных билета в разные дни»: водитель из Перми выиграл миллион в лотерее",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "три случайных билета в разные дни»: водитель из Перми выиграл миллион в лотерее",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d07761446",
+   "title": "Платформа для создания ИИ-контента Givon AI привлекла 3 млн рублей от Максима Пустового Бывший CEO Arenadata, бизнес-ангел Максим Пустовой вложил 3 млн рублей в ИИ-стартап Givon AI в обмен на 4% компа",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "tg:rusven",
+     "https://t.me/rusven/7913"
+    ]
+   ],
+   "sum": "3 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "ИИ-стартап Givon AI в обмен на 4% компа",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "ИИ-стартап Givon AI в обмен на 4% компа",
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку g62e25e21 (общие слова заголовка: 6) — проверьте, не дубль ли"
    ]
   }
  ]
