@@ -569,6 +569,59 @@
     ]
    },
    "pending_since": "2026-12-16T07:54:47+00:00"
+  },
+  {
+   "id": "g22a355ab",
+   "date": "2026-12-16",
+   "title": "Воронежская область продаст за три года около 400 объектов недвижимости и долю в ЛВЗ",
+   "ind": "Недвижимость",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Абирег",
+     "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Воронежская область",
+   "asset": "за три года около 400 объектов недвижимости и долю в ЛВЗ",
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "за три года около 400 объектов недвижимости и долю в ЛВЗ",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Воронежская область",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T08:54:08+00:00"
   }
  ]
 }
