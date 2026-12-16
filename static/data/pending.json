@@ -437,6 +437,74 @@
     ]
    },
    "pending_since": "2026-12-16T05:55:15+00:00"
+  },
+  {
+   "id": "g62e25e21",
+   "date": "2026-12-16",
+   "title": "Бизнес-ангел Максим Пустовой купил 4% разработчика AI-контента Givon AI за 3 млн рублей",
+   "ind": "Искусственный интеллект",
+   "type": "Инвестиция",
+   "status": "Закрыта",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "3 млн ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "3 млн ₽",
+   "buyer_name": "Бизнес-ангел Максим Пустовой",
+   "asset": "разработчик AI-контента Givon AI",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Инвестор Максим Пустовой вошёл в капитал Givon AI, платформы для создания контента с помощью искусственного интеллекта. За 4% компании он заплатил 3 млн рублей, оценка по сделке составила 75 млн рублей (post-money). Пустовой присоединился к первому раунду…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/"
+     ]
+    }
+   ],
+   "themes": [
+    "Искусственный интеллект"
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Бизнес-ангел Максим Пустовой",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/"
+     }
+    ],
+    "target": [
+     {
+      "value": "разработчик AI-контента Givon AI",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T06:53:57+00:00"
   }
  ]
 }
