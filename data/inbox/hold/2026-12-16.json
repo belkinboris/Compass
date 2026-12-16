@@ -98,13 +98,69 @@
    ]
   },
   {
-   "draft_id": "d31000926",
-   "title": "В Крыму национализировали имущество 42 физлиц и компаний",
+   "draft_id": "d24177617",
+   "title": "Имущество 42 физлиц и компаний национализировали в Крыму",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/16/1421297-imuschestvo-42-fizlits"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d93554453",
+   "title": "Имущество 42 недружественных физлиц и компаний национализировали в Крыму",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1135990"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d47017163",
+   "title": "В Крыму национализировали часть царского имения графа Потоцкого в Ливадии",
    "date": "2026-12-16",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28423101"
+     "https://tass.ru/ekonomika/28423347"
     ]
    ],
    "sum": null,
@@ -126,17 +182,17 @@
    ]
   },
   {
-   "draft_id": "d62296464",
-   "title": "Покупка вторичного жилья в России оказалась выгоднее инвестиций в золото",
+   "draft_id": "d40984905",
+   "title": "В Крыму национализировали имущество главы СВР Украины Умерова",
    "date": "2026-12-16",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/16/pokupka-vtorichnogo-zhilja-v"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423239"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -154,98 +210,266 @@
    ]
   },
   {
-   "draft_id": "d79699165",
-   "title": "В России резко сократились продажи проблемной недвижимости",
+   "draft_id": "d27926783",
+   "title": "В Крыму национализировали имущество лидеров «Меджлиса крымскотатарского народа»",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423215"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d38427077",
+   "title": "В Крыму национализировали имущество осужденного в России посла Украины в Турции",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423191"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90143573",
+   "title": "В Крыму национализировали более 100 объектов украинских политиков и экстремистов",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423207"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d45115993",
+   "title": "Имущество организатора энергоблокады Крыма Ленура Ислямова национализировали",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423129"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d31930616",
+   "title": "В Крыму национализировали бывшую дачу экс-президента Украины Януковича",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423139"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51028950",
+   "title": "Когда комиссия не главное: как эквайринг влияет на продажи и конкурентность бизнеса",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/reviews/internet-ekvayring-konversiyaa/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d03898719",
+   "title": "В Крыму национализировали имущество жены украинского боксера Усика",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261216/krym-2138810280.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09308601",
+   "title": "В Крыму национализировал имущество Умерова",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261216/krym-2138794058.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d22725476",
+   "title": "В Крыму национализировали более сотни объектов украинских компаний",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261216/krym-2138789923.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d56143259",
+   "title": "В Крыму национализировали более 100 объектов украинских компаний",
    "date": "2026-12-16",
    "src": [
     [
      "web:ura.news",
-     "https://ura.news/news/1053153440"
-    ]
-   ],
-   "sum": "244 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24117915",
-   "title": "В Астрахани три магазина уличили в продаже алкоголя в День трезвости",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/astrakhan/2026/12/16/v-astrahani-tri-magazina-ulichili-v-prodazhe-alkogolya-v-den-trezvosti"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d95262316",
-   "title": "⬜️ Команда НИУ ВШЭ под руководством юриста LEVEL Legal Services — призёр X Конкурса по арбитражу корпоративных споров им. В. П. Мозолина 5–6 декабря в Москве прошли финальные раунды юбилейного X Всеро",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "tg:LevelLegalServices",
-     "https://t.me/LevelLegalServices/1422"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08881990",
-   "title": "В Волгограде назвали адреса, где можно законно купить новогоднюю елку",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:v1.ru",
-     "https://v1.ru/text/gorod/2026/12/16/76836973/"
+     "https://ura.news/news/1053153486"
     ]
    ],
    "sum": null,
@@ -264,6 +488,63 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19930721",
+   "title": "Багровые тона, унитаз у постели: в Челябинске продают СПА со спальнями у школы. Фото",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153397"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d27776933",
+   "title": "Дочь основателей S7 Татьяна Филёва вышла из состава акционеров",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/business/2026/12/16/76837024/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   }
  ]
