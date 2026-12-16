@@ -2987,4 +2987,4 @@ summary), включая раздел источника «История M&A а
 
 - Симптом: после `facts_confirm.py --apply --write` у gd5a7c34e `date_basis` стал «announcement» вместо «signing», pre-push упал на `test_review_table_is_applied_and_not_pending` (правка притока `zzz8_intake_2026_12_14_magnit_date_basis` «не применена»).
 - Причина: читатели согласились в дате, но разошлись в ее смысле (A — announcement, B — signing); запись взяла смысл первого читателя (`meaning_variants` хранит оба) и перезаписала поле карточки, у которого уже была правка с цитатой.
-- Исправлено: значение возвращено правкой `pipeline/ingest/fixes/reading_2026_12_16_facts_magnit.py`. Пока код не поправлен: после `--apply --write` прогонять `test_ingest.py::test_review_table_is_applied_and_not_pending` до коммита.
+- Исправлено: значение возвращено разово (отдельной правкой нельзя — `test_no_duplicate_fix_for_one_field`; правка притока zzz8 снова считается примененной). Пока код не поправлен: после `--apply --write` прогонять `test_ingest.py::test_review_table_is_applied_and_not_pending` до коммита.
