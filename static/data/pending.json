@@ -622,6 +622,134 @@
     ]
    },
    "pending_since": "2026-12-16T08:54:08+00:00"
+  },
+  {
+   "id": "g964e9736",
+   "date": "2026-12-16",
+   "title": "«Рубин» выкупил права на участника ЧМ-2026 футболиста Урозова",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/sport/28422945"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "«Рубин»",
+   "asset": "права на участника ЧМ-2026 футболиста Урозова",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Контракт с защитником сборной Узбекистана рассчитан на четыре года",
+     "source": [
+      "ТАСС",
+      "https://tass.ru/sport/28422945"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "«Рубин»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/sport/28422945"
+     }
+    ],
+    "target": [
+     {
+      "value": "права на участника ЧМ-2026 футболиста Урозова",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/sport/28422945"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T09:53:58+00:00"
+  },
+  {
+   "id": "g79301cd7",
+   "date": "2026-12-16",
+   "title": "Российского чиновника купили «Мерседесом»",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Лента.ру",
+     "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Российского чиновника",
+   "asset": "«Мерседесом»",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Лента.ру",
+      "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Российского чиновника",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
+     }
+    ],
+    "target": [
+     {
+      "value": "«Мерседесом»",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T09:53:58+00:00"
   }
  ]
 }

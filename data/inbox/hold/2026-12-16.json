@@ -98,52 +98,13 @@
    ]
   },
   {
-   "draft_id": "d05583066",
-   "title": "Производитель фарингосепта купил американскую Organon",
+   "draft_id": "d31000926",
+   "title": "В Крыму национализировали имущество 42 физлиц и компаний",
    "date": "2026-12-16",
    "src": [
     [
-     "web:retail.ru",
-     "https://www.retail.ru/news/proizvoditel-faringosepta-kupil-amerikanskuyu-organon-16-dekabrya-2026-285682/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:retail.ru",
-      "https://www.retail.ru/news/proizvoditel-faringosepta-kupil-amerikanskuyu-organon-16-dekabrya-2026-285682/"
-     ]
-    }
-   ],
-   "buyer_name": "Производитель фарингосепта",
-   "asset": "американскую Organon",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Производитель фарингосепта",
-    "asset": "американскую Organon",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d23353445",
-   "title": "От первой покупки к лояльности: как развивать свой бренд и увеличивать продажи на Wildberries",
-   "date": "2026-12-15",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/understand/ot-pervoj-pokupki-k-loyalnosti-kak-razvivat-svoj-brend-i-uvelichivat-prodazhi-na-wildberries/"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28423101"
     ]
    ],
    "sum": null,
@@ -158,48 +119,133 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Финтех",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d16783138",
-   "title": "Инвесторы вложили около 70 млрд рублей в проекты с КИК",
+   "draft_id": "d62296464",
+   "title": "Покупка вторичного жилья в России оказалась выгоднее инвестиций в золото",
    "date": "2026-12-16",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120276-investory-vlozhili-okolo-70-mlrd-rubley-v-proekty-s-kik/"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/16/pokupka-vtorichnogo-zhilja-v"
     ]
    ],
-   "sum": "70 млрд ₽",
-   "type": "M&A",
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "проекты с КИК",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "проекты с КИК",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d23140713",
-   "title": "Облдума рассмотрит запрет продажи вейпов в Воронежской области",
+   "draft_id": "d79699165",
+   "title": "В России резко сократились продажи проблемной недвижимости",
    "date": "2026-12-16",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120269-oblduma-rassmotrit-zapret-prodazhi-veypov-v-voronezhskoy-oblasti/"
+     "web:ura.news",
+     "https://ura.news/news/1053153440"
+    ]
+   ],
+   "sum": "244 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d24117915",
+   "title": "В Астрахани три магазина уличили в продаже алкоголя в День трезвости",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/ug/news/astrakhan/2026/12/16/v-astrahani-tri-magazina-ulichili-v-prodazhe-alkogolya-v-den-trezvosti"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95262316",
+   "title": "⬜️ Команда НИУ ВШЭ под руководством юриста LEVEL Legal Services — призёр X Конкурса по арбитражу корпоративных споров им. В. П. Мозолина 5–6 декабря в Москве прошли финальные раунды юбилейного X Всеро",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "tg:LevelLegalServices",
+     "https://t.me/LevelLegalServices/1422"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08881990",
+   "title": "В Волгограде назвали адреса, где можно законно купить новогоднюю елку",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:v1.ru",
+     "https://v1.ru/text/gorod/2026/12/16/76836973/"
     ]
    ],
    "sum": null,
@@ -217,8 +263,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gb50da782 (общие редкие слова: вороне, продаж) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
