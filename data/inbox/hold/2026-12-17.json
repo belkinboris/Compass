@@ -98,13 +98,13 @@
    ]
   },
   {
-   "draft_id": "d70498379",
-   "title": "Жительницу Ставрополья осудили за попытку купить водительские права детям",
+   "draft_id": "d94725963",
+   "title": "В посольстве России осудили призывы к передаче управления активами РФ",
    "date": "2026-12-17",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/proisshestviya/28427301"
+     "https://tass.ru/politika/28427363"
     ]
    ],
    "sum": null,
@@ -126,41 +126,13 @@
    ]
   },
   {
-   "draft_id": "d57949898",
-   "title": "Пашинян: в феврале дадут ответ на вопрос об инвестициях РФ в армянские ж/д",
+   "draft_id": "d78581758",
+   "title": "В Совбезе назвали объем инвестиций в проекты Ангаро-Енисейского кластера",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28427165"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23757315",
-   "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/investor-iz-iv-therapy-moscow-vlozhilsya-v-agregator-meditsinskih-analizov-prolabs/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261217/sovbez-876109021.html"
     ]
    ],
    "sum": null,
@@ -175,38 +147,26 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Здравоохранение",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "связь с Россией есть: инвестор из IV Therapy Moscow, ООО «Контур здоровья», оценка в рублях (прочитано 17 декабря 2026)"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d69432449",
-   "title": "«Интер РАО» планирует начать новый инвестиционный цикл в 2029 году",
+   "draft_id": "d57966438",
+   "title": "Б1: доля стратегических инвесторов среди покупателей в M&A выросла до 55%, а госструктур снизилась до 7%",
    "date": "2026-12-17",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261217/rao-876105156.html"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/17/b1-dolya-strategicheskih-investorov-sredi-pokupatelej-v-ma-vyrosla-do-55-a-gosstruktur-snizilas-do-7/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-17",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261217/rao-876105156.html"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -218,17 +178,18 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d12271403",
-   "title": "Минск отказался продавать Украине ГСМ из российской нефти без согласия Москвы",
+   "draft_id": "d73149764",
+   "title": "Минск отказался продавать Киеву ГСМ из российской нефти, заявил Лукашенко",
    "date": "2026-12-17",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261217/minsk-876104972.html"
+     "web:ria.ru",
+     "https://ria.ru/20261217/lukashenko-2139136572.html"
     ]
    ],
    "sum": null,
@@ -250,30 +211,19 @@
    ]
   },
   {
-   "draft_id": "d01442574",
-   "title": "Россияне снова стали лидерами по покупке жилья в Турции",
+   "draft_id": "d17174180",
+   "title": "Власти смягчили позицию по продаже российского бизнеса Raiffeisen",
    "date": "2026-12-17",
    "src": [
     [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718389"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/321973"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "Россияне в ноябре 2026 года приобрели в Турции 394 квартиры и частных дома. Граждане РФ в 56-й раз подряд заняли 1-е место среди иностранных покупателей жилья в стране, удерживая лидерство с апреля 2022-го, следует из данных турецкого статистического…",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718389"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -289,52 +239,42 @@
    ]
   },
   {
-   "draft_id": "d28978182",
-   "title": "Татарстан в 2027-м продаст центр информационных технологий",
+   "draft_id": "d89773783",
+   "title": "Продажа квартиры под влиянием мошенников: когда сделку можно оспорить",
    "date": "2026-12-17",
    "src": [
     [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718388"
+     "web:pravo.ru",
+     "https://pravo.ru/story/266518/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-17",
-     "title": "Переговоры",
-     "note": "Кабмин Татарстана утвердил план приватизации государственного имущества на 2027 год. Республика намерена продать пакеты акций 6 акционерных обществ, в том числе 100% акций АО «Центр информационных технологий Республики Татарстан». Соответствующее…",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718388"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": "центр информационных технологий",
-   "seller": "Татарстан в 2027-м",
+   "asset": null,
+   "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "центр информационных технологий",
-    "seller": "Татарстан в 2027-м"
+    "asset": null,
+    "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d27053424",
-   "title": "Аналитики подсчитали траты россиян на покупку кроссоверов",
+   "draft_id": "d71159012",
+   "title": "Свердловчане бросились продавать волшебные шахматы и шоколадных лягушек из вселенной Гарри Поттера. Фото",
    "date": "2026-12-17",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/17/analitiki-podschitali-traty-rossiyan-na-pokupku-krossoverov/"
+     "web:ura.news",
+     "https://ura.news/news/1053153699"
     ]
    ],
    "sum": null,
@@ -350,34 +290,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d78323876",
-   "title": "Семья Валерия Леонтьева распродает элитную недвижимость в Майами",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053153829"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"

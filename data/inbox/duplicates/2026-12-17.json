@@ -157,6 +157,37 @@
     "needs_review": true
    },
    "queued": "2026-12-17"
+  },
+  {
+   "key": "https://mergers.ru/news/Peterburgskij-investor-pokupaet-autlet-Zsar-v-Finlyandii-87905::gd639ad70",
+   "candidate_id": "gd639ad70",
+   "reason": "общие редкие слова: zsar, аутлет",
+   "draft": {
+    "draft_id": "d86244927",
+    "title": "Петербургский инвестор покупает аутлет Zsar в Финляндии",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Peterburgskij-investor-pokupaet-autlet-Zsar-v-Finlyandii-87905"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Петербургский инвестор",
+    "asset": "аутлет Zsar в Финляндии",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Петербургский инвестор",
+     "asset": "аутлет Zsar в Финляндии",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
   }
  ]
 }
