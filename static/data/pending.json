@@ -948,6 +948,71 @@
     ]
    },
    "pending_since": "2026-12-16T19:54:01+00:00"
+  },
+  {
+   "id": "ge66c22d5",
+   "date": "2026-12-17",
+   "title": "Участник ОПГ из ТЦ «Горбушкин двор» продал оружие сотруднику под прикрытием",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261217/opg-2139011660.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Участник ОПГ из ТЦ «Горбушкин двор»",
+   "asset": "оружие",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Новости",
+      "https://ria.ru/20261217/opg-2139011660.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "оружие",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/opg-2139011660.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Участник ОПГ из ТЦ «Горбушкин двор»",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/opg-2139011660.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T05:54:29+00:00"
   }
  ]
 }

@@ -1,0 +1,767 @@
+{
+ "made": "2026-12-17",
+ "drafts": [
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d10958020",
+   "title": "«Бриз» направит около 5 млрд рублей на покупку земли в Петербурге",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/16/briz-napravit-okolo-5-mlrd"
+    ]
+   ],
+   "sum": "5 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d68033004",
+   "title": "Временный управляющий «Роквула» рассказал о работе компании после ухода датчан",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9186822"
+    ]
+   ],
+   "sum": "8 млрд ₽",
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d11518530",
+   "title": "Кибератаки на российские компании с требованием выкупа за год стали реже на 20%",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9186911"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58891143",
+   "title": "«Государству необходимо было вмешаться» // Временный управляющий «Роквула» в РФ Тимур Амиров о работе компании после ухода датчан",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:kommersant.ru/business",
+     "https://www.kommersant.ru/doc/9186162"
+    ]
+   ],
+   "sum": "8 млрд ₽",
+   "type": "Временное управление",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Временный управляющий «Роквула» рассказал о работе компании » — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d98481538",
+   "title": "Anthropic ведет переговоры о займе $17 млрд для покупки чипов Nvidia",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/technology/news/2026/12/17/1421536-anthropic-peregovori"
+    ]
+   ],
+   "sum": "$17 млрд",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/technology/news/2026/12/17/1421536-anthropic-peregovori"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d61458079",
+   "title": "В Госдуме назвали квартиры, которые труднее всего продать",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/16/29981839.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "Квартиры с плохой транспортной доступностью и старым ремонтом могут оставаться в объявлениях по четыре–шесть месяцев. Покупателей также отпугивают шум, соседство с промзоной и планировки, в которых до пятой части площади занимают ...",
+     "source": [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/16/29981839.shtml"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01902459",
+   "title": "Раскрыты планы США по продаже военной техники сотрудничающей с Россией африканской стране",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/17/raskryty-plany-ssha-po-prodazhe-voennoy-tehniki-sotrudnichayuschey-s-rossiey-afrikanskoy-strane/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/12/17/raskryty-plany-ssha-po-prodazhe-voennoy-tehniki-sotrudnichayuschey-s-rossiey-afrikanskoy-strane/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d67519616",
+   "title": "Тюменские застройщики начали отказываться от услуг риелторов при продаже новостроек",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153706"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d30189385",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:74.ru",
+     "https://74.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78306298",
+   "title": "Петербургский инвестор Виктор Игнатьев приобрёл обанкротившийся аутлет Zsar в Финляндии 🟢 Статус сделки: Закрыта 14 декабря 2026 года. Об объекте сделки Zsar Outlet Village — торговый комплекс формата",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7713"
+    ]
+   ],
+   "sum": "€35 млн",
+   "type": "Инвестиция",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "Петербургский инвестор Виктор Игнатьев приобрёл обанкротившийся аутлет Zsar в Финляндии 🟢 Статус сделки: Закрыта 14 декабря 2026 года. Об объекте сделки Zsar Outlet Village — торговый комплекс формата outlet в муниципалитете Виролахти, примерно в 500 м от…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7713"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd639ad70 (общие слова заголовка: 3) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d19703209",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64710446",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d17008368",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09154726",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:59.ru",
+     "https://59.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d37288997",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:63.ru",
+     "https://63.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12488466",
+   "title": "Легендарный кинотеатр продают в Самарской области — к нему приложил руку художник Васнецов",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:63.ru",
+     "https://63.ru/text/realty/2026/12/17/76838485/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Развлечения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d50417683",
+   "title": "Коза вместо кота: почем можно купить в Самаре живой символ 2027 года — и стоит ли это делать",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:63.ru",
+     "https://63.ru/text/animals/2026/12/17/76834342/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43414325",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:72.ru",
+     "https://72.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d37497914",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:161.ru",
+     "https://161.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d53709027",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:93.ru",
+     "https://93.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92613562",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:116.ru",
+     "https://116.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04877763",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:v1.ru",
+     "https://v1.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29205441",
+   "title": "В T‑Банке массовый сбой — люди не могут зайти в приложение и оплатить покупки",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ufa1.ru",
+     "https://ufa1.ru/text/world/2026/12/17/76839139/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}

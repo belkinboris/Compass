@@ -1,0 +1,162 @@
+{
+ "made": "2026-12-17",
+ "items": [
+  {
+   "key": "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb::g3dcf8852",
+   "candidate_id": "g3dcf8852",
+   "reason": "общие редкие слова: спутни, украин",
+   "draft": {
+    "draft_id": "d84387249",
+    "title": "Спутниковый оператор Eutelsat продал Украине все мощности сети OneWeb",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:iz.ru",
+      "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "Французский спутниковый оператор Eutelsat продал Украине доступ к своей спутниковой сети OneWeb. Об этом 16 декабря сообщает агентство Reuters . «[Генеральный директор компании Жан-Франсуа] Фаллаше сообщил, что компания Eutelsat предоставила Украине все свои…",
+      "source": [
+       "web:iz.ru",
+       "https://iz.ru/2220631/2026-12-16/sputnikovyi-operator-eutelsat-prodal-ukraine-vse-moshchnosti-seti-oneweb"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "Украине все мощности сети OneWeb",
+    "seller": "Спутниковый оператор Eutelsat",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "Украине все мощности сети OneWeb",
+     "seller": "Спутниковый оператор Eutelsat"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
+  },
+  {
+   "key": "https://1prime.ru/20261216/faberzhe-876087219.html::g75633e89",
+   "candidate_id": "g75633e89",
+   "reason": "общие редкие слова: миллио, продал",
+   "draft": {
+    "draft_id": "d30719832",
+    "title": "Работы Фаберже продали на аукционе в США за 3,3 миллиона долларов",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261216/faberzhe-876087219.html"
+     ]
+    ],
+    "sum": null,
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261216/faberzhe-876087219.html"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "на аукционе в США",
+    "seller": "Работы Фаберже",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "на аукционе в США",
+     "seller": "Работы Фаберже"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9186939::g091759ee",
+   "candidate_id": "g091759ee",
+   "reason": "общие редкие слова: йорке, продал",
+   "draft": {
+    "draft_id": "d13457266",
+    "title": "«Ялтинский залив» Айвазовского продали в Нью-Йорке за $1,9 млн",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9186939"
+     ]
+    ],
+    "sum": "$1,9 млн",
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "За картину Ивана Айвазовского «Ялтинский залив» на торгах галереи A La Vieille Russie в Нью-Йорке заплатили $1,9 млн. Перед аукционом ее оценивали в $600–800 тыс.",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9186939"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "в Нью-Йорке",
+    "seller": "«Ялтинский залив» Айвазовского",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "в Нью-Йорке",
+     "seller": "«Ялтинский залив» Айвазовского"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
+  },
+  {
+   "key": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora::g17362840",
+   "candidate_id": "g17362840",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d27463717",
+    "title": "Компания партнёра жены сенатора Кутепова покупает участок у Невы",
+    "date": "2026-12-17",
+    "src": [
+     [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "партнёра жены сенатора Кутепова",
+    "asset": "участок",
+    "seller": "Невы",
+    "parsed_parties": {
+     "buyer": "партнёра жены сенатора Кутепова",
+     "asset": "участок",
+     "seller": "Невы"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
+  }
+ ]
+}
