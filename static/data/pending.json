@@ -1049,6 +1049,71 @@
     "draft_id": "d23757315",
     "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS"
    }
+  },
+  {
+   "id": "g8a8cd0ef",
+   "date": "2026-12-17",
+   "title": "Британский промоутер Эдди Хирн продает компанию Matchroom Sports за 1 млрд",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9187507"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Британский промоутер Эдди Хирн",
+   "asset": "компания Matchroom Sports",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "В ближайшее время на рынке профессионального бокса может состояться одна из самых крупных сделок в истории. Британский промоутер Эдди Хирн рассматривает возможность продажи своей компании Matchroom Sports.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9187507"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "компания Matchroom Sports",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9187507"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Британский промоутер Эдди Хирн",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9187507"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T13:01:52+00:00"
   }
  ]
 }

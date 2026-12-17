@@ -41,34 +41,6 @@
    ]
   },
   {
-   "draft_id": "d10958020",
-   "title": "«Бриз» направит около 5 млрд рублей на покупку земли в Петербурге",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/16/briz-napravit-okolo-5-mlrd"
-    ]
-   ],
-   "sum": "5 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d29561350",
    "title": "Татьяна Филева вышла из состава акционеров S7 Group",
    "date": "2026-12-16",
@@ -98,19 +70,58 @@
    ]
   },
   {
-   "draft_id": "d94725963",
-   "title": "В посольстве России осудили призывы к передаче управления активами РФ",
+   "draft_id": "d18178534",
+   "title": "L’Oreal покупает 10% акций Giorgio Armani",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/politika/28427363"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9187491"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
+   "buyer_name": "L’Oreal",
+   "asset": "Giorgio Armani",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "L’Oreal",
+    "asset": "Giorgio Armani",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d04436423",
+   "title": "Крупнейший производитель фортепиано в России «Аккорд» сменил владельца",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/Krupnejshij-proizvoditel-fortepiano-v-Rossii-Akkord-smenil-vladelca-87911"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "С 27 ноября 51% в ООО получило АО «Объединенная лесная компания», до мая 2026 года носившее название «Сан-Трейд». До марта 2014 года основателем «Аккорд» (ранее «Индиком») выступал Евгений Джура. После 100% компании выкупил Игорь Елисеев. В 2018 году 55% доли…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Krupnejshij-proizvoditel-fortepiano-v-Rossii-Akkord-smenil-vladelca-87911"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -126,126 +137,13 @@
    ]
   },
   {
-   "draft_id": "d78581758",
-   "title": "В Совбезе назвали объем инвестиций в проекты Ангаро-Енисейского кластера",
+   "draft_id": "d86730972",
+   "title": "Онлайн против офлайна: какие мероприятия помогают продавать",
    "date": "2026-12-17",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261217/sovbez-876109021.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d57966438",
-   "title": "Б1: доля стратегических инвесторов среди покупателей в M&A выросла до 55%, а госструктур снизилась до 7%",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/17/b1-dolya-strategicheskih-investorov-sredi-pokupatelej-v-ma-vyrosla-do-55-a-gosstruktur-snizilas-do-7/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d73149764",
-   "title": "Минск отказался продавать Киеву ГСМ из российской нефти, заявил Лукашенко",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261217/lukashenko-2139136572.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d17174180",
-   "title": "Власти смягчили позицию по продаже российского бизнеса Raiffeisen",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/321973"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d89773783",
-   "title": "Продажа квартиры под влиянием мошенников: когда сделку можно оспорить",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/story/266518/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/onlajn-protiv-oflajna-kakie-meropriyatiya-pomogayut-prodavat-89283.html"
     ]
    ],
    "sum": null,
@@ -268,13 +166,108 @@
    ]
   },
   {
-   "draft_id": "d71159012",
-   "title": "Свердловчане бросились продавать волшебные шахматы и шоколадных лягушек из вселенной Гарри Поттера. Фото",
+   "draft_id": "d28077125",
+   "title": "«ТМК» обсуждает цену выкупа акций общества на заседании совета директоров",
    "date": "2026-12-17",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053153699"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/17/tmk-obsuzhdaet-czenu-vykupa-akczij-obshhestva-na-zasedanii-soveta-direktorov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "Совет директоров «ТМК» сегодня обсуждает определение цены выкупа акций общества. Этот вопрос вошел в повестку заседания как один из подвопросов пункта «Разное», как следует из материалов раскрытия информации. Вместе с ним в повестку включено проведение…",
+     "source": [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/17/tmk-obsuzhdaet-czenu-vykupa-akczij-obshhestva-na-zasedanii-soveta-direktorov/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d83268885",
+   "title": "Инвестиции в недвижимость в 2026 году сократятся на треть",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/17/investiczii-v-nedvizhimost-v-2026-godu-sokratyatsya-na-tret/"
+    ]
+   ],
+   "sum": "850 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d11712435",
+   "title": "Объем инвестиций в АПК Ивановской области превысил 6 млрд рублей",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261217/proizvodstvo-2139164259.html"
+    ]
+   ],
+   "sum": "6 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d25306122",
+   "title": "«Смотри, какая лошадка»: как семья уживается с 80-килограммовым псом в квартире — ради него пришлось купить новую машину",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/animals/2026/12/17/76836685/"
     ]
    ],
    "sum": null,
@@ -293,6 +286,36 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d15904091",
+   "title": "«Смотри, какая лошадка»: как семья уживается с 80-килограммовым псом в квартире — ради него пришлось купить новую машину",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/animals/2026/12/17/76836691/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Смотри, какая лошадка»: как семья уживается с 80-килограммо» — второе издание, в группу не шлем"
    ]
   }
  ]
