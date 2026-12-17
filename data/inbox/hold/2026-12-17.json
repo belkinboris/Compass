@@ -98,17 +98,17 @@
    ]
   },
   {
-   "draft_id": "d58891143",
-   "title": "«Государству необходимо было вмешаться» // Временный управляющий «Роквула» в РФ Тимур Амиров о работе компании после ухода датчан",
+   "draft_id": "d94727667",
+   "title": "Футбольная лига «НаПике» открывает инвестраунд для строительства собственного манежа",
    "date": "2026-12-17",
    "src": [
     [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9186162"
+     "web:abn.agency",
+     "https://abn.agency/2026/12/17/futbolnaya-liga-napike-otkryvaet-investraund-dlya-stroitelstva-sobstvennogo-manezha/"
     ]
    ],
-   "sum": "8 млрд ₽",
-   "type": "Временное управление",
+   "sum": "250 млн ₽",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -119,20 +119,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d29333209",
-   "title": "Югра выкупила 48% сданных жилых площадей для расселения аварийного жилья",
+   "draft_id": "d56500028",
+   "title": "В Тюмени застройщик выкупил землю почти за 90 миллионов ради КРТ",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28426071"
+     "web:ura.news",
+     "https://ura.news/news/1053153724"
     ]
    ],
    "sum": null,
@@ -143,35 +143,35 @@
      "kind": "closed",
      "date": "2026-12-17",
      "title": "Сделка завершена",
-     "note": "Губернатор Руслан Кухарук отметил, что в регионе объективно оценивают текущее снижение коммерческого спроса на жилье и помогают отрасли преодолеть эти вызовы",
+     "note": "В Тюмени выбрали застройщика, который проведет КРТ в районе Дома обороны у железной дороги.",
      "source": [
-      "web:tass.ru",
-      "https://tass.ru/nedvizhimost/28426071"
+      "web:ura.news",
+      "https://ura.news/news/1053153724"
      ]
     }
    ],
-   "buyer_name": "Югра",
-   "asset": "сданные жилые площади для расселения аварийного жилья",
+   "buyer_name": null,
+   "asset": "земля почти",
    "seller": null,
    "parsed_parties": {
-    "buyer": "Югра",
-    "asset": "сданные жилые площади для расселения аварийного жилья",
+    "buyer": null,
+    "asset": "земля почти",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d10886201",
-   "title": "Woolworths восстановит онлайн-продажи после кибератак не ранее 2027 года",
+   "draft_id": "d69409451",
+   "title": "«Нам нужны свои предприятия?». Тюменские депутаты призвали передать всё ЖКХ государству",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28426011"
+     "web:72.ru",
+     "https://72.ru/text/house/2026/12/17/76839215/"
     ]
    ],
    "sum": null,
@@ -186,97 +186,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d48405719",
-   "title": "Продажи готовой еды замедлили рост",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:retailer.ru",
-     "https://retailer.ru/prodazhi-gotovoj-edy-zamedlili-rost/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
+   "ind": "ЖКХ и обращение с отходами",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26666087",
-   "title": "Lazard — 2026 M&A Review and 2027 Outlook Ежегодный обзор глобального рынка M&A: итоги 2026 года и прогноз на 2027 год by Lazard. В исследовании:динамика сделок, крупнейшие транзакции, портфельные про",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7715"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d42677707",
-   "title": "Когда выгоднее купить проектор вместе с экраном",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:krasrab.ru",
-     "https://krasrab.ru/news/biznes/61418"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
