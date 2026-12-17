@@ -1178,6 +1178,59 @@
     ]
    },
    "pending_since": "2026-12-17T13:53:19+00:00"
+  },
+  {
+   "id": "g1b52c990",
+   "date": "2026-12-17",
+   "title": "Израиль продаст Германии ракеты «земля-земля» на пять миллиардов долларов",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "ПРАЙМ",
+     "https://1prime.ru/20261217/izrail-876122562.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Израиль",
+   "asset": "Германии ракеты «земля-земля» на пять миллиардов долларов",
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "Германии ракеты «земля-земля» на пять миллиардов долларов",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261217/izrail-876122562.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Израиль",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://1prime.ru/20261217/izrail-876122562.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T15:53:39+00:00"
   }
  ]
 }
