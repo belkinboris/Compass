@@ -230,6 +230,37 @@
     "needs_review": true
    },
    "queued": "2026-12-17"
+  },
+  {
+   "key": "https://1prime.ru/20261217/aktsionery-876131878.html::geb18dcad",
+   "candidate_id": "geb18dcad",
+   "reason": "по всей базе: та же сторона и редкое слово: несогл",
+   "draft": {
+    "draft_id": "d98115889",
+    "title": "ТМК выкупит акции у несогласных на совершение сделок акционеров",
+    "date": "2026-12-17",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261217/aktsionery-876131878.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "ТМК",
+    "asset": "у несогласных на совершение сделок акционеров",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ТМК",
+     "asset": "у несогласных на совершение сделок акционеров",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
   }
  ]
 }
