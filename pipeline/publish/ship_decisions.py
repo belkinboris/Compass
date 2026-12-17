@@ -112,9 +112,21 @@ def push_with_retry(tries=4):
         r = subprocess.run(['git', 'push', 'origin', 'HEAD:main'], cwd=WORK, capture_output=True, text=True,
                            env=dict(os.environ, COMPASS_SKIP_PREPUSH='1'))
         if r.returncode == 0:
+            mirror_after_push('публикация')
             return None
         time.sleep(2 ** (i + 1))
     return 'push не прошел после %d попыток' % tries
+
+
+def mirror_after_push(source):
+    """Шаг 7, этап 1: дослать запушенные рабочие файлы в копию на сайте.
+    Сбой копии не роняет прогон — только строка в выводе."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        print(workstate_mirror.after_push(source))
+    except Exception as e:                                   # noqa: BLE001
+        print('Копия на сервере: не сверена (%s).' % str(e)[:200])
 
 
 def unpushed_in_main():

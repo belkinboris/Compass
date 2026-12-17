@@ -25,6 +25,7 @@
 | `app/accounts.py` | регистрация и вход, кабинет, подписки, уведомления, комментарии, правки от посетителей, кабинет компании; таблицы на старте (`_create_account_tables`), сверка подписок, сводка за неделю | `/api/auth/*`, `/api/me*`, `/api/subscriptions*`, `/api/notifications*`, `/api/deals/{id}/watch`, `/comments`, `/corrections`, `/api/claims*`, `/api/ops/claims*` |
 | `app/ops.py` | `/health` с отпечатком сборки, дашборд основателей, активность и посещаемость, состояние подтягивания данных, сводка притока в 18:00 | `/health`, `/ops*`, `/api/ops/*` (кроме claims и milestone), `/api/t`, `/api/data/status` |
 | `app/console.py` | вебхук и опрос Telegram, разбор обновлений (`_handle_telegram_update`), кнопки решений, темы форума, тема «Клод», очередь карточек, мост к рутинам | `/api/telegram/*`, `/api/moderation/*`, `/api/access/*`, `/api/claude/*`, `/api/ops/channel-edits`, `/api/ops/milestone-draft` |
+| `app/workcopy.py` | копия рабочих файлов модерации (`pending.json`, `moderation_state.json`) в таблице `work_state`: отпечатки, запись по ключу одной транзакцией, сверка со снимком main; разбиение — `workstate.py` в корне, досылка — `pipeline/workstate_mirror.py`; выключатель записи `WORKSTATE_WRITE=0` (шаг 7 переезда, этап 1) | `/api/workstate/*` |
 | `app/site.py` | robots, отдача базы по токену, вебинары, PDF-выгрузки, значки, страницы для поисковиков, ловилка всех адресов | `/robots.txt`, `/api/data/*`, `/api/webinars`, `/api/deals/{id}/export`, `/deal/*`, `/company/*`, `/sitemap.xml`, `/{всё остальное}` |
 | `app/reexport.py` | имена модулей читаются через `main.<имя>`, подмена через `main` запрещена (см. «Как подменять в тестах») | — |
 
@@ -35,6 +36,8 @@
 Модули выстроены в ряд, и каждый импортирует только тех, кто левее:
 
     core ← fns ← assistant ← accounts ← ops ← console ← site
+
+`workcopy` импортирует только `core` и стоит в `main.py` перед `site`.
 
 `core` не импортирует ничего из `app/`. Так разнесено нарочно: взаимные
 импорты между областями работали бы в Python, но ломались бы при первом же

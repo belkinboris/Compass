@@ -26,7 +26,7 @@ from fastapi.staticfiles import StaticFiles
 
 import data_refresh
 import scrape_guard
-from app import accounts, assistant, console, core, fns, ops, site
+from app import accounts, assistant, console, core, fns, ops, site, workcopy
 from app import reexport as _reexport
 from app.core import STATIC_DIR, logger
 
@@ -67,7 +67,8 @@ app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 # Роутеры — в порядке областей. Порядок важен только для site: там ловилка
 # всех адресов и значки по шаблону, они обязаны идти последними.
-for _r in (fns.router, assistant.router, accounts.router, ops.router, console.router, site.router):
+for _r in (fns.router, assistant.router, accounts.router, ops.router, console.router, workcopy.router,
+           site.router):
     app.include_router(_r)
 
 
