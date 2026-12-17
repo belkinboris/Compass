@@ -38,6 +38,7 @@ async def lifespan(_app):
     докачка ФНС, индекс ассистента, опрос Telegram, сводка притока. Все
     долгое — в своих потоках (daemon), поэтому на остановке делать нечего."""
     accounts._create_account_tables()
+    workcopy.materialize_all()          # этап 3 шага 7: очередь и журнал — из базы
     accounts._match_subscriptions_against_new_deals()
     accounts._start_weekly_digest()
     _start_data_refresh()

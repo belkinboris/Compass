@@ -118,6 +118,21 @@ def push_with_retry(tries=4):
     return 'push не прошел после %d попыток' % tries
 
 
+def workstate_sync(root, source, pull=True):
+    """Шаг 7, этап 2: дослать свои правки очереди и журнала на сайт и забрать
+    чужие (pipeline/workstate_mirror.py). Сбой не роняет прогон."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        line = workstate_mirror.sync(root=root, source=source, pull=pull)
+    except Exception as e:                                   # noqa: BLE001
+        line = 'Сверка с сайтом: не прошла (%s).' % str(e)[:200]
+    try:
+        log(line)
+    except NameError:
+        print(line)
+
+
 def mirror_after_push(source):
     """Шаг 7, этап 1: дослать запушенные рабочие файлы в копию на сайте.
     Сбой копии не роняет прогон — только строка в выводе."""
@@ -333,6 +348,7 @@ def _main(argv, write):
         log('СТОП: конфликт при подтягивании main в %s — разберите по id (docs/publication_pitfalls.md, шаг 10) и повторите команду.'
             % ', '.join(conflicted))
         return 1
+    workstate_sync(WORK, 'публикация')
     # Прошлый запуск применил решения, но остановился до push (красный pytest,
     # конфликт): правки уже в рабочей копии — продолжаем с полного pytest, а
     # не применяем решения второй раз.
@@ -440,6 +456,7 @@ def _main(argv, write):
         return 1
     log('Семантическая сверка базы: ничего не пропало (сделок %d → %d).' % (len(old.get('deals') or []), len(new.get('deals') or [])))
 
+    workstate_sync(WORK, 'публикация')
     run(['git', 'add', '--'] + [p for p in COMMIT_PATHS if os.path.exists(os.path.join(ROOT, p))])
     if git('status', '--porcelain', '--', *COMMIT_PATHS):
         titles = [r.split(None, 2)[-1][:60] for r in rows if r.startswith('ПУБЛИКУЕМ')]
