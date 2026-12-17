@@ -1114,6 +1114,70 @@
     ]
    },
    "pending_since": "2026-12-17T13:01:52+00:00"
+  },
+  {
+   "id": "gf22269bb",
+   "date": "2026-12-17",
+   "title": "Звезда «Уральских пельменей» купила гигантский дом с шикарным ремонтом — показываем фото изнутри",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "E1.ru",
+     "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Звезда «Уральских пельменей»",
+   "asset": "гигантский дом с шикарным ремонтом — показываем фото изнутри",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "Ксения Корнева похвасталась своим новым жильем",
+     "source": [
+      "E1.ru",
+      "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Звезда «Уральских пельменей»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
+     }
+    ],
+    "target": [
+     {
+      "value": "гигантский дом с шикарным ремонтом — показываем фото изнутри",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T13:53:19+00:00"
   }
  ]
 }

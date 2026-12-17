@@ -70,55 +70,55 @@
    ]
   },
   {
-   "draft_id": "d18178534",
-   "title": "L’Oreal покупает 10% акций Giorgio Armani",
+   "draft_id": "d01042751",
+   "title": "ЕС расширил механизм продажи конфискованной российской нефти",
    "date": "2026-12-17",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9187491"
+     "web:rbc.ru",
+     "https://www.rbc.ru/politics/17/12/2026/6b23d3b46f2449625657f9b8"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "L’Oreal",
-   "asset": "Giorgio Armani",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "L’Oreal",
-    "asset": "Giorgio Armani",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d04436423",
-   "title": "Крупнейший производитель фортепиано в России «Аккорд» сменил владельца",
+   "draft_id": "d01930499",
+   "title": "Минимум девять госкомпаний из Узбекистана и Казахстана проведут IPO в Лондоне",
    "date": "2026-12-17",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Krupnejshij-proizvoditel-fortepiano-v-Rossii-Akkord-smenil-vladelca-87911"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1136279"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
+   "sum": "$83 млрд",
+   "type": "IPO",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "С 27 ноября 51% в ООО получило АО «Объединенная лесная компания», до мая 2026 года носившее название «Сан-Трейд». До марта 2014 года основателем «Аккорд» (ранее «Индиком») выступал Евгений Джура. После 100% компании выкупил Игорь Елисеев. В 2018 году 55% доли…",
+     "title": "Переговоры",
+     "note": "Великобритания договорилась с Казахстаном и Узбекистаном о листинге на Лондонской фондовой бирже (LSE) не менее девяти крупных государственных компаний общей стоимостью до 65 млрд фунтов стерлингов ($83 млрд) в течение трех лет, сообщила канцелярия…",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/Krupnejshij-proizvoditel-fortepiano-v-Rossii-Akkord-smenil-vladelca-87911"
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1136279"
      ]
     }
    ],
@@ -137,13 +137,42 @@
    ]
   },
   {
-   "draft_id": "d86730972",
-   "title": "Онлайн против офлайна: какие мероприятия помогают продавать",
+   "draft_id": "d79869150",
+   "title": "🔥 Стратегический надзор добрался до ИТ: кого затронут поправки ФАС Регуляторный маховик Закона № 57-ФЗ («Об иностранных инвестициях в стратегические общества») разворачивается в сторону технологическо",
    "date": "2026-12-17",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/onlajn-protiv-oflajna-kakie-meropriyatiya-pomogayut-prodavat-89283.html"
+     "tg:LKPconsult",
+     "https://t.me/LKPconsult/3959"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71324104",
+   "title": "Пермяков просят помочь купить ингалятор для 16-летней красавицы — без него девушка может легко подхватить инфекцию",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:59.ru",
+     "https://59.ru/text/health/2026/12/17/76840426/"
     ]
    ],
    "sum": null,
@@ -163,159 +192,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d28077125",
-   "title": "«ТМК» обсуждает цену выкупа акций общества на заседании совета директоров",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/17/tmk-obsuzhdaet-czenu-vykupa-akczij-obshhestva-na-zasedanii-soveta-direktorov/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-17",
-     "title": "Переговоры",
-     "note": "Совет директоров «ТМК» сегодня обсуждает определение цены выкупа акций общества. Этот вопрос вошел в повестку заседания как один из подвопросов пункта «Разное», как следует из материалов раскрытия информации. Вместе с ним в повестку включено проведение…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/17/tmk-obsuzhdaet-czenu-vykupa-akczij-obshhestva-na-zasedanii-soveta-direktorov/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d83268885",
-   "title": "Инвестиции в недвижимость в 2026 году сократятся на треть",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/17/investiczii-v-nedvizhimost-v-2026-godu-sokratyatsya-na-tret/"
-    ]
-   ],
-   "sum": "850 млрд ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d11712435",
-   "title": "Объем инвестиций в АПК Ивановской области превысил 6 млрд рублей",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261217/proizvodstvo-2139164259.html"
-    ]
-   ],
-   "sum": "6 млрд ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d25306122",
-   "title": "«Смотри, какая лошадка»: как семья уживается с 80-килограммовым псом в квартире — ради него пришлось купить новую машину",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ngs24.ru",
-     "https://ngs24.ru/text/animals/2026/12/17/76836685/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d15904091",
-   "title": "«Смотри, какая лошадка»: как семья уживается с 80-килограммовым псом в квартире — ради него пришлось купить новую машину",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/animals/2026/12/17/76836691/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Смотри, какая лошадка»: как семья уживается с 80-килограммо» — второе издание, в группу не шлем"
    ]
   }
  ]
