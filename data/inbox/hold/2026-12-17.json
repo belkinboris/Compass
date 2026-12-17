@@ -98,83 +98,16 @@
    ]
   },
   {
-   "draft_id": "d56500028",
-   "title": "В Тюмени застройщик выкупил землю почти за 90 миллионов ради КРТ",
+   "draft_id": "d26387219",
+   "title": "Imperial Brands отказалась от предложения о покупке за $36,7 млрд",
    "date": "2026-12-17",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053153724"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9187283"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "В Тюмени выбрали застройщика, который проведет КРТ в районе Дома обороны у железной дороги.",
-     "source": [
-      "web:ura.news",
-      "https://ura.news/news/1053153724"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "земля почти",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "земля почти",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d09344082",
-   "title": "Чекунков рассказал о пороге инвестиций в 100 млн рублей для льгот в рамках ЕТОР",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28426499"
-    ]
-   ],
-   "sum": "100 млн ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35183034",
-   "title": "В ЛНР реализуют 73 инвестиционных проекта в сфере жилищного строительства",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28426379"
-    ]
-   ],
-   "sum": null,
+   "sum": "$36,7 млрд",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -186,65 +119,27 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Пищепром и напитки",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d49798341",
-   "title": "Опрошенные россияне рассказали о своих лимитах на покупку гаджетов на Новый год",
+   "draft_id": "d49366421",
+   "title": "Главные сделки 2026: ключевые покупки, сотрудничества и новые игроки",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28426445"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/glavnye-sdelki-2026-klyuchevye-pokupki-sotrudnichestva-i-novye-igroki-89523.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d73881810",
-   "title": "Trump Media & Technology Group и TAE Technologies завершили слияние",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261217/slijanie-876100329.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261217/slijanie-876100329.html"
-     ]
-    }
-   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -257,17 +152,17 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d39961969",
-   "title": "Журналист Невзоров* начал продавать «индульгенции от санкций»",
+   "draft_id": "d82642608",
+   "title": "Россияне стали рекордсменами по покупке квартир в Турции",
    "date": "2026-12-17",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261217/sanktsii-2139067827.html"
+     "web:ura.news",
+     "https://ura.news/news/1053153809"
     ]
    ],
    "sum": null,
@@ -283,62 +178,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99616019",
-   "title": "Эксперт назвал самые популярные микрорайоны Екатеринбурга для покупки жилья",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:e1.ru",
-     "https://www.e1.ru/text/realty/2026/12/17/76833753/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d25355402",
-   "title": "«Подмосковье тоже плачет»: эксперт рассказал, чем продажа Евро-3 на заправках грозит автомобилям",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:ufa1.ru",
-     "https://ufa1.ru/text/auto/2026/12/17/76839198/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
