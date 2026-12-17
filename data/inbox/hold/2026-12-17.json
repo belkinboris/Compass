@@ -70,13 +70,13 @@
    ]
   },
   {
-   "draft_id": "d91572070",
-   "title": "Акции ТМК подскочили на фоне объявления цены выкупа акций с премией",
+   "draft_id": "d17179885",
+   "title": "Совет директоров ТМК определил цену выкупа акций в 62,3 рубля",
    "date": "2026-12-17",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/quote/17/12/2026/6b2402c13492c2756d794264"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28429711"
     ]
    ],
    "sum": null,
@@ -98,17 +98,101 @@
    ]
   },
   {
-   "draft_id": "d93550414",
-   "title": "На Кубани построят завод по переработке природного газа с инвестициями в 1,7 трлн рублей",
+   "draft_id": "d54719201",
+   "title": "Британское правительство приобретет стратегические доли в ИИ-компаниях",
    "date": "2026-12-17",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28429489"
+     "web:1prime.ru",
+     "https://1prime.ru/20261217/britaniya-876128554.html"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "Британское правительство",
+   "asset": "стратегические доли в ИИ-компаниях",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Британское правительство",
+    "asset": "стратегические доли в ИИ-компаниях",
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d88686009",
+   "title": "СМИ: спрос россиян на покупку недвижимости за рубежом сократился на 4-12%",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261217/nedvizhimost-2139286799.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Машиностроение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d92151714",
+   "title": "Файзрахманов: ожидается 708 миллиардов рублей доходов консолидированного бюджета РТ за 2026-й",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718437"
+    ]
+   ],
+   "sum": "708 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d98044704",
+   "title": "Россиян призвали не вкладываться в покупку квартиры под сдачу",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/17/rossiyan-prizvali-ne-vkladyvatsya-v-pokupku-kvartiry-pod-sdachu/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,

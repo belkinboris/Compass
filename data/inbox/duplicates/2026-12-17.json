@@ -188,6 +188,48 @@
     "needs_review": true
    },
    "queued": "2026-12-17"
+  },
+  {
+   "key": "https://1prime.ru/20261217/moldaviya-876127867.html::g601b1573",
+   "candidate_id": "g601b1573",
+   "reason": "общие слова заголовка: 6",
+   "draft": {
+    "draft_id": "d82218311",
+    "title": "Молдавия за счет ЕС приобрела у Швеции ЗРК малой дальности",
+    "date": "2026-12-17",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261217/moldaviya-876127867.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-17",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261217/moldaviya-876127867.html"
+      ]
+     }
+    ],
+    "buyer_name": "Молдавия за счет ЕС",
+    "asset": "малой дальности",
+    "seller": "Швеции ЗРК",
+    "parsed_parties": {
+     "buyer": "Молдавия за счет ЕС",
+     "asset": "малой дальности",
+     "seller": "Швеции ЗРК"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-17"
   }
  ]
 }
