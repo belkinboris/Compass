@@ -80,10 +80,22 @@ def commit_and_push(message):
             return 1
         if git('push', 'origin', 'HEAD:main').returncode == 0:
             print('Запушено.')
+            mirror_after_push('забор')
             return 0
         time.sleep(2 ** (i + 1))
     print('push не прошел после четырех попыток — очередь останется локальной до следующего забора.')
     return 1
+
+
+def mirror_after_push(source):
+    """Шаг 7, этап 1: дослать запушенные рабочие файлы в копию на сайте.
+    Сбой копии не роняет прогон — только строка в выводе."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        print(workstate_mirror.after_push(source))
+    except Exception as e:                                   # noqa: BLE001
+        print('Копия на сервере: не сверена (%s).' % str(e)[:200])
 
 
 def rebasing():

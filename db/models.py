@@ -713,6 +713,25 @@ class ModerationDecision(Base):
     reply_message_id: Mapped[int | None] = mapped_column(nullable=True)
 
 
+class WorkState(Base):
+    """Копия рабочих файлов модерации в базе сайта (шаг 7 переезда, этап 1).
+
+    `pending.json` и `moderation_state.json` разрезаны на записи
+    (`workstate.py` в корне): одна строка — один ключ файла. Рутина после
+    пуша досылает изменившиеся строки (`pipeline/workstate_mirror.py`,
+    `/api/workstate/push`), сервер раз в час сверяет копию со своим снимком
+    main. На этапе 1 главный — файл в git; копия ничего не решает.
+    """
+    __tablename__ = "work_state"
+
+    store: Mapped[str] = mapped_column(String(32), primary_key=True)
+    kid: Mapped[str] = mapped_column(String(40), primary_key=True)   # sha1 пути
+    path: Mapped[str] = mapped_column(Text)                          # путь записи, JSON-массив
+    value: Mapped[str] = mapped_column(Text)                         # значение, канонический JSON
+    sha: Mapped[str] = mapped_column(String(16))
+    updated_at: Mapped[datetime] = mapped_column(DateTime, default=_now, onupdate=_now)
+
+
 class ClaudeMessage(Base):
     """Сообщение владельца или партнёра агенту Claude из темы «Клод» консоли.
 

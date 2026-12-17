@@ -55,9 +55,21 @@ def push_with_retry(tries=4):
         git('pull', '--rebase', '--autostash', 'origin', 'main')
         r = subprocess.run(['git', 'push', 'origin', 'HEAD:main'], cwd=ROOT, capture_output=True, text=True)
         if r.returncode == 0:
+            mirror_after_push('отправка карточки')
             return True
         time.sleep(2 ** (i + 1))
     return False
+
+
+def mirror_after_push(source):
+    """Шаг 7, этап 1: дослать запушенные рабочие файлы в копию на сайте.
+    Сбой копии не роняет прогон — только строка в выводе."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        print(workstate_mirror.after_push(source))
+    except Exception as e:                                   # noqa: BLE001
+        print('Копия на сервере: не сверена (%s).' % str(e)[:200])
 
 
 def card_state(card_id):

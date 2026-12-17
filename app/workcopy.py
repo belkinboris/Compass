@@ -1,0 +1,133 @@
+# -*- coding: utf-8 -*-
+"""Копия рабочих файлов модерации в базе сайта — шаг 7 переезда, этап 1.
+
+Рутина после пуша досылает сюда изменившиеся записи `pending.json` и
+`moderation_state.json` (`pipeline/workstate_mirror.py`). Здесь три адреса:
+
+- `GET  /api/workstate/digest` — отпечатки записей копии (рутина по ним
+  понимает, что дослать, не пересылая 2 МБ каждый раз);
+- `POST /api/workstate/push`  — записать и удалить записи одной транзакцией;
+- `GET  /api/workstate/check` — сверка копии со снимком main, который сайт
+  сам забирает из git (`data_refresh.py`), и сборка файла обратно из копии.
+
+Все три — по токену моста (`MODERATION_TOKEN`), чужому отвечают 404.
+Выключатель записи — `WORKSTATE_WRITE=0` в окружении сайта: push отвечает
+«выключено» и ничего не пишет (откат этапа 1). Слой: импортирует только
+core (docs/server_layout.md).
+"""
+import json
+import os
+from datetime import datetime, timezone
+
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import BaseModel
+
+import workstate
+from app.core import BASE_DIR, get_db, logger, _moderation_token_ok
+from db.models import AppSetting, WorkState
+
+router = APIRouter()
+
+MAX_ROWS = 40000
+
+
+def _write_enabled() -> bool:
+    return os.environ.get("WORKSTATE_WRITE", "1") != "0"
+
+
+def _guard(token: str, store: str) -> None:
+    if not _moderation_token_ok(token):
+        raise HTTPException(status_code=404)
+    if store not in workstate.STORES:
+        raise HTTPException(status_code=400, detail="неизвестное хранилище")
+
+
+def _meta(db, store: str) -> dict:
+    row = db.get(AppSetting, "workstate:%s" % store)
+    try:
+        return json.loads(row.value) if row else {}
+    except ValueError:
+        return {}
+
+
+def _rows(db, store: str):
+    return db.query(WorkState).filter(WorkState.store == store).all()
+
+
+@router.api_route("/api/workstate/digest", methods=["GET", "HEAD"])
+def workstate_digest(token: str = "", store: str = "", db=Depends(get_db)):
+    _guard(token, store)
+    rows = db.query(WorkState.kid, WorkState.sha).filter(WorkState.store == store).all()
+    return {"store": store, "digest": {k: s for k, s in rows}, "meta": _meta(db, store),
+            "write_enabled": _write_enabled()}
+
+
+class WorkStatePushIn(BaseModel):
+    token: str = ""
+    store: str = ""
+    upsert: dict = {}        # kid -> [path, value_json]
+    delete: list = []        # kid
+    commit: str = ""         # коммит main, с которого снята копия
+    source: str = ""         # какая рутина прислала
+
+
+@router.post("/api/workstate/push")
+def workstate_push(req: WorkStatePushIn, db=Depends(get_db)):
+    _guard(req.token, req.store)
+    if not _write_enabled():
+        return {"ok": False, "disabled": True}
+    if len(req.upsert) + len(req.delete) > MAX_ROWS:
+        raise HTTPException(status_code=413, detail="слишком много записей за раз")
+    try:
+        for k, pair in req.upsert.items():
+            path, text = pair
+            if not isinstance(path, list) or workstate.kid(path) != k or not isinstance(text, str):
+                raise HTTPException(status_code=400, detail="запись не сходится со своим ключом")
+            json.loads(text)
+        keys = list(req.upsert) + list(req.delete)
+        for i in range(0, len(keys), 500):
+            db.query(WorkState).filter(WorkState.store == req.store,
+                                       WorkState.kid.in_(keys[i:i + 500])).delete(synchronize_session=False)
+        now = datetime.now(timezone.utc).replace(tzinfo=None)
+        db.add_all([WorkState(store=req.store, kid=k, path=workstate.canon(path), value=text,
+                              sha=workstate.sha(text), updated_at=now)
+                    for k, (path, text) in req.upsert.items()])
+        meta = {"commit": req.commit[:40], "source": req.source[:60],
+                "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "upserted": len(req.upsert), "deleted": len(req.delete)}
+        row = db.get(AppSetting, "workstate:%s" % req.store)
+        if row:
+            row.value = json.dumps(meta, ensure_ascii=False)
+        else:
+            db.add(AppSetting(key="workstate:%s" % req.store, value=json.dumps(meta, ensure_ascii=False)))
+        db.commit()
+    except HTTPException:
+        db.rollback()
+        raise
+    except Exception as e:                                   # noqa: BLE001
+        db.rollback()
+        logger.error("workstate push %s: %s", req.store, e)
+        raise HTTPException(status_code=500, detail="запись не удалась, копия не тронута")
+    count = db.query(WorkState).filter(WorkState.store == req.store).count()
+    return {"ok": True, "rows": count, "meta": meta}
+
+
+@router.api_route("/api/workstate/check", methods=["GET", "HEAD"])
+def workstate_check(token: str = "", store: str = "", db=Depends(get_db)):
+    """Копия против снимка main на диске сайта: сколько записей расходится и
+    собирается ли из копии тот же файл. Снимок main сайт обновляет сам раз в
+    несколько минут, поэтому сразу после пуша расхождение бывает временным."""
+    _guard(token, store)
+    rows = _rows(db, store)
+    try:
+        disk = workstate.split(workstate.read_file(store, BASE_DIR))
+    except (OSError, ValueError) as e:
+        return {"store": store, "ok": False, "error": "снимок main не прочитан: %s" % e}
+    copy = {r.kid: (json.loads(r.path), r.value) for r in rows}
+    changed, extra = workstate.diff(workstate.digest(disk), {r.kid: r.sha for r in rows})
+    joined_equal = workstate.canon(workstate.join(copy.values())) == \
+        workstate.canon(workstate.join(disk.values()))
+    sample = [disk[k][0] for k in changed[:5]] + [copy[k][0] for k in extra[:5]]
+    return {"store": store, "ok": not changed and not extra and joined_equal,
+            "rows": len(rows), "disk_rows": len(disk), "differ": len(changed), "extra": len(extra),
+            "same_file": joined_equal, "sample": sample, "meta": _meta(db, store)}

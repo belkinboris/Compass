@@ -13304,11 +13304,11 @@
      "card_hash": "3f0c29f49279"
     },
     "price": {
-     "value_rub": 10130000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "c8a1ce978f00",
+     "value_rub": null,
+     "meaning": "foreign_currency",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "fc64fd250ba2",
      "disputed": [
       {
        "value_rub": 10130000000,
@@ -13335,66 +13335,84 @@
        "reader": "B"
       }
      ],
-     "quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC). Таврин совершил сделку через принадлежащую ему российскую компанию «Кисмет кэпитал груп». Продавцом выступил фонд « Эльбрус капитал ». Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
-     "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию. Данные условия сделки предполагают ее полную стоимость на уровне 147,3 млн долл.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value_rub": 10130000000,
-       "meaning": "disclosed",
+       "value_rub": null,
+       "meaning": "foreign_currency",
        "attribution": "filing",
        "event": "closing",
        "scope": "package",
        "terms": "fixed",
-       "quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC). Таврин совершил сделку через принадлежащую ему российскую компанию «Кисмет кэпитал груп». Продавцом выступил фонд « Эльбрус капитал ». Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
-       "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию. Данные условия сделки предполагают ее полную стоимость на уровне 147,3 млн долл.",
+       "attribution_quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "value_rub": null,
-       "meaning": "undisclosed",
-       "attribution": "unknown",
-       "event": "announcement",
+       "meaning": "foreign_currency",
+       "attribution": "filing",
+       "event": "closing",
        "scope": "package",
-       "terms": "unknown",
-       "quote": "Затем HeadHunter сообщил, что Kismet стала владельцем 22,68% рекрутингового сервиса. Продавцом доли выступила Highworld Investments Limited, связанная с Elbrus Capital, финансовые условия сделки не раскрываются.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "terms": "fixed",
+       "quote": "Сумма сделки составила $147 млн (10,13 млрд руб. по курсу ЦБ на 26 января 2023 г.), одна акция HeadHunter была оценена в $12,83.",
+       "attribution_quote": "Об этом говорится в сообщении на сайте Американской комиссии по ценным бумагам (SEC).",
+       "source": "https://www.cnews.ru/news/top/2023-01-26_eks-glava_megafona_kupil",
        "quote_checked": true,
        "reader": "B"
       }
      ],
      "stale_from": "disputed",
-     "any_rub": 10130000000.0
-    },
-    "date": {
-     "value": "2023-01-11",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "570d1193a047",
+     "any_rub": 10355219460,
      "meaning_variants": [
-      "announcement",
+      "foreign_currency"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "closing",
+     "event_variants": [
       "closing"
      ],
-     "quote": "11.01.2023 в 14:23 Kismet Capital Group Ивана Таврина стала владельцем более 20% в HeadHunter (обновлено) Это второй крупный интернет-актив, вошедший в портфель KCG 1 UPD. Инвестиционная компания Highworld Investments Limited, связанная с Elbrus Capital, завершила сделку по продаже 22,68% акций HeadHunter группе Kismet.",
-     "source": "https://www.sostav.ru/publication/kismet-capital-group-58523.html",
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки",
+     "scope_basis": "verified"
+    },
+    "date": {
+     "value": "2023-01-10",
+     "meaning": "closing",
+     "basis": "verified",
+     "card_hash": "4de7a97d546f",
+     "meaning_variants": [
+      "closing"
+     ],
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value": "2023-01-11",
+       "value": "2023-01-10",
        "meaning": "closing",
-       "quote": "11.01.2023 в 14:23 Kismet Capital Group Ивана Таврина стала владельцем более 20% в HeadHunter (обновлено) Это второй крупный интернет-актив, вошедший в портфель KCG 1 UPD. Инвестиционная компания Highworld Investments Limited, связанная с Elbrus Capital, завершила сделку по продаже 22,68% акций HeadHunter группе Kismet.",
-       "source": "https://www.sostav.ru/publication/kismet-capital-group-58523.html",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2023-01-11",
-       "meaning": "announcement",
-       "quote": "Москва. 11 января. INTERFAX.RU - Kismet Capital Group Ивана Таврина стала владельцем более 20% рекрутингового сервиса HeadHunter , сообщил РБК со ссылкой на собственные источники.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "value": "2023-01-10",
+       "meaning": "closing",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "B"
       }
@@ -13411,25 +13429,25 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "При этом сделка не изменяет положение локальных инвесторов.",
-     "source": "https://www.interfax.ru/digital/880290",
+     "control_change_basis": "verified",
+     "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+     "source": "https://smart-lab.ru/blog/news/873329.php",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-16",
      "readings": [
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "При этом сделка не изменяет положение локальных инвесторов.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "quote": "10 января KCG через свои аффилированные структуры приобрел 11,48 млн акций компании (22,68% капитала) по цене 12,83 долл. за акцию.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "При этом сделка не изменяет положение локальных инвесторов. \"Мы остаемся публичной компанией с листингом в том числе на Московской бирже и рассматриваем возможности для увеличения локальной ликвидности, а также разблокировке позиций инвесторов на СПБ бирже\", - добавил представитель рекрутингового сервиса.",
-       "source": "https://www.interfax.ru/digital/880290",
+       "quote": "Kismet Capital Group LLC (KCG), который на 99,99% принадлежит Ивану Таврину, раскрыл детали недавней сделки по приобретению крупного миноритарного пакета акций HeadHunter.",
+       "source": "https://smart-lab.ru/blog/news/873329.php",
        "quote_checked": true,
        "reader": "B"
       }
@@ -13456,8 +13474,8 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -70797,10 +70815,10 @@
   },
   {
    "id": "g1b5e8ab8",
-   "date": "2025-10-01",
+   "date": "2025",
    "title": "RBI не продал долю в российском Райффайзенбанке",
    "buyer": null,
-   "target": null,
+   "target": "g39cb6128",
    "ind": "Банки",
    "type": "M&A",
    "kind": "acquisition",
@@ -70888,10 +70906,10 @@
      "any_rub": null
     },
     "date": {
-     "value": "2025-10-01",
+     "value": "2025",
      "meaning": "unknown",
      "basis": "rule",
-     "card_hash": "9d53e1547b45"
+     "card_hash": "c35a9eb6bcb8"
     },
     "nature": {
      "control_change": true,
@@ -70904,14 +70922,14 @@
      "card_hash": "896bbc163dd9"
     },
     "target": {
-     "company_id": null,
+     "company_id": "g39cb6128",
      "inn": null,
      "confirmed": false,
      "bank": false,
      "lot": false,
-     "basis": "unknown",
+     "basis": "rule",
      "perimeter": "unknown",
-     "card_hash": "493dbc68fa9b"
+     "card_hash": "8bd0d5a50fb1"
     },
     "admitted": {
      "count": true,
@@ -70955,12 +70973,25 @@
      "url": "https://www.dailysabah.com/business/economy/raiffeisen-fails-in-new-attempt-to-sell-stake-in-russia-sources/amp",
      "by": "reread_deferred_m106bb",
      "date": "2026-11-13"
+    },
+    {
+     "field": "date",
+     "new": "2025",
+     "quote": "by Reuters Oct 01, 2025 10:34 am Raiffeisen Bank International (RBI) has reportedly failed in another attempt to sell a stake in its Russian business, two people familiar with the situation said on Wednesday",
+     "url": "https://www.dailysabah.com/business/economy/raiffeisen-fails-in-new-attempt-to-sell-stake-in-russia-sources/amp",
+     "by": "вычитка d1217a",
+     "date": "2026-12-17"
     }
    ],
    "asset": "АО «Райффайзенбанк»",
-   "reread": "2026-11-13",
-   "reread_hash": "b5d2d072f814.3ba1d5",
-   "reread_note": "статьи: 3"
+   "reread": "2026-12-17",
+   "reread_hash": "f3231a1c8cae.1bf171",
+   "reread_note": "статьи: 2",
+   "accepted_notes": {
+    "no_profile": {
+     "buyer": "Покупатель не назван: Reuters (перепечатка Daily Sabah, 01.10.2025) пишет, что RBI искал местного покупателя, и прямо говорит, что не смог установить, с какими потенциальными покупателями шли переговоры («Reuters could not establish which officials and potential buyers the RBI has talked to»); Интерфакс 30.01.2026 покупателя тоже не называет. Попытка сорвалась — покупателя нет."
+    }
+   }
   },
   {
    "id": "gcfae418d",
@@ -212276,12 +212307,16 @@
    "accepted_notes": {
     "no_inn": {
      "target": "Профиль — российские активы Mercedes-Benz (завод, дистрибутор, банк, лизинг), а не одно общество. Прежний ИНН 9701245358 — ООО «Мерседес-Бенц Рус» 2023 года (100% у Николая Рябушко), не дистрибутор и не концерн; ИНН верного юрлица в двух независимых источниках не найден (вычитка 9 ноября 2026)."
+    },
+    "checked": {
+     "registry_owners": "История участников ЕГРЮЛ по API-ФНС (pipeline/fns_owners.py) проверена 17 декабря 2026 года (вычитка d1217a): бывшие общества Mercedes-Benz переименованы в «МБ Рус»: ООО «МБ Рус Капитал» (ИНН 7714951614) — 2023-04-18 «Мерседес-Бенц Мобилити АГ» 99,99% → АО «Автодом» 100%; ООО «МБ Рус Банк» (ИНН 7750004190) — 2023-04-21 Mercedes-Benz Group AG 100% → АО «Автодом» 100%. Дата 18 апреля в «Как устроена сделка» (Интерфакс по ЕГРЮЛ) подтверждена. Noerr называет днем закрытия всей сделки 24 апреля, «Автодом» объявил о нем 25 апреля — дата карточки не тронута (docs/card_status_dates.md, «Источники называют разные даты»)."
     }
    },
-   "reread": "2026-11-09",
-   "reread_hash": "067deff1b2e9.ec309e",
+   "reread": "2026-12-17",
+   "reread_hash": "4b9e6ccdbc77.3a2df9",
    "reread_note": "статьи: 7",
-   "post_subject": "Доли и акции пяти компаний, в том числе АО «Мерседес-Бенц Рус» и ООО «Мерседес-Бенц Банк Рус»"
+   "post_subject": "Доли и акции пяти компаний, в том числе АО «Мерседес-Бенц Рус» и ООО «Мерседес-Бенц Банк Рус»",
+   "seller_id": "g1eafcea0"
   },
   {
    "id": "technored",
@@ -227776,11 +227811,11 @@
      "card_hash": "1edfb64c19c2"
     },
     "price": {
-     "value_rub": 10000000000.0,
-     "meaning": "disclosed",
+     "value_rub": null,
+     "meaning": "undisclosed",
      "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "655c36402a0c",
+     "basis": "verified",
+     "card_hash": "c22efc030a0d",
      "disputed": [
       {
        "value_rub": 10000000000,
@@ -227809,67 +227844,86 @@
        "reader": "B"
       }
      ],
-     "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер",
-     "source": "https://www.interfax.ru/business/903649",
+     "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+     "source": "https://investfunds.ru/news/166107/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value_rub": 10000000000,
-       "meaning": "disclosed",
-       "attribution": "parties",
-       "event": "announcement",
+       "value_rub": null,
+       "meaning": "undisclosed",
+       "attribution": "unknown",
+       "event": "closing",
        "scope": "unknown",
        "terms": "unknown",
-       "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер",
-       "attribution_quote": "сообщил девелопер",
-       "source": "https://www.interfax.ru/business/903649",
+       "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+       "attribution_quote": null,
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value_rub": 10000000000,
-       "meaning": "not_a_price",
-       "attribution": "parties",
-       "event": "announcement",
+       "value_rub": null,
+       "meaning": "undisclosed",
+       "attribution": "unknown",
+       "event": "closing",
        "scope": "unknown",
        "terms": "unknown",
-       "quote": "Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года",
-       "attribution_quote": "Совет директоров \"Самолета\" принял решение",
-       "source": "https://www.interfax.ru/business/903649",
+       "quote": "В сентябре компания сообщила, что более 31% этой программы было выполнено, однако объемы выкупа по итогам года не раскрыты.",
+       "attribution_quote": null,
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "B"
       }
      ],
-     "any_rub": 10000000000.0,
-     "stale_from": "disputed"
+     "any_rub": null,
+     "stale_from": "disputed",
+     "meaning_variants": [
+      "undisclosed"
+     ],
+     "attribution": "unknown",
+     "attribution_variants": [
+      "unknown"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "unknown",
+     "terms_variants": [
+      "unknown"
+     ],
+     "scope_basis": "unknown",
+     "scope_variants": [
+      "unknown"
+     ]
     },
     "date": {
-     "value": "2023-05-29",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "c0eb13cf60c2",
+     "value": "2023-12-31",
+     "meaning": "closing",
+     "basis": "verified",
+     "card_hash": "b8dd344544e0",
      "meaning_variants": [
-      "announcement"
+      "closing"
      ],
-     "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолет\"",
-     "source": "https://www.interfax.ru/business/903649",
+     "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+     "source": "https://investfunds.ru/news/166107/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
-       "value": "2023-05-29",
-       "meaning": "announcement",
-       "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолет\"",
-       "source": "https://www.interfax.ru/business/903649",
+       "value": "2023-12-31",
+       "meaning": "closing",
+       "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2023-05-29",
-       "meaning": "announcement",
-       "quote": "Москва. 29 мая. INTERFAX.RU - Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций",
-       "source": "https://www.interfax.ru/business/903649",
+       "value": "2023-12-31",
+       "meaning": "closing",
+       "quote": "считать текущую программу обратного выкупа акций завершенной с 31 декабря 2023 года",
+       "source": "https://investfunds.ru/news/166107/",
        "quote_checked": true,
        "reader": "B"
       }
@@ -227886,16 +227940,16 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей",
+     "control_change_basis": "verified",
+     "quote": "овет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
      "source": "https://www.interfax.ru/business/903649",
      "verified_by": "model×2",
-     "verified_at": "2026-11-20",
+     "verified_at": "2026-12-16",
      "readings": [
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей",
+       "quote": "овет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
        "source": "https://www.interfax.ru/business/903649",
        "quote_checked": true,
        "reader": "A"
@@ -227903,7 +227957,7 @@
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "Выкуп будет осуществляться дочерней компанией группы, приобретенные акции в дальнейшем будут использованы в общекорпоративных целях.",
+       "quote": "INTERFAX.RU - Совет директоров \"Самолета\" принял решение поручить менеджменту компании осуществить выкуп собственных акций на рынке в размере до 10 млрд рублей до конца 2023 года, сообщил девелопер.",
        "source": "https://www.interfax.ru/business/903649",
        "quote_checked": true,
        "reader": "B"
@@ -227926,15 +227980,15 @@
      "purchase_sums": false,
      "top_purchases": false,
      "multiple_text": false,
-     "all_sums": true
+     "all_sums": false
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "not_control_change",
-     "all_sums": "ok"
+     "all_sums": "price_not_disclosed"
     }
    },
    "followup_researched": "2026-09-11",
@@ -228034,7 +228088,7 @@
    "reread": "2026-11-22",
    "reread_hash": "57a51ede01ce.fa0626",
    "reread_note": "статьи: 4",
-   "date_basis": "announcement",
+   "date_basis": "closing",
    "retracted": {
     "sum": [
      "10 млрд ₽"
@@ -343231,18 +343285,92 @@
      "card_hash": "f4d391172524"
     },
     "price": {
-     "value_rub": 9300000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
-     "card_hash": "d08911c94965",
-     "any_rub": null
+     "value_rub": null,
+     "meaning": "estimate",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "7b44f0752799",
+     "any_rub": null,
+     "meaning_variants": [
+      "estimate"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "unknown",
+     "terms_variants": [
+      "unknown"
+     ],
+     "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов.",
+     "scope_basis": "verified",
+     "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+     "source": "https://www.kommersant.ru/doc/9145350",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value_rub": 9300000000,
+       "meaning": "estimate",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+       "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов.",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 9300000000,
+       "meaning": "estimate",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "На первом этапе, по словам Дениса Степанова, предусмотрена продажа пяти объектов общей стоимостью примерно 9,3 млрд руб. с учетом НДС.",
+       "attribution_quote": "заявил основатель PARUS Asset Managemen Денис Степанов",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-11-29",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "31497bd03a11"
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "9a419b82936c",
+     "meaning_variants": [
+      "announcement"
+     ],
+     "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44 На рынке коммерческой недвижимости готовится дебютная сделка",
+     "source": "https://www.kommersant.ru/doc/9145350",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value": "2026-11-29",
+       "meaning": "announcement",
+       "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44 На рынке коммерческой недвижимости готовится дебютная сделка",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-11-29",
+       "meaning": "announcement",
+       "quote": "К продаже готовятся пять районных центров сети «Место встречи» 29.11.2026, 18:44",
+       "source": "https://www.kommersant.ru/doc/9145350",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -343252,7 +343380,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "6558175a595e"
+     "card_hash": "6558175a595e",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+     "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+       "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Управляющая компания «Современные фонды недвижимости» (СФН) может приобрести пять районных центров сети «Место встречи» у фонда под управлением УК «Парус управление активами».",
+       "source": "https://retailer.ru/parus-prodast-pjat-torgovyh-centrov/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -343275,18 +343427,23 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "no_target",
      "all_sums": "talks"
     }
    },
-   "weekly_researched": "2026-12-07"
+   "weekly_researched": "2026-12-07",
+   "sum_basis": "estimate",
+   "date_basis": "announcement",
+   "reread": "2026-12-17",
+   "reread_hash": "040e9b576b9a.d705f2",
+   "reread_note": "статьи: 3"
   },
   {
    "id": "g1c67696d",
    "date": "2025-02-17",
-   "title": "«ПромИнвест» купил четверть Ключевского завода ферросплавов",
+   "title": "«ПромИнвест» купил пакет акций Ключевского завода ферросплавов",
    "ind": "ГМК и добыча",
    "type": "M&A",
    "status": "Закрыта",
@@ -343328,12 +343485,12 @@
     "target_fin": "За 2025 год по РСБУ выручка завода упала в 2,8 раза, до 1,94 млрд ₽, а чистый убыток вырос втрое, до 1,65 млрд ₽.",
     "fin": "—",
     "rationale": "—",
-    "context": "«Ключевский завод ферросплавов» работает в поселке Двуреченск Свердловской области, выпускает ферросплавы, лигатуры и легирующие добавки. На сайте завода эта продукция названа стратегически важной для металлургии. По данным прокуратуры, на заводе 682 работника. Генеральный директор завода по ЕГРЮЛ — Сергей Гильварг, председатель правления АО «УК Мидюрал».\n\nДо сделки, по раскрытию 2021–2022 годов, 75,02% акций завода принадлежало Midural Industrial Group Limited, 16,53% — Midural Holding Limited, 2,91% — лично Сергею Гильваргу, он же был конечным бенефициаром. Михаил Евлоев акциями завода напрямую не владеет: его интерес опосредован через кипрскую Midural Holding Limited, 49% которой он купил в 2023 году. Сейчас Евлоев находится в федеральном розыске по делу о мошенничестве.\n\nВ декабре 2025 года, после вмешательства правительства области, заводу стало помогать с закупкой сырья и управлением одно из государственных предприятий, а власти прорабатывали передачу завода новому инвестору. 1 декабря 2026 года губернатор Свердловской области Денис Паслер заявил на прямой линии, что государство взяло завод под контроль; механизм, держателя акций и долю он не назвал.",
+    "context": "«Ключевский завод ферросплавов» работает в поселке Двуреченск Свердловской области, выпускает ферросплавы, лигатуры и легирующие добавки. На сайте завода эта продукция названа стратегически важной для металлургии. По данным прокуратуры, на заводе 682 работника. Генеральный директор завода по ЕГРЮЛ — Сергей Гильварг, председатель правления АО «УК Мидюрал».\n\nДо сделки, по раскрытию 2021–2022 годов, 75,02% акций завода принадлежало Midural Industrial Group Limited, 16,53% — Midural Holding Limited, 2,91% — лично Сергею Гильваргу, он же был конечным бенефициаром. Михаил Евлоев акциями завода напрямую не владеет: его интерес опосредован через кипрскую Midural Holding Limited, 49% которой он купил в 2023 году. Сейчас Евлоев находится в федеральном розыске по делу о мошенничестве.\n\nВ декабре 2025 года, после вмешательства правительства области, заводу стало помогать с закупкой сырья и управлением одно из государственных предприятий, а власти прорабатывали передачу завода новому инвестору. 1 декабря 2026 года губернатор Свердловской области Денис Паслер заявил на прямой линии, что государство взяло завод под контроль; механизм, держателя акций и долю он не назвал.\n\nПродолжение рассмотрения иска о пакете 50,02% акций было назначено на 16 декабря 2026 года.",
     "finadv": "—",
     "fin_context": "Долг по зарплате, копившийся с октября 2025 года, был погашен после вмешательства прокуратуры и областных властей. В 2026 году деньги опять стали приходить с опозданием: зарплата запаздывала с сентября, и в ноябре часть работников на время прекратила работу. Губернатор Свердловской области Денис Паслер 1 декабря 2026 года сказал, что 70% долга по зарплате погашено, а остальное могут выплатить на той же неделе.\n\nТранспортная компания «С.А.В. ТРАНС» подала заявление о банкротстве завода из-за 14,5 млн ₽. О банкротстве АО «УК Мидюрал», связанного с Сергеем Гильваргом, 25 ноября 2026 года заявила налоговая инспекция."
    },
    "law": {
-    "struct": "Договор купли-продажи акций завода датирован 13 февраля 2025 года. В депозитарий «НК Банк» 91,48 млн акций поступили от ВТБ 17 февраля 2025 года, получателем бумаг в итоге значится «Техноимпульс Инвест» — позднее это общество стало называться АО «ПромИнвест». Всего у завода 365,9 млн акций, так что к АО «ПромИнвест» перешла четверть капитала — только часть спорного пакета 50,02%. Кому перешли остальные акции пакета, источники не называют. Продавцом по договору они прямо никого не называют и не поясняют, почему акции переводил ВТБ; известно, что спорный пакет раньше принадлежал Midural Industrial Group Limited. Весь пакет, по материалам арбитражного дела, был отчужден через счета номинального держателя НКО АО «НРД».\n\nГлавным новым владельцем завода называют структуры, связанные с «Технодинамикой» и «Ростехом». Как АО «ПромИнвест» связано с ними, источники не раскрывают.\n\nСделки, по которым 50,02% акций завода ушли новым владельцам, оспорены в Арбитражном суде Свердловской области. Истцы — кипрская Midural Holding Limited и Михаил Евлоев, они добиваются возврата пакета Midural Industrial Group Limited. Отвечают по иску участники сделок, среди них ВТБ и АО «ПромИнвест»; в деле участвует прокуратура Свердловской области. Истцы просили сделать участником процесса и АО «Технодинамика» из «Ростеха». Суд на это не пошел: бумаг о том, что к этой компании перешел другой пакет акций завода, ему не показали. Рассмотрение продолжится 16 декабря 2026 года.",
+    "struct": "Договор купли-продажи акций завода датирован 13 февраля 2025 года. В депозитарий «НК Банк» 91,48 млн акций поступили от ВТБ 17 февраля 2025 года, получателем бумаг в итоге значится «Техноимпульс Инвест» — позднее это общество стало называться АО «ПромИнвест». Всего у завода 365,9 млн акций, так что к АО «ПромИнвест» перешла четверть капитала — только часть спорного пакета 50,02%. Кому перешли остальные акции пакета, источники не называют. Продавцом по договору они прямо никого не называют и не поясняют, почему акции переводил ВТБ; известно, что спорный пакет раньше принадлежал Midural Industrial Group Limited. Весь пакет, по материалам арбитражного дела, был отчужден через счета номинального держателя НКО АО «НРД».\n\nГлавным новым владельцем завода называют структуры, связанные с «Технодинамикой» и «Ростехом». Как АО «ПромИнвест» связано с ними, источники не раскрывают.\n\nСделки, по которым 50,02% акций завода ушли новым владельцам, оспорены в Арбитражном суде Свердловской области. Истцы — кипрская Midural Holding Limited и Михаил Евлоев, они добиваются возврата пакета Midural Industrial Group Limited. Отвечают по иску участники сделок, среди них ВТБ и АО «ПромИнвест»; в деле участвует прокуратура Свердловской области. Истцы просили сделать участником процесса и АО «Технодинамика» из «Ростеха». Суд на это не пошел: бумаг о том, что к этой компании перешел другой пакет акций завода, ему не показали.",
     "appr": "—",
     "adv": [],
     "terms": "Акции после перехода были заложены в пользу ВТБ. Этот залог истцы оспаривают в том же деле."
@@ -343368,15 +343525,21 @@
     "eco.target_fin": [],
     "eco.fin_context": [],
     "eco.context": [
-     "b82938bbb6e8"
+     "b82938bbb6e8",
+     "3f30cd1cb028"
     ],
-    "law.struct": [],
+    "law.struct": [
+     "b0b409b81740"
+    ],
     "law.appr": [
      "dcac4ec37901"
     ],
     "law.terms": [],
     "extra": [],
-    "eco.share": []
+    "eco.share": [],
+    "title": [
+     "4203d2fa3f17"
+    ]
    },
    "reviewed": "2026-12-01",
    "deep_researched": "2026-12-01",
@@ -343472,7 +343635,20 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "weekly_researched": "2026-12-09"
+   "weekly_researched": "2026-12-09",
+   "fact_log": [
+    {
+     "field": "title",
+     "new": "«ПромИнвест» купил пакет акций Ключевского завода ферросплавов",
+     "quote": "17 февраля ВТБ перевел 91,48 млн акций КЗФ в депозитарий \"НК Банк\". Конечным получателем указан \"Техноимпульс Инвест\" , позднее переименованный в АО \"ПромИнвест\"",
+     "url": "https://www.nakanune.ru/articles/125323/",
+     "by": "вычитка d1217b",
+     "date": "2026-12-17"
+    }
+   ],
+   "reread": "2026-12-17",
+   "reread_hash": "e43f8396417c.e15d9d",
+   "reread_note": "статьи: 7"
   },
   {
    "id": "g2102fa4a",
@@ -343653,7 +343829,10 @@
     }
    },
    "no_post": true,
-   "weekly_researched": "2026-12-09"
+   "weekly_researched": "2026-12-09",
+   "reread": "2026-12-17",
+   "reread_hash": "0da229135d6a.14d354",
+   "reread_note": "статьи: 2"
   },
   {
    "id": "gde630f71",
@@ -343678,6 +343857,10 @@
     [
      "Сайт «Уберемонта»",
      "https://uberemont.ru/"
+    ],
+    [
+     "Saby.ru",
+     "https://saby.ru/profile/9717136509"
     ]
    ],
    "from_ingest": true,
@@ -343827,7 +344010,10 @@
     }
    },
    "no_post": true,
-   "weekly_researched": "2026-12-09"
+   "weekly_researched": "2026-12-09",
+   "reread": "2026-12-17",
+   "reread_hash": "7b50ec030264.a3cf03",
+   "reread_note": "статьи: 5"
   },
   {
    "id": "g93f4b1e9",
@@ -344022,7 +344208,10 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "weekly_researched": "2026-12-11"
+   "weekly_researched": "2026-12-11",
+   "reread": "2026-12-17",
+   "reread_hash": "cdb69a51c579.42b531",
+   "reread_note": "статьи: 3"
   },
   {
    "id": "g5ca943ae",
@@ -344236,7 +344425,10 @@
     }
    },
    "no_post": true,
-   "weekly_researched": "2026-12-11"
+   "weekly_researched": "2026-12-11",
+   "reread": "2026-12-17",
+   "reread_hash": "c205b430b7ba.2bb120",
+   "reread_note": "статьи: 4"
   },
   {
    "id": "g27b7743b",
@@ -344269,7 +344461,7 @@
    ],
    "from_ingest": true,
    "eco": {
-    "sum": "500 млн ₽ (по оценке)",
+    "sum": "До 500 млн ₽ (по оценке)",
     "share": "100% долей в ООО «Линк Фэшн» (бывшее «Хьюго Босс Рус»)",
     "val": "Цена сделки не раскрывалась. Ольга Сумишевская (One Story) и Михаил Бурмистров («Infoline-аналитика») оценивают ее не выше 500 млн ₽.",
     "target_fin": "Выручка «Линк Фэшн» за 2025 год по РСБУ выросла на 74%, до 6,4 млрд ₽, чистый убыток увеличился на 9%, до 483 млн ₽. Валовая рентабельность снизилась с 35,9% в 2024 году до 26,6% в 2025 году.\n\nЗаемные средства компании к концу 2025 года достигли 3,33 млрд ₽, основной кредитор — Сбербанк. Кредиты взяты под 20–21,5% годовых. В отчетности компания признала существенную неопределенность в непрерывности деятельности.",
@@ -344363,7 +344555,13 @@
     "extra": [
      "285fd2bfb3c4"
     ],
-    "asset": []
+    "asset": [],
+    "sum": [
+     "cd8275d8e651"
+    ],
+    "eco.sum": [
+     "cd8275d8e651"
+    ]
    },
    "extra": "—",
    "deep_researched": "2026-12-04",
@@ -344386,7 +344584,7 @@
    },
    "accepted": "2026-12-04",
    "accepted_hash": "e0372624c3d9.bc1f26",
-   "sum": "500 млн ₽ (по оценке)",
+   "sum": "До 500 млн ₽ (по оценке)",
    "sum_basis": "estimate",
    "second_read": "2026-12-04",
    "second_read_hash": "e0372624c3d9.bc1f26",
@@ -344408,7 +344606,7 @@
      "meaning": "estimate",
      "scope": "unknown",
      "basis": "rule",
-     "card_hash": "e22a34eab86b",
+     "card_hash": "c09939871842",
      "any_rub": 500000000.0
     },
     "date": {
@@ -344454,12 +344652,33 @@
      "all_sums": "ok"
     }
    },
-   "weekly_researched": "2026-12-11"
+   "weekly_researched": "2026-12-11",
+   "fact_log": [
+    {
+     "field": "sum",
+     "new": "До 500 млн ₽ (по оценке)",
+     "quote": "Партнер One Story Ольга Сумишевская и генеральный директор «Infoline-аналитики» Михаил Бурмистров считают, что она могла составить до 500 млн рублей.",
+     "url": "https://iz.ru/2212909/denis-kuznetcov/stokmann-prodal-byvshie-magaziny-hugo-boss-v-rossii",
+     "by": "вычитка d1217b",
+     "date": "2026-12-17"
+    },
+    {
+     "field": "eco.sum",
+     "new": "До 500 млн ₽ (по оценке)",
+     "quote": "Партнер One Story Ольга Сумишевская и генеральный директор «Infoline-аналитики» Михаил Бурмистров считают, что она могла составить до 500 млн рублей.",
+     "url": "https://iz.ru/2212909/denis-kuznetcov/stokmann-prodal-byvshie-magaziny-hugo-boss-v-rossii",
+     "by": "вычитка d1217b",
+     "date": "2026-12-17"
+    }
+   ],
+   "reread": "2026-12-17",
+   "reread_hash": "e6c75c90bdcf.bc1f26",
+   "reread_note": "статьи: 5"
   },
   {
    "id": "g2193455a",
    "date": "2026-11-26",
-   "title": "«ПНК-Урал» купила у РЖД 25% акций ПНК",
+   "title": "«ПНК-Урал» купил у РЖД 25% акций ПНК",
    "ind": "ГМК и добыча",
    "type": "M&A",
    "status": "Закрыта",
@@ -344567,6 +344786,9 @@
     ],
     "extra": [
      "7ffc7d7c2ebe"
+    ],
+    "title": [
+     "75dda4259f8f"
     ]
    },
    "extra": "Сначала РЖД собирались продать пакет на электронном аукционе 4 декабря со стартовой ценой 1,9 млрд ₽. Итоги рассмотрения заявок ожидались 3 декабря, но на площадке торгов лот отмечен как отмененный: акционер воспользовался преимущественным правом раньше.",
@@ -344647,7 +344869,20 @@
     }
    },
    "weekly_researched": "2026-12-12",
-   "no_post": true
+   "no_post": true,
+   "fact_log": [
+    {
+     "field": "title",
+     "new": "«ПНК-Урал» купил у РЖД 25% акций ПНК",
+     "quote": "\"Аукцион проводился с соблюдением преимущественного права ООО \"ПНК-Урал\" - акционера АО \"ПНК\" - на приобретение акций компаний. 20 ноября акционер этим правом воспользовался, а 26 ноября сделка была закрыта: акции оплачены и перешли новому владельцу\"",
+     "url": "https://1prime.ru/20261203/rzhd-875754845.html",
+     "by": "вычитка d1217b",
+     "date": "2026-12-17"
+    }
+   ],
+   "reread": "2026-12-17",
+   "reread_hash": "250b864ff3c6.3bc09b",
+   "reread_note": "статьи: 3"
   },
   {
    "id": "gbdbb72e9",
@@ -344747,9 +344982,11 @@
     "eco.fin_context": [],
     "eco.context": [],
     "law.struct": [],
-    "extra": []
+    "extra": [
+     "4364d7faaae4"
+    ]
    },
-   "extra": "«Промышленные сооружения», которым с октября 2026 года принадлежит «Леста», теперь владеют и компанией, которой «Леста» была передана в управление. В единственной публикации о сделке покупатель назван «Промышленные активы» и «Промышленные технологии», а купленная компания в одном месте — «Айти Групп»; в ЕГРЮЛ это АО «Промышленные сооружения» и АО «Айти Технологии».",
+   "extra": "«Промышленные сооружения», которым с октября 2026 года принадлежит «Леста», теперь владеют и компанией, которой «Леста» была передана в управление.",
    "deep_researched": "2026-12-04",
    "target": "g7a969c1f",
    "buyer": "g5303268b",
@@ -344761,7 +344998,8 @@
     "checked": {
      "registry_owners": "история участников ЕГРЮЛ (API-ФНС, fns_owners.py, ИНН 9719080611): 01.07.2025 — учредитель Коротоножкин А. В.; 26.08.2025 — акционер в реестре не показан (по «Коммерсанту» со ссылкой на ЕГРЮЛ, с этого дня 100% у Росимущества); 02.12.2026 — АО «Промышленные сооружения» (ИНН 9727091649), единственный акционер. Других записей нет, поэтому продавец — Росимущество; так и сказано в «Как устроена сделка»",
      "date_not_in_source": "2 декабря 2026 — день записи в ЕГРЮЛ (его же называет Фонтанка), date_basis registry; статья вышла 4 декабря",
-     "seller_known": "продавца статья о сделке не называет; Росимущество взято по записям реестра и сообщению «Коммерсанта» от 28.08.2025, оговорка стоит в law.struct"
+     "seller_known": "продавца статья о сделке не называет; Росимущество взято по записям реестра и сообщению «Коммерсанта» от 28.08.2025, оговорка стоит в law.struct",
+     "source_names": "Вычитка d1217b, 17 декабря 2026 года: в тексте Фонтанки (fontanka.ru/2026/12/04/76812333) покупатель теперь назван «Промышленные сооружения», «Айти Групп» осталось в одном месте; по ЕГРЮЛ (API-ФНС) — АО «Промышленные сооружения» (ИНН 9727091649) и АО «Айти Технологии» (ИНН 9719080611), запись 02.12.2026. Предложение extra о путанице названий снято."
     },
     "notes": "О самой декабрьской сделке пишет одна Фонтанка, и она путает названия: покупатель там «Промышленные активы» и «Промышленные технологии», предмет в одном месте «Айти Групп». Стороны и дата сверены с ЕГРЮЛ (API-ФНС); расхождение объяснено в extra. ЗПИФ «Промышленные активы» (gf1c36db8) — другая компания, не привязан. Мотива сделки в источниках нет — «Зачем» пустое. Цена, консультанты и согласование ФАС не найдены: 4 веб-поиска о сделке, поиск консультантов и оценки, поиск и лента ФАС, сообщения сторон и Росимущества, выписка ЕГРЮЛ. Три факта о покупателе (гендиректор с 15.10.2026, основной вид деятельности, отчетность за 2025 год: выручки нет, убыток 15 тыс. руб.) при сборке взяты из издания, ссылка на которое не ставится (theins.ru); все три сверены с ЕГРЮЛ и ГИР БО по ИНН 9727091649 и совпали. Событие «Сделка завершена» в events датировано 04.12.2026 (день публикации), дата карточки — 02.12.2026 (реестр). Не стороны сделки — юрлица из текстов источников, которые не стороны этой сделки: ООО «Леста», ООО «Леста Геймс Эдженси», ООО «Леста Геймс Москва» — студия, проданная тому же покупателю в октябре 2026 года (карточка gd09e0945); АО «Промышленные технологии» и АО «Айти Групп» — ошибочные названия покупателя и предмета в статье Фонтанки (по ЕГРЮЛ — АО «Промышленные сооружения» и АО «Айти Технологии»); АО «Общество устойчивого роста» и АО «Игровые Инвестиции» — другие компании гендиректора покупателя Захара Кислых; АО «Инновационный научно-производственный центр текстильной и легкой промышленности» — место работы учредителя Коротоножкина; ООО «Инди Го Старт» — фонд эксперта, которого цитирует ComNews; «Группа Астра», «Астра Инвестиции», «Медицина», «Датахаус» — из ленты новостей на странице ComNews, к сделке не относятся."
    },
@@ -344829,7 +345067,10 @@
      "all_sums": "price_not_disclosed"
     }
    },
-   "weekly_researched": "2026-12-12"
+   "weekly_researched": "2026-12-12",
+   "reread": "2026-12-17",
+   "reread_hash": "fc0b3b31e726.8c100a",
+   "reread_note": "статьи: 5"
   },
   {
    "id": "gb276639b",
@@ -345027,7 +345268,10 @@
     }
    },
    "weekly_researched": "2026-12-12",
-   "no_post": true
+   "no_post": true,
+   "reread": "2026-12-17",
+   "reread_hash": "2032031b2d74.32accf",
+   "reread_note": "статьи: 10"
   },
   {
    "id": "g6a1f3aee",
@@ -345077,7 +345321,7 @@
     "val": "—",
     "target_fin": "По данным ГИР БО, выручка АО «КТК-Р» за 2025 год — 173,1 млрд ₽ (за 2024 год — 166,1 млрд ₽), чистая прибыль — 70,8 млрд ₽ (за 2024 год — прибыль 89,1 млрд ₽).",
     "fin": "—",
-    "rationale": "Долю в КТК не получат иностранные инвесторы: так распоряжение объясняет гендиректор Open Oil Market Сергей Терешкин. Гендиректор Advance Capital Карен Дашьян считает, что держать долю в российской части группы — в долгосрочных интересах ЛУКОЙЛа. По оценке Freedom Finance Global, ЛУКОЙЛ после возврата доли будет напрямую получать доходы от транзита казахстанской нефти.\n\nЛУКОЙЛ, скорее всего, готовит продажу зарубежного бизнеса и до нее забирает российские активы у LUKOIL International GmbH: саму эту компанию покупает консорциум во главе с Eldridge.",
+    "rationale": "Долю в КТК не получат иностранные инвесторы: так распоряжение объясняет гендиректор Open Oil Market Сергей Терешкин. Гендиректор Advance Capital Карен Дашьян считает, что держать долю в российской части группы — в долгосрочных интересах ЛУКОЙЛа. По оценке Freedom Finance Global, ЛУКОЙЛ после возврата доли будет напрямую получать доходы от транзита казахстанской нефти.\n\nВ Freedom Finance Global считают, что ЛУКОЙЛ готовится продать LUKOIL International GmbH консорциуму во главе с Eldridge и до этого забирает у нее российские активы группы.",
     "context": "По трубопроводу КТК нефть с запада Казахстана и с российского шельфа Каспия приходит на морской терминал в Новороссийске. Казахстан отправляет этим путем более 80% нефти, которую прокачивает по трубопроводам на экспорт. С 1 января по 25 сентября 2026 года отгрузки КТК снизились на 7,4%, примерно до 50 млн т. АО «КТК-Р» — российское юридическое лицо консорциума. Акционеры КТК: Россия — 31% (24% в управлении «Транснефти», 7% на ее балансе), Казахстан — 20,75%, Chevron — 15%, LUKOIL International GmbH — 12,5%, Mobil — 7,5%, Rosneft-Shell — 7,5%, BG — 2%, Eni — 2%, Oryx — 1,75%. По словам гендиректора Open Oil Market Сергея Терешкина, для КТК сделка ничего не меняет: квоты, тарифы и график отгрузок остаются прежними.\n\nLUKOIL International GmbH — австрийская компания из Вены, она на 100% принадлежит ЛУКОЙЛу и держит зарубежные активы группы. ЛУКОЙЛ ищет на нее покупателя с тех пор, как попал под санкции США. Минфин США не согласовал продажу Gunvor, а соглашение с Carlyle, подписанное в январе 2026 года, в конце июля утратило силу. В ноябре 2026 года ЛУКОЙЛ договорился с консорциумом во главе с Eldridge Тодда Боэли, в который входят DFC, Catena и Xtellus: 100% LUKOIL International GmbH обмениваются на акции ЛУКОЙЛа и других российских компаний, и эти акции будут лежать на специальном счете пять лет или до снятия санкций. По словам американской стороны, КТК и проект Западная Курна-2 из этой сделки исключены. Основатель ЛУКОЙЛа Вагит Алекперов 1 декабря оценил продажу зарубежного бизнеса в сумму от $10 млрд.\n\nСанкции США против ЛУКОЙЛа с самого начала делали исключение для КТК и «Тенгизшевройла»: операции, связанные с ними, американский Минфин оставил разрешенными.",
     "finadv": "—",
     "fin_context": "Зарубежные активы ЛУКОЙЛ обесценил: в отчетности по МСФО за 2025 год убыток от этого составил 1,67 трлн ₽."
@@ -345142,7 +345386,9 @@
      "3bc15c8aae3e"
     ],
     "eco.fin_context": [],
-    "eco.rationale": [],
+    "eco.rationale": [
+     "14699d478afc"
+    ],
     "eco.context": [],
     "law.struct": [],
     "law.appr": [],
@@ -345244,7 +345490,10 @@
     }
    },
    "post_approved": true,
-   "weekly_researched": "2026-12-14"
+   "weekly_researched": "2026-12-14",
+   "reread": "2026-12-17",
+   "reread_hash": "99d5ee7d23fb.052c30",
+   "reread_note": "статьи: 8"
   },
   {
    "id": "ga37b2764",
@@ -345868,6 +346117,10 @@
     [
      "Forbes Kazakhstan",
      "https://forbes.kz/articles/kak-timur-turlov-nameren-razvivat-marketpleys-c3953e"
+    ],
+    [
+     "Finratings",
+     "https://finratings.kz/news/11361-freedom-mozhet-kupit-marketpleis-rynok-gadaet-kto-stanet-tseliu-sdelki/"
     ]
    ],
    "from_ingest": true,
@@ -346163,7 +346416,8 @@
      "multiple_text": "not_control_change",
      "all_sums": "not_counted_type"
     }
-   }
+   },
+   "weekly_researched": "2026-12-16"
   },
   {
    "id": "g35a99cfa",
@@ -350108,28 +350362,128 @@
      "card_hash": "262458d600cd"
     },
     "price": {
-     "value_rub": 79900000000.0,
+     "value_rub": 79900000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "ev",
+     "basis": "verified",
      "card_hash": "4a6cb2b14695",
-     "any_rub": 79900000000.0
+     "any_rub": 79900000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "signing",
+     "event_variants": [
+      "signing"
+     ],
+     "terms": "includes_contingent",
+     "terms_variants": [
+      "includes_contingent"
+     ],
+     "attribution_quote": "Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+     "scope_basis": "verified",
+     "quote": "В рамках сделки компания рассчитывает получить 79,9 млрд рублей. Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+     "source": "https://www.business-gazeta.ru/news/718158",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value_rub": 79900000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "ev",
+       "terms": "includes_contingent",
+       "quote": "В рамках сделки компания рассчитывает получить 79,9 млрд рублей. Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+       "attribution_quote": null,
+       "source": "https://www.business-gazeta.ru/news/718158",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 79900000000,
+       "meaning": "disclosed",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "ev",
+       "terms": "includes_contingent",
+       "quote": "Ретейлер «Магнит» договорился о продаже дочерней компании «Магнит Альянс», которой принадлежит 29,7% его акций. В рамках сделки компания рассчитывает получить 79,9 млрд рублей.",
+       "attribution_quote": "Покупателем выступит АО «Статус капитал», говорится в сообщении на сайте раскрытия корпоративной информации.",
+       "source": "https://www.business-gazeta.ru/news/718158",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-14",
-     "meaning": "signing",
-     "basis": "rule",
-     "card_hash": "08bd90b4bcc0"
+     "meaning": "announcement",
+     "basis": "stale",
+     "card_hash": "400a86d5162a",
+     "meaning_variants": [
+      "announcement",
+      "signing"
+     ],
+     "quote": "19:53, 14 декабря 2026 Магнит Ритейлер «Магнит» договорился о продаже компании «Магнит альянс», которой принадлежит 29,7% его акций.",
+     "source": "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "value": "2026-12-14",
+       "meaning": "announcement",
+       "quote": "19:53, 14 декабря 2026 Магнит Ритейлер «Магнит» договорился о продаже компании «Магнит альянс», которой принадлежит 29,7% его акций.",
+       "source": "https://retailer.ru/magnit-prodast-vladelca-30-svoih-akcij/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-14",
+       "meaning": "signing",
+       "quote": "«Магнит и его дочерние общества 14 декабря 2026 г. заключили с покупателем [АО «Статус капитал»] соглашения, предусматривающие продажу 100% долей в Магнит Альянс после выполнения отлагательных условий",
+       "source": "https://www.vedomosti.ru/business/news/2026/12/14/1420729-magnit-prodazhe",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "stale_from": "verified"
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "5a74000c030e"
+     "card_hash": "5a74000c030e",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Как сообщила компания в понедельник вечером, \"Магнит\" договорился о продаже 100% в ООО \"Магнит Альянс\", владеющем около 29,7% акций ПАО.",
+     "source": "https://www.interfax.ru/business/1135564",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-16",
+     "readings": [
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Как сообщила компания в понедельник вечером, \"Магнит\" договорился о продаже 100% в ООО \"Магнит Альянс\", владеющем около 29,7% акций ПАО.",
+       "source": "https://www.interfax.ru/business/1135564",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "ПАО \"Магнит\" продает квазиказначейский пакет акций, сформированный в результате выкупа долей у иностранных совладельцев в 2023 году.",
+       "source": "https://www.interfax.ru/business/1135564",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g7aef0917",
@@ -350144,17 +350498,17 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },
@@ -350379,7 +350733,7 @@
   {
    "id": "ga5e0b137",
    "date": "2026-12-10",
-   "title": "«Деметра-Холдинг» купил у «Доставки морем» 1% зернового терминала «Тамань»",
+   "title": "«Деметра-Холдинг» купила 1% зернового терминала «Тамань»",
    "ind": "Порты и инфраструктура",
    "type": "M&A",
    "status": "Закрыта",
@@ -350474,7 +350828,7 @@
    "second_read": "2026-12-13",
    "second_read_hash": "683f85d8ea69.b5cdad",
    "shown_hash": "683f85d8ea69.b5cdad",
-   "post_preview": "<b>«Деметра-Холдинг» купил у «Доставки морем» 1% зернового терминала «Тамань»</b>\n\n<b>Покупатель:</b> Деметра-Холдинг — зерновой холдинг: экспорт зерна, портовая перевалка и железнодорожная логистика.\n<b>Продавец:</b> Доставка морем\n<b>Предмет:</b> Доля в МКООО «Тамань Грейн Терминал Холдингс», которое владеет ЗТКТ\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Порты и инфраструктура\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9183889\">Коммерсантъ</a>\nЕще 5 источников — в карточке сделки\n\n#инфраструктура #порты #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/ga5e0b137\">карточке сделки</a>",
+   "post_preview": "<b>«Деметра-Холдинг» купила 1% зернового терминала «Тамань»</b>\n\n<b>Покупатель:</b> Деметра-Холдинг — зерновой холдинг: экспорт зерна, портовая перевалка и железнодорожная логистика.\n<b>Продавец:</b> ООО «Терминал ДМ» (холдинг «Доставка морем», экспортер зерна)\n<b>Предмет:</b> 1% в МКООО «Тамань Грейн Терминал Холдингс» — головной компании зернового терминала «Тамань»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Порты и инфраструктура\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9183889\">Коммерсантъ</a>\nЕще 5 источников — в карточке сделки\n\n#инфраструктура #порты #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/ga5e0b137\">карточке сделки</a>",
    "added": "2026-12-16",
    "facts": {
     "stake": {
@@ -350534,7 +350888,11 @@
     }
    },
    "post_seller": "ООО «Терминал ДМ» (холдинг «Доставка морем», экспортер зерна)",
-   "post_subject": "1% в МКООО «Тамань Грейн Терминал Холдингс» — головной компании зернового терминала «Тамань»"
+   "post_subject": "1% в МКООО «Тамань Грейн Терминал Холдингс» — головной компании зернового терминала «Тамань»",
+   "post_approved": true,
+   "reread": "2026-12-17",
+   "reread_hash": "0a26f786e8c8.b5cdad",
+   "reread_note": "статьи: 6"
   },
   {
    "id": "g4acdaa64",
@@ -376961,7 +377319,7 @@
   "g620a3108": {
    "name": "Зерновой терминальный комплекс «Тамань»",
    "ind": "Порты и инфраструктура",
-   "desc": "Зерновой терминал на Кубани; по 50% у ООО «Деметра-холдинг» и ООО «Доставка морем», купившей в 2023 году долю Viterra. Юрлицо — ООО «ЗТКТ».",
+   "desc": "Зерновой терминал в Тамани мощностью 5,5 млн т в год. Головная компания — МКООО «Тамань Грейн Терминал Холдингс»: с 10 декабря 2026 года 51% у ООО «Деметра-Холдинг», 49% у ООО «Терминал ДМ» (холдинг «Доставка морем», в 2023 году купивший долю Viterra). Юрлицо — ООО «ЗТКТ».",
    "kpi": [
     "Профиль",
     "Автоматический"
@@ -390902,7 +391260,8 @@
   "ga60008a8": null,
   "g5253dc2a": null,
   "gb2be981d": 323,
-  "g4acdaa64": null
+  "g4acdaa64": null,
+  "ga5e0b137": 324
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -396629,6 +396988,22 @@
     "finadv": "—"
    },
    "events": []
+  },
+  "ga5e0b137": {
+   "buyer": "g519f8484",
+   "seller": "ООО «Терминал ДМ»",
+   "target": "g620a3108",
+   "asset": "МКООО «Тамань Грейн Терминал Холдингс»",
+   "status": "Закрыта",
+   "title": "«Деметра-Холдинг» купила 1% зернового терминала «Тамань»",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "ЗТКТ за первое полугодие 2026 года перевалил 1,31 млн т зерна, в 4,6 раза больше, чем годом ранее (данные «Деметра-Холдинга»). ООО «ЗТКТ» за 2025 год получило выручку 3,32 млрд ₽ (на 54% меньше, чем годом ранее) и чистую прибыль 551,18 млн ₽ (на 86% меньше).\n\nРабота терминала приостановлена в августе 2026 года после атаки беспилотников и пока не возобновлена.",
+    "finadv": "—"
+   },
+   "events": []
   }
  },
  "consumed_urls": [
@@ -397058,5 +397433,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-16T07:06:59+00:00"
+ "telegram_last_post_at": "2026-12-17T07:25:58+00:00"
 }

@@ -815,6 +815,240 @@
     ]
    },
    "pending_since": "2026-12-16T14:16:17+00:00"
+  },
+  {
+   "id": "g9937197f",
+   "date": "2026-12-16",
+   "title": "Зарубежные активы «Волга-Днепра» выкупила компания экс-футболиста сборной ОАЭ",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9186896"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "buyer_name": "Зарубежные активы «Волга-Днепра»",
+   "asset": "экс-футболист сборной ОАЭ",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "RMP Avia Group L.L.C-FZ, зарегистрированная в Дубае в феврале 2026 года, приобрела 100% нидерландской Volga-Dnepr Logistics B.V. 10 ноября, следует из имеющейся у “Ъ” выписки из реестра Торговой палаты Нидерландов.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9186896"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Зарубежные активы «Волга-Днепра»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9186896"
+     }
+    ],
+    "target": [
+     {
+      "value": "экс-футболист сборной ОАЭ",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9186896"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T18:54:14+00:00"
+  },
+  {
+   "id": "g091759ee",
+   "date": "2026-12-16",
+   "title": "Самовар Александра III продали на торгах в Нью-Йорке за $384 тыс.",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "ТАСС",
+     "https://tass.ru/obschestvo/28425125"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$384 тыс",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$384 тыс",
+   "seller": "Самовар Александра III",
+   "asset": "на торгах в Нью-Йорке",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-16",
+     "title": "Сделка завершена",
+     "note": "Он был заказан у ювелирной фирмы \"Никольс и Плинке\" в 1866 году",
+     "source": [
+      "ТАСС",
+      "https://tass.ru/obschestvo/28425125"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "на торгах в Нью-Йорке",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/obschestvo/28425125"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Самовар Александра III",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://tass.ru/obschestvo/28425125"
+     }
+    ]
+   },
+   "pending_since": "2026-12-16T19:54:01+00:00"
+  },
+  {
+   "id": "ge66c22d5",
+   "date": "2026-12-17",
+   "title": "Участник ОПГ из ТЦ «Горбушкин двор» продал оружие сотруднику под прикрытием",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261217/opg-2139011660.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Участник ОПГ из ТЦ «Горбушкин двор»",
+   "asset": "оружие",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Новости",
+      "https://ria.ru/20261217/opg-2139011660.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "оружие",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/opg-2139011660.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Участник ОПГ из ТЦ «Горбушкин двор»",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/opg-2139011660.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T05:54:29+00:00"
+  },
+  {
+   "id": "g37b0daa0",
+   "date": "2026-12-17",
+   "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
+   "ind": "Здравоохранение",
+   "type": "Инвестиция",
+   "status": "Обсуждается",
+   "src": [
+    [
+     "Inc. Russia",
+     "https://incrussia.ru/news/investor-iz-iv-therapy-moscow-vlozhilsya-v-agregator-meditsinskih-analizov-prolabs/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "pending_since": "2026-12-17T11:06:07+00:00",
+   "from_raw": {
+    "draft_id": "d23757315",
+    "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS"
+   }
   }
  ]
 }
