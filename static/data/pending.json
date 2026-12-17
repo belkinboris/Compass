@@ -1231,6 +1231,145 @@
     ]
    },
    "pending_since": "2026-12-17T15:53:39+00:00"
+  },
+  {
+   "id": "g601b1573",
+   "date": "2026-12-17",
+   "title": "Молдавия за счет ЕС приобрела у Швеции ЗРК малой дальности",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "РИА Новости",
+     "https://ria.ru/20261217/moldavija-2139283588.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Швеции ЗРК",
+   "buyer_name": "Молдавия за счет ЕС",
+   "asset": "малой дальности",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "РИА Новости",
+      "https://ria.ru/20261217/moldavija-2139283588.html"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Молдавия за счет ЕС",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+     }
+    ],
+    "target": [
+     {
+      "value": "малой дальности",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Швеции ЗРК",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T16:53:48+00:00"
+  },
+  {
+   "id": "gba72eda6",
+   "date": "2026-12-17",
+   "title": "Ирина Аллегрова продала бизнес в Италии",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "URA.RU",
+     "https://ura.news/news/1053153967"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "seller": "Ирина Аллегрова",
+   "asset": "бизнес в Италии",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "Народная артистка России Ирина Аллегрова продала свою пекарню в итальянской Тоскане и решила больше времени уделять семье.",
+     "source": [
+      "URA.RU",
+      "https://ura.news/news/1053153967"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "party_evidence": {
+    "target": [
+     {
+      "value": "бизнес в Италии",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://ura.news/news/1053153967"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Ирина Аллегрова",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://ura.news/news/1053153967"
+     }
+    ]
+   },
+   "pending_since": "2026-12-17T16:53:48+00:00"
   }
  ]
 }
