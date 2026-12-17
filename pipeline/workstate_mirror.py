@@ -203,6 +203,12 @@ def sync_store2(store, root=ROOT, source='', pull=True):
         raise site_bridge.BridgeUnavailable('копия на сайте пуста — сначала этап 1 (--write)')
     result = {'store': store, 'sent': 0, 'conflicts': 0, 'taken': 0, 'removed': 0}
 
+    # Запись, которая на сайте уже такая же (пришла через git от другого
+    # прогона), — не своя правка: только обновить базу, не слать.
+    for k in [k for k in local if local[k] != base.get(k) and server.get(k) == local[k]]:
+        base[k] = local[k]
+    for k in [k for k in base if k not in local and k not in server]:
+        base.pop(k)
     mine = [k for k in local if local[k] != base.get(k)]
     gone = [k for k in base if k not in local]
     if mine or gone:
