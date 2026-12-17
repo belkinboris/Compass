@@ -119,3 +119,67 @@ def test_after_push_never_raises(monkeypatch):
     assert workstate_mirror.after_push('тест').startswith('Копия на сервере: не сверена')
     monkeypatch.setenv('WORKSTATE_MIRROR', '0')
     assert 'выключена' in workstate_mirror.after_push('тест')
+
+
+# --------------------------------------------------------------------------
+# Этап 2: две рабочие копии правят параллельно, сайт сводит построчно
+# --------------------------------------------------------------------------
+def _copy(tmp_path, name, files):
+    root = tmp_path / name
+    for store, rel in workstate.STORES.items():
+        path = root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(workstate.dump(files[store]), encoding='utf-8')
+        workstate_mirror.save_base(str(root), store, workstate.digest(workstate.split(files[store])))
+    return str(root)
+
+
+def _read(root, store):
+    return workstate.read_file(store, root)
+
+
+def test_two_copies_merge_by_record_and_the_first_writer_wins_a_conflict(client, monkeypatch, tmp_path):
+    _bridge_to(client, monkeypatch)
+    monkeypatch.setenv('WORKSTATE_MIRROR_IN_TESTS', '1')
+    monkeypatch.setattr(workstate_mirror, 'STAGE', 2)
+    start = {'pending': {'cards': [{'id': 'c1', 't': 'a'}, {'id': 'c2', 't': 'b'}, {'id': 'c3', 't': 'c'}]},
+             'moderation': {'decided_raw': {'r1': 'x', 'r2': 'y'}, 'sent_raw': ['r1']}}
+    for store, data in start.items():
+        rows = workstate.split(data)
+        client.post('/api/workstate/push', json={'token': TOKEN, 'store': store,
+                                                 'upsert': {k: list(v) for k, v in rows.items()}})
+    a, b = _copy(tmp_path, 'a', start), _copy(tmp_path, 'b', start)
+
+    pa = _read(a, 'pending'); pa['cards'][0]['t'] = 'A1'; pa['cards'][2]['t'] = 'A3'
+    workstate_mirror._write_local(a, 'pending', pa)
+    mb = _read(b, 'moderation'); mb['decided_raw']['r3'] = 'new'; del mb['decided_raw']['r2']
+    workstate_mirror._write_local(b, 'moderation', mb)
+    pb = _read(b, 'pending'); pb['cards'][2]['t'] = 'B3'; pb['cards'].pop(1)
+    workstate_mirror._write_local(b, 'pending', pb)
+
+    line_a = workstate_mirror.sync(root=a, source='A')
+    assert 'не сверена' not in line_a, line_a
+    line_b = workstate_mirror.sync(root=b, source='B')
+    assert 'ВНИМАНИЕ: 1 записей' in line_b and 'cards/c3' in line_b, line_b
+    workstate_mirror.sync(root=a, source='A')
+
+    want_p = {'cards': [{'id': 'c1', 't': 'A1'}, {'id': 'c3', 't': 'A3'}]}
+    want_m = {'decided_raw': {'r1': 'x', 'r3': 'new'}, 'sent_raw': ['r1']}
+    for root in (a, b):
+        assert _read(root, 'pending') == want_p
+        assert _read(root, 'moderation') == want_m
+    # повторная сверка ничего не шлет и не берет
+    assert workstate_mirror.sync(root=a) == ('Сверка с сайтом: очередь карточек: без изменений; '
+                                             'журнал модерации: без изменений.')
+
+
+def test_server_source_switch_builds_the_file_from_the_copy(client, monkeypatch, tmp_path):
+    from app import workcopy
+    monkeypatch.setenv('WORKSTATE_SOURCE', 'server')
+    monkeypatch.setattr(workcopy, 'BASE_DIR', str(tmp_path))
+    rows = workstate.split({'cards': [{'id': 'c9', 't': 'z'}]})
+    r = client.post('/api/workstate/push', json={'token': TOKEN, 'store': 'pending',
+                                                 'upsert': {k: list(v) for k, v in rows.items()}})
+    assert r.status_code == 200
+    on_disk = json.loads((tmp_path / 'static/data/pending.json').read_text(encoding='utf-8'))
+    assert on_disk == {'cards': [{'id': 'c9', 't': 'z'}]}

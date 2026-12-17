@@ -117,3 +117,62 @@ def diff(local: dict, remote: dict) -> tuple:
     changed = [k for k, s in local.items() if remote.get(k) != s]
     extra = [k for k in remote if k not in local]
     return changed, extra
+
+
+def patch(data: dict, rows: dict, deletes: list) -> dict:
+    """Влить записи в файл, не перестраивая его: `rows` — {kid: (path, value_json)}
+    для записи, `deletes` — пути для удаления. Порядок ключей у нетронутого
+    сохраняется, новое дописывается в конец, порядок карточек берется из маркера."""
+    def find(lst, ident):
+        return next((i for i, x in enumerate(lst) if isinstance(x, dict) and x.get('id') == ident), None)
+
+    markers = []
+    for path, text in rows.values():
+        value = json.loads(text)
+        if len(path) == 1:
+            mark = value.get(_MARK) if isinstance(value, dict) else None
+            if mark == 'dict':
+                if not isinstance(data.get(path[0]), dict):
+                    data[path[0]] = {}
+            elif mark == 'list':
+                if not isinstance(data.get(path[0]), list):
+                    data[path[0]] = []
+                markers.append((path[0], value.get('ids') or []))
+            else:
+                data[path[0]] = value
+    for path, text in rows.values():
+        if len(path) != 2:
+            continue
+        value = json.loads(text)
+        holder = data.get(path[0])
+        if isinstance(holder, list):
+            i = find(holder, path[1])
+            if i is None:
+                holder.append(value)
+            else:
+                holder[i] = value
+        else:
+            if not isinstance(holder, dict):
+                holder = data[path[0]] = {}
+            holder[path[1]] = value
+    for path in deletes:
+        if len(path) == 1:
+            data.pop(path[0], None)
+            continue
+        holder = data.get(path[0])
+        if isinstance(holder, dict):
+            holder.pop(path[1], None)
+        elif isinstance(holder, list):
+            i = find(holder, path[1])
+            if i is not None:
+                holder.pop(i)
+    for key, ids in markers:
+        items = {x.get('id'): x for x in data.get(key) or [] if isinstance(x, dict)}
+        data[key] = [items[i] for i in ids if i in items] + \
+            [x for x in data.get(key) or [] if isinstance(x, dict) and x.get('id') not in ids]
+    return data
+
+
+def dump(data: dict) -> str:
+    """Тот же вид файла, что пишут скрипты притока (indent=1, кириллица как есть)."""
+    return json.dumps(data, indent=1, ensure_ascii=False)

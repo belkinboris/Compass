@@ -69,6 +69,11 @@ class WorkStatePushIn(BaseModel):
     delete: list = []        # kid
     commit: str = ""         # коммит main, с которого снята копия
     source: str = ""         # какая рутина прислала
+    # Этап 2: {kid: отпечаток, от которого рутина начала правку (None — записи
+    # не было)}. Если с тех пор запись на сайте поменял кто-то другой, правка
+    # не ложится поверх — запись остается как есть и уходит в `conflicts`.
+    # Без `expect` — запись без проверки (этап 1: копия с main).
+    expect: dict | None = None
 
 
 @router.post("/api/workstate/push")
@@ -78,6 +83,22 @@ def workstate_push(req: WorkStatePushIn, db=Depends(get_db)):
         return {"ok": False, "disabled": True}
     if len(req.upsert) + len(req.delete) > MAX_ROWS:
         raise HTTPException(status_code=413, detail="слишком много записей за раз")
+    conflicts = []
+    if req.expect is not None:
+        keys = list(req.upsert) + list(req.delete)
+        current = {}
+        for i in range(0, len(keys), 500):
+            current.update(dict(db.query(WorkState.kid, WorkState.sha).filter(
+                WorkState.store == req.store, WorkState.kid.in_(keys[i:i + 500])).all()))
+        for k in keys:
+            want = workstate.sha(req.upsert[k][1]) if k in req.upsert else None
+            have = current.get(k)
+            if have != req.expect.get(k) and have != want:
+                conflicts.append(k)
+        if conflicts:
+            skip = set(conflicts)
+            req.upsert = {k: v for k, v in req.upsert.items() if k not in skip}
+            req.delete = [k for k in req.delete if k not in skip]
     try:
         for k, pair in req.upsert.items():
             path, text = pair
@@ -94,7 +115,7 @@ def workstate_push(req: WorkStatePushIn, db=Depends(get_db)):
                     for k, (path, text) in req.upsert.items()])
         meta = {"commit": req.commit[:40], "source": req.source[:60],
                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                "upserted": len(req.upsert), "deleted": len(req.delete)}
+                "upserted": len(req.upsert), "deleted": len(req.delete), "conflicts": len(conflicts)}
         row = db.get(AppSetting, "workstate:%s" % req.store)
         if row:
             row.value = json.dumps(meta, ensure_ascii=False)
@@ -109,7 +130,78 @@ def workstate_push(req: WorkStatePushIn, db=Depends(get_db)):
         logger.error("workstate push %s: %s", req.store, e)
         raise HTTPException(status_code=500, detail="запись не удалась, копия не тронута")
     count = db.query(WorkState).filter(WorkState.store == req.store).count()
-    return {"ok": True, "rows": count, "meta": meta}
+    _materialize(db, req.store)
+    return {"ok": True, "rows": count, "meta": meta, "conflicts": conflicts}
+
+
+class WorkStateRowsIn(BaseModel):
+    token: str = ""
+    store: str = ""
+    kids: list = []
+
+
+@router.post("/api/workstate/rows")
+def workstate_rows(req: WorkStateRowsIn, db=Depends(get_db)):
+    """Значения записей по их ключам — рутина забирает только то, что поменялось."""
+    _guard(req.token, req.store)
+    out = {}
+    for i in range(0, len(req.kids), 500):
+        for r in db.query(WorkState).filter(WorkState.store == req.store,
+                                            WorkState.kid.in_(req.kids[i:i + 500])).all():
+            out[r.kid] = [json.loads(r.path), r.value]
+    return {"store": req.store, "rows": out}
+
+
+# --------------------------------------------------------------------------
+# Этап 3: файл на диске сайта собирается из базы, а не тянется из git.
+# Пока WORKSTATE_SOURCE не "server", сайт читает снимок main, как раньше.
+# --------------------------------------------------------------------------
+def server_is_source() -> bool:
+    return os.environ.get("WORKSTATE_SOURCE", "git") == "server"
+
+
+def _materialize(db, store: str) -> bool:
+    """Собрать файл из копии и положить на диск сайта (атомарно). Только в этапе 3."""
+    if not server_is_source():
+        return False
+    rows = _rows(db, store)
+    if not rows:
+        return False
+    data = workstate.join((json.loads(r.path), r.value) for r in rows)
+    target = os.path.join(BASE_DIR, workstate.STORES[store])
+    try:
+        with open(target, encoding="utf-8") as f:
+            if workstate.canon(json.load(f)) == workstate.canon(data):
+                return False
+    except (OSError, ValueError):
+        pass
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    tmp = target + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(workstate.dump(data))
+    os.replace(tmp, target)
+    try:
+        import data_refresh
+        data_refresh._after_change([workstate.STORES[store]])
+    except Exception as e:                                   # noqa: BLE001
+        logger.error("workstate: после сборки %s не сработали обработчики: %s", store, e)
+    return True
+
+
+def materialize_all() -> None:
+    """Шаг старта сайта: в этапе 3 файлы на диске собираются из базы."""
+    if not server_is_source():
+        return
+    from db.session import get_session
+    db = get_session()
+    try:
+        for store in workstate.STORES:
+            try:
+                _materialize(db, store)
+            except Exception as e:                           # noqa: BLE001
+                logger.error("workstate: файл %s не собран: %s", store, e)
+    finally:
+        db.close()
 
 
 @router.api_route("/api/workstate/check", methods=["GET", "HEAD"])

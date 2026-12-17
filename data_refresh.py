@@ -452,7 +452,14 @@ def refresh_once() -> dict:
     GitHub и порченый файл — обычные события, а не авария."""
     changed: list[str] = []
     errors: list[str] = []
+    # Этап 3 переезда (WORKSTATE_SOURCE=server): очередь и журнал модерации
+    # сайт собирает из своей базы (app/workcopy.py), снимок из git их бы
+    # перезаписал более старым.
+    server_owned = ({"static/data/pending.json", "data/inbox/moderation_state.json"}
+                    if os.environ.get("WORKSTATE_SOURCE", "git") == "server" else set())
     for target in all_targets():
+        if target.path in server_owned:
+            continue
         try:
             if _refresh_target(target):
                 changed.append(target.path)

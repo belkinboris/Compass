@@ -60,6 +60,7 @@ def commit_and_push(message):
     # Только существующие пути: `git add` с несуществующим путем отказывается
     # добавлять ВСЕ (13 ноября 2026: файла напоминаний еще не было, коммит не
     # создавался, а прогон писал «Запушено» — отсев терялся с 12 ноября).
+    workstate_sync(ROOT, 'забор')
     paths = [p for p in TRACKED if os.path.exists(os.path.join(ROOT, p))]
     added = git('add', *paths)
     if added.returncode:
@@ -85,6 +86,19 @@ def commit_and_push(message):
         time.sleep(2 ** (i + 1))
     print('push не прошел после четырех попыток — очередь останется локальной до следующего забора.')
     return 1
+
+
+
+
+def workstate_sync(root, source, pull=True):
+    """Шаг 7, этап 2: дослать свои правки очереди и журнала на сайт и забрать
+    чужие (pipeline/workstate_mirror.py). Сбой не роняет прогон."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        print(workstate_mirror.sync(root=root, source=source, pull=pull))
+    except Exception as e:                                   # noqa: BLE001
+        print('Сверка с сайтом: не прошла (%s).' % str(e)[:200])
 
 
 def mirror_after_push(source):
@@ -267,6 +281,7 @@ def main(argv):
         g = g.__class__(g.args, 0, g.stdout, g.stderr)
     if g.returncode:
         raise SystemExit('git pull: %s' % (g.stderr or g.stdout).strip()[-300:])
+    workstate_sync(ROOT, 'забор')
     if send:
         # Фаза 2: мусор уже отсеян (raw_screen.py --drop) — показать и записать.
         run('purge_open_lots.py', '--write', must=False)

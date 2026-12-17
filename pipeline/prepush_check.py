@@ -126,6 +126,14 @@ def main():
         print('КРАСНОЕ: не пушить. Публикация не выпустит посты, пока main красный — '
               'почините сейчас (данные или тест), а не оставляйте следующему прогону.')
         return 1
+    # Шаг 7, этап 2 (17 декабря 2026): свои правки очереди и журнала модерации
+    # уходят на сайт, где теперь главная копия (pipeline/workstate_mirror.py).
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import workstate_mirror
+        print(workstate_mirror.sync(root=ROOT, source='сессия (prepush_check)', pull=False))
+    except Exception as e:                                   # noqa: BLE001
+        print('Сверка с сайтом: не прошла (%s).' % str(e)[:200])
     print('Можно пушить.')
     return 0
 
