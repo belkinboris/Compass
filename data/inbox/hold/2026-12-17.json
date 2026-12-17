@@ -98,34 +98,6 @@
    ]
   },
   {
-   "draft_id": "d94727667",
-   "title": "Футбольная лига «НаПике» открывает инвестраунд для строительства собственного манежа",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/17/futbolnaya-liga-napike-otkryvaet-investraund-dlya-stroitelstva-sobstvennogo-manezha/"
-    ]
-   ],
-   "sum": "250 млн ₽",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d56500028",
    "title": "В Тюмени застройщик выкупил землю почти за 90 миллионов ради КРТ",
    "date": "2026-12-17",
@@ -165,13 +137,41 @@
    ]
   },
   {
-   "draft_id": "d69409451",
-   "title": "«Нам нужны свои предприятия?». Тюменские депутаты призвали передать всё ЖКХ государству",
+   "draft_id": "d09344082",
+   "title": "Чекунков рассказал о пороге инвестиций в 100 млн рублей для льгот в рамках ЕТОР",
    "date": "2026-12-17",
    "src": [
     [
-     "web:72.ru",
-     "https://72.ru/text/house/2026/12/17/76839215/"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28426499"
+    ]
+   ],
+   "sum": "100 млн ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35183034",
+   "title": "В ЛНР реализуют 73 инвестиционных проекта в сфере жилищного строительства",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28426379"
     ]
    ],
    "sum": null,
@@ -186,7 +186,159 @@
     "asset": null,
     "seller": null
    },
-   "ind": "ЖКХ и обращение с отходами",
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d49798341",
+   "title": "Опрошенные россияне рассказали о своих лимитах на покупку гаджетов на Новый год",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28426445"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73881810",
+   "title": "Trump Media & Technology Group и TAE Technologies завершили слияние",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261217/slijanie-876100329.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261217/slijanie-876100329.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d39961969",
+   "title": "Журналист Невзоров* начал продавать «индульгенции от санкций»",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261217/sanktsii-2139067827.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d99616019",
+   "title": "Эксперт назвал самые популярные микрорайоны Екатеринбурга для покупки жилья",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/realty/2026/12/17/76833753/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d25355402",
+   "title": "«Подмосковье тоже плачет»: эксперт рассказал, чем продажа Евро-3 на заправках грозит автомобилям",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ufa1.ru",
+     "https://ufa1.ru/text/auto/2026/12/17/76839198/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
