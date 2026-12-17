@@ -98,16 +98,16 @@
    ]
   },
   {
-   "draft_id": "d26387219",
-   "title": "Imperial Brands отказалась от предложения о покупке за $36,7 млрд",
+   "draft_id": "d70498379",
+   "title": "Жительницу Ставрополья осудили за попытку купить водительские права детям",
    "date": "2026-12-17",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9187283"
+     "web:tass.ru",
+     "https://tass.ru/proisshestviya/28427301"
     ]
    ],
-   "sum": "$36,7 млрд",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -119,7 +119,63 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d57949898",
+   "title": "Пашинян: в феврале дадут ответ на вопрос об инвестициях РФ в армянские ж/д",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28427165"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d23757315",
+   "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/investor-iz-iv-therapy-moscow-vlozhilsya-v-agregator-meditsinskih-analizov-prolabs/"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
@@ -127,13 +183,52 @@
    ]
   },
   {
-   "draft_id": "d49366421",
-   "title": "Главные сделки 2026: ключевые покупки, сотрудничества и новые игроки",
+   "draft_id": "d69432449",
+   "title": "«Интер РАО» планирует начать новый инвестиционный цикл в 2029 году",
    "date": "2026-12-17",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/glavnye-sdelki-2026-klyuchevye-pokupki-sotrudnichestva-i-novye-igroki-89523.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261217/rao-876105156.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261217/rao-876105156.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12271403",
+   "title": "Минск отказался продавать Украине ГСМ из российской нефти без согласия Москвы",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261217/minsk-876104972.html"
     ]
    ],
    "sum": null,
@@ -151,18 +246,95 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01442574",
+   "title": "Россияне снова стали лидерами по покупке жилья в Турции",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718389"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-17",
+     "title": "Сделка завершена",
+     "note": "Россияне в ноябре 2026 года приобрели в Турции 394 квартиры и частных дома. Граждане РФ в 56-й раз подряд заняли 1-е место среди иностранных покупателей жилья в стране, удерживая лидерство с апреля 2022-го, следует из данных турецкого статистического…",
+     "source": [
+      "web:business-gazeta.ru",
+      "https://www.business-gazeta.ru/news/718389"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d28978182",
+   "title": "Татарстан в 2027-м продаст центр информационных технологий",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718388"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-17",
+     "title": "Переговоры",
+     "note": "Кабмин Татарстана утвердил план приватизации государственного имущества на 2027 год. Республика намерена продать пакеты акций 6 акционерных обществ, в том числе 100% акций АО «Центр информационных технологий Республики Татарстан». Соответствующее…",
+     "source": [
+      "web:business-gazeta.ru",
+      "https://www.business-gazeta.ru/news/718388"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "центр информационных технологий",
+   "seller": "Татарстан в 2027-м",
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "центр информационных технологий",
+    "seller": "Татарстан в 2027-м"
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d82642608",
-   "title": "Россияне стали рекордсменами по покупке квартир в Турции",
+   "draft_id": "d27053424",
+   "title": "Аналитики подсчитали траты россиян на покупку кроссоверов",
    "date": "2026-12-17",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053153809"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/17/analitiki-podschitali-traty-rossiyan-na-pokupku-krossoverov/"
     ]
    ],
    "sum": null,
@@ -178,6 +350,34 @@
     "seller": null
    },
    "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78323876",
+   "title": "Семья Валерия Леонтьева распродает элитную недвижимость в Майами",
+   "date": "2026-12-17",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053153829"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
