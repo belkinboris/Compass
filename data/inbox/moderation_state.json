@@ -23035,7 +23035,8 @@
   "d01442574": "auto-drop",
   "d27053424": "auto-drop",
   "d78323876": "auto-drop",
-  "d28978182": "auto-drop"
+  "d28978182": "auto-drop",
+  "d23757315": "take"
  },
  "enrich_log": {
   "d00507147": {
@@ -30703,7 +30704,7 @@
   "аналитикиподсчиталитратыроссияннапокупкукроссоверов": "auto-drop",
   "семьявалериялеонтьевараспродаетэлитнуюнедвижимостьвмайами": "auto-drop",
   "татарстанв2027мпродастцентринформационныхтехнологий": "auto-drop",
-  "инвесторизivtherapymoscowвложилсявагрегатормедицинскиханализовprolabs": "sent"
+  "инвесторизivtherapymoscowвложилсявагрегатормедицинскиханализовprolabs": "take"
  },
  "take_log": {
   "d40795102": {
@@ -31107,6 +31108,12 @@
    "card": "g15971164",
    "title": "Татьяна Филева вышла из состава акционеров S7 Group",
    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1421107-fileva-vishla-iz-s7"
+  },
+  "d23757315": {
+   "at": "2026-12-17T11:06:07+00:00",
+   "card": "g37b0daa0",
+   "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
+   "url": "https://incrussia.ru/news/investor-iz-iv-therapy-moscow-vlozhilsya-v-agregator-meditsinskih-analizov-prolabs/"
   }
  },
  "discarded_urls": {
