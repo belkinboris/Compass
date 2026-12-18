@@ -23293,7 +23293,8 @@
   "d78432015": "auto-drop",
   "d91380220": "auto-drop",
   "d65469842": "auto-drop",
-  "d01610565": "auto-drop"
+  "d01610565": "auto-drop",
+  "d23932563": "take"
  },
  "enrich_log": {
   "d00507147": {
@@ -31100,7 +31101,7 @@
   "втатышевпаркеможноприобрестикартупостоянногоклиента": "auto-drop",
   "icbcвложит15миллиардадоллароввкитайскийфондинвестицийвинтернет": "auto-drop",
   "акрапоставилорейтингultimateeducationподнаблюдениенафонеслияниясithub": "enrich:g61390795",
-  "рекламноеагентствоlblсмениловладельца": "sent",
+  "рекламноеагентствоlblсмениловладельца": "take",
   "более1млрдрублейвнебюджетныхинвестицийпривлеченовэкономикукалмыкиив2026году": "auto-drop",
   "грызлованонсировалвторойраундпереговоровпоевразийскойхартии": "auto-drop",
   "цбподдерживаетинициативуобобязательствеэмитентавыкупатьсрынкасвоиценныебумаги": "auto-drop",
@@ -31527,6 +31528,12 @@
    "card": "g37b0daa0",
    "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
    "url": "https://incrussia.ru/news/investor-iz-iv-therapy-moscow-vlozhilsya-v-agregator-meditsinskih-analizov-prolabs/"
+  },
+  "d23932563": {
+   "at": "2026-12-18T14:05:58+00:00",
+   "card": "g560d113d",
+   "title": "Рекламное агентство LBL сменило владельца",
+   "url": "https://www.sostav.ru/publication/reklamnoe-agentstvo-lbl-smenilo-vladeltsa-89617.html"
   }
  },
  "discarded_urls": {
