@@ -190034,9 +190034,9 @@
     "price": {
      "value_rub": 299050000,
      "meaning": "disclosed",
-     "scope": "equity",
-     "basis": "stale",
-     "card_hash": "a14bc3bd3a68",
+     "scope": "unknown",
+     "basis": "verified",
+     "card_hash": "8c3c2de083ed",
      "meaning_variants": [
       "disclosed"
      ],
@@ -190044,31 +190044,32 @@
      "attribution_variants": [
       "registry"
      ],
-     "event": "announcement",
+     "event": "signing",
      "event_variants": [
-      "announcement"
+      "announcement",
+      "signing"
      ],
      "terms": "fixed",
      "terms_variants": [
       "fixed"
      ],
      "attribution_quote": "«Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
-     "scope_basis": "verified",
+     "scope_basis": "disputed",
      "quote": "На торгах по продаже 100% долей ООО «Союз-ТТМ» победило ООО «Союз-22», которое предложило за лот 299,05 млн рублей.",
      "source": "https://probankrotstvo.ru/news/firma-eks-topa-lukoila-za-299-mln-kupila-maslozirovoi-aktiv-1583",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value_rub": 299050000,
        "meaning": "disclosed",
        "attribution": "registry",
-       "event": "announcement",
-       "scope": "equity",
+       "event": "signing",
+       "scope": "package",
        "terms": "fixed",
        "quote": "На торгах по продаже 100% долей ООО «Союз-ТТМ» победило ООО «Союз-22», которое предложило за лот 299,05 млн рублей.",
-       "attribution_quote": "«Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
        "source": "https://probankrotstvo.ru/news/firma-eks-topa-lukoila-za-299-mln-kupila-maslozirovoi-aktiv-1583",
+       "attribution_quote": "«Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
        "quote_checked": true,
        "reader": "A"
       },
@@ -190099,25 +190100,29 @@
       ]
      },
      "stale_from": "verified",
-     "any_rub": 299050000.0
+     "any_rub": 299050000.0,
+     "scope_variants": [
+      "equity",
+      "package"
+     ]
     },
     "date": {
      "value": "2022-12-01",
-     "meaning": "publication",
-     "basis": "stale",
-     "card_hash": "58584a54ac57",
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "1d5e686ec144",
      "meaning_variants": [
       "announcement",
-      "publication"
+      "signing"
      ],
      "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции. Это следует из сообщения в реестре сведений о банкротстве от 1 декабря.",
      "source": "https://www.kommersant.ru/doc/5706046",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value": "2022-12-01",
-       "meaning": "publication",
+       "meaning": "signing",
        "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции. Это следует из сообщения в реестре сведений о банкротстве от 1 декабря.",
        "source": "https://www.kommersant.ru/doc/5706046",
        "quote_checked": true,
@@ -190126,7 +190131,7 @@
       {
        "value": "2022-12-01",
        "meaning": "announcement",
-       "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции. Это следует из сообщения в реестре сведений о банкротстве от 1 декабря.",
+       "quote": "Это следует из сообщения в реестре сведений о банкротстве от 1 декабря.",
        "source": "https://www.kommersant.ru/doc/5706046",
        "quote_checked": true,
        "reader": "B"
@@ -190144,25 +190149,25 @@
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "«Союз-ТТМ» принадлежал ООО «Корпорация «Союз» – до банкротства это был крупный поставщик масложировой продукции в Калининградской области. «Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
-     "source": "https://probankrotstvo.ru/news/firma-eks-topa-lukoila-za-299-mln-kupila-maslozirovoi-aktiv-1583",
+     "control_change_basis": "verified",
+     "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции.",
+     "source": "https://www.kommersant.ru/doc/5706046",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "«Союз-ТТМ» принадлежал ООО «Корпорация «Союз» – до банкротства это был крупный поставщик масложировой продукции в Калининградской области. «Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
-       "source": "https://probankrotstvo.ru/news/firma-eks-topa-lukoila-za-299-mln-kupila-maslozirovoi-aktiv-1583",
+       "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции.",
+       "source": "https://www.kommersant.ru/doc/5706046",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "«Союз-ТТМ» принадлежал ООО «Корпорация «Союз» – до банкротства это был крупный поставщик масложировой продукции в Калининградской области. «Союз-22» представляет интересы одного из кредиторов корпорации «Союз» – ООО «Рэвард инвест», говорится в сообщении на Федресурсе.",
-       "source": "https://probankrotstvo.ru/news/firma-eks-topa-lukoila-za-299-mln-kupila-maslozirovoi-aktiv-1583",
+       "quote": "Связанное с бизнесменом Александром Раппопортом ООО «Союз-22» договорилось о покупке ООО «Союз-ТТМ», дочерней структуры корпорации «Союз», некогда крупного поставщика масложировой продукции.",
+       "source": "https://www.kommersant.ru/doc/5706046",
        "quote_checked": true,
        "reader": "B"
       }
@@ -190239,16 +190244,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -223610,9 +223615,9 @@
     "price": {
      "value_rub": 892000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "b408a9fab8dd",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "e033d155891a",
      "meaning_variants": [
       "disclosed"
      ],
@@ -223628,11 +223633,11 @@
      "terms_variants": [
       "fixed"
      ],
-     "scope_basis": "disputed",
-     "quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\" Цена продажи 892 000 000 руб.",
-     "source": "https://rt-capital.ru/deals/19192/",
+     "scope_basis": "verified",
+     "quote": "По данным протокола, размещённого на электронной площадке РАД, объект продан за 892 млн рублей.",
+     "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value_rub": 892000000,
@@ -223641,9 +223646,8 @@
        "event": "announcement",
        "scope": "package",
        "terms": "fixed",
-       "quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\" Цена продажи 892 000 000 руб.",
-       "attribution_quote": "Цена отсечения 892 000 000 руб. Стартовая цена 1 115 000 000 руб. Статус торгов Актив реализован Форма продажи Продажа посредством публичного предложения в электронной форме Собственник АО НПК «Северная заря»",
-       "source": "https://rt-capital.ru/deals/19192/",
+       "quote": "По данным протокола, размещённого на электронной площадке РАД, объект продан за 892 млн рублей.",
+       "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
        "quote_checked": true,
        "reader": "A"
       },
@@ -223652,11 +223656,10 @@
        "meaning": "disclosed",
        "attribution": "registry",
        "event": "announcement",
-       "scope": "unknown",
+       "scope": "package",
        "terms": "fixed",
-       "quote": "Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\" Цена продажи 892 000 000 руб.",
-       "attribution_quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ",
-       "source": "https://rt-capital.ru/deals/19192/",
+       "quote": "По данным протокола, размещённого на электронной площадке РАД, объект продан за 892 млн рублей.",
+       "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
        "quote_checked": true,
        "reader": "B"
       }
@@ -223677,15 +223680,15 @@
      "meaning_variants": [
       "announcement"
      ],
-     "quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\"",
+     "quote": "Дата торгов 30.10.2025",
      "source": "https://rt-capital.ru/deals/19192/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value": "2025-10-30",
        "meaning": "announcement",
-       "quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\"",
+       "quote": "Дата торгов 30.10.2025",
        "source": "https://rt-capital.ru/deals/19192/",
        "quote_checked": true,
        "reader": "A"
@@ -223693,7 +223696,7 @@
       {
        "value": "2025-10-30",
        "meaning": "announcement",
-       "quote": "Дата торгов 30.10.2025 Площадка торгов ЭТПРФ",
+       "quote": "Дата торгов 30.10.2025",
        "source": "https://rt-capital.ru/deals/19192/",
        "quote_checked": true,
        "reader": "B"
@@ -223711,25 +223714,25 @@
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "Собственник АО НПК «Северная заря» Подача заявок с 29.09.2025 по 24.10.2025 Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\" Цена продажи 892 000 000 руб.",
-     "source": "https://rt-capital.ru/deals/19192/",
+     "control_change_basis": "verified",
+     "quote": "Российский аукционный дом подвёл итоги торгов по продаже имущественного комплекса АО \"НПК \"Северная заря\" на Республиканской улице, 20 и 22.",
+     "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
      "verified_by": "model×2",
-     "verified_at": "2026-11-01",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Собственник АО НПК «Северная заря» Подача заявок с 29.09.2025 по 24.10.2025 Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\" Цена продажи 892 000 000 руб.",
-       "source": "https://rt-capital.ru/deals/19192/",
+       "quote": "Российский аукционный дом подвёл итоги торгов по продаже имущественного комплекса АО \"НПК \"Северная заря\" на Республиканской улице, 20 и 22.",
+       "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Собственник АО НПК «Северная заря» Подача заявок с 29.09.2025 по 24.10.2025 Дата торгов 30.10.2025 Площадка торгов ЭТПРФ Следить за торгами Количество участников 1 Победитель ООО \"АНТРЕСОЛЬ\"",
-       "source": "https://rt-capital.ru/deals/19192/",
+       "quote": "В “Бруснике” \"ДП\" подтвердили покупку участка, о планах по освоению промышленной площадки будет объявлено позднее.",
+       "source": "https://www.dp.ru/a/2025/10/30/brusnika-kupila-uchastok",
        "quote_checked": true,
        "reader": "B"
       }
@@ -223777,16 +223780,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -257155,9 +257158,9 @@
     "price": {
      "value_rub": 610740000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "bfafa32268f4",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "dee916776ffc",
      "meaning_variants": [
       "disclosed"
      ],
@@ -257165,29 +257168,29 @@
      "attribution_variants": [
       "parties"
      ],
-     "event": "closing",
+     "event": "announcement",
      "event_variants": [
-      "closing"
+      "announcement"
      ],
      "terms": "fixed",
      "terms_variants": [
       "fixed"
      ],
-     "scope_basis": "unknown",
+     "scope_basis": "verified",
      "scope_variants": [
       "unknown"
      ],
      "quote": "\"Дом.РФ\" подвел итоги аукциона по продаже крупного имущественного комплекса в Люберецком районе Московской области. За лот в составе участка 0,93 гектара и зданий общей площадью 12,2 тысячи квадратных метров победитель торгов предложил 610,74 миллиона рублей\", - говорится в сообщении госкомпании.",
      "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
      "verified_by": "model×2",
-     "verified_at": "2026-10-25",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value_rub": 610740000,
        "meaning": "disclosed",
        "attribution": "parties",
-       "event": "closing",
-       "scope": "unknown",
+       "event": "announcement",
+       "scope": "package",
        "terms": "fixed",
        "quote": "\"Дом.РФ\" подвел итоги аукциона по продаже крупного имущественного комплекса в Люберецком районе Московской области. За лот в составе участка 0,93 гектара и зданий общей площадью 12,2 тысячи квадратных метров победитель торгов предложил 610,74 миллиона рублей\", - говорится в сообщении госкомпании.",
        "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
@@ -257198,11 +257201,10 @@
        "value_rub": 610740000,
        "meaning": "disclosed",
        "attribution": "parties",
-       "event": "closing",
-       "scope": "unknown",
+       "event": "announcement",
+       "scope": "package",
        "terms": "fixed",
        "quote": "\"Дом.РФ\" подвел итоги аукциона по продаже крупного имущественного комплекса в Люберецком районе Московской области. За лот в составе участка 0,93 гектара и зданий общей площадью 12,2 тысячи квадратных метров победитель торгов предложил 610,74 миллиона рублей\", - говорится в сообщении госкомпании.",
-       "attribution_quote": null,
        "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
        "quote_checked": true,
        "reader": "B"
@@ -257213,20 +257215,20 @@
     },
     "date": {
      "value": "2026-09-22",
-     "meaning": "closing",
-     "basis": "stale",
-     "card_hash": "6279f502d63b",
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "10bea4b57f89",
      "meaning_variants": [
-      "closing"
+      "publication"
      ],
      "quote": "17:30 22.09.2026 (обновлено: 17:42 22.09.2026) \"Дом.РФ\" продал бывший подмосковный филиал \"Роскапстроя\"",
      "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
      "verified_by": "model×2",
-     "verified_at": "2026-10-21",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "value": "2026-09-22",
-       "meaning": "closing",
+       "meaning": "publication",
        "quote": "17:30 22.09.2026 (обновлено: 17:42 22.09.2026) \"Дом.РФ\" продал бывший подмосковный филиал \"Роскапстроя\"",
        "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
        "quote_checked": true,
@@ -257234,7 +257236,7 @@
       },
       {
        "value": "2026-09-22",
-       "meaning": "closing",
+       "meaning": "publication",
        "quote": "17:30 22.09.2026 (обновлено: 17:42 22.09.2026) \"Дом.РФ\" продал бывший подмосковный филиал \"Роскапстроя\"",
        "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
        "quote_checked": true,
@@ -257265,11 +257267,11 @@
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
      "intragroup": false,
-     "control_change_basis": "stale",
+     "control_change_basis": "verified",
      "quote": "Как указывается в протоколе торгов, победила в аукционе Ольга Маслова.",
      "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
      "verified_by": "model×2",
-     "verified_at": "2026-10-21",
+     "verified_at": "2026-12-18",
      "readings": [
       {
        "control_change": true,
@@ -257282,7 +257284,7 @@
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "\"Дом.РФ\" продал на торгах имущественный комплекс в подмосковном поселке Красково, где ранее находился Московский областной филиал \"Роскапстроя\".",
+       "quote": "Как указывается в протоколе торгов, победила в аукционе Ольга Маслова.",
        "source": "https://realty.ria.ru/20260922/kraskovo-2119566209.html",
        "quote_checked": true,
        "reader": "B"
@@ -257314,16 +257316,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -332755,6 +332757,14 @@
     [
      "Hi-Tech Mail.ru",
      "https://hi-tech.mail.ru/news/113384-svyaz-v-rossii-poyavilsya-novyj-magazin-tehniki-prishel-na-zamenu-svyaznomu/"
+    ],
+    [
+     "ЕГРЮЛ: участники ООО «Связь.Он» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/ga048d71d/fns"
+    ],
+    [
+     "Retail.ru",
+     "https://www.retail.ru/news/set-svyaz-on-smenila-vladeltsev-18-noyabrya-2026-284584/"
     ]
    ],
    "from_ingest": true,
@@ -332980,6 +332990,14 @@
     [
      "Frank Media",
      "https://frankmedia.ru/316458"
+    ],
+    [
+     "ЕГРЮЛ: участники ООО «Осми» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/ga4f08c5d/fns"
+    ],
+    [
+     "Dealroom",
+     "https://dealroom.co/news/173667-mts-buys-100-of-digital-card-fintech-osmi-cards/"
     ]
    ],
    "from_ingest": true,
@@ -333348,7 +333366,8 @@
    "weekly_researched": "2026-11-26",
    "proofread": "2026-11-26",
    "sum": "1,5–2,3 млрд ₽ (по оценке)",
-   "sum_basis": "estimate"
+   "sum_basis": "estimate",
+   "followup_researched": "2026-12-18"
   },
   {
    "id": "g5d3527dd",
@@ -333625,7 +333644,8 @@
       "https://projectcompass.ru/api/companies/g87582016/fns"
      ]
     }
-   ]
+   ],
+   "followup_researched": "2026-12-18"
   },
   {
    "id": "gb50da782",
@@ -333860,7 +333880,8 @@
    "reread_hash": "a43397f0c71c.ace5bd",
    "reread_note": "статьи: 1",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-18"
   },
   {
    "id": "g74dbc4b1",
@@ -333877,6 +333898,10 @@
     [
      "Данные ЕГРЮЛ на DataNewton: участники ООО «Иммортал»",
      "https://datanewton.ru/contragents/1257700437136"
+    ],
+    [
+     "ЕГРЮЛ: участники ООО «Иммортал» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/g9db7c820/fns"
     ]
    ],
    "from_ingest": true,
@@ -334026,7 +334051,8 @@
    "reread_note": "статьи: 2",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "post_subject": "По 30% уставного капитала ООО «Иммортал»"
+   "post_subject": "По 30% уставного капитала ООО «Иммортал»",
+   "followup_researched": "2026-12-18"
   },
   {
    "id": "ge6b04680",
@@ -341710,18 +341736,89 @@
      "card_hash": "3adb142c2f0e"
     },
     "price": {
-     "value_rub": 584050000.0,
+     "value_rub": 584050000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "e804599b9d84",
-     "any_rub": 584050000.0
+     "any_rub": 584050000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "scope_basis": "verified",
+     "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+     "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value_rub": 584050000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+       "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 584050000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+       "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-11-27",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "a5576f3114f1"
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "fb7aef4baee4",
+     "meaning_variants": [
+      "announcement"
+     ],
+     "quote": "ДОМ.РФ 27 ноября подвёл итоги конкурса по продаже объекта культурного наследия (ОКН) федерального значения — комплекса императорских конюшен постройки 1848–1855 годов в Петергофе (Санкт-Петербург).",
+     "source": "https://xn--d1aqf.xn--p1ai/media/news/imperatorskie-konyushni-v-petergofe-prodany-na-torgakh-dom-rf-za-584-05-mln-rubley/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value": "2026-11-27",
+       "meaning": "announcement",
+       "quote": "ДОМ.РФ 27 ноября подвёл итоги конкурса по продаже объекта культурного наследия (ОКН) федерального значения — комплекса императорских конюшен постройки 1848–1855 годов в Петергофе (Санкт-Петербург).",
+       "source": "https://xn--d1aqf.xn--p1ai/media/news/imperatorskie-konyushni-v-petergofe-prodany-na-torgakh-dom-rf-za-584-05-mln-rubley/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-11-27",
+       "meaning": "announcement",
+       "quote": "ДОМ.РФ 27 ноября подвёл итоги конкурса по продаже объекта культурного наследия (ОКН) федерального значения — комплекса императорских конюшен постройки 1848–1855 годов в Петергофе (Санкт-Петербург).",
+       "source": "https://xn--d1aqf.xn--p1ai/media/news/imperatorskie-konyushni-v-petergofe-prodany-na-torgakh-dom-rf-za-584-05-mln-rubley/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -341731,7 +341828,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+     "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+       "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Императорские конюшни в Петергофе (Санкт-Петербург) приобрела на торгах компания \"Оз8\", занимающаяся производством парфюмерных и косметических средств, она предложила за актив 584,05 миллиона рублей, сообщила компания \"Дом.РФ\".",
+       "source": "https://realty.ria.ru/20261127/petergof-2134417160.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -341746,16 +341867,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -341774,7 +341895,8 @@
    ],
    "reread": "2026-12-16",
    "reread_hash": "bcd300a2aea1.3db16d",
-   "reread_note": "статьи: 10"
+   "reread_note": "статьи: 10",
+   "date_basis": "announcement"
   },
   {
    "id": "g9944c4aa",
@@ -347263,7 +347385,8 @@
    "no_post": true,
    "reread": "2026-12-18",
    "reread_hash": "a8d34c8421db.515e95",
-   "reread_note": "статьи: 3"
+   "reread_note": "статьи: 3",
+   "weekly_researched": "2026-12-18"
   },
   {
    "id": "gfbd30e67",
@@ -347472,7 +347595,8 @@
    "no_post": true,
    "reread": "2026-12-18",
    "reread_hash": "daf882c32d80.9b2c65",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "weekly_researched": "2026-12-18"
   },
   {
    "id": "g7cc7660e",
@@ -347513,6 +347637,10 @@
     [
      "ПРАЙМ",
      "https://1prime.ru/20261209/jugk-875903406.html"
+    ],
+    [
+     "Market Power",
+     "https://marketpower.pro/publications/ugol-v-zolotoi-oprave-chto-poluchit-iugk-ot-pokupki-melteka"
     ]
    ],
    "from_ingest": true,
@@ -347886,7 +348014,8 @@
    ],
    "reread": "2026-12-18",
    "reread_hash": "1a4061184bfe.508ccc",
-   "reread_note": "статьи: 5"
+   "reread_note": "статьи: 5",
+   "weekly_researched": "2026-12-18"
   },
   {
    "id": "gb8e42aa0",
@@ -347951,6 +348080,10 @@
     [
      "ALUMNI Partners",
      "https://t.me/alumnipartnerslawfirm/2928"
+    ],
+    [
+     "Право.ру",
+     "https://pravo.ru/company_news/267226/"
     ]
    ],
    "from_ingest": true,
@@ -348481,6 +348614,10 @@
     [
      "Интерфакс",
      "https://www.interfax.ru/business/776322"
+    ],
+    [
+     "El CEO",
+     "https://elceo.com/negocios/carso-inversiones-petroleo-2027/"
     ]
    ],
    "from_ingest": true,
@@ -350942,18 +351079,92 @@
      "card_hash": "aaddbbd02d81"
     },
     "price": {
-     "value_rub": 950000000.0,
+     "value_rub": 950000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "e071a1982e73",
-     "any_rub": 950000000.0
+     "any_rub": 950000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "15 декабря Российский аукционный дом (РАД) подвел итоги торгов по продаже низкотемпературного холодильного комплекса в промышленной зоне «Горелово» Ленинградской области.",
+     "scope_basis": "verified",
+     "quote": "По итогам аукциона покупателем выступит компания «Группа ФОР». Цена продажи - 950 млн рублей без учета НДС.",
+     "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value_rub": 950000000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "По итогам аукциона покупателем выступит компания «Группа ФОР». Цена продажи - 950 млн рублей без учета НДС.",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 950000000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Цена продажи - 950 млн рублей без учета НДС.",
+       "attribution_quote": "15 декабря Российский аукционный дом (РАД) подвел итоги торгов по продаже низкотемпературного холодильного комплекса в промышленной зоне «Горелово» Ленинградской области.",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-15",
-     "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "cc07afe9ee6c"
+     "meaning": "announcement",
+     "basis": "stale",
+     "card_hash": "49344fdad3fa",
+     "meaning_variants": [
+      "announcement"
+     ],
+     "quote": "15 декабря Российский аукционный дом (РАД) подвел итоги торгов по продаже низкотемпературного холодильного комплекса в промышленной зоне «Горелово» Ленинградской области.",
+     "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value": "2026-12-15",
+       "meaning": "announcement",
+       "quote": "15 декабря Российский аукционный дом (РАД) подвел итоги торгов по продаже низкотемпературного холодильного комплекса в промышленной зоне «Горелово» Ленинградской области.",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-15",
+       "meaning": "announcement",
+       "quote": "15 декабря Российский аукционный дом (РАД) подвел итоги торгов по продаже низкотемпературного холодильного комплекса в промышленной зоне «Горелово» Ленинградской области.",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "stale_from": "verified"
     },
     "nature": {
      "control_change": true,
@@ -350963,7 +351174,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "По итогам аукциона покупателем выступит компания «Группа ФОР».",
+     "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "По итогам аукциона покупателем выступит компания «Группа ФОР».",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "По итогам аукциона покупателем выступит компания «Группа ФОР».",
+       "source": "https://auction-house.ru/media-portal/news/gruppa-for-priobretaet-nizkotemperaturnyy-skladskoy-kompleks-v-leningradskoy-oblasti-za-950-mln-rubl/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -350978,16 +351213,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -352577,18 +352812,89 @@
      "card_hash": "ca9edc986db6"
     },
     "price": {
-     "value_rub": 365980000.0,
+     "value_rub": 365980000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "808f21f2c289",
-     "any_rub": 365980000.0
+     "any_rub": 365980000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "scope_basis": "verified",
+     "quote": "Как следует из протокола комиссии, с компанией заключат договор купли-продажи по начальной цене лота — 365,98 млн рублей.",
+     "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value_rub": 365980000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Как следует из протокола комиссии, с компанией заключат договор купли-продажи по начальной цене лота — 365,98 млн рублей.",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 365980000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Как следует из протокола комиссии, с компанией заключат договор купли-продажи по начальной цене лота — 365,98 млн рублей.",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
-     "value": "2026",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "7c8511cdb6ae"
+     "value": "2026-12-17",
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "7c8511cdb6ae",
+     "meaning_variants": [
+      "publication"
+     ],
+     "quote": "08:38 17 декабря 2026 Евгения Иванова Все материалы автора Петербургское ООО \"Производственное объединение \"ТОК\" (\"ПО \"ТОК\") признано единственным участником аукциона АО \"ДОМ.РФ\" по продаже федерального имущественного комплекса площадью 33,61 га на берегу Невы в посёлке Сапёрный (Колпинский район).",
+     "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value": "2026-12-17",
+       "meaning": "publication",
+       "quote": "08:38 17 декабря 2026 Евгения Иванова Все материалы автора Петербургское ООО \"Производственное объединение \"ТОК\" (\"ПО \"ТОК\") признано единственным участником аукциона АО \"ДОМ.РФ\" по продаже федерального имущественного комплекса площадью 33,61 га на берегу Невы в посёлке Сапёрный (Колпинский район).",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-17",
+       "meaning": "publication",
+       "quote": "Компания партнёра жены сенатора Кутепова покупает участок у Невы Автор фото: земля.дом.рф 08:38 17 декабря 2026",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -352598,7 +352904,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Петербургское ООО \"Производственное объединение \"ТОК\" (\"ПО \"ТОК\") признано единственным участником аукциона АО \"ДОМ.РФ\" по продаже федерального имущественного комплекса площадью 33,61 га на берегу Невы в посёлке Сапёрный (Колпинский район).",
+     "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Петербургское ООО \"Производственное объединение \"ТОК\" (\"ПО \"ТОК\") признано единственным участником аукциона АО \"ДОМ.РФ\" по продаже федерального имущественного комплекса площадью 33,61 га на берегу Невы в посёлке Сапёрный (Колпинский район).",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Петербургское ООО \"Производственное объединение \"ТОК\" (\"ПО \"ТОК\") признано единственным участником аукциона АО \"ДОМ.РФ\" по продаже федерального имущественного комплекса площадью 33,61 га на берегу Невы в посёлке Сапёрный (Колпинский район).",
+       "source": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -352613,16 +352943,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -353013,18 +353343,89 @@
      "card_hash": "e823489f3971"
     },
     "price": {
-     "value_rub": 966600000.0,
+     "value_rub": 966600000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "ff8ce8d30dab",
-     "any_rub": 966600000.0
+     "any_rub": 966600000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "announcement",
+     "event_variants": [
+      "announcement"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "scope_basis": "verified",
+     "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+     "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value_rub": 966600000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 966600000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "announcement",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-18",
-     "meaning": "unknown",
-     "basis": "rule",
-     "card_hash": "617705043d12"
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "0a1ef64018c2",
+     "meaning_variants": [
+      "announcement"
+     ],
+     "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+     "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "value": "2026-12-18",
+       "meaning": "announcement",
+       "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-18",
+       "meaning": "announcement",
+       "quote": "По итогам торгов, прошедших сегодня, 18 декабря 2026 года, на электронной площадке АО \"Сбербанк-АСТ\", цена сделки составит 966,6 млн рублей (без учёта НДС на здание), это начальная стоимость лота.",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -353034,7 +353435,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Победителем аукциона ПАО \"Дом.РФ\" по продаже имущественного комплекса на Английской набережной, 68, литера А, стало АО \"Оз8\".",
+     "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-18",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Победителем аукциона ПАО \"Дом.РФ\" по продаже имущественного комплекса на Английской набережной, 68, литера А, стало АО \"Оз8\".",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Победителем аукциона ПАО \"Дом.РФ\" по продаже имущественного комплекса на Английской набережной, 68, литера А, стало АО \"Оз8\".",
+       "source": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -353049,20 +353474,21 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
-   }
+   },
+   "date_basis": "announcement"
   },
   {
    "accepted": "2026-12-18",
