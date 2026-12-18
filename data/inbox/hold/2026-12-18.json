@@ -2,27 +2,27 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d15734377",
-   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
-   "date": "2026-12-18",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9188145"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
      "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9188145"
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
      ]
     }
    ],
@@ -41,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d58864232",
-   "title": "«Эллара» предложила внедрить ЭКГ-фильтр для инвестиционных проектов в фармацевтике",
-   "date": "2026-12-18",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:vademec.ru",
-     "https://vademec.ru/news/2026/12/18/ellara-predlozhila-vnedrit-ekg-filtr-dlya-investitsionnykh-proektov-v-farmatsevtike/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -62,10 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Фармацевтика",
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -103,20 +104,98 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Reuters: казахстанская Lavrentyev Group хотела купить бизнес» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d23366987",
-   "title": "Петербуржцам рассказали, где выгоднее купить продукты к новогоднему столу",
+   "draft_id": "d15734377",
+   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9188145"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-18",
+     "title": "Переговоры",
+     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9188145"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Казахстанская Lavrentyev Group рассматривала покупку российс» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d22834172",
+   "title": "Минцифры планирует ужесточить правила продажи eSIM — для онлайн-покупки потребуется биометрия или УКЭП",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-18",
+     "title": "Переговоры",
+     "note": "Минцифры планирует ужесточить требования к дистанционному оформлению сим-карт, сообщает «Коммерсант» со ссылкой на источники на телеком-рынке. До 31 декабря 2026 года операторам связи предстоит обновить информационные системы, чтобы обеспечить идентификацию…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d82979663",
+   "title": "В Мурманске рассказали, где купить недорогие продукты к новогоднему столу",
    "date": "2026-12-18",
    "src": [
     [
      "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/18/peterburzhczam-rasskazali-gde-vygodnee-kupit-produkty-k-novgodnemu-stolu"
+     "https://abnews.ru/szfo/news/murmansk/2026/12/18/v-murmanske-rasskazali-gde-kupit-nedorogie-produkty-k-novogodnemu-stolu"
     ]
    ],
    "sum": null,
@@ -134,8 +213,35 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72381955",
+   "title": "В Калининграде купить продукты к новогоднему столу можно в супермаркетах и на рынках",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/kaliningrad/2026/12/18/v-kaliningrade-rasskazali"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
