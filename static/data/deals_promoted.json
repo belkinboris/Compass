@@ -8978,11 +8978,11 @@
      "card_hash": "dc237e5594da"
     },
     "price": {
-     "value_rub": 1980000000,
+     "value_rub": 1984000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "51754ba79c31",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "b4270155dce1",
      "meaning_variants": [
       "disclosed"
      ],
@@ -8998,65 +8998,65 @@
      "terms_variants": [
       "fixed"
      ],
-     "attribution_quote": "сообщает «Интерфакс»",
-     "scope_basis": "disputed",
+     "attribution_quote": "Согласно данным портала «ГИС Торги», Избрехт стал единственным участником объявленных Росимуществом повторных торгов по продаже долей «Южгазэнерджи».",
+     "scope_basis": "verified",
      "scope_variants": [
       "equity",
       "package"
      ],
-     "quote": "Лот был продан по сниженной цене за 1,98 млрд руб., сообщает «Интерфакс».",
-     "source": "https://www.kommersant.ru/doc/8622510",
+     "quote": "Лот ушел по сниженной цене 1,984 млрд рублей при оценочной рыночной стоимости порядка 3,94 млрд рублей и стартовой цене первых аукционов около 3,97 млрд рублей.",
+     "source": "https://abireg.ru/newsitem/113856/",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
-       "value_rub": 1980000000,
+       "value_rub": 1984000000,
        "meaning": "disclosed",
        "attribution": "registry",
        "event": "closing",
        "scope": "package",
        "terms": "fixed",
-       "quote": "Лот был продан по сниженной цене за 1,98 млрд руб., сообщает «Интерфакс».",
-       "attribution_quote": null,
-       "source": "https://www.kommersant.ru/doc/8622510",
+       "quote": "Лот ушел по сниженной цене 1,984 млрд рублей при оценочной рыночной стоимости порядка 3,94 млрд рублей и стартовой цене первых аукционов около 3,97 млрд рублей.",
+       "attribution_quote": "Согласно данным портала «ГИС Торги», Избрехт стал единственным участником объявленных Росимуществом повторных торгов по продаже долей «Южгазэнерджи».",
+       "source": "https://abireg.ru/newsitem/113856/",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value_rub": 1980000000,
+       "value_rub": 1984000000,
        "meaning": "disclosed",
        "attribution": "registry",
        "event": "closing",
-       "scope": "equity",
+       "scope": "package",
        "terms": "fixed",
-       "quote": "Предприниматель Денис Избрехт стал единственным участником и победителем повторных торгов, объявленных Росимуществом, по продаже 100% долей компании «Южгазэнерджи». Лот был продан по сниженной цене за 1,98 млрд руб., сообщает «Интерфакс».",
-       "attribution_quote": "сообщает «Интерфакс»",
-       "source": "https://www.kommersant.ru/doc/8622510",
+       "quote": "Лот ушел по сниженной цене 1,984 млрд рублей при оценочной рыночной стоимости порядка 3,94 млрд рублей и стартовой цене первых аукционов около 3,97 млрд рублей.",
+       "attribution_quote": "Согласно данным портала «ГИС Торги», Избрехт стал единственным участником объявленных Росимуществом повторных торгов по продаже долей «Южгазэнерджи».",
+       "source": "https://abireg.ru/newsitem/113856/",
        "quote_checked": true,
        "reader": "B"
       }
      ],
      "stale_from": "verified",
-     "any_rub": 1980000000.0
+     "any_rub": 1984000000.0
     },
     "date": {
      "value": "2026-04-24",
      "meaning": "publication",
-     "basis": "stale",
-     "card_hash": "7b9689e14311",
+     "basis": "verified",
+     "card_hash": "7c8511cdb6ae",
      "meaning_variants": [
       "publication"
      ],
-     "quote": "Информация о сделке опубликована в государственной информационной системе «Торги» 24 апреля 2026 года.",
-     "source": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%AE%D0%B6%D0%B3%D0%B0%D0%B7%D1%8D%D0%BD%D0%B5%D1%80%D0%B4%D0%B6%D0%B8",
+     "quote": "Бизнесмен Денис Избрехт приобрел у Росимущества 100% акций «Южгазэнерджи» 24.04.2026, 15:53",
+     "source": "https://www.kommersant.ru/doc/8622510",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value": "2026-04-24",
        "meaning": "publication",
-       "quote": "Информация о сделке опубликована в государственной информационной системе «Торги» 24 апреля 2026 года.",
-       "source": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%AE%D0%B6%D0%B3%D0%B0%D0%B7%D1%8D%D0%BD%D0%B5%D1%80%D0%B4%D0%B6%D0%B8",
+       "quote": "Бизнесмен Денис Избрехт приобрел у Росимущества 100% акций «Южгазэнерджи» 24.04.2026, 15:53",
+       "source": "https://www.kommersant.ru/doc/8622510",
        "quote_checked": true,
        "reader": "A"
       },
@@ -9081,25 +9081,25 @@
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "Бизнесмен Денис Избрехт стал победителем повторных торгов по продаже 100% долей «Южгазэнержи». Об этом сообщается на портале «ГИС торги». Газодобывающая компания была продана ему за 1,98 млрд руб. Начальная цена продажи была установлена в размере 3,97 млрд руб.",
-     "source": "https://www.vedomosti.ru/business/news/2026/04/24/1192887-kupili-konfiskovannuyu",
+     "control_change_basis": "verified",
+     "quote": "Предприниматель Денис Избрехт стал единственным участником и победителем повторных торгов, объявленных Росимуществом, по продаже 100% долей компании «Южгазэнерджи».",
+     "source": "https://www.kommersant.ru/doc/8622510",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Бизнесмен Денис Избрехт стал победителем повторных торгов по продаже 100% долей «Южгазэнержи». Об этом сообщается на портале «ГИС торги». Газодобывающая компания была продана ему за 1,98 млрд руб. Начальная цена продажи была установлена в размере 3,97 млрд руб.",
-       "source": "https://www.vedomosti.ru/business/news/2026/04/24/1192887-kupili-konfiskovannuyu",
+       "quote": "Предприниматель Денис Избрехт стал единственным участником и победителем повторных торгов, объявленных Росимуществом, по продаже 100% долей компании «Южгазэнерджи».",
+       "source": "https://www.kommersant.ru/doc/8622510",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Предприниматель Денис Избрехт стал единственным участником и победителем повторных торгов, объявленных Росимуществом, по продаже 100% долей компании «Южгазэнерджи».",
-       "source": "https://www.kommersant.ru/doc/8622510",
+       "quote": "бизнесмен Денис Избрехт выкупил у Росимущества 100% газодобывающей компании «Южгазэнерджи» за 1,984 млрд рублей — почти вдвое ниже ее оценочной стоимости.",
+       "source": "https://abireg.ru/newsitem/113856/",
        "quote_checked": true,
        "reader": "B"
       }
@@ -9118,16 +9118,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -21427,16 +21427,15 @@
     "price": {
      "value_rub": 4390000000,
      "meaning": "disclosed",
-     "scope": "equity",
-     "basis": "stale",
-     "card_hash": "2b352d203b2e",
+     "scope": "unknown",
+     "basis": "verified",
+     "card_hash": "be6e1516df76",
      "meaning_variants": [
       "disclosed"
      ],
-     "attribution": "disputed",
+     "attribution": "parties",
      "attribution_variants": [
-      "parties",
-      "registry"
+      "parties"
      ],
      "event": "closing",
      "event_variants": [
@@ -21447,11 +21446,11 @@
       "fixed"
      ],
      "attribution_quote": "сообщает пресс-служба финансовой организации",
-     "scope_basis": "verified",
+     "scope_basis": "disputed",
      "quote": "Сумма сделки составила 4,39 млрд рублей, сообщает пресс-служба финансовой организации.",
      "source": "https://www.kommersant.ru/doc/5653383",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value_rub": 4390000000,
@@ -21469,13 +21468,13 @@
       {
        "value_rub": 4390000000,
        "meaning": "disclosed",
-       "attribution": "registry",
+       "attribution": "parties",
        "event": "closing",
-       "scope": "equity",
+       "scope": "package",
        "terms": "fixed",
-       "quote": "Банк непрофильных активов ПАО Банк «Траст» на открытых торгах продал 100% долей ООО «Атакайцемент» и права требования к компании за 4,39 млрд рублей, сообщает пресс-служба Российского аукционного дома.",
-       "attribution_quote": "сообщает пресс-служба Российского аукционного дома",
-       "source": "https://kuban.rbc.ru/krasnodar/freenews/636b93c49a79472da117f6ca",
+       "quote": "Сумма сделки составила 4,39 млрд рублей, сообщает пресс-служба финансовой организации.",
+       "attribution_quote": "сообщает пресс-служба финансовой организации",
+       "source": "https://www.kommersant.ru/doc/5653383",
        "quote_checked": true,
        "reader": "B"
       }
@@ -21493,7 +21492,11 @@
        "jcement.ru прямо называет день самих торгов (2 ноября), отдельно от даты публикации у Коммерсанта/РБК (9 ноября) — подтверждает дату, уже стоящую в карточке, независимым источником.",
        "jcement.ru прямо называет дату самих торгов (2 ноября) — дата закрытия, отдельная от даты публикации новости у Коммерсанта/РБК (9 ноября)."
       ]
-     }
+     },
+     "scope_variants": [
+      "equity",
+      "package"
+     ]
     },
     "date": {
      "value": "2022-11-02",
@@ -21506,7 +21509,7 @@
      "quote": "2 ноября 2022 года в рамках открытых торгов состоялась продажа одного из крупнейших производителей цемента в Южном федеральном округе - завода «Атакайцемент».",
      "source": "https://jcement.ru/content/news/prodazha-tsementnogo-zavoda-atakaytsement/",
      "verified_by": "model×2",
-     "verified_at": "2026-11-25",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value": "2022-11-02",
@@ -21537,11 +21540,11 @@
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
      "intragroup": false,
-     "control_change_basis": "stale",
+     "control_change_basis": "verified",
      "quote": "Банк непрофильных активов «Траст» продал на открытых торгах 100% долей ООО «Атакайцемент» и права требования к компании.",
      "source": "https://www.kommersant.ru/doc/5653383",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "control_change": true,
@@ -21554,8 +21557,8 @@
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Банк непрофильных активов ПАО Банк «Траст» на открытых торгах продал 100% долей ООО «Атакайцемент» и права требования к компании за 4,39 млрд рублей, сообщает пресс-служба Российского аукционного дома. По данным «СПАРК-Интерфакс», покупателем стала компания «Бизнес-Инвест».",
-       "source": "https://kuban.rbc.ru/krasnodar/freenews/636b93c49a79472da117f6ca",
+       "quote": "Банк непрофильных активов «Траст» продал на открытых торгах 100% долей ООО «Атакайцемент» и права требования к компании.",
+       "source": "https://www.kommersant.ru/doc/5653383",
        "quote_checked": true,
        "reader": "B"
       }
@@ -21586,16 +21589,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -35995,8 +35998,8 @@
      "value_rub": 2500000000,
      "meaning": "disclosed",
      "scope": "package",
-     "basis": "stale",
-     "card_hash": "b9ce17e6cab3",
+     "basis": "verified",
+     "card_hash": "3dcbc58490ca",
      "meaning_variants": [
       "disclosed"
      ],
@@ -36016,7 +36019,7 @@
      "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
      "source": "https://www.interfax.ru/business/1015638",
      "verified_by": "model×2",
-     "verified_at": "2026-09-06",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value_rub": 2500000000,
@@ -36026,6 +36029,7 @@
        "scope": "package",
        "terms": "fixed",
        "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
+       "attribution_quote": "говорится в отчете холдинга",
        "source": "https://www.interfax.ru/business/1015638",
        "quote_checked": true,
        "reader": "A"
@@ -36038,19 +36042,21 @@
        "scope": "package",
        "terms": "fixed",
        "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
+       "attribution_quote": "говорится в отчете холдинга",
        "source": "https://www.interfax.ru/business/1015638",
        "quote_checked": true,
        "reader": "B"
       }
      ],
      "stale_from": "verified",
-     "any_rub": 2500000000.0
+     "any_rub": 2500000000.0,
+     "attribution_quote": "говорится в отчете холдинга"
     },
     "date": {
      "value": "2024-12-31",
      "meaning": "unknown",
-     "basis": "stale",
-     "card_hash": "7a1ce9bf6136",
+     "basis": "disputed",
+     "card_hash": "d49368a4a2e0",
      "disputed": [
       {
        "value": "2024",
@@ -36072,7 +36078,7 @@
      "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
      "source": "https://www.interfax.ru/business/1015638",
      "verified_by": "model×2",
-     "verified_at": "2026-09-06",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value": "2024",
@@ -36103,17 +36109,17 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "В результате заключенной сделки VK становится нашим технологическим партнером, оставаясь при этом миноритарным акционером».",
-     "source": "https://www.novostiitkanala.ru/news/detail.php?ID=182797",
+     "control_change_basis": "verified",
+     "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
+     "source": "https://www.interfax.ru/business/1015638",
      "verified_by": "model×2",
-     "verified_at": "2026-09-06",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "control_change": false,
        "intragroup": false,
-       "quote": "В результате заключенной сделки VK становится нашим технологическим партнером, оставаясь при этом миноритарным акционером».",
-       "source": "https://www.novostiitkanala.ru/news/detail.php?ID=182797",
+       "quote": "\"В течение 2024 года группа приобрела 24,996% акций в АО \"Р7\" за денежное вознаграждение в размере 2 500 млн рублей\", - говорится в отчете холдинга.",
+       "source": "https://www.interfax.ru/business/1015638",
        "quote_checked": true,
        "reader": "A"
       },
@@ -36195,8 +36201,8 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "date_disputed",
+     "top_purchases": "date_disputed",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -142202,8 +142208,8 @@
      "value_rub": 2880000000,
      "meaning": "disclosed",
      "scope": "unknown",
-     "basis": "stale",
-     "card_hash": "558eeb399674",
+     "basis": "verified",
+     "card_hash": "c4ed1f68a818",
      "meaning_variants": [
       "disclosed"
      ],
@@ -142220,21 +142226,22 @@
       "fixed"
      ],
      "attribution_quote": "Об этом говорится в материалах компании, опубликованных на сервере раскрытия корпоративной информации.",
-     "scope_basis": "unknown",
+     "scope_basis": "disputed",
      "scope_variants": [
+      "package",
       "unknown"
      ],
      "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
      "source": "https://www.kommersant.ru/doc/6442985",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value_rub": 2880000000,
        "meaning": "disclosed",
        "attribution": "filing",
        "event": "announcement",
-       "scope": "unknown",
+       "scope": "package",
        "terms": "fixed",
        "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
        "attribution_quote": "Об этом говорится в материалах компании, опубликованных на сервере раскрытия корпоративной информации.",
@@ -142260,10 +142267,10 @@
      "any_rub": 2880000000.0
     },
     "date": {
-     "value": "2024-01-09",
-     "meaning": "unknown",
-     "basis": "stale",
-     "card_hash": "f7d6353e9f48",
+     "value": "2023-12",
+     "meaning": "announcement",
+     "basis": "verified",
+     "card_hash": "5294525e4d7a",
      "disputed": [
       {
        "value": "2023-12",
@@ -142285,7 +142292,7 @@
      "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
      "source": "https://www.kommersant.ru/doc/6442985",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "value": "2023-12",
@@ -142296,15 +142303,18 @@
        "reader": "A"
       },
       {
-       "value": "2024-01-09",
-       "meaning": "publication",
-       "quote": "09.01.2024, 00:51 Связанные с владельцем «Базэла» Олегом Дерипаской структуры, не проявлявшие долгое время заметную активность на рынке недвижимости, приобретают почти за 3 млрд руб. офисный центр «Рочдельская» в Москве.",
+       "value": "2023-12",
+       "meaning": "announcement",
+       "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
        "source": "https://www.kommersant.ru/doc/6442985",
        "quote_checked": true,
        "reader": "B"
       }
      ],
-     "stale_from": "disputed"
+     "stale_from": "disputed",
+     "meaning_variants": [
+      "announcement"
+     ]
     },
     "nature": {
      "control_change": true,
@@ -142316,16 +142326,16 @@
      "basis": "rule",
      "card_hash": "5a74000c030e",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
+     "control_change_basis": "verified",
+     "quote": "Продавцами объекта выступают юрлица, среди которых АО «СТО Автоматика», АО «Бизнес стиль», АО «Контракт сбыт».",
      "source": "https://www.kommersant.ru/doc/6442985",
      "verified_by": "model×2",
-     "verified_at": "2026-10-15",
+     "verified_at": "2026-12-17",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Совет директоров ПАО «Трехгорная мануфактура», связанного с Олегом Дерипаской, в конце декабря 2023 года одобрил приобретение за 2,88 млрд руб. бизнес-центра «Рочдельская» общей площадью 12,3 тыс. кв. м на одноименной улице в центре Москвы.",
+       "quote": "Продавцами объекта выступают юрлица, среди которых АО «СТО Автоматика», АО «Бизнес стиль», АО «Контракт сбыт».",
        "source": "https://www.kommersant.ru/doc/6442985",
        "quote_checked": true,
        "reader": "A"
@@ -142333,7 +142343,7 @@
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Продавцами объекта выступают юрлица, среди которых АО «СТО Автоматика», АО «Бизнес стиль», АО «Контракт сбыт». Связаться с этими компаниями не удалось. В «Трехгорной мануфактуре» не ответили на запрос “Ъ”. Конечные владельцы компаний-продавцов неизвестны.",
+       "quote": "Продавцами объекта выступают юрлица, среди которых АО «СТО Автоматика», АО «Бизнес стиль», АО «Контракт сбыт».",
        "source": "https://www.kommersant.ru/doc/6442985",
        "quote_checked": true,
        "reader": "B"
@@ -142353,16 +142363,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "target_unconfirmed",
      "all_sums": "ok"
     }
@@ -260561,7 +260571,8 @@
    },
    "reread": "2026-11-13",
    "reread_hash": "9317ab1a36ff.df5d44",
-   "reread_note": "статьи: 2"
+   "reread_note": "статьи: 2",
+   "separate_transaction_reviewed": true
   },
   {
    "id": "g8ed5083e",
@@ -331709,7 +331720,8 @@
    "reread_note": "статьи: 1",
    "no_post": true,
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-17"
   },
   {
    "id": "gbb23f0bb",
@@ -331965,6 +331977,10 @@
     [
      "Агроинвестор",
      "https://www.agroinvestor.ru/companies/news/46841-logika-moloka-kupila-proizvoditelya-proteinovykh-produktov-protein-rex/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Роял Кейк»",
+     "https://projectcompass.ru/api/companies/g867fbb6d/fns"
     ]
    ],
    "from_ingest": true,
@@ -332171,7 +332187,8 @@
      "https://mergers.ru/news/Logika-moloka-pokupaet-brend-proteinovyh-produktov-Protein-Rex-87803"
     ]
    ],
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-17"
   },
   {
    "id": "g4290fc7a",
@@ -332192,6 +332209,14 @@
     [
      "Expert.ru",
      "https://expert.ru/news/kommersant-uznal-o-planakh-alfa-banka-kupit-dolyu-v-tsiane"
+    ],
+    [
+     "Профиль",
+     "https://profile.ru/news/economy/sovet-direktorov-ciana-rekomendoval-akcioneram-prinyat-ofertu-t-tehnologij-1932300/"
+    ],
+    [
+     "Коммерсантъ",
+     "https://kommersant.ru/doc/9130653"
     ]
    ],
    "from_ingest": true,
@@ -332532,7 +332557,8 @@
    "reread_note": "статьи: 2",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-17"
   },
   {
    "id": "g9b48b9ac",
@@ -332687,7 +332713,8 @@
    "reread": "2026-11-18",
    "reread_hash": "df076aec073f.cb2e75",
    "reread_note": "статьи: 4",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-17"
   },
   {
    "id": "g772c17d9",
@@ -341933,6 +341960,10 @@
     [
      "Интерфакс (2025)",
      "https://www.interfax.ru/russia/1049320"
+    ],
+    [
+     "Projectcompass.ru",
+     "https://projectcompass.ru/api/companies/gba784476/fns"
     ]
    ],
    "from_ingest": true,
@@ -342017,18 +342048,92 @@
      "card_hash": "9b48723e5cb7"
     },
     "price": {
-     "value_rub": 1980000000.0,
+     "value_rub": 1980000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "e0c323bb631c",
-     "any_rub": 1980000000.0
+     "any_rub": 1980000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Об этом говорится в протоколе, опубликованном на сайте Российского аукционного дома.",
+     "scope_basis": "verified",
+     "quote": "ФХ «Фирма Сатурн» согласилась заплатить за них 1,98 млрд руб.",
+     "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-17",
+     "readings": [
+      {
+       "value_rub": 1980000000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "ФХ «Фирма Сатурн» согласилась заплатить за них 1,98 млрд руб.",
+       "attribution_quote": "Об этом говорится в протоколе, опубликованном на сайте Российского аукционного дома.",
+       "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 1980000000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "ФХ «Фирма Сатурн» согласилась заплатить за них 1,98 млрд руб.",
+       "attribution_quote": "Об этом говорится в протоколе, опубликованном на сайте Российского аукционного дома.",
+       "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-07-08",
      "meaning": "registry",
-     "basis": "rule",
-     "card_hash": "ba2cfced1933"
+     "basis": "verified",
+     "card_hash": "ba2cfced1933",
+     "meaning_variants": [
+      "registry"
+     ],
+     "quote": "2026-07-08 | было: ? 100% | стало: ООО \"ФХ\"ФИРМА САТУРН\" (ИНН 0903000428) 100%",
+     "source": "https://projectcompass.ru/api/companies/gba784476/fns",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-17",
+     "readings": [
+      {
+       "value": "2026-07-08",
+       "meaning": "registry",
+       "quote": "2026-07-08 | было: ? 100% | стало: ООО \"ФХ\"ФИРМА САТУРН\" (ИНН 0903000428) 100%",
+       "source": "https://projectcompass.ru/api/companies/gba784476/fns",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-07-08",
+       "meaning": "registry",
+       "quote": "2026-07-08 | было: ? 100% | стало: ООО \"ФХ\"ФИРМА САТУРН\" (ИНН 0903000428) 100%",
+       "source": "https://projectcompass.ru/api/companies/gba784476/fns",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -342038,7 +342143,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Фермерское хозяйство (ФХ) «Фирма Сатурн» стало победителем торгов по продаже Пятигорского молочного комбината и 40,45% агрофирмы «Село имени Г. В. Кайшева».",
+     "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-17",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Фермерское хозяйство (ФХ) «Фирма Сатурн» стало победителем торгов по продаже Пятигорского молочного комбината и 40,45% агрофирмы «Село имени Г. В. Кайшева».",
+       "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Фермерское хозяйство (ФХ) «Фирма Сатурн» стало победителем торгов по продаже Пятигорского молочного комбината и 40,45% агрофирмы «Село имени Г. В. Кайшева».",
+       "source": "https://www.vedomosti.ru/business/articles/2026/06/10/1204804-rosimuschestvo-prodalo",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "gba784476",
@@ -342053,16 +342182,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -346651,7 +346780,8 @@
    "post_approved": true,
    "post_channels": [
     "realty"
-   ]
+   ],
+   "weekly_researched": "2026-12-17"
   },
   {
    "id": "g58971980",
@@ -346684,6 +346814,14 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/9166515"
+    ],
+    [
+     "АК&М",
+     "https://www.akm.ru/news/v_putin_razreshil_gonkongskoy_strukture_sinopec_vykupit_5_golosuyushchikh_aktsiy_nipigazpererabotki/"
+    ],
+    [
+     "Russia's Pivot to Asia",
+     "https://russiaspivottoasia.com/russian/sinopec-pereoformila-44-nipigaza-s-kipra-na-gonkong/"
     ]
    ],
    "from_ingest": true,
@@ -346831,7 +346969,8 @@
     }
    },
    "post_override": "<b>Sinopec покупает акции НИПИГАЗа</b>\n\n<b>Покупатель:</b> Soihl Hong Kong Holding — гонконгская холдинговая компания китайской группы Sinopec.\n<b>Продавец:</b> Soihl Cyprus Investment\n<b>Предмет:</b> 4,4% акций АО «НИПИгазпереработка» (НИПИГАЗ): 28 236 обыкновенных акций, или 5% обыкновенных\n<b>Статус:</b> Согласование получено\n<b>Отрасль:</b> Нефть и газ\n\n<b>Источник:</b> <a href=\"https://www.interfax.ru/business/1134221\">Интерфакс</a>\nЕще 5 источников — в карточке сделки\n\n#ТЭК #нефтегаз #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g58971980\">карточке сделки</a>",
-   "post_approved": true
+   "post_approved": true,
+   "weekly_researched": "2026-12-17"
   },
   {
    "id": "ga2768fca",
@@ -351054,12 +351193,59 @@
      "card_hash": "d9ba8de2ca8f"
     },
     "price": {
-     "value_rub": 3900000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
-     "card_hash": "6fc92d4e399c",
-     "any_rub": 3900000000.0
+     "value_rub": null,
+     "meaning": "estimate",
+     "scope": "package",
+     "basis": "verified",
+     "card_hash": "7e0c4c8216b3",
+     "any_rub": 3900000000.0,
+     "meaning_variants": [
+      "estimate"
+     ],
+     "attribution": "unknown",
+     "attribution_variants": [
+      "unknown"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "disputed",
+     "terms_variants": [
+      "fixed",
+      "paid"
+     ],
+     "scope_basis": "verified",
+     "quote": "Суммарно они обошлись почти в 3,9 миллиарда рублей.",
+     "source": "https://93.ru/text/business/2026/12/15/76831729/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-17",
+     "readings": [
+      {
+       "value_rub": 3900000000,
+       "meaning": "estimate",
+       "attribution": "unknown",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Суммарно они обошлись почти в 3,9 миллиарда рублей.",
+       "source": "https://93.ru/text/business/2026/12/15/76831729/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 3900000000,
+       "meaning": "estimate",
+       "attribution": "unknown",
+       "event": "closing",
+       "scope": "package",
+       "terms": "paid",
+       "quote": "Суммарно они обошлись почти в 3,9 миллиарда рублей.",
+       "source": "https://93.ru/text/business/2026/12/15/76831729/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-11-26",
@@ -351075,7 +351261,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Сейчас «Стройэнергоактиву» принадлежат компании «Основа», «Усть-Лабинский завод МЖБК», «Инжтех», «Инжгеопром», «Красноармейское ДРСУ», «Северское ДРСУ», «Мостобурстрой».",
+     "source": "https://93.ru/text/business/2026/12/15/76831729/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-17",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Сейчас «Стройэнергоактиву» принадлежат компании «Основа», «Усть-Лабинский завод МЖБК», «Инжтех», «Инжгеопром», «Красноармейское ДРСУ», «Северское ДРСУ», «Мостобурстрой».",
+       "source": "https://93.ru/text/business/2026/12/15/76831729/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Сейчас «Стройэнергоактиву» принадлежат компании «Основа», «Усть-Лабинский завод МЖБК», «Инжтех», «Инжгеопром», «Красноармейское ДРСУ», «Северское ДРСУ», «Мостобурстрой».",
+       "source": "https://93.ru/text/business/2026/12/15/76831729/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -351098,13 +351308,14 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },
-   "no_post": true
+   "no_post": true,
+   "sum_basis": "estimate"
   }
  ],
  "companies": {
@@ -363475,7 +363686,7 @@
   "g690e043b": {
    "name": "Издательский холдинг «Просвещение»",
    "ind": "Образование",
-   "desc": "Издательство учебной литературы и образовательных платформ для школ.",
+   "desc": "Издатель школьных учебников и владелец образовательных онлайн-платформ.",
    "kpi": [
     "Профиль",
     "Автоматический"
@@ -381967,6 +382178,26 @@
    "desc": "Владелец холодильного склада «Круглый год» в промзоне Горелово под Петербургом. ООО «Складской Комплекс «Стиль» хранит на нем в основном продукты питания.",
    "kpi": [],
    "legal_short": "ООО «Складской Комплекс «Стиль»"
+  },
+  "g2f97e426": {
+   "name": "АЭ холдинг",
+   "ind": "Образование",
+   "desc": "Головная компания образовательного холдинга Ultimate Education. Ей принадлежит 100% ООО «Алтимейт эдьюкейшн». Юрлицо — АО «АЭ холдинг».",
+   "kpi": [],
+   "group": true,
+   "legal_short": "АО «АЭ холдинг»"
+  },
+  "g19ad1ff2": {
+   "name": "Volga-Dnepr Logistics",
+   "ind": "Транспорт и логистика",
+   "desc": "Нидерландская компания, через которую группа «Волга-Днепр» владела зарубежными активами. Ей принадлежат контрольный пакет ирландской Volga-Dnepr Airlines (Ireland) Limited и немецкое предприятие по ремонту самолетов AMTES; с февраля 2025 года в санкционном списке Канады.",
+   "kpi": []
+  },
+  "g5522e011": {
+   "name": "RMP Avia Group",
+   "ind": "Транспорт и логистика",
+   "desc": "Инвестиционная компания из Дубая, которая собирается заняться перевозкой сверхтяжелых грузов. Создана в феврале 2026 года, принадлежит Субайту Хатеру, бывшему футболисту сборной ОАЭ; о своем флоте и руководстве не рассказывает.",
+   "kpi": []
   }
  },
  "match_keys": {
@@ -389208,6 +389439,17 @@
   "gd3b992df": [
    "складской комплекс стиль",
    "ск стиль"
+  ],
+  "g2f97e426": [
+   "аэ холдинг"
+  ],
+  "g19ad1ff2": [
+   "volga-dnepr logistics",
+   "volga-dnepr logistics b.v."
+  ],
+  "g5522e011": [
+   "rmp avia group",
+   "rmp avia"
   ]
  },
  "merged": {

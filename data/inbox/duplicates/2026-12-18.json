@@ -1,0 +1,140 @@
+{
+ "made": "2026-12-18",
+ "items": [
+  {
+   "key": "https://www.kommersant.ru/doc/9186939::g091759ee",
+   "candidate_id": "g091759ee",
+   "reason": "общие редкие слова: йорке, продал",
+   "draft": {
+    "draft_id": "d13457266",
+    "title": "«Ялтинский залив» Айвазовского продали в Нью-Йорке за $1,9 млн",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9186939"
+     ]
+    ],
+    "sum": "$1,9 млн",
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-16",
+      "title": "Сделка завершена",
+      "note": "За картину Ивана Айвазовского «Ялтинский залив» на торгах галереи A La Vieille Russie в Нью-Йорке заплатили $1,9 млн. Перед аукционом ее оценивали в $600–800 тыс.",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9186939"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "в Нью-Йорке",
+    "seller": "«Ялтинский залив» Айвазовского",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "в Нью-Йорке",
+     "seller": "«Ялтинский залив» Айвазовского"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
+  },
+  {
+   "key": "https://mergers.ru/news/Peterburgskij-investor-pokupaet-autlet-Zsar-v-Finlyandii-87905::gd639ad70",
+   "candidate_id": "gd639ad70",
+   "reason": "общие редкие слова: zsar, аутлет",
+   "draft": {
+    "draft_id": "d86244927",
+    "title": "Петербургский инвестор покупает аутлет Zsar в Финляндии",
+    "date": "2026-12-16",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Peterburgskij-investor-pokupaet-autlet-Zsar-v-Finlyandii-87905"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Петербургский инвестор",
+    "asset": "аутлет Zsar в Финляндии",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Петербургский инвестор",
+     "asset": "аутлет Zsar в Финляндии",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
+  },
+  {
+   "key": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora::g17362840",
+   "candidate_id": "g17362840",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d27463717",
+    "title": "Компания партнёра жены сенатора Кутепова покупает участок у Невы",
+    "date": "2026-12-17",
+    "src": [
+     [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "партнёра жены сенатора Кутепова",
+    "asset": "участок",
+    "seller": "Невы",
+    "parsed_parties": {
+     "buyer": "партнёра жены сенатора Кутепова",
+     "asset": "участок",
+     "seller": "Невы"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
+  },
+  {
+   "key": "https://www.sostav.ru/publication/prosveshchenie-priobretaet-ithub-i-ultimate-education-89587.html::pending-2",
+   "candidate_id": "pending-2",
+   "reason": "общее название в кавычках и общие слова: 3",
+   "draft": {
+    "draft_id": "d39260241",
+    "title": "«Просвещение» приобретает IThub и Ultimate Education",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/prosveshchenie-priobretaet-ithub-i-ultimate-education-89587.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "«Просвещение»",
+    "asset": "IThub и Ultimate Education",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Просвещение»",
+     "asset": "IThub и Ultimate Education",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
+  }
+ ]
+}
