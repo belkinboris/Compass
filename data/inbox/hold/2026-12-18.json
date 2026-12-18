@@ -590,6 +590,91 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d43966963",
+   "title": "ЦБ поддержал идею о выкупе компаниями акций при принудительном делистинге",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/18/12/2026/6b24e4638696196fe95c7383"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d10942622",
+   "title": "Путин призвал нарастить инвестиции в сферы, укрепляющие экономический потенциал страны",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261218/putin-876160679.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d89625253",
+   "title": "Инвестиции в России в стоимостном выражении продолжают расти, заявила Набиуллина",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261218/nabiullina-876159825.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
