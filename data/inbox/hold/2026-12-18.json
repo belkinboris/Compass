@@ -2,47 +2,30 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d57736134",
-   "title": "Совкомбанк вошел в число победителей бизнес-премии «Проявление»",
-   "date": "2026-12-18",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:iz.ru",
-     "https://iz.ru/2221409/2026-12-18/sovkombank-voshel-v-chislo-pobeditelei-biznes-premii-proiavlenie"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d45153686",
-   "title": "Распродажа на российском долговом рынке набирает обороты",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261218/monitor-876147306.html"
-    ]
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -58,41 +41,13 @@
    ]
   },
   {
-   "draft_id": "d82752714",
-   "title": "Биков не смог оспорить в ВС национализацию активов на 40 млрд руб.",
-   "date": "2026-12-18",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:pravo.ru",
-     "https://pravo.ru/news/267283/"
-    ]
-   ],
-   "sum": "40 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d86938375",
-   "title": "В России разрешили принудительно выкупать акции компаний",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/18/v-rossii-razreshili-prinuditelno-vykupat-aktsii-kompaniy/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -107,105 +62,49 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d83654600",
-   "title": "В России разрешили выкупать акции у иностранных инвесторов без их согласия",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/18/76842557/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d22199904",
-   "title": "ФАС может расширить перечень обязательных к продаже на бирже марок угля",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261218/fas-876151916.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75760998",
-   "title": "Выкуп акций у иностранных миноритариев разрешили при консолидации более 95% капитала",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/18/vykup-akczij-u-inostrannyh-minoritariev-razreshili-pri-konsolidaczii-bolee-95-kapitala/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d60072538",
-   "title": "Донские ученые создают единую платформу для умного сельского хозяйства",
+   "draft_id": "d68195905",
+   "title": "В ЕРЗ ухудшили прогноз по продажам новостроек из-за отмены IT-ипотеки",
    "date": "2026-12-18",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261218/prioritet-2139455805.html"
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28432041"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d13358585",
+   "title": "Яндекс вернул деньги пользователям после ошибочных списаний — средства снимали за чужие подписки и покупки",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/yandeks-vernul-dengi-polzovatelyam-posle-oshibochnyh-spisanij-sredstva-snimali-za-chuzhie-podpiski-i-pokupki/"
     ]
    ],
    "sum": null,
@@ -223,18 +122,45 @@
    "ind": "ИТ и интернет",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d62527755",
-   "title": "Покупки на маркетплейсах и рассрочки вошли в число желаемых самозапретов россиян | New Retail",
+   "draft_id": "d29251876",
+   "title": "В новых домах Москвы обрушились продажи апартаментов",
    "date": "2026-12-18",
    "src": [
     [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/pokupki_na_marketpleysakh_i_rassrochki_voshli_v_chislo_zhelaemykh_samozapretov_rossiyan/"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/18/v-novyh-domah-moskvy-obrushilis-prodazhi-apartamentov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d73602860",
+   "title": "Где в Тюмени купить живую елку: адреса",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053154168"
     ]
    ],
    "sum": null,
@@ -253,35 +179,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d20313496",
-   "title": "Клей для паркета: что консультанту важно выяснить до продажи",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:retailer.ru",
-     "https://retailer.ru/klej-dlja-parketa-chto-konsultantu-vazhno-vyjasnit-do-prodazhi/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
