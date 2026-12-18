@@ -208,6 +208,37 @@
     "needs_review": true
    },
    "queued": "2026-12-18"
+  },
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel::gddbebff2",
+   "candidate_id": "gddbebff2",
+   "reason": "общие редкие слова: akzo, nobel",
+   "draft": {
+    "draft_id": "d22294942",
+    "title": "Нидерландский производитель красок Akzo Nobel объявил об уходе из России",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+    "seller": "Нидерландский производитель красок Akzo Nobel",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+     "seller": "Нидерландский производитель красок Akzo Nobel"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
   }
  ]
 }
