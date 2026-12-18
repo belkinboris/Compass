@@ -135,6 +135,37 @@
     "needs_review": true
    },
    "queued": "2026-12-18"
+  },
+  {
+   "key": "https://mergers.ru/news/GK-Prosveschenie-priobretaet-EdTech-kompanii-IThub-i-Ultimate-Education-87915::g61390795",
+   "candidate_id": "g61390795",
+   "reason": "по всей базе: та же сторона и редкое слово: ithub",
+   "draft": {
+    "draft_id": "d57991462",
+    "title": "ГК «Просвещение» приобретает EdTech-компании IThub и Ultimate Education",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/GK-Prosveschenie-priobretaet-EdTech-kompanii-IThub-i-Ultimate-Education-87915"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "ГК «Просвещение»",
+    "asset": "EdTech-компании IThub и Ultimate Education",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ГК «Просвещение»",
+     "asset": "EdTech-компании IThub и Ultimate Education",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
   }
  ]
 }
