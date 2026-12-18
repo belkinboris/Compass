@@ -292,12 +292,22 @@ def _nwords(frag):
     return len([t for t in str(frag or '').split() if re.search(r'[0-9a-zа-яё]', t, re.I)])
 
 
+_LEGAL_FORM_BEFORE = re.compile(r'(?:\b(?:ООО|АО|ПАО|ЗАО|ОАО|НАО|МКАО|МКПАО|МКООО|АНО|НКО)|\bобществ[оаеу]м?)\s*$')
+
+
+def _legal_name(text, m):
+    """Кавычки сразу после формы юрлица — название, сколько бы в нем ни было
+    слов: ООО «Рекламное Агентство ЛБЛ Сити Лайн» (g560d113d, 18 декабря 2026)."""
+    return bool(_LEGAL_FORM_BEFORE.search(text[:m.start()]))
+
+
 def speech_fragments(text):
     """Куски в «елочках» от QUOTE_MIN_WORDS слов — чужие слова, не названия."""
     out = []
-    for m in _SPEECH.finditer(str(text or '')):
+    text = str(text or '')
+    for m in _SPEECH.finditer(text):
         frag = m.group(1)
-        if _nwords(frag) >= QUOTE_MIN_WORDS:
+        if _nwords(frag) >= QUOTE_MIN_WORDS and not _legal_name(text, m):
             out.append(frag)
     return out
 
@@ -321,9 +331,11 @@ def quote_attributed(text, frag, src_names=()):
 def _without_speech(text):
     """Текст без кусков прямой речи: на их месте точка, чтобы соседние слова
     не склеились в чужую цепочку."""
+    text = str(text or '')
+
     def repl(m):
-        return ' . ' if _nwords(m.group(1)) >= QUOTE_MIN_WORDS else m.group(0)
-    return _SPEECH.sub(repl, str(text or ''))
+        return ' . ' if _nwords(m.group(1)) >= QUOTE_MIN_WORDS and not _legal_name(text, m) else m.group(0)
+    return _SPEECH.sub(repl, text)
 
 
 def check_text(field, text, texts, min_words=MIN_WORDS, quotes_in_texts=False, src_names=()):
@@ -433,6 +445,8 @@ def self_check():
     assert kinds(sp + ', — сказал министр Иван Петров.') == []
     assert kinds(sp + ', — сообщает «Коммерсантъ».') == []
     assert kinds('Министерство: ' + sp + '.') == ['quote_without_source']
+    # Длинное название юрлица после его формы — название, не речь.
+    assert kinds('100% долей в ООО «Рекламное Агентство ЛБЛ» и ООО «Рекламное Агентство ЛБЛ Сити Лайн»') == []
     assert kinds('Министерство: ' + sp + '.', src_names=['Коммерсантъ']) == ['quote_without_source']
     assert kinds('Министерство сказало «Коммерсанту»: ' + sp + '.', src_names=['Коммерсантъ']) == []
     # Измененная цитата при записи по цитате — нарушение.

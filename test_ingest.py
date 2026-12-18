@@ -14077,3 +14077,20 @@ def test_an_approved_card_waits_for_its_party_profiles():
     comps['gnoprof01'] = {'name': 'Y'}
     publish, _h, wait, _d = approve.plan_actions([card], decisions, now, comps)
     assert [c['id'] for c, *_ in publish] == ['gtest0001']
+
+
+def test_telegram_post_cache_title_is_not_the_card_title(monkeypatch, tmp_path):
+    """У поста Telegram в кэше статей заголовок — первое предложение поста, а
+    не метка вызова (заголовок карточки): иначе приемка сравнивает заголовок
+    карточки сам с собой и отказывает `title_copied` (g37b0daa0, 18 декабря 2026)."""
+    import fetch_article_texts as articles
+    post = "Медтех-стартап PROLABS привлек инвестиции от предпринимателя. " + "Подробности раунда и оценка компании. " * 8
+    monkeypatch.setattr(articles, "RAW", str(tmp_path), raising=False)
+    monkeypatch.setattr(articles, "_download", lambda u: "<html></html>")
+    monkeypatch.setattr(articles, "telegram_post_text", lambda body, *a: post)
+    monkeypatch.setattr(articles, "already_fetched", lambda: set())
+    got, lost = articles.fetch_and_store(
+        [("g37b0daa0", "https://t.me/rusven/7922", "Павел Леонов купил 40% сервиса PROLABS")], write=True)
+    assert (got, lost) == (1, 0)
+    rec = json.loads(next(tmp_path.iterdir()).read_text(encoding="utf-8").strip())
+    assert rec["title"] == "Медтех-стартап PROLABS привлек инвестиции от предпринимателя."

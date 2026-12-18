@@ -274,7 +274,12 @@ def fetch_and_store(targets, write=True):
             print('  НЕ ЗАБРАН %s %s (%s)' % (label, url, error))
             failed += 1
             continue
-        real_title = page_title(body) if not tg else None
+        # У поста Telegram заголовка страницы нет: его «заголовок» — первое
+        # предложение самого поста, а не переданная метка (ею бывает заголовок
+        # карточки, и приемка тогда сравнивает заголовок сам с собой —
+        # g37b0daa0, 18 декабря 2026, known_issues/card.md).
+        real_title = (page_title(body) if not tg
+                      else re.split(r'(?<=[.!?…])\s|\n', text.strip(), maxsplit=1)[0][:200].strip() or None)
         rec = {'url': url, 'title': real_title or title, 'summary': text}
         if not tg and is_aggregator(url):
             cites = cited_links(body, url)
