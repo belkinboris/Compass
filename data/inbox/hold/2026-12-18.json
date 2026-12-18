@@ -150,71 +150,98 @@
    ]
   },
   {
-   "draft_id": "d89287213",
-   "title": "В Бронницах продали бывший соццентр с участком за 6,6 млн рублей",
+   "draft_id": "d22834172",
+   "title": "Минцифры планирует ужесточить правила продажи eSIM — для онлайн-покупки потребуется биометрия или УКЭП",
    "date": "2026-12-18",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
+     "web:rb.ru",
+     "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
     ]
    ],
-   "sum": "6,6 млн ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "В Бронницах завершился аукцион по продаже здания бывшего центра социального обслуживания вместе с земельным участком.",
+     "title": "Переговоры",
+     "note": "Минцифры планирует ужесточить требования к дистанционному оформлению сим-карт, сообщает «Коммерсант» со ссылкой на источники на телеком-рынке. До 31 декабря 2026 года операторам связи предстоит обновить информационные системы, чтобы обеспечить идентификацию…",
      "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
+      "web:rb.ru",
+      "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "бывший соццентр с участком",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "бывший соццентр с участком",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d02274405",
-   "title": "#газеты ГК «Просвещение» покупает EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ] войдет образовательная группа IThub, объединенная с EdTech-холдинг",
+   "draft_id": "d82979663",
+   "title": "В Мурманске рассказали, где купить недорогие продукты к новогоднему столу",
    "date": "2026-12-18",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7918"
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/murmansk/2026/12/18/v-murmanske-rasskazali-gde-kupit-nedorogie-produkty-k-novogodnemu-stolu"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "#газеты ГК «Просвещение»",
-   "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "#газеты ГК «Просвещение»",
-    "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "похоже на уже описанную сделку g61390795 (по всей базе: та же сторона и редкое слово: ithub) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72381955",
+   "title": "В Калининграде купить продукты к новогоднему столу можно в супермаркетах и на рынках",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/kaliningrad/2026/12/18/v-kaliningrade-rasskazali"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

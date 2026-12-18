@@ -447,6 +447,11 @@ def _refresh_target(target: Target) -> bool:
     return True
 
 
+def _workstate_server_owned() -> bool:
+    from app.workcopy import server_is_source
+    return server_is_source()
+
+
 def refresh_once() -> dict:
     """Одна попытка по всем файлам. Наружу не бросает: сеть, недоступный
     GitHub и порченый файл — обычные события, а не авария."""
@@ -456,7 +461,7 @@ def refresh_once() -> dict:
     # сайт собирает из своей базы (app/workcopy.py), снимок из git их бы
     # перезаписал более старым.
     server_owned = ({"static/data/pending.json", "data/inbox/moderation_state.json"}
-                    if os.environ.get("WORKSTATE_SOURCE", "git") == "server" else set())
+                    if _workstate_server_owned() else set())
     for target in all_targets():
         if target.path in server_owned:
             continue

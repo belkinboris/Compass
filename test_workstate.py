@@ -183,3 +183,17 @@ def test_server_source_switch_builds_the_file_from_the_copy(client, monkeypatch,
     assert r.status_code == 200
     on_disk = json.loads((tmp_path / 'static/data/pending.json').read_text(encoding='utf-8'))
     assert on_disk == {'cards': [{'id': 'c9', 't': 'z'}]}
+
+
+def test_the_site_owns_the_work_files_by_default(monkeypatch):
+    """Этап 3 включен 18 декабря 2026: без переменной источник — база сайта,
+    WORKSTATE_SOURCE=git возвращает чтение снимка main. Под pytest — только явно."""
+    from app import workcopy
+    import data_refresh
+    monkeypatch.delenv('WORKSTATE_SOURCE', raising=False)
+    assert workcopy.server_is_source() is False          # под pytest
+    monkeypatch.delenv('PYTEST_CURRENT_TEST', raising=False)
+    assert workcopy.server_is_source() is True
+    assert data_refresh._workstate_server_owned() is True
+    monkeypatch.setenv('WORKSTATE_SOURCE', 'git')
+    assert workcopy.server_is_source() is False

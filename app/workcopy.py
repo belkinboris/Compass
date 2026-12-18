@@ -154,10 +154,12 @@ def workstate_rows(req: WorkStateRowsIn, db=Depends(get_db)):
 
 # --------------------------------------------------------------------------
 # Этап 3: файл на диске сайта собирается из базы, а не тянется из git.
-# Пока WORKSTATE_SOURCE не "server", сайт читает снимок main, как раньше.
+# С 18 декабря 2026 по умолчанию; WORKSTATE_SOURCE=git возвращает чтение снимка main.
 # --------------------------------------------------------------------------
 def server_is_source() -> bool:
-    return os.environ.get("WORKSTATE_SOURCE", "git") == "server"
+    # Под pytest — только явно: иначе тестовые записи собрались бы в файл репозитория.
+    default = "git" if os.environ.get("PYTEST_CURRENT_TEST") else "server"
+    return os.environ.get("WORKSTATE_SOURCE", default) == "server"
 
 
 def _materialize(db, store: str) -> bool:
