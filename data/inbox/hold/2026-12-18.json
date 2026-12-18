@@ -2,19 +2,30 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d83428852",
-   "title": "Корнев рассказал, что победы приблизили его к покупке квартиры в Петербурге",
-   "date": "2026-12-18",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/sport/28433511"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
-   "sum": "$58,75 тыс",
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -30,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d19021356",
-   "title": "Недвижимость нижегородского экс-заммэра Дзепы обратили в доход государства",
-   "date": "2026-12-18",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261218/nedvizhimost-876171203.html"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -51,38 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d04193265",
-   "title": "Зеленский допустил новый раунд переговоров в Абу-Даби после праздников",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261218/zelenskij-2139593779.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -123,6 +107,91 @@
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d97811633",
+   "title": "«Узатом» и Nukem создают СП для техсопровождения строительства АЭС в Узбекистане",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1137586"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64545988",
+   "title": "Ozon начал делать предзаказы у продавцов: селлеры могут передать товар — маркетплейс займётся продажами в праздники",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/ozon-nachal-delat-predzakazy-u-prodavcov-sellery-mogut-peredat-tovar-marketplejs-zajmyotsya-prodazhami-v-prazdniki/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "E-commerce",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d22449917",
+   "title": "Модный виноград снимают с продажи по всей России. Такой есть почти во всех тюменских супермаркетах",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:72.ru",
+     "https://72.ru/text/food/2026/12/18/76839067/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
