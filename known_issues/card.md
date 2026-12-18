@@ -2988,3 +2988,7 @@ summary), включая раздел источника «История M&A а
 - Симптом: после `facts_confirm.py --apply --write` у gd5a7c34e `date_basis` стал «announcement» вместо «signing», pre-push упал на `test_review_table_is_applied_and_not_pending` (правка притока `zzz8_intake_2026_12_14_magnit_date_basis` «не применена»).
 - Причина: читатели согласились в дате, но разошлись в ее смысле (A — announcement, B — signing); запись взяла смысл первого читателя (`meaning_variants` хранит оба) и перезаписала поле карточки, у которого уже была правка с цитатой.
 - Исправлено: значение возвращено разово (отдельной правкой нельзя — `test_no_duplicate_fix_for_one_field`; правка притока zzz8 снова считается примененной). Пока код не поправлен: после `--apply --write` прогонять `test_ingest.py::test_review_table_is_applied_and_not_pending` до коммита.
+
+## Пост Telegram в кэше статей получал заголовок карточки (18 декабря 2026)
+
+Симптом: правленая карточка `g37b0daa0` (PROLABS) не проходила повторную приемку — `title_copied`, «заголовок повторяет заголовок источника», хотя источник — пост «Русского венчура» без такого заголовка. Причина: починка 21 ноября 2026 берет настоящий заголовок только у веб-страниц, а для Telegram `fetch_and_store()` оставляла переданную метку — заголовок карточки. Исправлено: `fetch_article_texts.fetch_and_store` кладет в `title` поста его первое предложение; тест `test_ingest.py::test_telegram_post_cache_title_is_not_the_card_title`.

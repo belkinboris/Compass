@@ -2,30 +2,19 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d51464844",
+   "title": "Набиуллина оценила риски из-за продажи в США акций российских компаний",
+   "date": "2026-12-18",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/18/12/2026/6b24e329dbfe3815cf53d4e2"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -41,70 +30,173 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
+   "draft_id": "d91264546",
+   "title": "Российская ИИ-платформа Lork.dev привлекла 5 млн рублей при оценке в 50 млн рублей Отечественный аналог Lovable - Lork.dev - привлек 5 млн рублей от бизнес-ангела Виктора Христенко [сооснователя серви",
+   "date": "2026-12-18",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+     "tg:rusven",
+     "https://t.me/rusven/7923"
     ]
    ],
-   "sum": null,
+   "sum": "5 млн ₽",
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-18",
+     "title": "Переговоры",
+     "note": "Российская ИИ-платформа Lork.dev привлекла 5 млн рублей при оценке в 50 млн рублей Отечественный аналог Lovable - Lork.dev - привлек 5 млн рублей от бизнес-ангела Виктора Христенко [сооснователя сервиса Muzlab, который в 2021 был поглощен Сбером и…",
+     "source": [
+      "tg:rusven",
+      "https://t.me/rusven/7923"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "Российская ИИ-платформа Lork.dev",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "Российская ИИ-платформа Lork.dev",
     "seller": null
    },
-   "ind": "Транспорт и логистика",
+   "ind": "Искусственный интеллект",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d68195905",
-   "title": "В ЕРЗ ухудшили прогноз по продажам новостроек из-за отмены IT-ипотеки",
+   "draft_id": "d81456927",
+   "title": "В Петербурге на торгах продали особняк барона Штиглица за 966,6 млн рублей",
    "date": "2026-12-18",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28432041"
+     "https://tass.ru/ekonomika/28433435"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": "966,6 млн ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "Объект является памятником культурного наследия федерального значения",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28433435"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "особняк барона Штиглица",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "особняк барона Штиглица",
     "seller": null
    },
    "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку ge938abde (общие слова заголовка: 3) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d13358585",
-   "title": "Яндекс вернул деньги пользователям после ошибочных списаний — средства снимали за чужие подписки и покупки",
+   "draft_id": "d30462909",
+   "title": "В Петербурге продали особняк барона Александра Штиглица",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261218/osobnyak-876169520.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:1prime.ru",
+      "https://1prime.ru/20261218/osobnyak-876169520.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "особняк барона Александра Штиглица",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "особняк барона Александра Штиглица",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку ge938abde (общие редкие слова: особня, штигли) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d82987761",
+   "title": "В Санкт-Петербурге продали особняк барона Александра Штиглица",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261218/shtiglitso-2139584111.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "web:realty.ria.ru",
+      "https://realty.ria.ru/20261218/shtiglitso-2139584111.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "особняк барона Александра Штиглица",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "особняк барона Александра Штиглица",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку ge938abde (общие редкие слова: особня, штигли) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d07410326",
+   "title": "Создавать игры всё проще, продавать — всё сложнее. Что ждёт геймдев в 2027 году",
    "date": "2026-12-18",
    "src": [
     [
      "web:rb.ru",
-     "https://rb.ru/news/yandeks-vernul-dengi-polzovatelyam-posle-oshibochnyh-spisanij-sredstva-snimali-za-chuzhie-podpiski-i-pokupki/"
+     "https://rb.ru/columns/rynok-videoigr-2027/"
     ]
    ],
    "sum": null,
@@ -122,17 +214,18 @@
    "ind": "ИТ и интернет",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d29251876",
-   "title": "В новых домах Москвы обрушились продажи апартаментов",
+   "draft_id": "d04629004",
+   "title": "Подайте пожалуйста советы на 27г как бы хеджировали длинные ОФЗ с постоянным купоном от роста доходности до 19%? Предполагаю, что рубль будет стабильным примерно как ща и продавать их в 27г не буду",
    "date": "2026-12-18",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/18/v-novyh-domah-moskvy-obrushilis-prodazhi-apartamentov/"
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/vopros/1389471.php"
     ]
    ],
    "sum": null,
@@ -147,37 +240,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Агро",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d73602860",
-   "title": "Где в Тюмени купить живую елку: адреса",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154168"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
