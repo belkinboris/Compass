@@ -408,7 +408,27 @@ def plan_actions(cards, decisions, now, comps=None):
                 wait.append((card, 'ждет решения %.0f ч' % hours_pending(card, now)))
             else:
                 wait.append((card, readiness.WAIT_TEXT[st]))
+    # ПРОФИЛИ СТОРОН ЕЩЕ НЕ В БАЗЕ — ЖДЕМ (18 декабря 2026, трижды за день:
+    # PROLABS, «ПО «ТОК»», «Водоходъ»). `ship_card.py` пушит очередь с id новых
+    # профилей сразу, а сами профили приток коммитит в конце прогона; одобренная
+    # в этом окне карточка роняла `test_company_refs_resolve`, и публикация
+    # вставала, а пост про «ТОК» ушел с «Покупатель: не раскрыт». Решение
+    # владельца не теряется: карточка выйдет следующим прогоном.
+    if comps:
+        ready = []
+        for item in publish:
+            missing = [item[0][f] for f in REF_FIELDS if item[0].get(f) and item[0][f] not in comps]
+            if missing:
+                wait.append((item[0], 'одобрена, ждет профилей сторон в базе (%s)' % ', '.join(missing)))
+            else:
+                ready.append(item)
+        publish = ready
     return publish, hold, wait, discard
+
+
+# Поля карточки со ссылкой на профиль компании — те же, что держит
+# test_data.py::test_company_refs_resolve.
+REF_FIELDS = ('buyer', 'target', 'seller_id', 'asset_id')
 
 
 def plan_raw(drafts, decisions, decided_raw=None, sent_titles=None):

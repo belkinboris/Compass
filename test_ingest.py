@@ -14059,3 +14059,21 @@ def test_post_seller_prints_the_legal_entity_not_the_group_name():
     assert seller_line(same).endswith('Доставка морем'), seller_line(same)
     assert deal_lines.field_problems(dict(card, post_seller='')) == [
         ('post_seller_bad', 'поле post_seller пустое — снимите его или запишите строку')]
+
+
+def test_an_approved_card_waits_for_its_party_profiles():
+    """18 декабря 2026: одобренная карточка ссылалась на профили, которых еще не
+    было в базе (приток коммитит их позже очереди), — публикация падала на
+    test_company_refs_resolve. Такая карточка ждет, а не публикуется."""
+    from datetime import datetime, timezone
+    from pipeline.ingest import approve
+    now = datetime(2026, 12, 18, 12, 0, tzinfo=timezone.utc)
+    card = {'id': 'gtest0001', 'buyer': 'gnoprof01', 'target': 'ghasprof1'}
+    decisions = [{'deal_id': 'gtest0001', 'verdict': 'approve', 'at': '2026-12-18T11:00:00+00:00'}]
+    comps = {'ghasprof1': {'name': 'X'}}
+    publish, _h, wait, _d = approve.plan_actions([card], decisions, now, comps)
+    assert not publish
+    assert any(c['id'] == 'gtest0001' and 'gnoprof01' in why for c, why in wait)
+    comps['gnoprof01'] = {'name': 'Y'}
+    publish, _h, wait, _d = approve.plan_actions([card], decisions, now, comps)
+    assert [c['id'] for c, *_ in publish] == ['gtest0001']
