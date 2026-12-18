@@ -70,47 +70,6 @@
    ]
   },
   {
-   "draft_id": "d25172798",
-   "title": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА» ВЫКУПИЛА КОМПАНИЯ ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской Volga-Dnepr Logistics B.V. — холдинговой компани",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7712"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА» ВЫКУПИЛА КОМПАНИЯ ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской Volga-Dnepr Logistics B.V. — холдинговой компании, через которую структурирована часть зарубежного бизнеса…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7712"
-     ]
-    }
-   ],
-   "buyer_name": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА»",
-   "asset": "ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА»",
-    "asset": "ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "похоже на уже описанную сделку g22a355ab (по всей базе: та же сторона и редкое слово: объект) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d77784691",
    "title": "Казахстанская Lavrentyev Group рассматривала покупку российского бизнеса Raiffeisen",
    "date": "2026-12-18",
@@ -150,98 +109,13 @@
    ]
   },
   {
-   "draft_id": "d59844806",
-   "title": "Минцифры ужесточит правила дистанционной продажи сим-карт",
+   "draft_id": "d15734377",
+   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
    "date": "2026-12-18",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/mintsifry-uzhestochit-pravila-distantsionnoj-prodazhi-sim-kart-89597.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d31534166",
-   "title": "Как увеличить доходность инвестиционного портфеля в текущих реалиях?",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1389149.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d93845230",
-   "title": "Минцифры ужесточит правила дистанционной продажи сим-карт",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322156"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d80444854",
-   "title": "Минцифры РФ планирует ужесточить правила онлайн-покупки сим-карт",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/18/minczifry-planiruet-uzhestochit-pravila-onlajn-pokupki-sim-kart"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9188145"
     ]
    ],
    "sum": null,
@@ -252,10 +126,10 @@
      "kind": "negotiations",
      "date": "2026-12-18",
      "title": "Переговоры",
-     "note": "В России хотят ужесточить правила интернет-продажи сим-карт. О соответствующих планах Минцифры «Коммерсанту» рассказали два источника на телеком-рынке.",
+     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
      "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/news/2026/12/18/minczifry-planiruet-uzhestochit-pravila-onlajn-pokupki-sim-kart"
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9188145"
      ]
     }
    ],
@@ -269,8 +143,78 @@
    },
    "ind": null,
    "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Казахстанская Lavrentyev Group рассматривала покупку российс» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d89287213",
+   "title": "В Бронницах продали бывший соццентр с участком за 6,6 млн рублей",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
+    ]
+   ],
+   "sum": "6,6 млн ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "В Бронницах завершился аукцион по продаже здания бывшего центра социального обслуживания вместе с земельным участком.",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "бывший соццентр с участком",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "бывший соццентр с участком",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d02274405",
+   "title": "#газеты ГК «Просвещение» покупает EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ] войдет образовательная группа IThub, объединенная с EdTech-холдинг",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "tg:rusven",
+     "https://t.me/rusven/7918"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "#газеты ГК «Просвещение»",
+   "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "#газеты ГК «Просвещение»",
+    "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "похоже на уже описанную сделку g61390795 (по всей базе: та же сторона и редкое слово: ithub) — проверьте, не дубль ли"
    ]
   }
  ]
