@@ -247,7 +247,7 @@
    "type": "M&A"
   },
   {
-   "asset": "за 143,7 миллиона рублей",
+   "asset": "Здание бывшего клуба «Галактика развлечений» в Челябинске",
    "date": "2026-12-16",
    "eco": {
     "context": "—",
@@ -273,7 +273,7 @@
    ],
    "from_ingest": true,
    "id": "g75633e89",
-   "ind": "Не определена",
+   "ind": "Недвижимость",
    "law": {
     "adv": [],
     "appr": "—",
@@ -283,33 +283,61 @@
    "party_evidence": {
     "seller": [
      {
+      "value": "Росимущество",
       "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://74.ru/text/business/2026/12/16/76668553/",
-      "value": "Больше не является частью вселенной. «Галактику развлечений»"
+      "method": "human_review",
+      "url": "https://74.ru/text/business/2026/12/16/76668553/"
      }
     ],
     "target": [
      {
+      "value": "Здание бывшего клуба «Галактика развлечений» в Челябинске",
       "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://74.ru/text/business/2026/12/16/76668553/",
-      "value": "за 143,7 миллиона рублей"
+      "method": "human_review",
+      "url": "https://74.ru/text/business/2026/12/16/76668553/"
+     }
+    ],
+    "buyer": [
+     {
+      "value": "Ирина Горбунова",
+      "field": "buyer_name",
+      "method": "human_review",
+      "url": "https://74.ru/text/business/2026/12/16/76668553/"
      }
     ]
    },
    "pending_since": "2026-12-16T05:55:15+00:00",
-   "seller": "Больше не является частью вселенной. «Галактику развлечений»",
+   "seller": "Росимущество",
    "seller_src": "text",
    "src": [
     [
      "74.RU",
      "https://74.ru/text/business/2026/12/16/76668553/"
+    ],
+    [
+     "74.RU",
+     "https://74.ru/text/business/2026/09/15/76642766/"
+    ],
+    [
+     "Pchela.news",
+     "https://pchela.news/news/detail/54438"
+    ],
+    [
+     "АН «Доступ»",
+     "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html"
     ]
    ],
    "status": "Закрыта",
-   "title": "Больше не является частью вселенной. «Галактику развлечений» продали за 143,7 миллиона рублей",
-   "type": "M&A"
+   "title": "Ирина Горбунова купила на торгах здание «Галактики развлечений» в Челябинске за 143,7 млн ₽",
+   "type": "Продажа с торгов",
+   "buyer_name": "Ирина Горбунова",
+   "sum": "143,7 млн ₽",
+   "date_basis": "closing",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "reviewed": "2026-12-18",
+   "deep_researched": "2026-12-18"
   },
   {
    "asset": "разработчик AI-контента Givon AI",
@@ -380,9 +408,9 @@
    "type": "Инвестиция"
   },
   {
-   "asset": "завод трансформаторных подстанций во Всеволожске",
-   "buyer_name": "Московский холдинг",
-   "date": "2026-12-16",
+   "asset": "ООО «Спецэнерго»",
+   "buyer_name": "ООО «МЭЩ»",
+   "date": "2026-12-11",
    "eco": {
     "context": "—",
     "fin": "—",
@@ -407,7 +435,7 @@
    ],
    "from_ingest": true,
    "id": "g1a18f52d",
-   "ind": "Не определена",
+   "ind": "Машиностроение",
    "law": {
     "adv": [],
     "appr": "—",
@@ -417,18 +445,26 @@
    "party_evidence": {
     "buyer": [
      {
+      "value": "ООО «МЭЩ»",
       "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod",
-      "value": "Московский холдинг"
+      "method": "human_review",
+      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
      }
     ],
     "target": [
      {
+      "value": "ООО «Спецэнерго»",
       "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod",
-      "value": "завод трансформаторных подстанций во Всеволожске"
+      "method": "human_review",
+      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+     }
+    ],
+    "seller": [
+     {
+      "value": "ЛФ «Балтика»",
+      "field": "seller",
+      "method": "human_review",
+      "url": "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
      }
     ]
    },
@@ -437,64 +473,24 @@
     [
      "Деловой Петербург",
      "https://www.dp.ru/a/2026/12/16/moskovskij-holding-kupil-zavod"
+    ],
+    [
+     "НЭК",
+     "https://www.nec.pro/press/news/gruppa-nek-rasshiryaet-napravlenie-proizvodstva-transformatornykh-podstantsiy/"
+    ],
+    [
+     "Спецэнерго",
+     "https://specenergo.com/about/"
     ]
    ],
    "status": "Закрыта",
-   "title": "Московский холдинг купил завод трансформаторных подстанций во Всеволожске",
-   "type": "M&A"
-  },
-  {
-   "asset": "за три года около 400 объектов недвижимости и долю в ЛВЗ",
-   "date": "2026-12-16",
-   "eco": {
-    "context": "—",
-    "fin": "—",
-    "finadv": "—",
-    "rationale": "—",
-    "share": "—",
-    "sum": "—",
-    "target_fin": "—",
-    "val": "—"
-   },
-   "from_ingest": true,
-   "id": "g22a355ab",
-   "ind": "Недвижимость",
-   "law": {
-    "adv": [],
-    "appr": "—",
-    "struct": "—",
-    "terms": "—"
-   },
-   "party_evidence": {
-    "seller": [
-     {
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/",
-      "value": "Воронежская область"
-     }
-    ],
-    "target": [
-     {
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/",
-      "value": "за три года около 400 объектов недвижимости и долю в ЛВЗ"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T08:54:08+00:00",
-   "seller": "Воронежская область",
-   "seller_src": "text",
-   "src": [
-    [
-     "Абирег",
-     "https://abireg.ru/newsitem/120286-voronezhskaya-oblast-prodast-za-tri-goda-okolo-400-obektov-nedvizhimosti-i-dolyu-v-lvz/"
-    ]
-   ],
-   "status": "Обсуждается",
-   "title": "Воронежская область продаст за три года около 400 объектов недвижимости и долю в ЛВЗ",
-   "type": "M&A"
+   "title": "«Мосэлектрощит» из группы НЭК купил 100% производителя подстанций «Спецэнерго»",
+   "type": "M&A",
+   "seller": "ЛФ «Балтика»",
+   "stake_acquired": 100,
+   "date_basis": "registry",
+   "reviewed": "2026-12-18",
+   "deep_researched": "2026-12-18"
   },
   {
    "accepted": "2026-12-18",
@@ -889,71 +885,6 @@
    ],
    "status": "Обсуждается",
    "title": "Компания партнёра жены сенатора Кутепова покупает участок у Невы",
-   "type": "M&A"
-  },
-  {
-   "asset": "зарубежные активы «Волга-Днепра» с долгом $1,3 миллиарда",
-   "buyer_name": "Экс-футболист сборной ОАЭ",
-   "date": "2026-12-17",
-   "eco": {
-    "context": "—",
-    "fin": "—",
-    "finadv": "—",
-    "rationale": "—",
-    "share": "—",
-    "sum": "$1,3 млрд",
-    "target_fin": "—",
-    "val": "—"
-   },
-   "events": [
-    {
-     "date": "2026-12-17",
-     "kind": "closed",
-     "note": "Дубайская RMP Avia Group, принадлежащая бывшему футболисту сборной ОАЭ Субайту Хатеру , приобрела 100% нидерландской Volga-Dnepr Logistics B.V. Об этом сообщает « Коммерсантъ ». Компанию основал создатель группы «Волга-Днепр» Алексеем Исайкиным . При этом…",
-     "source": [
-      "Business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718381"
-     ],
-     "title": "Сделка завершена"
-    }
-   ],
-   "from_ingest": true,
-   "id": "ge0bd096e",
-   "ind": "Транспорт и логистика",
-   "law": {
-    "adv": [],
-    "appr": "—",
-    "struct": "—",
-    "terms": "—"
-   },
-   "party_evidence": {
-    "buyer": [
-     {
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://www.business-gazeta.ru/news/718381",
-      "value": "Экс-футболист сборной ОАЭ"
-     }
-    ],
-    "target": [
-     {
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.business-gazeta.ru/news/718381",
-      "value": "зарубежные активы «Волга-Днепра» с долгом $1,3 миллиарда"
-     }
-    ]
-   },
-   "pending_since": "2026-12-18T06:54:10+00:00",
-   "src": [
-    [
-     "Business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718381"
-    ]
-   ],
-   "status": "Закрыта",
-   "sum": "$1,3 млрд",
-   "title": "Экс-футболист сборной ОАЭ купил зарубежные активы «Волга-Днепра» с долгом $1,3 миллиарда",
    "type": "M&A"
   }
  ]

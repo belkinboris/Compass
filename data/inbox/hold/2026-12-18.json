@@ -2,27 +2,27 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d15734377",
+   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
+   "date": "2026-12-18",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9188145"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
+   "type": "M&A",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "kind": "negotiations",
+     "date": "2026-12-18",
+     "title": "Переговоры",
+     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9188145"
      ]
     }
    ],
@@ -41,42 +41,13 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
+   "draft_id": "d46427529",
+   "title": "Впервые с момента старта продаж в Петербурге не продали ни одного XCITE",
+   "date": "2026-12-18",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d25172798",
-   "title": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА» ВЫКУПИЛА КОМПАНИЯ ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской Volga-Dnepr Logistics B.V. — холдинговой компани",
-   "date": "2026-12-17",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7712"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/18/vpervie-s-momenta-starta-prodazh"
     ]
    ],
    "sum": null,
@@ -85,29 +56,27 @@
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "title": "Сделка завершена",
-     "note": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА» ВЫКУПИЛА КОМПАНИЯ ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской Volga-Dnepr Logistics B.V. — холдинговой компании, через которую структурирована часть зарубежного бизнеса…",
+     "note": "",
      "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7712"
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/18/vpervie-s-momenta-starta-prodazh"
      ]
     }
    ],
-   "buyer_name": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА»",
-   "asset": "ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "ЗАРУБЕЖНЫЕ АКТИВЫ «ВОЛГА-ДНЕПРА»",
-    "asset": "ФУТБОЛИСТА ИЗ ОАЭ 🟢 Статус сделки: Закрыта 10 ноября 2026 года. Об объекте сделки 100% нидерландской",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "похоже на уже описанную сделку g22a355ab (по всей базе: та же сторона и редкое слово: объект) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -145,75 +114,20 @@
    },
    "ind": null,
    "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59844806",
-   "title": "Минцифры ужесточит правила дистанционной продажи сим-карт",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/mintsifry-uzhestochit-pravila-distantsionnoj-prodazhi-sim-kart-89597.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d31534166",
-   "title": "Как увеличить доходность инвестиционного портфеля в текущих реалиях?",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1389149.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "та же новость, что «Reuters: казахстанская Lavrentyev Group хотела купить бизнес» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d93845230",
-   "title": "Минцифры ужесточит правила дистанционной продажи сим-карт",
+   "draft_id": "d97606067",
+   "title": "Россиян предупредили об опасности покупки живой елки",
    "date": "2026-12-18",
    "src": [
     [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322156"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/18/rossiyan-predupredili-ob-opasnosti-pokupki-zhivoy-elki/"
     ]
    ],
    "sum": null,
@@ -235,42 +149,70 @@
    ]
   },
   {
-   "draft_id": "d80444854",
-   "title": "Минцифры РФ планирует ужесточить правила онлайн-покупки сим-карт",
+   "draft_id": "d89287213",
+   "title": "В Бронницах продали бывший соццентр с участком за 6,6 млн рублей",
    "date": "2026-12-18",
    "src": [
     [
      "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/18/minczifry-planiruet-uzhestochit-pravila-onlajn-pokupki-sim-kart"
+     "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
+   "sum": "6,6 млн ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
+     "kind": "closed",
      "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "В России хотят ужесточить правила интернет-продажи сим-карт. О соответствующих планах Минцифры «Коммерсанту» рассказали два источника на телеком-рынке.",
+     "title": "Сделка завершена",
+     "note": "В Бронницах завершился аукцион по продаже здания бывшего центра социального обслуживания вместе с земельным участком.",
      "source": [
       "web:abnews.ru",
-      "https://abnews.ru/news/2026/12/18/minczifry-planiruet-uzhestochit-pravila-onlajn-pokupki-sim-kart"
+      "https://abnews.ru/center/news/mosreg/2026/12/18/v-bronniczah-prodali-byvshij-soczczentr-s-uchastkom-za-66-mln-rublej"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "бывший соццентр с участком",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "бывший соццентр с участком",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d17565328",
+   "title": "От силиконовой лягушки до шахмат за 18 тысяч: что фанаты «Гарри Поттера» покупают в Екатеринбурге",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261218122056/ot-silikonovoy-lyagushki-do-shahmat-za-18-tysyach-chto-fanaty-garri-pottera-pokupayut-v-ekaterinburge"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "в Екатеринбурге",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "в Екатеринбурге",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
