@@ -395,6 +395,70 @@
    "draft_sent": true,
    "post_draft_sent": true,
    "post_preview": "<b>Максим Пустовой купил 4% Givon AI за 3 млн ₽</b>\n\n<b>Инвестор:</b> Максим Пустовой — совладелец краудинвестинговой платформы brainbox.VC и член ее совета директоров\n<b>Предмет:</b> 4% доли в ООО «ГИВОН АИ»\n<b>Сумма:</b> 3 млн ₽\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Искусственный интеллект\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/\">АБН</a>\nЕще 5 источников — в карточке сделки\n\n#технологии #ИИ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g62e25e21\">карточке сделки</a>\n"
+  },
+  {
+   "asset": "порт «Дубровка» в Ленобласти",
+   "buyer_name": "«Водоходъ»",
+   "date": "2026-12-18",
+   "eco": {
+    "context": "—",
+    "fin": "—",
+    "finadv": "—",
+    "rationale": "—",
+    "share": "—",
+    "sum": "—",
+    "target_fin": "—",
+    "val": "—"
+   },
+   "events": [
+    {
+     "date": "2026-12-18",
+     "kind": "closed",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/18/kompanija-vodohod-kupila"
+     ],
+     "title": "Сделка завершена"
+    }
+   ],
+   "from_ingest": true,
+   "id": "g8910e99a",
+   "ind": "Порты и инфраструктура",
+   "law": {
+    "adv": [],
+    "appr": "—",
+    "struct": "—",
+    "terms": "—"
+   },
+   "party_evidence": {
+    "buyer": [
+     {
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/18/kompanija-vodohod-kupila",
+      "value": "«Водоходъ»"
+     }
+    ],
+    "target": [
+     {
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/18/kompanija-vodohod-kupila",
+      "value": "порт «Дубровка» в Ленобласти"
+     }
+    ]
+   },
+   "pending_since": "2026-12-18T10:54:18+00:00",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/18/kompanija-vodohod-kupila"
+    ]
+   ],
+   "status": "Закрыта",
+   "title": "Компания «Водоходъ» купила порт «Дубровка» в Ленобласти",
+   "type": "M&A"
   }
  ]
 }
