@@ -2,17 +2,73 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d51464844",
-   "title": "Набиуллина оценила риски из-за продажи в США акций российских компаний",
+   "draft_id": "d83428852",
+   "title": "Корнев рассказал, что победы приблизили его к покупке квартиры в Петербурге",
    "date": "2026-12-18",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/quote/18/12/2026/6b24e329dbfe3815cf53d4e2"
+     "web:tass.ru",
+     "https://tass.ru/sport/28433511"
+    ]
+   ],
+   "sum": "$58,75 тыс",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19021356",
+   "title": "Недвижимость нижегородского экс-заммэра Дзепы обратили в доход государства",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261218/nedvizhimost-876171203.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04193265",
+   "title": "Зеленский допустил новый раунд переговоров в Абу-Даби после праздников",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261218/zelenskij-2139593779.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -67,184 +123,6 @@
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d81456927",
-   "title": "В Петербурге на торгах продали особняк барона Штиглица за 966,6 млн рублей",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28433435"
-    ]
-   ],
-   "sum": "966,6 млн ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "Объект является памятником культурного наследия федерального значения",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28433435"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "особняк барона Штиглица",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "особняк барона Штиглица",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку ge938abde (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d30462909",
-   "title": "В Петербурге продали особняк барона Александра Штиглица",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261218/osobnyak-876169520.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261218/osobnyak-876169520.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "особняк барона Александра Штиглица",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "особняк барона Александра Штиглица",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку ge938abde (общие редкие слова: особня, штигли) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d82987761",
-   "title": "В Санкт-Петербурге продали особняк барона Александра Штиглица",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261218/shtiglitso-2139584111.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:realty.ria.ru",
-      "https://realty.ria.ru/20261218/shtiglitso-2139584111.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "особняк барона Александра Штиглица",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "особняк барона Александра Штиглица",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку ge938abde (общие редкие слова: особня, штигли) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d07410326",
-   "title": "Создавать игры всё проще, продавать — всё сложнее. Что ждёт геймдев в 2027 году",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/columns/rynok-videoigr-2027/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d04629004",
-   "title": "Подайте пожалуйста советы на 27г как бы хеджировали длинные ОФЗ с постоянным купоном от роста доходности до 19%? Предполагаю, что рубль будет стабильным примерно как ща и продавать их в 27г не буду",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/vopros/1389471.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
