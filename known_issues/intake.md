@@ -1018,3 +1018,8 @@ Alpine, Финляндия/тюрьма выше) — карточка `ge3b60af
 - Симптом 2: приемка привязала покупателя g1a18f52d к профилю с брендом («ООО «Мосэлектрощит»», legal_short ООО «МЭЩ»), сняла `buyer_name` — и запись таблицы на «ООО «МЭЩ»» стала «ОТКАЗ: поле уже другое».
 - Причина: `review.already_applied` сверяет имя профиля, а не `legal_short`; `accept_card` при привязке `profiles[].id` отпечаток записи `buyer_name` в `proofread_absorbed` не пишет.
 - Обход: отпечаток дописан разовым скриптом `fixes_oneoff_g1a18f52d_seller_event_2026_12_18.py`. Чинить — в `already_applied` (сверять и `legal_short`) или в `accept_card` (`_absorb_direct_write` для `buyer_name`).
+
+### Приемка сменила `eco.share`, а запись прозы осталась «непримененной» (18 декабря 2026)
+- Симптом: после `accept_card.py --apply --write` (ответ с ключом `share`) у g37b0daa0 `review.py` отказывал всей таблице: «eco.share: поле уже другое, ожидали „—“» — запись `write_card.py` перестала совпадать с полем, а `proofread_absorbed['eco.share']` был пуст.
+- Причина: между записью прозы и приемкой прошла вычитка (`proofread.py --write` по другому полю), она завела в `proofread_absorbed` пустой список для `eco.share`; приемка при замене `share` отпечаток прежней записи туда не дописала.
+- Исправлено: разово — отпечаток записи (`review.fix_fingerprint(new)`) дописан в `proofread_absorbed['eco.share']` карточки. Код `accept_card.py` не правлен: после `--apply --write` с ключом `share` прогонять сухой `review.py` до следующей правки.
