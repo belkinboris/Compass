@@ -16,7 +16,7 @@ _p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'written_2026_12_1
 _s = importlib.util.spec_from_file_location('written_2026_12_18_vm', _p)
 _m = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_m)
-_W = {f['field']: f for f in _m.FIXES}
+_W = {f['field']: f for f in _m.FIXES if f.get('id') == 'g61390795'}
 
 ID = 'g61390795'
 SEP = ' … '
