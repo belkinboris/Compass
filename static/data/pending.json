@@ -210,70 +210,6 @@
    "hold_reason": "Заброшенный аутлет Zsar в Финляндии, у самой российской границы, купила финская компания Datatriumnord — ее владелец россиянин Виктор Игнатьев. Аутлет обанкротился в 2022 году; сделку, по данным финского Yle, подтвердили в ноябре 2026 года. Цена не названа (в 2023 году объект уходил с торгов за 70 тыс. евро, но та продажа сорвалась). Объект за границей, покупатель — частное лицо, крупных сторон нет — обычно такие вы отклоняете. Берем в базу или снимаем?"
   },
   {
-   "id": "gf09f85d4",
-   "date": "2026-12-15",
-   "title": "Китайцы договорились о покупке 20 млн тонн американского СПГ!",
-   "ind": "Нефть и газ",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Smart-Lab",
-     "https://smart-lab.ru/blog/1388034.php"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Китайцы",
-   "asset": "20 млн тонн американского СПГ!",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-15",
-     "title": "Переговоры",
-     "note": "А Михельсон-то из НОВАТЭКа как раз туда и собирался пристроить СПГ, от которого с нового года откажется Евросоюз. А тут грусть-печаль. 18 ноября Михельсон говорил , что НОВАТЭК будет поставлять СПГ в Европу до 23:30 тридцать первого декабря. А затем…",
-     "source": [
-      "Smart-Lab",
-      "https://smart-lab.ru/blog/1388034.php"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Китайцы",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://smart-lab.ru/blog/1388034.php"
-     }
-    ],
-    "target": [
-     {
-      "value": "20 млн тонн американского СПГ!",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://smart-lab.ru/blog/1388034.php"
-     }
-    ]
-   },
-   "pending_since": "2026-12-15T18:53:48+00:00"
-  },
-  {
    "id": "g15971164",
    "date": "2026-12-15",
    "title": "Татьяна Филева вышла из состава акционеров S7 Group",
@@ -308,70 +244,6 @@
     "draft_id": "d22190709",
     "title": "Татьяна Филева вышла из состава акционеров S7 Group"
    }
-  },
-  {
-   "id": "g164e9c07",
-   "date": "2026-12-16",
-   "title": "Четверть россиян покупает новогодние подарки в кредит",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "Gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Четверть россиян",
-   "asset": "новогодние подарки в кредит",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-16",
-     "title": "Переговоры",
-     "note": "Более четверти опрошенных россиян (27%) намерены воспользоваться заемными деньгами при покупке подарков к Новому году. Так, 16% респондентов планируют расплачиваться кредитными картами, 8% — приобретать товары в рассрочку, а 3% ...",
-     "source": [
-      "Gazeta.ru",
-      "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Четверть россиян",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
-     }
-    ],
-    "target": [
-     {
-      "value": "новогодние подарки в кредит",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.gazeta.ru/business/news/2026/12/15/29971003.shtml"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T05:55:15+00:00"
   },
   {
    "id": "g75633e89",
@@ -624,199 +496,6 @@
    "pending_since": "2026-12-16T08:54:08+00:00"
   },
   {
-   "id": "g964e9736",
-   "date": "2026-12-16",
-   "title": "«Рубин» выкупил права на участника ЧМ-2026 футболиста Урозова",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "ТАСС",
-     "https://tass.ru/sport/28422945"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "«Рубин»",
-   "asset": "права на участника ЧМ-2026 футболиста Урозова",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "Контракт с защитником сборной Узбекистана рассчитан на четыре года",
-     "source": [
-      "ТАСС",
-      "https://tass.ru/sport/28422945"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "«Рубин»",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://tass.ru/sport/28422945"
-     }
-    ],
-    "target": [
-     {
-      "value": "права на участника ЧМ-2026 футболиста Урозова",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://tass.ru/sport/28422945"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T09:53:58+00:00"
-  },
-  {
-   "id": "g79301cd7",
-   "date": "2026-12-16",
-   "title": "Российского чиновника купили «Мерседесом»",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Лента.ру",
-     "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Российского чиновника",
-   "asset": "«Мерседесом»",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "Лента.ру",
-      "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Российского чиновника",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
-     }
-    ],
-    "target": [
-     {
-      "value": "«Мерседесом»",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://lenta.ru/news/2026/12/16/rossiyskogo-chinovnika-kupili-mersedesom/"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T09:53:58+00:00"
-  },
-  {
-   "id": "g3dcf8852",
-   "date": "2026-12-16",
-   "title": "Reuters: Украина выкупила спутниковую связь у Франции",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "URA.RU",
-     "https://ura.news/news/1053153586"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Франции",
-   "asset": "спутниковая связь",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "Французский оператор Eutelsat передал Украине всю емкость своей сети OneWeb и продолжает поставлять терминалы связи.",
-     "source": [
-      "URA.RU",
-      "https://ura.news/news/1053153586"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "спутниковая связь",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ura.news/news/1053153586"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Франции",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://ura.news/news/1053153586"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T14:16:17+00:00"
-  },
-  {
    "id": "g9937197f",
    "date": "2026-12-16",
    "title": "Зарубежные активы «Волга-Днепра» выкупила компания экс-футболиста сборной ОАЭ",
@@ -881,140 +560,6 @@
    "pending_since": "2026-12-16T18:54:14+00:00"
   },
   {
-   "id": "g091759ee",
-   "date": "2026-12-16",
-   "title": "Самовар Александра III продали на торгах в Нью-Йорке за $384 тыс.",
-   "ind": "Не определена",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "src": [
-    [
-     "ТАСС",
-     "https://tass.ru/obschestvo/28425125"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "$384 тыс",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "sum": "$384 тыс",
-   "seller": "Самовар Александра III",
-   "asset": "на торгах в Нью-Йорке",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "Он был заказан у ювелирной фирмы \"Никольс и Плинке\" в 1866 году",
-     "source": [
-      "ТАСС",
-      "https://tass.ru/obschestvo/28425125"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "themes": [
-    "Продажа с торгов"
-   ],
-   "party_evidence": {
-    "target": [
-     {
-      "value": "на торгах в Нью-Йорке",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://tass.ru/obschestvo/28425125"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Самовар Александра III",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://tass.ru/obschestvo/28425125"
-     }
-    ]
-   },
-   "pending_since": "2026-12-16T19:54:01+00:00"
-  },
-  {
-   "id": "ge66c22d5",
-   "date": "2026-12-17",
-   "title": "Участник ОПГ из ТЦ «Горбушкин двор» продал оружие сотруднику под прикрытием",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "РИА Новости",
-     "https://ria.ru/20261217/opg-2139011660.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Участник ОПГ из ТЦ «Горбушкин двор»",
-   "asset": "оружие",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "РИА Новости",
-      "https://ria.ru/20261217/opg-2139011660.html"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "оружие",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261217/opg-2139011660.html"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Участник ОПГ из ТЦ «Горбушкин двор»",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261217/opg-2139011660.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-17T05:54:29+00:00"
-  },
-  {
    "id": "g37b0daa0",
    "date": "2026-12-17",
    "title": "Инвестор из IV Therapy Moscow вложился в агрегатор медицинских анализов PROLABS",
@@ -1051,16 +596,91 @@
    }
   },
   {
-   "id": "g8a8cd0ef",
+   "id": "g61390795",
+   "date": "2026-12-18",
+   "title": "«Просвещение» покупает 71,6% объединенной компании IThub и Ultimate Education",
+   "ind": "Образование",
+   "type": "M&A",
+   "status": "Подписана",
+   "src": [
+    [
+     "Ведомости",
+     "https://www.vedomosti.ru/media/articles/2026/12/18/1421858-gk-prosveschenie-priobretaet"
+    ],
+    [
+     "Sostav",
+     "https://www.sostav.ru/publication/prosveshchenie-priobretaet-ithub-i-ultimate-education-89587.html"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "—",
+    "share": "71,6% акций АО «ИТ хаб» — так после переименования будет называться АО «АЭ холдинг», которое, как ожидается, объединит IThub и Ultimate Education.",
+    "val": "Цена сделки не раскрывалась, есть только оценки экспертов. По оценке Сергея Суверова из УК «Арикапитал», сумма может составить 2–2,5 млрд ₽ с учетом дисконта за Ultimate Education. Независимый эксперт Наталья Царевская-Дякина оценивает ее в 2,5–3 млрд ₽.\n\nОдну Ultimate Education до объединения Алексей Примак оценивал в 2–2,5 млрд ₽.",
+    "target_fin": "Основная выручка IThub приходится на АНО ПО «ИТ хаб»: по данным СПАРК, за 2025 год организация получила 1,2 млрд ₽ выручки и 30,1 млн ₽ чистого убытка по РСБУ.\n\nUltimate Education за первое полугодие 2026 года по МСФО получила 739 млн ₽ выручки, на 16,7% меньше, чем годом ранее. EBITDA снизилась на 42%, до 75 млн ₽, рентабельность — на 4,4 п.п., до 10,1%. Долг вырос до 826 млн ₽ с 669 млн ₽ на конец 2025 года.",
+    "fin": "—",
+    "rationale": "ГК «Просвещение» хочет стать одним из лидеров рынка профессионального образования. «Объединение компетенций Ultimate Education и IThub, опыт „Просвещения“ и потенциал наших EdTech-компаний даст нам все основания для создания одного из лидеров российского рынка профессионального образования», — сказал руководитель ГК «Просвещение», зампред ВЭБ.РФ Александр Тарабрин.\n\nНа базе АО «ИТ хаб» экосистема «Просвет» собирается развивать высшее образование, а также среднее и дополнительное профессиональное — очно, онлайн и в смешанном формате. Сделка — этап стратегии ВЭБ.РФ по трансформации бизнеса «Просвещения», ее цель — подготовка кадров.\n\nСергей Суверов считает усиление в профессиональном образовании закономерным: по его оценке, «Просвещение» строит единую образовательную систему на весь жизненный путь человека.",
+    "context": "IThub — сеть колледжей в 17 городах России и частный университет в Москве, с 2026 года у нее есть колледж в Белграде. Ultimate Education объединяет семь онлайн-школ дополнительного профессионального образования, среди них XYZ School, Bang Bang Education, Fashion Factory, Psychodemia и Moscow Digital School. Компанию в 2020 году основала инвесткомпания Ultimate Capital. В декабре 2024 года Ultimate Education привлекла 565 млн ₽ на pre-IPO.\n\nПадение показателей Ultimate Education объясняла медленным снижением ключевой ставки и падением интереса к онлайн-образованию. Наталья Царевская-Дякина считает сделку выгодной для Ultimate Education из-за падения спроса на переобучение. Рисками IThub она называет рост числа бюджетных мест в государственных колледжах и падение спроса на начинающих ИТ-специалистов.\n\nГК «Просвещение» на 75% принадлежит ВЭБ.РФ и на 25% — РФПИ, стратегический партнер группы — VK. С февраля 2026 года ВЭБ.РФ исполняет функции единоличного исполнительного органа АО «Просвещение». Группа покупает образовательные ИТ-компании с 2023 года: тогда она получила 50,1% «99 баллов» (сейчас 100%), в декабре 2024 года — 23,03% «Эдюсона», а в 2025 году по опциону еще 74,9% за 1,9 млрд ₽. В мае 2026 года группа купила 50,1% «Карпов курсы».",
+    "finadv": "—",
+    "fin_context": "У Ultimate Education есть публичный долг: первый выпуск биржевых облигаций на 600 млн ₽ компания продала в июле 2025 года при организаторе Совкомбанке, ставка купона — 19,75%, срок — три года. Рейтинг компании от АКРА в сентябре 2026 года снизился с BBB с позитивным прогнозом до BB+ с негативным.\n\nУ юрлиц ГК «Просвещение» по РСБУ за 2025 год такие показатели: головное АО «Просвещение» — 10,6 млрд ₽ выручки и 10,8 млрд ₽ прибыли, ООО «Просвещение» — 27,6 млрд ₽ и 27,3 млрд ₽, АО «Издательство „Просвещение“» — 50,3 млрд ₽ и 26,3 млрд ₽."
+   },
+   "law": {
+    "struct": "Сделка проходит в два этапа. Сначала АО «АЭ холдинг», головная структура Ultimate Education, консолидирует 100% IThub и меняет название на АО «ИТ хаб». Затем ГК «Просвещение» получает контроль через дополнительную эмиссию акций этого общества.\n\nПосле сделки у ГК «Просвещение» будет 71,6% АО «ИТ хаб», у Михаила Сумбатяна — 14,9%, у ООО «Алтимейт эдьюкейшн» — 10,1%. Владельцы оставшихся 3,4% не раскрыты. Прежний мажоритарный акционер Ultimate Education полностью выходит из капитала.\n\nЮрлица IThub сейчас принадлежат ООО «СТО», которое Сумбатян основал в 2018 году. По данным ЕГРЮЛ, у него в этом обществе 21,51%, у Асфари Ж.А. — 25,01%, у ПИФа под управлением АО «Солид Менеджмент» — 25%, у Темировой М.В. — 24,42%, у Солонина С.А. — 4,06%.",
+    "appr": "Сделка подписана, но не закрыта: сторонам нужны согласования регуляторных органов.",
+    "adv": [],
+    "terms": "Ожидается, что генеральным директором АО «ИТ хаб» станет Михаил Сумбатян, а в совет директоров войдут четыре человека: Сумбатян и представители ГК «Просвещение».\n\nИнвесторы, купившие акции Ultimate Education на pre-IPO, сохраняют свои акции."
+   },
+   "buyer_name": "ГК «Просвещение»",
+   "asset": "образовательная группа IThub, объединенная с EdTech-холдингом Ultimate Education",
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "ГК «Просвещение»",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.vedomosti.ru/media/articles/2026/12/18/1421858-gk-prosveschenie-priobretaet"
+     }
+    ],
+    "target": [
+     {
+      "value": "образовательная группа IThub, объединенная с EdTech-холдингом Ultimate Education",
+      "field": "asset",
+      "method": "human_review",
+      "url": "https://www.vedomosti.ru/media/articles/2026/12/18/1421858-gk-prosveschenie-priobretaet"
+     }
+    ]
+   },
+   "pending_since": "2026-12-18T05:24:24+00:00",
+   "reviewed": "2026-12-18",
+   "proofread_absorbed": {
+    "eco.share": [],
+    "eco.val": [],
+    "eco.target_fin": [],
+    "eco.fin_context": [],
+    "eco.rationale": [],
+    "eco.context": [],
+    "law.struct": [],
+    "law.appr": [],
+    "law.terms": [],
+    "extra": []
+   },
+   "extra": "Контроль ГК «Просвещение», как ожидается, получит через дополнительную эмиссию акций, а не покупку акций у прежних владельцев. Михаил Сумбатян по условиям сделки остается акционером и должен возглавить объединенную компанию.",
+   "themes": [
+    "Консолидация доли"
+   ],
+   "deep_researched": "2026-12-18"
+  },
+  {
+   "id": "g471d1702",
    "date": "2026-12-17",
-   "title": "Британский промоутер Эдди Хирн продает компанию Matchroom Sports за 1 млрд",
+   "title": "Компания партнёра жены сенатора Кутепова покупает участок у Невы",
    "ind": "Не определена",
    "type": "M&A",
    "status": "Обсуждается",
    "src": [
     [
-     "Коммерсантъ",
-     "https://www.kommersant.ru/doc/9187507"
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
     ]
    ],
    "from_ingest": true,
@@ -1080,296 +700,37 @@
     "adv": [],
     "terms": "—"
    },
-   "seller": "Британский промоутер Эдди Хирн",
-   "asset": "компания Matchroom Sports",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-17",
-     "title": "Переговоры",
-     "note": "В ближайшее время на рынке профессионального бокса может состояться одна из самых крупных сделок в истории. Британский промоутер Эдди Хирн рассматривает возможность продажи своей компании Matchroom Sports.",
-     "source": [
-      "Коммерсантъ",
-      "https://www.kommersant.ru/doc/9187507"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "компания Matchroom Sports",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.kommersant.ru/doc/9187507"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Британский промоутер Эдди Хирн",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://www.kommersant.ru/doc/9187507"
-     }
-    ]
-   },
-   "pending_since": "2026-12-17T13:01:52+00:00"
-  },
-  {
-   "id": "gf22269bb",
-   "date": "2026-12-17",
-   "title": "Звезда «Уральских пельменей» купила гигантский дом с шикарным ремонтом — показываем фото изнутри",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "E1.ru",
-     "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Звезда «Уральских пельменей»",
-   "asset": "гигантский дом с шикарным ремонтом — показываем фото изнутри",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "Ксения Корнева похвасталась своим новым жильем",
-     "source": [
-      "E1.ru",
-      "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Звезда «Уральских пельменей»",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
-     }
-    ],
-    "target": [
-     {
-      "value": "гигантский дом с шикарным ремонтом — показываем фото изнутри",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.e1.ru/text/entertainment/2026/12/17/76833612/"
-     }
-    ]
-   },
-   "pending_since": "2026-12-17T13:53:19+00:00"
-  },
-  {
-   "id": "g1b52c990",
-   "date": "2026-12-17",
-   "title": "Израиль продаст Германии ракеты «земля-земля» на пять миллиардов долларов",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "src": [
-    [
-     "ПРАЙМ",
-     "https://1prime.ru/20261217/izrail-876122562.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Израиль",
-   "asset": "Германии ракеты «земля-земля» на пять миллиардов долларов",
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "Германии ракеты «земля-земля» на пять миллиардов долларов",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261217/izrail-876122562.html"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Израиль",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://1prime.ru/20261217/izrail-876122562.html"
-     }
-    ]
-   },
-   "pending_since": "2026-12-17T15:53:39+00:00"
-  },
-  {
-   "id": "g601b1573",
-   "date": "2026-12-17",
-   "title": "Молдавия за счет ЕС приобрела у Швеции ЗРК малой дальности",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "РИА Новости",
-     "https://ria.ru/20261217/moldavija-2139283588.html"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Швеции ЗРК",
-   "buyer_name": "Молдавия за счет ЕС",
-   "asset": "малой дальности",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "РИА Новости",
-      "https://ria.ru/20261217/moldavija-2139283588.html"
-     ]
-    }
-   ],
+   "seller": "Невы",
+   "buyer_name": "партнёра жены сенатора Кутепова",
+   "asset": "участок",
    "seller_src": "text",
    "party_evidence": {
     "buyer": [
      {
-      "value": "Молдавия за счет ЕС",
+      "value": "партнёра жены сенатора Кутепова",
       "field": "buyer_name",
       "method": "explicit_news_title",
-      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+      "url": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
      }
     ],
     "target": [
      {
-      "value": "малой дальности",
+      "value": "участок",
       "field": "asset",
       "method": "explicit_news_title",
-      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+      "url": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
      }
     ],
     "seller": [
      {
-      "value": "Швеции ЗРК",
+      "value": "Невы",
       "field": "seller",
       "method": "explicit_news_title",
-      "url": "https://ria.ru/20261217/moldavija-2139283588.html"
+      "url": "https://www.dp.ru/a/2026/12/17/kompanija-partnera-zheni-senatora"
      }
     ]
    },
-   "pending_since": "2026-12-17T16:53:48+00:00"
-  },
-  {
-   "id": "gba72eda6",
-   "date": "2026-12-17",
-   "title": "Ирина Аллегрова продала бизнес в Италии",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "URA.RU",
-     "https://ura.news/news/1053153967"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "seller": "Ирина Аллегрова",
-   "asset": "бизнес в Италии",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-17",
-     "title": "Сделка завершена",
-     "note": "Народная артистка России Ирина Аллегрова продала свою пекарню в итальянской Тоскане и решила больше времени уделять семье.",
-     "source": [
-      "URA.RU",
-      "https://ura.news/news/1053153967"
-     ]
-    }
-   ],
-   "seller_src": "text",
-   "party_evidence": {
-    "target": [
-     {
-      "value": "бизнес в Италии",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ura.news/news/1053153967"
-     }
-    ],
-    "seller": [
-     {
-      "value": "Ирина Аллегрова",
-      "field": "seller",
-      "method": "explicit_news_title",
-      "url": "https://ura.news/news/1053153967"
-     }
-    ]
-   },
-   "pending_since": "2026-12-17T16:53:48+00:00"
+   "pending_since": "2026-12-18T05:27:24+00:00"
   }
  ]
 }
