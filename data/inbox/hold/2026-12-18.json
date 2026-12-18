@@ -2,27 +2,27 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d15734377",
-   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
-   "date": "2026-12-18",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9188145"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
      "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9188145"
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
      ]
     }
    ],
@@ -41,30 +41,19 @@
    ]
   },
   {
-   "draft_id": "d46427529",
-   "title": "Впервые с момента старта продаж в Петербурге не продали ни одного XCITE",
-   "date": "2026-12-18",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/18/vpervie-s-momenta-starta-prodazh"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/18/vpervie-s-momenta-starta-prodazh"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -73,10 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -114,26 +104,35 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Reuters: казахстанская Lavrentyev Group хотела купить бизнес» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d97606067",
-   "title": "Россиян предупредили об опасности покупки живой елки",
+   "draft_id": "d15734377",
+   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
    "date": "2026-12-18",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/18/rossiyan-predupredili-ob-opasnosti-pokupki-zhivoy-elki/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9188145"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-18",
+     "title": "Переговоры",
+     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9188145"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -144,8 +143,10 @@
    },
    "ind": null,
    "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Казахстанская Lavrentyev Group рассматривала покупку российс» — второе издание, в группу не шлем"
    ]
   },
   {
@@ -188,31 +189,32 @@
    ]
   },
   {
-   "draft_id": "d17565328",
-   "title": "От силиконовой лягушки до шахмат за 18 тысяч: что фанаты «Гарри Поттера» покупают в Екатеринбурге",
+   "draft_id": "d02274405",
+   "title": "#газеты ГК «Просвещение» покупает EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ] войдет образовательная группа IThub, объединенная с EdTech-холдинг",
    "date": "2026-12-18",
    "src": [
     [
-     "web:eanews.ru",
-     "https://eanews.ru/ekaterinburg/20261218122056/ot-silikonovoy-lyagushki-do-shahmat-za-18-tysyach-chto-fanaty-garri-pottera-pokupayut-v-ekaterinburge"
+     "tg:rusven",
+     "https://t.me/rusven/7918"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": "в Екатеринбурге",
+   "buyer_name": "#газеты ГК «Просвещение»",
+   "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": "в Екатеринбурге",
+    "buyer": "#газеты ГК «Просвещение»",
+    "asset": "EdTech-компании IThub и Ultimate Education В экосистему «Просвет» ГК «Просвещение» [группа ВЭБ.РФ ]",
     "seller": null
    },
-   "ind": null,
+   "ind": "ИТ и интернет",
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "похоже на уже описанную сделку g61390795 (по всей базе: та же сторона и редкое слово: ithub) — проверьте, не дубль ли"
    ]
   }
  ]
