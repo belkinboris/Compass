@@ -715,7 +715,9 @@
     ]
    },
    "accepted": "2026-12-18",
-   "accepted_hash": "fc876dabb553.b560dc"
+   "accepted_hash": "fc876dabb553.b560dc",
+   "second_read": "2026-12-18",
+   "second_read_hash": "fc876dabb553.b560dc"
   },
   {
    "id": "g471d1702",
@@ -778,134 +780,6 @@
     ]
    },
    "pending_since": "2026-12-18T05:27:24+00:00"
-  },
-  {
-   "id": "g2196c838",
-   "date": "2026-12-16",
-   "title": "«Рубин» выкупил узбекистанского участника ЧМ-2026 Урозова",
-   "ind": "Не определена",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718328"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "«Рубин»",
-   "asset": "узбекистанский участник ЧМ-2026 Урозова",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-16",
-     "title": "Сделка завершена",
-     "note": "«Рубин» выкупил узбекистанского защитника Жахонгира Урозова у самаркандского «Динамо». Контракт с футболистом рассчитан до декабря 2030 года, сообщила пресс-служба казанского клуба.",
-     "source": [
-      "Business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718328"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "«Рубин»",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://www.business-gazeta.ru/news/718328"
-     }
-    ],
-    "target": [
-     {
-      "value": "узбекистанский участник ЧМ-2026 Урозова",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://www.business-gazeta.ru/news/718328"
-     }
-    ]
-   },
-   "pending_since": "2026-12-18T05:54:15+00:00"
-  },
-  {
-   "id": "ga97e7d2f",
-   "date": "2026-12-18",
-   "title": "Коллекторы выкупили рекордный объем долгов МФО за 11 месяцев 2026 года",
-   "ind": "Финансовые услуги",
-   "type": "M&A",
-   "status": "Закрыта",
-   "src": [
-    [
-     "Frank Media",
-     "https://frankmedia.ru/322143"
-    ]
-   ],
-   "from_ingest": true,
-   "eco": {
-    "sum": "—",
-    "share": "—",
-    "val": "—",
-    "target_fin": "—",
-    "fin": "—",
-    "rationale": "—",
-    "context": "—",
-    "finadv": "—"
-   },
-   "law": {
-    "struct": "—",
-    "appr": "—",
-    "adv": [],
-    "terms": "—"
-   },
-   "buyer_name": "Коллекторы",
-   "asset": "рекордный объем долгов МФО",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-18",
-     "title": "Сделка завершена",
-     "note": "Всплеска активности ближе к Новому году не ожидается Сообщение Коллекторы выкупили рекордный объем долгов МФО за 11 месяцев 2026 года появилось сначала на Frank Media .",
-     "source": [
-      "Frank Media",
-      "https://frankmedia.ru/322143"
-     ]
-    }
-   ],
-   "party_evidence": {
-    "buyer": [
-     {
-      "value": "Коллекторы",
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://frankmedia.ru/322143"
-     }
-    ],
-    "target": [
-     {
-      "value": "рекордный объем долгов МФО",
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://frankmedia.ru/322143"
-     }
-    ]
-   },
-   "pending_since": "2026-12-18T05:54:15+00:00"
   }
  ]
 }
