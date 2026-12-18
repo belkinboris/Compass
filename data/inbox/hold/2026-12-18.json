@@ -68,6 +68,92 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
+  },
+  {
+   "draft_id": "d34684921",
+   "title": "Один из красивейших дворцов Петербурга ушел с молотка почти за миллиард рублей",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/18/76844252/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72831610",
+   "title": "Нидерландский производитель красок Akzo Nobel сообщил об уходе из России",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261218/rynok-876177295.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d99980672",
+   "title": "Sony не торопится выпускать PlayStation 6: продажи PS5 остаются высокими — несмотря на подорожание приставки",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/sony-ne-toropitsya-vypuskat-playstation-6-prodazhi-ps5-ostayutsya-vysokimi-nesmotrya-na-podorozhanie-pristavki/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
   }
  ]
 }
