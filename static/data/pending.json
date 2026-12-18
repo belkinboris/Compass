@@ -395,6 +395,75 @@
    "draft_sent": true,
    "post_draft_sent": true,
    "post_preview": "<b>Максим Пустовой купил 4% Givon AI за 3 млн ₽</b>\n\n<b>Инвестор:</b> Максим Пустовой — совладелец краудинвестинговой платформы brainbox.VC и член ее совета директоров\n<b>Предмет:</b> 4% доли в ООО «ГИВОН АИ»\n<b>Сумма:</b> 3 млн ₽\n<b>Статус:</b> Закрыта · 2026 год\n<b>Отрасль:</b> Искусственный интеллект\n\n<b>Источник:</b> <a href=\"https://abn.agency/2026/12/16/biznes-angel-maksim-pustovoj-kupil-4-razrabotchika-ai-kontenta-givon-ai-za-3-mln-rublej/\">АБН</a>\nЕще 5 источников — в карточке сделки\n\n#технологии #ИИ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g62e25e21\">карточке сделки</a>\n"
+  },
+  {
+   "id": "ge938abde",
+   "date": "2026-12-18",
+   "title": "Особняк Штиглица на Английской набережной продали на торгах за 966,6 млн рублей",
+   "ind": "Не определена",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "966,6 млн ₽",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "966,6 млн ₽",
+   "seller": "Особняк Штиглица на Английской набережной",
+   "asset": "на торгах",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "",
+     "source": [
+      "Деловой Петербург",
+      "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj"
+     ]
+    }
+   ],
+   "seller_src": "text",
+   "themes": [
+    "Продажа с торгов"
+   ],
+   "party_evidence": {
+    "target": [
+     {
+      "value": "на торгах",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj"
+     }
+    ],
+    "seller": [
+     {
+      "value": "Особняк Штиглица на Английской набережной",
+      "field": "seller",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/18/osobnjak-shtiglica-na-anglijskoj"
+     }
+    ]
+   },
+   "pending_since": "2026-12-18T12:54:41+00:00"
   }
  ]
 }
