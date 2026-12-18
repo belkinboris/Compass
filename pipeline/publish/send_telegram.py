@@ -606,8 +606,36 @@ def initial_post_text(deal, comps):
     if deal.get('post_override'):
         return format_post.with_card_link(format_post.strip_platform_links(deal['post_override']), deal)
     if deal.get('post_preview'):
-        return format_post.with_card_link(deal['post_preview'], deal)
+        return format_post.with_card_link(fill_unknown_parties(deal['post_preview'], deal, comps), deal)
     return format_post.render(deal, comps)
+
+
+_UNKNOWN_PARTY = re.compile(r'^(<b>[^<]+:</b>) не раскрыт$')
+
+
+def fill_unknown_parties(text, deal, comps):
+    """Строка стороны «не раскрыт» в одобренном снимке, когда сторона уже
+    известна, — берется из свежей сборки; остальной текст не трогается.
+
+    18 декабря 2026 так вышли посты про «ПО «ТОК»» и LBL («Альфа Капитал»
+    купило…, а ниже «Покупатель: не раскрыт»), а «Водоходъ» чинили разовым
+    скриптом: снимок поста снимается при показе карточки в консоли, а профиль
+    покупателя приток коммитит позже. «Не раскрыт» здесь — не выбор владельца,
+    а пробел данных на момент снимка."""
+    try:
+        fresh = format_post.render(deal, comps)
+    except Exception:                                        # noqa: BLE001
+        return text
+    known = {}
+    for line in fresh.split('\n'):
+        m = re.match(r'^(<b>[^<]+:</b>) (.+)$', line)
+        if m and m.group(2) != 'не раскрыт':
+            known.setdefault(m.group(1), line)
+    out = []
+    for line in text.split('\n'):
+        m = _UNKNOWN_PARTY.match(line)
+        out.append(known.get(m.group(1), line) if m else line)
+    return '\n'.join(out)
 
 
 # ---------- ВЕХИ: отдельные посты по закрытому списку видов (раздел A) ------

@@ -14094,3 +14094,21 @@ def test_telegram_post_cache_title_is_not_the_card_title(monkeypatch, tmp_path):
     assert (got, lost) == (1, 0)
     rec = json.loads(next(tmp_path.iterdir()).read_text(encoding="utf-8").strip())
     assert rec["title"] == "Медтех-стартап PROLABS привлек инвестиции от предпринимателя."
+
+
+def test_an_approved_post_names_a_party_that_became_known_after_the_snapshot():
+    """18 декабря 2026: посты про «ПО «ТОК»» и LBL вышли с «Покупатель: не
+    раскрыт» — снимок снят при показе в консоли, профиль покупателя пришел
+    позже. Строка стороны берется из свежей сборки, прочее — из снимка."""
+    import send_telegram
+    comps = {'gbuy00001': {'name': 'ООО «Покупатель»'}}
+    deal = {'id': 'gtest0002', 'type': 'M&A', 'status': 'Закрыта', 'buyer': 'gbuy00001',
+            'asset': 'Завод', 'title': 'Покупатель купил завод',
+            'post_preview': '<b>Покупатель купил завод</b>\n\n<b>Покупатель:</b> не раскрыт\n'
+                            '<b>Предмет:</b> Завод\nТекст, одобренный владельцем'}
+    text = send_telegram.initial_post_text(deal, comps)
+    assert 'не раскрыт' not in text.split('Предмет')[0]
+    assert 'ООО «Покупатель»' in text
+    assert 'Текст, одобренный владельцем' in text
+    unknown = dict(deal, buyer=None)
+    assert '<b>Покупатель:</b> не раскрыт' in send_telegram.initial_post_text(unknown, {})
