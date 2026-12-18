@@ -70,69 +70,19 @@
    ]
   },
   {
-   "draft_id": "d77784691",
-   "title": "Казахстанская Lavrentyev Group рассматривала покупку российского бизнеса Raiffeisen",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322141"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Raiffeisen может продать российский бизнес по частям вслед за «Юникредит» Сообщение Казахстанская Lavrentyev Group рассматривала покупку российского бизнеса Raiffeisen появилось сначала на Frank Media .",
-     "source": [
-      "web:frankmedia.ru",
-      "https://frankmedia.ru/322141"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d15734377",
-   "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
+   "draft_id": "d32577679",
+   "title": "Власти разрешили принудительный выкуп акций у недружественных нерезидентов",
    "date": "2026-12-18",
    "src": [
     [
      "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9188145"
+     "https://www.kommersant.ru/doc/9196501"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Казахстанская промышленная группа Lavrentyev Group в начале 2026 года рассматривала возможность покупки российского бизнеса Raiffeisen Bank International (RBI), сообщает Reuters. Об интересе Lavrentyev Group к российским активам RBI ранее известно не было.",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9188145"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -143,37 +93,25 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Казахстанская Lavrentyev Group рассматривала покупку российс» — второе издание, в группу не шлем"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d22834172",
-   "title": "Минцифры планирует ужесточить правила продажи eSIM — для онлайн-покупки потребуется биометрия или УКЭП",
+   "draft_id": "d85321443",
+   "title": "Власти разрешили выкуп акций у нерезидентов из недружественных стран",
    "date": "2026-12-18",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/18/1422000-vlasti-razreshili"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Минцифры планирует ужесточить требования к дистанционному оформлению сим-карт, сообщает «Коммерсант» со ссылкой на источники на телеком-рынке. До 31 декабря 2026 года операторам связи предстоит обновить информационные системы, чтобы обеспечить идентификацию…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/mincifry-planiruet-uzhestochit-pravila-prodazhi-esim-dlya-onlajn-pokupki-potrebuetsya-biometriya-ili-ukep/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -185,17 +123,47 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d82979663",
-   "title": "В Мурманске рассказали, где купить недорогие продукты к новогоднему столу",
+   "draft_id": "d66148770",
+   "title": "У нерезидентов недружественных стран разрешили принудительный выкуп акций",
    "date": "2026-12-18",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/murmansk/2026/12/18/v-murmanske-rasskazali-gde-kupit-nedorogie-produkty-k-novogodnemu-stolu"
+     "web:rbc.ru",
+     "https://www.rbc.ru/finances/18/12/2026/6b24fd3a3e3a1e126ddec28e"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d17712672",
+   "title": "Россиянам раскрыли секреты покупки дешевых авиабилетов",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/18/rossiyanam-raskryli-sekrety-pokupki-deshevyh-aviabiletov/"
     ]
    ],
    "sum": null,
@@ -217,13 +185,41 @@
    ]
   },
   {
-   "draft_id": "d72381955",
-   "title": "В Калининграде купить продукты к новогоднему столу можно в супермаркетах и на рынках",
+   "draft_id": "d06054181",
+   "title": "#MA #Финансы «Т-Технологии» в 2027 году выкупит до 5% собственных акций, затраты составят до 38 млрд руб. Программа предполагает выкуп с рынка до 5% от общего числа акций (10% от общего объема акций, ",
    "date": "2026-12-18",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/kaliningrad/2026/12/18/v-kaliningrade-rasskazali"
+     "tg:dealsma",
+     "https://t.me/dealsma/7719"
+    ]
+   ],
+   "sum": "38 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "#MA #Финансы «Т-Технологии» в 2027 году",
+   "asset": "до 5% собственных акций, затраты составят до 38 млрд руб. Программа предполагает выкуп с рынка до 5%",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "#MA #Финансы «Т-Технологии» в 2027 году",
+    "asset": "до 5% собственных акций, затраты составят до 38 млрд руб. Программа предполагает выкуп с рынка до 5%",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+   ]
+  },
+  {
+   "draft_id": "d77739737",
+   "title": "ИНОСТРАННЫХ МИНОРИТАРИЕВ РАЗРЕШИЛИ ПРИНУДИТЕЛЬНО ВЫКУПАТЬ ПРИ КОНСОЛИДАЦИИ БОЛЕЕ 95% АКЦИЙ Подкомиссия Правительственной комиссии по контролю за осуществлением иностранных инвестиций разрешила российс",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7720"
     ]
    ],
    "sum": null,
@@ -238,9 +234,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Ритейл",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
