@@ -530,6 +530,71 @@
    "draft_sent": true,
    "post_draft_sent": true,
    "post_preview": "<b>Виктор Христенко и Борис Курбатов проинвестировали в проект Lork.dev 5 млн ₽</b>\n\n<b>Инвесторы:</b> Виктор Христенко и Борис Курбатов\n<b>Предмет:</b> ИИ-платформа Lork.dev\n<b>Сумма:</b> 5 млн ₽\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Искусственный интеллект\n\n<b>Источник:</b> <a href=\"https://t.me/rusven/7923\">Телеграм-канал: Русский Венчур</a>\nЕще 4 источника — в карточке сделки\n\n#технологии #ИИ #инвестиции\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/g48834aa0\">карточке сделки</a>\n"
+  },
+  {
+   "id": "g572d92c6",
+   "date": "2026-12-18",
+   "title": "Netflix приобрела права на трансляцию двух ЧМ по футболу в США — сделку оценили в $4 млрд",
+   "ind": "Не определена",
+   "type": "M&A",
+   "status": "Закрыта",
+   "src": [
+    [
+     "Rusbase",
+     "https://rb.ru/news/netflix-priobrela-prava-na-translyaciyu-dvuh-chm-po-futbolu-v-ssha-sdelku-ocenili-v-4-mlrd/"
+    ]
+   ],
+   "from_ingest": true,
+   "eco": {
+    "sum": "$4 млрд",
+    "share": "—",
+    "val": "—",
+    "target_fin": "—",
+    "fin": "—",
+    "rationale": "—",
+    "context": "—",
+    "finadv": "—"
+   },
+   "law": {
+    "struct": "—",
+    "appr": "—",
+    "adv": [],
+    "terms": "—"
+   },
+   "sum": "$4 млрд",
+   "buyer_name": "Netflix",
+   "asset": "права на трансляцию двух ЧМ по футболу в США — сделку оценили в $4 млрд",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "Стриминговый сервис Netflix получил эксклюзивные права на трансляцию мужских чемпионатов мира по футболу 2030 и 2034 годов в США и Пуэрто-Рико, сообщила Международная федерация футбола (ФИФА). По данным Associated Press, стоимость контракта составила от $3,75…",
+     "source": [
+      "Rusbase",
+      "https://rb.ru/news/netflix-priobrela-prava-na-translyaciyu-dvuh-chm-po-futbolu-v-ssha-sdelku-ocenili-v-4-mlrd/"
+     ]
+    }
+   ],
+   "party_evidence": {
+    "buyer": [
+     {
+      "value": "Netflix",
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://rb.ru/news/netflix-priobrela-prava-na-translyaciyu-dvuh-chm-po-futbolu-v-ssha-sdelku-ocenili-v-4-mlrd/"
+     }
+    ],
+    "target": [
+     {
+      "value": "права на трансляцию двух ЧМ по футболу в США — сделку оценили в $4 млрд",
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://rb.ru/news/netflix-priobrela-prava-na-translyaciyu-dvuh-chm-po-futbolu-v-ssha-sdelku-ocenili-v-4-mlrd/"
+     }
+    ]
+   },
+   "pending_since": "2026-12-18T17:53:51+00:00"
   }
  ]
 }

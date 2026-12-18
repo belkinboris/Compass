@@ -98,13 +98,42 @@
    ]
   },
   {
-   "draft_id": "d87054097",
-   "title": "Пожилой мужчина пытался купить интимную близость с 15-летней школьницей",
+   "draft_id": "d94512432",
+   "title": "США продлили лицензию на переговоры о продаже зарубежных активов ЛУКОЙЛа",
    "date": "2026-12-18",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/18/pozhiloy-muzhchina-pytalsya-kupit-intimnuyu-blizost-s-15-letney-shkolnitsey/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9203042"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d67195238",
+   "title": "Лицензия для продажи зарубежных активов «ЛУКОЙЛа» продлена до 23 января 2027 года",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1137600"
     ]
    ],
    "sum": null,
@@ -122,8 +151,35 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95765958",
+   "title": "Популярный российский бренд начал продавать трусы за 290 тысяч рублей",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/18/populyarnyy-rossiyskiy-brend-nachal-prodavat-trusy-za-290-tysyach-rubley/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
