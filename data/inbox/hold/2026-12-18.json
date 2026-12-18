@@ -2,99 +2,60 @@
  "made": "2026-12-18",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d10409820",
-   "title": "L’Oreal выкупит 10% акций Giorgio Armani",
+   "draft_id": "d37944182",
+   "title": "Каждый четвертый покупатель зоотоваров делает покупки только онлайн",
    "date": "2026-12-18",
    "src": [
     [
      "web:retail.ru",
-     "https://www.retail.ru/news/l-oreal-vykupit-10-aktsiy-giorgio-armani-18-dekabrya-2026-285784/"
+     "https://www.retail.ru/news/kazhdyy-chetvertyy-pokupatel-zootovarov-delaet-pokupki-tolko-onlayn-18-dekabrya-2026-285786/"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "L’Oreal",
-   "asset": "Giorgio Armani",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "L’Oreal",
-    "asset": "Giorgio Armani",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d53567435",
+   "title": "Покупки в рассрочку в интернет-магазинах за год выросли до 127 млрд рублей",
+   "date": "2026-12-18",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/322154"
+    ]
+   ],
+   "sum": "127 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -137,30 +98,19 @@
    ]
   },
   {
-   "draft_id": "d34065813",
-   "title": "«Ъ»: Минцифры может ужесточить правила онлайн-продажи сим-карт – абонентов будут проверять по биометрии",
+   "draft_id": "d83922587",
+   "title": "Как купить парогенератор с доставкой и не переплатить за комплект",
    "date": "2026-12-18",
    "src": [
     [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718451"
+     "web:krasrab.ru",
+     "https://krasrab.ru/news/society/61490"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Минцифры РФ планирует ужесточить правила дистанционного оформления сим-карт. До 31 декабря операторы связи должны подготовить системы для проверки личности покупателей сим-карт через биометрию или электронную подпись. Новые правила коснутся тех, кто оформляет…",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718451"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -172,7 +122,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
