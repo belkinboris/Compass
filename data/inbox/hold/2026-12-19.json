@@ -158,34 +158,6 @@
    ]
   },
   {
-   "draft_id": "d34173293",
-   "title": "Бюджетные инвестиции Петербурга в рамках АИП на 2027-2029 годы составят 781 млрд рублей",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/19/byudzhetnye-investiczii-peterburga-v-ramkah-aip-na-2027-2029-gody-sostavyat-781-mlrd-rublej/"
-    ]
-   ],
-   "sum": "781 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d49484945",
    "title": "Суд в Москве обратил в доход государства акции «Уральских заводов»",
    "date": "2026-12-19",
@@ -217,16 +189,73 @@
    ]
   },
   {
-   "draft_id": "d77393588",
-   "title": "В Петербурге продали особняк Штиглица почти за 967 млн рублей",
+   "draft_id": "d61412112",
+   "title": "Прямые инвестиции РФ в Азербайджан за девять месяцев составили $339 млн",
    "date": "2026-12-19",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/19/v-peterburge-prodali-osobnyak-shtiglicza-pochti-za-967-mln-rublej"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28434925"
     ]
    ],
-   "sum": "967 млн ₽",
+   "sum": "$339 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Холдинги",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d38667003",
+   "title": "Нидерландский производитель красок Akzo Nobel объявил о продаже российских активов",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:retail.ru",
+     "https://www.retail.ru/news/niderlandskiy-proizvoditel-krasok-akzo-nobel-obyavil-o-prodazhe-rossiyskikh-akti-19-dekabrya-2026-285831/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Химия и удобрения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d60817265",
+   "title": "В Новосибирске на аукционе продали корпус Красных казарм за 41 млн — кто его купил",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/realty/2026/12/19/76844916/"
+    ]
+   ],
+   "sum": null,
    "type": "Продажа с торгов",
    "status": "Закрыта",
    "events": [
@@ -234,43 +263,14 @@
      "kind": "closed",
      "date": "2026-12-19",
      "title": "Сделка завершена",
-     "note": "В Санкт-Петербурге на торгах продали один из красивейших дворцов Петербурга — особняк барона Александра Людвиговича Штиглица.",
+     "note": "Здание входит в число объекты культурного наследия",
      "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/szfo/news/spb/2026/12/19/v-peterburge-prodali-osobnyak-shtiglicza-pochti-za-967-mln-rublej"
+      "web:ngs.ru",
+      "https://ngs.ru/text/realty/2026/12/19/76844916/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "особняк Штиглица почти",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "особняк Штиглица почти",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку ge938abde (общие редкие слова: особня, штигли) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d29223996",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:ngs24.ru",
-     "https://ngs24.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
    "asset": null,
    "seller": null,
    "parsed_parties": {
@@ -278,220 +278,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Нефть и газ",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d68319047",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:e1.ru",
-     "https://www.e1.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d17970780",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:59.ru",
-     "https://59.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d10547912",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:63.ru",
-     "https://63.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d78088567",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:72.ru",
-     "https://72.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d26349943",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:93.ru",
-     "https://93.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d24894697",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:116.ru",
-     "https://116.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d61482797",
-   "title": "«Это плохо кончится». Как бензин Евро-3, который стали продавать на АЗС, скажется на машинах",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:v1.ru",
-     "https://v1.ru/text/auto/2026/12/19/76844897/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Это плохо кончится». Как бензин Евро-3, который стали прода» — второе издание, в группу не шлем"
    ]
   }
  ]
