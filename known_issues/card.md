@@ -2987,8 +2987,8 @@ summary), включая раздел источника «История M&A а
 
 - Симптом: после `facts_confirm.py --apply --write` у gd5a7c34e `date_basis` стал «announcement» вместо «signing», pre-push упал на `test_review_table_is_applied_and_not_pending` (правка притока `zzz8_intake_2026_12_14_magnit_date_basis` «не применена»).
 - Причина: читатели согласились в дате, но разошлись в ее смысле (A — announcement, B — signing); запись взяла смысл первого читателя (`meaning_variants` хранит оба) и перезаписала поле карточки, у которого уже была правка с цитатой.
-- Повторилось 18 декабря 2026 (g4cda1bff: «closing» → «announcement»), код не поправлен. Упавший тест после `--apply --write` читать по каждой строке AssertionError — первая может относиться к еще не записанным правкам партии и скрыть эту.
-- Исправлено: значение возвращено разово (отдельной правкой нельзя — `test_no_duplicate_fix_for_one_field`; правка притока zzz8 снова считается примененной). Пока код не поправлен: после `--apply --write` прогонять `test_ingest.py::test_review_table_is_applied_and_not_pending` до коммита.
+- Повторилось 18 декабря 2026 (g4cda1bff: «closing» → «announcement»), код тогда не был поправлен. Упавший тест после `--apply --write` читать по каждой строке AssertionError — первая может относиться к еще не записанным правкам партии и скрыть эту.
+- Исправлено 19 декабря 2026 (после третьего случая: g348802f3, g75633e89): `write_readings` в `pipeline/facts_confirm.py` заполняет `date_basis`/`sum_basis` только пустыми, заполненное не трогает и пишет расхождение в `facts_discrepancies.json`; тест `test_confirmed_reading_does_not_overwrite_an_explicit_date_basis` (`test_facts.py`).
 
 ## Пост Telegram в кэше статей получал заголовок карточки (18 декабря 2026)
 

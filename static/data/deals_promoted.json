@@ -334270,7 +334270,8 @@
    "reread_hash": "39090e40c5cb.aa2e96",
    "reread_note": "статьи: 3",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-26"
+   "weekly_researched": "2026-11-26",
+   "followup_researched": "2026-12-19"
   },
   {
    "id": "gc708f8c0",
@@ -334295,6 +334296,10 @@
     [
      "Riamo.ru",
      "https://riamo.ru/news/nedvizhimost/v-dmitrovskom-okruge-zapustjat-dva-sklada-v-2026-godu/"
+    ],
+    [
+     "РИАМО",
+     "https://riamo.ru/news/ekonomika/v-dmitrovskom-okruge-zavershajut-pervuju-ochered-severnyh-vrat/"
     ]
    ],
    "from_ingest": true,
@@ -334513,6 +334518,10 @@
     [
      "Деловой Петербург",
      "https://www.dp.ru/a/2026/02/12/odin-iz-minoritariev-uk-pulkovo"
+    ],
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/11/18/vtb-sohranjaet-plani-po-prodazhe"
     ]
    ],
    "from_ingest": true,
@@ -334875,7 +334884,8 @@
    "reread_scope": "short",
    "deep_researched": "2026-11-26",
    "weekly_researched": "2026-11-26",
-   "proofread": "2026-11-26"
+   "proofread": "2026-11-26",
+   "followup_researched": "2026-12-19"
   },
   {
    "id": "gfa56e747",
@@ -347958,18 +347968,95 @@
      "card_hash": "858bef06e5a5"
     },
     "price": {
-     "value_rub": 168100000.0,
+     "value_rub": 168100000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "c6697dc1357e",
-     "any_rub": 168100000.0
+     "any_rub": 168100000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing",
+      "registry"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "\"Дом.РФ\" продал на торгах усадьбу Гончаровых в селе Ярополец в Волоколамском округе Подмосковья, победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+     "scope_basis": "verified",
+     "quote": "Павлов предложил за лот 168,1 миллиона рублей.",
+     "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "value_rub": 168100000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "registry",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Павлов предложил за лот 168,1 миллиона рублей.",
+       "attribution_quote": "\"Дом.РФ\" продал на торгах усадьбу Гончаровых в селе Ярополец в Волоколамском округе Подмосковья, победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+       "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 168100000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Павлов предложил за лот 168,1 миллиона рублей.",
+       "attribution_quote": "победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+       "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-11",
-     "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "6cbc69d86463"
+     "meaning": "publication",
+     "basis": "stale",
+     "card_hash": "4d786e1798b0",
+     "meaning_variants": [
+      "announcement",
+      "publication"
+     ],
+     "quote": "Торги, как указывается в сообщении, состоятся 11 декабря, заявки на участие в них принимаются до 7 декабря.",
+     "source": "https://realty.ria.ru/20261201/jaropolets-2135064554.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "value": "2026-12-11",
+       "meaning": "announcement",
+       "quote": "Торги, как указывается в сообщении, состоятся 11 декабря, заявки на участие в них принимаются до 7 декабря.",
+       "source": "https://realty.ria.ru/20261201/jaropolets-2135064554.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-11",
+       "meaning": "publication",
+       "quote": "16:23 11.12.2026 (обновлено: 16:24 11.12.2026) В Подмосковье продали усадьбу Гончаровых",
+       "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "stale_from": "verified"
     },
     "nature": {
      "control_change": true,
@@ -347979,7 +348066,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "\"Дом.РФ\" продал на торгах усадьбу Гончаровых в селе Ярополец в Волоколамском округе Подмосковья, победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+     "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "\"Дом.РФ\" продал на торгах усадьбу Гончаровых в селе Ярополец в Волоколамском округе Подмосковья, победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+       "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "\"Дом.РФ\" продал на торгах усадьбу Гончаровых в селе Ярополец в Волоколамском округе Подмосковья, победителем признан индивидуальный предприниматель Борис Павлов, сообщается в протоколе торгов, опубликованном на сайте компании.",
+       "source": "https://realty.ria.ru/20261211/jaropolets-2137803612.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -347994,16 +348105,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -351882,18 +351993,95 @@
      "card_hash": "4b941c193ec3"
     },
     "price": {
-     "value_rub": 143700000.0,
+     "value_rub": 143700000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "36dbeec92b3f",
-     "any_rub": 143700000.0
+     "any_rub": 143700000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "registry",
+     "attribution_variants": [
+      "registry"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing",
+      "registry"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "Победителем аукциона признана индивидуальный предприниматель Ирина Горбунова, сообщается в материалах официального портала «ГИС Торги».",
+     "scope_basis": "verified",
+     "quote": "В Челябинске за 143,7 млн рублей продали клуб «Галактика развлечений», передает корреспондент Агентства новостей «Доступ».",
+     "source": "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "value_rub": 143700000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "registry",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "В Челябинске за 143,7 млн рублей продали клуб «Галактика развлечений», передает корреспондент Агентства новостей «Доступ».",
+       "attribution_quote": "Победителем аукциона признана индивидуальный предприниматель Ирина Горбунова, сообщается в материалах официального портала «ГИС Торги».",
+       "source": "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 143700000,
+       "meaning": "disclosed",
+       "attribution": "registry",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "В Челябинске за 143,7 млн рублей продали клуб «Галактика развлечений», передает корреспондент Агентства новостей «Доступ».",
+       "attribution_quote": "Победителем аукциона признана индивидуальный предприниматель Ирина Горбунова, сообщается в материалах официального портала «ГИС Торги».",
+       "source": "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-16",
-     "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "eb00b77d50b0"
+     "meaning": "announcement",
+     "basis": "stale",
+     "card_hash": "1970e2193d80",
+     "meaning_variants": [
+      "announcement",
+      "closing"
+     ],
+     "quote": "Итоги торгов подвели в среду, 16 декабря.",
+     "source": "https://74.ru/text/business/2026/12/16/76668553/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "value": "2026-12-16",
+       "meaning": "announcement",
+       "quote": "Итоги торгов подвели в среду, 16 декабря.",
+       "source": "https://74.ru/text/business/2026/12/16/76668553/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-16",
+       "meaning": "closing",
+       "quote": "Итоги торгов подвели в среду, 16 декабря.",
+       "source": "https://74.ru/text/business/2026/12/16/76668553/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ],
+     "stale_from": "verified"
     },
     "nature": {
      "control_change": true,
@@ -351903,7 +352091,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "bdebc5e6b104"
+     "card_hash": "bdebc5e6b104",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Победителем аукциона признана индивидуальный предприниматель Ирина Горбунова, сообщается в материалах официального портала «ГИС Торги».",
+     "source": "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-19",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Победителем аукциона признана индивидуальный предприниматель Ирина Горбунова, сообщается в материалах официального портала «ГИС Торги».",
+       "source": "https://dostup1.ru/society/V-Chelyabinske-za-1437-mln-rubley-prodali-klub-Galaktika-razvlecheniy_213722.html",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Единственным участником и победителем торгов стала индивидуальный предприниматель Ирина Анатольевна Горбунова, которая специализируется на операциях с недвижимостью.",
+       "source": "https://pchela.news/news/detail/54438",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -351918,16 +352130,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
