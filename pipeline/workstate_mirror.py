@@ -452,6 +452,11 @@ def after_push(source, root=ROOT) -> str:
     if os.environ.get('PYTEST_CURRENT_TEST') and not os.environ.get('WORKSTATE_MIRROR_IN_TESTS'):
         return 'Копия на сервере: в тестах не сверяется.'        # тест пуша не должен ходить на боевой сайт
     try:
+        if not any(_git(root, 'cat-file', '-e', 'origin/main:' + p).returncode == 0
+                   for p in workstate.STORES.values()):
+            # Этап 3, часть 2: git файлы не хранит — сравнивать сайт не с чем,
+            # сверка идет напрямую (крючки git и сверка в скриптах).
+            return 'Копия на сервере: git рабочие файлы не хранит — сверка с сайтом идет напрямую.'
         if STAGE >= 2:
             # Сайт главный: копию с main поверх не кладем (затерла бы правки,
             # которые еще не доехали до git), только сравниваем.
