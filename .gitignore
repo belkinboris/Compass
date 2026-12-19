@@ -62,3 +62,8 @@ data/inbox/fns_cache/
 
 # id своего замка публикации — только на этой машине (pipeline/publication_lock.py)
 data/inbox/.publication_lock_mine
+# Шаг 7, этап 3 (19 декабря 2026): очередь карточек и журнал модерации главные
+# на сайте; в рабочей копии их держит сверка (pipeline/workstate_mirror.py),
+# запасная копия в git — data/workstate/. Откат — migration/06_open_work.md.
+/static/data/pending.json
+/data/inbox/moderation_state.json

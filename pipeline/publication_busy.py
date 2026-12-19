@@ -85,6 +85,23 @@ def holding(rows, base, queued, unproven):
     return out
 
 
+def queue_now(show):
+    """Очередь карточек. С этапа 3 шага 7 git ее не хранит, главная — на
+    сайте: сначала сайт, потом main (пока хранит), потом свой файл."""
+    import json
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        return workstate_mirror.site_file('pending')[0]
+    except Exception:  # noqa: BLE001 — сайт молчит или нет токена
+        pass
+    try:
+        return show('static/data/pending.json')
+    except ValueError:
+        with open(os.path.join(ROOT, 'static/data/pending.json'), encoding='utf-8') as f:
+            return json.load(f)
+
+
 def busy(stale_h=STALE_H):
     import json
     import subprocess
@@ -98,7 +115,7 @@ def busy(stale_h=STALE_H):
         show = lambda path: json.loads(subprocess.run(['git', 'show', 'origin/main:' + path], cwd=ROOT,
                                                       capture_output=True, text=True, timeout=120).stdout)
         base = show('static/data/deals_promoted.json')
-        queued = {c.get('id') for c in show('static/data/pending.json').get('cards') or []}
+        queued = {c.get('id') for c in queue_now(show).get('cards') or []}
     except Exception as e:  # main не прочитан — считаем по-старому, строже
         print('origin/main не прочитан (%s) — считаю все свежие решения ждущими.' % e)
         return rows
