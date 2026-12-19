@@ -146,7 +146,12 @@ def _base_path(root, store):
 
 
 def load_base(root, store):
-    """{kid: sha} базы сверки; нет файла — отпечатки файла в HEAD (или None)."""
+    """{kid: sha} базы сверки. Первой сверки в этой копии еще не было — версия,
+    от которой копия отошла от сервера git (merge-base HEAD и origin/main):
+    свои коммиты могут быть еще не запушены, и их правки — свои, они уходят на
+    сайт. HEAD для этого не годится: в крючке pre-push он уже содержит свою
+    правку, и та считалась бы общей (найдено в песочнице 19 декабря 2026).
+    Git файла не хранит — None (файл пришел с сайта, база = он сам)."""
     try:
         with open(_base_path(root, store), encoding='utf-8') as f:
             return json.load(f)
@@ -154,7 +159,8 @@ def load_base(root, store):
         pass
     if not os.path.exists(os.path.join(root, '.git')):
         return None
-    head = _git(root, 'show', 'HEAD:%s' % workstate.STORES[store])
+    fork = _git(root, 'merge-base', 'HEAD', 'origin/main').stdout.strip() or 'HEAD'
+    head = _git(root, 'show', '%s:%s' % (fork, workstate.STORES[store]))
     if head.returncode:
         return None
     try:
@@ -186,11 +192,155 @@ def _write_local(root, store, data):
     os.replace(path + '.tmp', path)
 
 
+MAX_DELETES = 50
+
+
+def _chunks(seq, n):
+    seq = list(seq)
+    for i in range(0, len(seq), n):
+        yield seq[i:i + n]
+
+
+def site_file(store, token=None):
+    """(файл целиком с сайта, отпечатки). Бросает BridgeUnavailable."""
+    token = token or site_bridge.token()
+    if not token:
+        raise site_bridge.BridgeUnavailable('нет токена моста (MODERATION_TOKEN)')
+    server = site_bridge.get_json('/api/workstate/digest', {'token': token, 'store': store},
+                                  timeout=TIMEOUT).get('digest') or {}
+    if not server:
+        raise site_bridge.BridgeUnavailable('копия на сайте пуста')
+    rows = {}
+    for part in _chunks(server, 3000):
+        got = site_bridge.post_json('/api/workstate/rows', {'token': token, 'store': store, 'kids': part},
+                                    timeout=TIMEOUT).get('rows') or {}
+        rows.update({k: (v[0], v[1]) for k, v in got.items()})
+    missing = set(server) - set(rows)
+    if missing:
+        raise site_bridge.BridgeUnavailable('сайт не отдал %d записей' % len(missing))
+    return workstate.join(rows.values()), server
+
+
+def fetch_full(store, root=ROOT, token=None) -> int:
+    """Положить в рабочую копию файл с сайта целиком; база сверки = сайт."""
+    data, server = site_file(store, token)
+    _write_local(root, store, data)
+    save_base(root, store, dict(server))
+    return len(server)
+
+
+def from_snapshot(store, root=ROOT) -> bool:
+    """Сайт недоступен, а файла нет: взять запасную копию из git."""
+    src = os.path.join(root, workstate.SNAPSHOTS[store])
+    if not os.path.exists(src):
+        return False
+    with open(src, encoding='utf-8') as f:
+        data = json.load(f)
+    _write_local(root, store, data)
+    save_base(root, store, workstate.digest(workstate.split(data)))
+    return True
+
+
+def ensure(root=ROOT) -> str:
+    """Файла нет — забрать с сайта, а сайт молчит — из запасной копии. Не бросает."""
+    names = {'pending': 'очередь карточек', 'moderation': 'журнал модерации'}
+    parts = []
+    for store, path in workstate.STORES.items():
+        if os.path.exists(os.path.join(root, path)):
+            continue
+        try:
+            parts.append('%s: забрана с сайта (%d записей)' % (names[store], fetch_full(store, root)))
+        except Exception as e:                               # noqa: BLE001
+            if from_snapshot(store, root):
+                parts.append('%s: сайт недоступен (%s) — взята запасная копия из git' % (names[store], str(e)[:120]))
+            else:
+                parts.append('%s: НЕТ ФАЙЛА — сайт недоступен (%s), запасной копии нет' % (names[store], str(e)[:120]))
+    return ('Рабочие файлы: ' + '; '.join(parts) + '.') if parts else ''
+
+
+def write_snapshot(root=ROOT) -> str:
+    """Запасная копия в git: файлы с сайта целиком — в data/workstate/."""
+    if not enabled():
+        return 'Запасная копия: выключена (WORKSTATE_MIRROR=0).'
+    if os.environ.get('PYTEST_CURRENT_TEST') and not os.environ.get('WORKSTATE_MIRROR_IN_TESTS'):
+        return 'Запасная копия: в тестах не пишется.'
+    out = []
+    for store, path in workstate.SNAPSHOTS.items():
+        data, server = site_file(store)
+        target = os.path.join(root, path)
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        text = workstate.dump(data)
+        try:
+            with open(target, encoding='utf-8') as f:
+                if f.read() == text:
+                    continue
+        except OSError:
+            pass
+        with open(target + '.tmp', 'w', encoding='utf-8') as f:
+            f.write(text)
+        os.replace(target + '.tmp', target)
+        out.append(path)
+    return 'Запасная копия: ' + (', '.join(out) + ' обновлены' if out else 'без изменений') + '.'
+
+
+def _stage(root, stage, path):
+    r = _git(root, 'show', ':%d:%s' % (stage, path))
+    return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+
+
+def resolve(root=ROOT) -> str:
+    """Конфликт git в рабочих файлах (ребейз или слияние) — свести по записям.
+    Сайт для этого не нужен: три версии файла (общий предок, наша, их) лежат
+    в индексе git. Запись поменяла одна сторона — берется ее значение, обе —
+    значение стороны, что уже на сервере git (на сайте свое и так есть: рутины
+    сверяются до коммита, а сверку после ребейза делает крючок).
+    Git файл больше не хранит (этап 3) — убрать из индекса, на диске оставить
+    нашу версию. Отмечает файлы разрешенными; на сайт не ходит."""
+    conflicted = set(_git(root, 'diff', '--name-only', '--diff-filter=U').stdout.split())
+    work = [p for p in workstate.STORES.values() if p in conflicted]
+    if not work:
+        return 'Конфликта в рабочих файлах нет.'
+    rebasing = any(os.path.isdir(os.path.join(root, _git(root, 'rev-parse', '--git-path', d).stdout.strip()))
+                   for d in ('rebase-merge', 'rebase-apply'))
+    # В ребейзе стадия 2 — то, что пришло с сервера git, 3 — наш коммит; в слиянии наоборот.
+    up, me = (2, 3) if rebasing else (3, 2)
+    notes = []
+    for path in work:
+        base, ours, theirs = _stage(root, 1, path), _stage(root, me, path), _stage(root, up, path)
+        full = os.path.join(root, path)
+        if theirs is None:
+            # на сервере git файла больше нет: из индекса убрать, свою версию оставить на диске
+            keep = ours if ours is not None else (json.load(open(full, encoding='utf-8')) if os.path.exists(full) else None)
+            _git(root, 'rm', '-q', '--cached', '--', path)
+            if keep is not None:
+                with open(full + '.tmp', 'w', encoding='utf-8') as f:
+                    f.write(workstate.dump(keep))
+                os.replace(full + '.tmp', full)
+            notes.append('%s: git его больше не хранит — убран из git, на диске оставлен' % path)
+            continue
+        if ours is None:
+            merged, clashes = theirs, 0
+        else:
+            merged, clashes = workstate.merge3(base or {}, ours, theirs)
+        with open(full + '.tmp', 'w', encoding='utf-8') as f:
+            f.write(workstate.dump(merged))
+        os.replace(full + '.tmp', full)
+        _git(root, 'add', '--', path)
+        notes.append('%s: сведен по записям%s' % (path, ', спорных %d (оставлены значения с сервера git)' % clashes
+                                                  if clashes else ''))
+    return 'Конфликт разобран: ' + '; '.join(notes) + '.'
+
+
 def sync_store2(store, root=ROOT, source='', pull=True):
     """Дослать свои правки, забрать чужие. Возвращает счет для строки отчета."""
     token = site_bridge.token()
     if not token:
         raise site_bridge.BridgeUnavailable('нет токена моста (MODERATION_TOKEN)')
+    if not os.path.exists(os.path.join(root, workstate.STORES[store])):
+        # ФАЙЛА НЕТ — ЭТО НЕ «ВСЕ ЗАПИСИ УДАЛЕНЫ». Новый контейнер или git
+        # только что убрал файл из рабочей копии (этап 3): забрать целиком.
+        n = fetch_full(store, root=root, token=token)
+        return {'store': store, 'sent': 0, 'conflicts': 0, 'taken': n, 'removed': 0}
     data = _read_local(root, store)
     rows = workstate.split(data)
     local = workstate.digest(rows)
@@ -211,6 +361,12 @@ def sync_store2(store, root=ROOT, source='', pull=True):
         base.pop(k)
     mine = [k for k in local if local[k] != base.get(k)]
     gone = [k for k in base if k not in local]
+    if len(gone) > MAX_DELETES:
+        # Предохранитель: столько удалений за раз не делает ни один скрипт —
+        # это порченый или чужой файл. Не слать, файл поправит --ensure/--resolve.
+        raise site_bridge.BridgeUnavailable(
+            'в рабочем файле пропало %d записей разом — на сайт не отправлено; '
+            'файл испорчен — удалите его, следующая сверка заберет его с сайта' % len(gone))
     if mine or gone:
         if remote.get('write_enabled') is False:
             raise site_bridge.BridgeUnavailable('запись на сайте выключена (WORKSTATE_WRITE=0)')
@@ -262,6 +418,11 @@ def sync(root=ROOT, source='', pull=True) -> str:
         return 'Сверка с сайтом: в тестах не идет.'
     names = {'pending': 'очередь карточек', 'moderation': 'журнал модерации'}
     parts = []
+    # Файла нет (новая копия после этапа 3) — забрать с сайта, а если сайт
+    # молчит — из запасной копии: скрипт после сверки читает файл и без него упал бы.
+    got = ensure(root)
+    if got:
+        parts.append(got.rstrip('.'))
     for store in workstate.STORES:
         name = names[store]
         try:
@@ -306,12 +467,38 @@ def main(argv=None):
     ap.add_argument('--write', action='store_true', help='этап 1: дослать расхождения с origin/main')
     ap.add_argument('--sync', action='store_true', help='этап 2: дослать свое, забрать чужое')
     ap.add_argument('--push-only', action='store_true', help='этап 2: только дослать свое')
+    ap.add_argument('--ensure', action='store_true', help='нет рабочего файла — забрать с сайта (или из запасной копии)')
+    ap.add_argument('--hook', action='store_true', help='из крючка git: сверка, никогда не роняет команду git')
+    ap.add_argument('--snapshot', action='store_true', help='запасная копия с сайта в data/workstate/')
+    ap.add_argument('--resolve', action='store_true', help='разобрать конфликт git в рабочих файлах')
     ap.add_argument('--root', default=ROOT)
     ap.add_argument('--ref', default='origin/main')
     ap.add_argument('--source', default='вручную')
     args = ap.parse_args(argv)
     if not enabled():
         print('Копия на сервере: выключена (WORKSTATE_MIRROR=0).')
+        return 0
+    if args.hook:
+        try:
+            # Пока git хранит рабочие файлы (до части 2 этапа 3), крючок их на
+            # диске не меняет: незакоммиченная правка tracked-файла остановила бы
+            # следующий `git pull --rebase` у рутины, которая их не коммитит.
+            in_git = any(workstate.tracked(p, args.root) for p in workstate.STORES.values())
+            text = sync(root=args.root, source=args.source, pull=not (args.push_only or in_git))
+            if any(w in text for w in ('отправлено', 'получено', 'забрана', 'запасная', 'НЕТ ФАЙЛА',
+                                       'ВНИМАНИЕ', 'не сверена')):
+                print(text)
+        except Exception as e:                               # noqa: BLE001
+            print('Сверка с сайтом: не прошла (%s)' % str(e)[:200])
+        return 0
+    if args.ensure:
+        print(ensure(args.root) or 'Рабочие файлы на месте.')
+        return 0
+    if args.snapshot:
+        print(write_snapshot(args.root))
+        return 0
+    if args.resolve:
+        print(resolve(args.root))
         return 0
     if args.sync or args.push_only:
         text = sync(root=args.root, source=args.source, pull=not args.push_only)

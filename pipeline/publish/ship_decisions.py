@@ -457,8 +457,11 @@ def _main(argv, write):
     log('Семантическая сверка базы: ничего не пропало (сделок %d → %d).' % (len(old.get('deals') or []), len(new.get('deals') or [])))
 
     workstate_sync(WORK, 'публикация')
-    run(['git', 'add', '--'] + [p for p in COMMIT_PATHS if os.path.exists(os.path.join(ROOT, p))])
-    if git('status', '--porcelain', '--', *COMMIT_PATHS):
+    sys.path.insert(0, ROOT)
+    import workstate
+    paths = workstate.git_paths([p for p in COMMIT_PATHS if os.path.exists(os.path.join(ROOT, p))], WORK)
+    run(['git', 'add', '--'] + paths)
+    if git('status', '--porcelain', '--', *paths):
         titles = [r.split(None, 2)[-1][:60] for r in rows if r.startswith('ПУБЛИКУЕМ')]
         if resume and not titles:
             titles = ['продолжение после остановки']

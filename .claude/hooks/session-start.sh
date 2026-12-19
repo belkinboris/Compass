@@ -43,3 +43,8 @@ python3 -c "from PIL import Image" 2>/dev/null || python3 -m pip install --quiet
 # Полная проверка базы перед push в main — git-хук, а не правило в тексте рутины
 # (владелец, 20 ноября 2026). Сам хук и что он проверяет — .githooks/pre-push.
 git config core.hooksPath .githooks
+
+# Шаг 7, этап 3: очередь карточек и журнал модерации главные на сайте. Когда
+# git их не хранит, новая копия их не получает — забрать с сайта (сайт не
+# ответил — запасная копия data/workstate/). Пока git их хранит, ничего не делает.
+python3 pipeline/workstate_mirror.py --ensure 2>&1 | tail -2 || true

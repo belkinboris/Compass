@@ -11,6 +11,11 @@
 # COMPASS_SKIP_PREPUSH=1: им пользуется только ship_decisions.py, который сам
 # гоняет тесты данных перед своим push.
 [ "${COMPASS_SKIP_PREPUSH:-}" = "1" ] && exit 0
+# Свои правки очереди и журнала модерации — на сайт до push (этап 3 шага 7:
+# когда git их не хранит, push без этого их бы не донес). Не роняет push.
+_root="$(git rev-parse --show-toplevel 2>/dev/null)"
+[ -f "$_root/pipeline/workstate_mirror.py" ] && timeout 300 python3 "$_root/pipeline/workstate_mirror.py" \
+  --hook --push-only --root "$_root" --source "git push" </dev/null 2>&1 | tail -3
 ZERO=0000000000000000000000000000000000000000
 need=0
 code=0

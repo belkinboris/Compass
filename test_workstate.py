@@ -197,3 +197,161 @@ def test_the_site_owns_the_work_files_by_default(monkeypatch):
     assert data_refresh._workstate_server_owned() is True
     monkeypatch.setenv('WORKSTATE_SOURCE', 'git')
     assert workcopy.server_is_source() is False
+
+
+# --------------------------------------------------------------------------
+# Этап 3, часть 2: git отпускает рабочие файлы (песочница 19 декабря 2026)
+# --------------------------------------------------------------------------
+def _git(root, *args):
+    import subprocess
+    r = subprocess.run(['git', *args], cwd=root, capture_output=True, text=True,
+                       env=dict(os.environ, GIT_AUTHOR_NAME='t', GIT_AUTHOR_EMAIL='t@t',
+                                GIT_COMMITTER_NAME='t', GIT_COMMITTER_EMAIL='t@t', GIT_EDITOR='true'))
+    return r
+
+
+def _repo(tmp_path, files):
+    root = str(tmp_path / 'repo')
+    for store, rel in workstate.STORES.items():
+        path = os.path.join(root, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(workstate.dump(files[store]))
+    _git(root, 'init', '-q', '-b', 'main')
+    _git(root, 'add', '-A')
+    _git(root, 'commit', '-qm', 'start')
+    return root
+
+
+START = {'pending': {'cards': [{'id': 'c%d' % i, 't': str(i)} for i in range(1, 6)]},
+         'moderation': {'decided_raw': {'r1': 'x', 'r2': 'y'}, 'sent_raw': ['r1']}}
+
+
+def test_merge3_keeps_both_sides_and_leaves_their_value_in_a_clash():
+    base = START['pending']
+    ours = json.loads(json.dumps(base)); ours['cards'][0]['t'] = 'наша'; ours['cards'][2]['t'] = 'спор-наша'
+    ours['cards'].append({'id': 'c9', 't': 'новая наша'})
+    theirs = json.loads(json.dumps(base)); theirs['cards'][4]['t'] = 'их'; theirs['cards'][2]['t'] = 'спор-их'
+    theirs['cards'].pop(1)
+    merged, clashes = workstate.merge3(base, ours, theirs)
+    assert clashes == 1
+    assert [(c['id'], c['t']) for c in merged['cards']] == [
+        ('c1', 'наша'), ('c3', 'спор-их'), ('c4', '4'), ('c5', 'их'), ('c9', 'новая наша')]
+
+
+def test_git_paths_skips_work_files_git_no_longer_keeps(tmp_path):
+    root = _repo(tmp_path, START)
+    paths = ['static/data/pending.json', 'data/inbox/moderation_state.json', 'data/inbox/hold']
+    assert workstate.git_paths(paths, root) == paths
+    _git(root, 'rm', '-q', '--cached', 'static/data/pending.json')
+    assert workstate.git_paths(paths, root) == ['data/inbox/moderation_state.json', 'data/inbox/hold']
+
+
+def test_resolve_merges_a_rebase_conflict_by_record(tmp_path):
+    """Забор и другой прогон поправили соседние карточки — ребейз сводится без человека."""
+    root = _repo(tmp_path, START)
+    _git(root, 'checkout', '-qb', 'mine')
+    m = workstate.read_file('moderation', root); m['decided_raw']['r1'] = 'мое'
+    workstate_mirror._write_local(root, 'moderation', m)
+    _git(root, 'commit', '-qam', 'mine')
+    _git(root, 'checkout', '-q', 'main')
+    m = workstate.read_file('moderation', root); m['decided_raw']['r2'] = 'чужое'
+    workstate_mirror._write_local(root, 'moderation', m)
+    _git(root, 'commit', '-qam', 'theirs')
+    _git(root, 'checkout', '-q', 'mine')
+    assert _git(root, 'rebase', 'main').returncode               # соседние строки — конфликт текстом
+    note = workstate_mirror.resolve(root)
+    assert 'сведен по записям' in note and 'спорных' not in note, note
+    assert _git(root, 'rebase', '--continue').returncode == 0
+    assert workstate.read_file('moderation', root)['decided_raw'] == {'r1': 'мое', 'r2': 'чужое'}
+
+
+def test_resolve_keeps_my_unpushed_edit_when_git_stops_keeping_the_file(tmp_path):
+    """Свой незапушенный коммит против коммита, который убрал файл из git:
+    файл остается на диске со своей правкой и в git больше не попадает."""
+    root = _repo(tmp_path, START)
+    _git(root, 'checkout', '-qb', 'mine')
+    p = workstate.read_file('pending', root); p['cards'][0]['t'] = 'мое'
+    workstate_mirror._write_local(root, 'pending', p)
+    _git(root, 'commit', '-qam', 'mine')
+    _git(root, 'checkout', '-q', 'main')
+    _git(root, 'rm', '-q', '--cached', 'static/data/pending.json')
+    _git(root, 'commit', '-qm', 'untrack')
+    os.remove(os.path.join(root, 'static/data/pending.json'))
+    _git(root, 'checkout', '-q', 'mine')
+    assert _git(root, 'rebase', 'main').returncode               # изменено у нас, удалено у них
+    note = workstate_mirror.resolve(root)
+    assert 'больше не хранит' in note, note
+    if _git(root, 'rebase', '--continue').returncode:
+        assert _git(root, 'rebase', '--skip').returncode == 0
+    assert not workstate.tracked('static/data/pending.json', root)
+    assert workstate.read_file('pending', root)['cards'][0]['t'] == 'мое'
+
+
+def test_first_sync_counts_my_unpushed_commit_as_mine(tmp_path):
+    """Базы сверки еще нет (новая копия): точка отсчета — расхождение с
+    origin/main, а не HEAD, иначе свой коммит в крючке pre-push не дослался бы."""
+    root = _repo(tmp_path, START)
+    _git(root, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    p = workstate.read_file('pending', root); p['cards'][0]['t'] = 'мое'
+    workstate_mirror._write_local(root, 'pending', p)
+    _git(root, 'commit', '-qam', 'mine')
+    base = workstate_mirror.load_base(root, 'pending')
+    assert base == workstate.digest(workstate.split(START['pending']))
+
+
+def test_a_missing_file_is_fetched_and_mass_deletes_never_reach_the_site(client, monkeypatch, tmp_path):
+    _bridge_to(client, monkeypatch)
+    monkeypatch.setenv('WORKSTATE_MIRROR_IN_TESTS', '1')
+    monkeypatch.setattr(workstate_mirror, 'STAGE', 2)
+    monkeypatch.setattr(site_bridge, 'token', lambda: TOKEN)
+    start = {'pending': START['pending'],
+             'moderation': {'decided_raw': {'r%d' % i: 'x' for i in range(200)}}}
+    for store, data in start.items():
+        rows = workstate.split(data)
+        client.post('/api/workstate/push', json={'token': TOKEN, 'store': store,
+                                                 'upsert': {k: list(v) for k, v in rows.items()}})
+    a = _copy(tmp_path, 'a', start)
+    m = _read(a, 'moderation')
+    for i in range(120):
+        del m['decided_raw']['r%d' % i]
+    workstate_mirror._write_local(a, 'moderation', m)
+    line = workstate_mirror.sync(root=a, source='A')
+    assert 'пропало 120 записей' in line, line
+    digest = client.get('/api/workstate/digest', params={'token': TOKEN, 'store': 'moderation'}).json()['digest']
+    assert len(digest) == len(workstate.split(start['moderation']))
+    # файла нет совсем — это не «удалить все», а «забрать с сайта»
+    os.remove(os.path.join(a, workstate.STORES['moderation']))
+    line = workstate_mirror.sync(root=a, source='A')
+    assert 'забрана с сайта' in line, line
+    assert _read(a, 'moderation') == start['moderation']
+
+
+def test_without_the_site_a_missing_file_comes_from_the_snapshot(monkeypatch, tmp_path):
+    def down(*a, **k):
+        raise site_bridge.BridgeUnavailable('сайт недоступен')
+    monkeypatch.setattr(site_bridge, 'get_json', down)
+    monkeypatch.setattr(site_bridge, 'token', lambda: TOKEN)
+    root = str(tmp_path)
+    snap = os.path.join(root, workstate.SNAPSHOTS['pending'])
+    os.makedirs(os.path.dirname(snap))
+    with open(snap, 'w', encoding='utf-8') as f:
+        f.write(workstate.dump(START['pending']))
+    note = workstate_mirror.ensure(root)
+    assert 'запасная копия' in note and 'журнал модерации: НЕТ ФАЙЛА' in note, note
+    assert workstate.read_file('pending', root) == START['pending']
+
+
+def test_the_hook_never_writes_work_files_while_git_keeps_them(monkeypatch, tmp_path, capsys):
+    """Пока git хранит файлы, крючок только досылает: незакоммиченная правка
+    остановила бы следующий `git pull --rebase` у рутины, которая их не коммитит."""
+    root = _repo(tmp_path, START)
+    seen = {}
+    monkeypatch.setattr(workstate_mirror, 'sync', lambda root, source='', pull=True: seen.update(pull=pull) or 'x')
+    monkeypatch.setattr(workstate_mirror, 'ensure', lambda root: pytest.fail('ensure while tracked'))
+    assert workstate_mirror.main(['--hook', '--root', root]) == 0
+    assert seen == {'pull': False}
+    _git(root, 'rm', '-q', '--cached', *workstate.STORES.values())
+    monkeypatch.setattr(workstate_mirror, 'ensure', lambda root: '')
+    assert workstate_mirror.main(['--hook', '--root', root]) == 0
+    assert seen == {'pull': True}
