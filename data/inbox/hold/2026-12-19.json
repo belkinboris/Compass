@@ -2,30 +2,19 @@
  "made": "2026-12-19",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d50368153",
+   "title": "Суд обратил в доход государства акции «Уральских заводов»",
+   "date": "2026-12-19",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/society/news/2026/12/19/1422253-obratil-v-dohod"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -41,48 +30,30 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d50368153",
-   "title": "Суд обратил в доход государства акции «Уральских заводов»",
+   "draft_id": "d30551836",
+   "title": "NYT сообщила, что Белый дом намерен продать Израилю оружия на $7 млрд",
    "date": "2026-12-19",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/society/news/2026/12/19/1422253-obratil-v-dohod"
+     "web:interfax.ru",
+     "https://www.interfax.ru/world/1137663"
     ]
    ],
-   "sum": null,
+   "sum": "$7 млрд",
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-19",
+     "title": "Переговоры",
+     "note": "Американская администрация торопится с продажей Израилю вооружений на $7 млрд и пытается не позволить Конгрессу США помешать готовящимся соглашениям, сообщает The New York Times (NYT).\"Администрация в пятницу предприняла шаги для реализации сделок по продаже…",
+     "source": [
+      "web:interfax.ru",
+      "https://www.interfax.ru/world/1137663"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -128,6 +99,37 @@
    ]
   },
   {
+   "draft_id": "d49484945",
+   "title": "Суд в Москве обратил в доход государства акции «Уральских заводов»",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261219/sud-2139690693.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли",
+    "та же новость, что «Суд обратил в доход государства акции «Уральских заводов»» — второе издание, в группу не шлем"
+   ]
+  },
+  {
    "draft_id": "d56594518",
    "title": "Акции «Уральских заводов» национализировали",
    "date": "2026-12-19",
@@ -155,62 +157,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "та же новость, что «Суд обратил в доход государства акции «Уральских заводов»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d48252787",
-   "title": "До семи лет колонии грозит красноярцу за ограбление. Началось с просьбы купить пива",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:ngs24.ru",
-     "https://ngs24.ru/text/criminal/2026/12/19/76844878/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d33144348",
-   "title": "Прокуратура требует вернуть в собственность города крупный участок в Солонцах, выкупленный под базу отдыха",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:krasrab.ru",
-     "https://krasrab.ru/news/biznes/61476"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
