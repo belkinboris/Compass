@@ -708,12 +708,22 @@ def write_readings(paths, write=False, asked=('stake', 'price', 'date', 'nature'
             # (они сильнее разбора текста и видны PDF, ассистенту и правилам):
             # sum_basis, date_basis, stake_acquired. Поля ставятся ДО отпечатка,
             # иначе факт сам себя сделал бы stale.
+            # Заполненное явное поле не перезаписывается: его ставила правка с цитатой
+            # (review.py), и перезапись молча отменяла ее — 16, 18 и 19 декабря 2026
+            # date_basis «closing»/«signing» стал «announcement»/«publication» по смыслу
+            # одного из читателей. Расхождение — в очередь, как у даты и суммы ниже.
             if basis == 'verified':
                 if key == 'price' and fact.get('meaning') in dm.SUM_BASES and dm.sum_basis(d) != fact['meaning']:
-                    d['sum_basis'] = fact['meaning']
+                    if not d.get('sum_basis'):
+                        d['sum_basis'] = fact['meaning']
+                    else:
+                        discrepancies.append((did, 'sum_basis', d['sum_basis'], fact['meaning'], 'явное поле не тронуто'))
                 if key == 'date' and fact.get('value') == d.get('date') and fact.get('meaning') in dm.DATE_BASES \
                         and d.get('date_basis') != fact['meaning']:
-                    d['date_basis'] = fact['meaning']
+                    if not d.get('date_basis'):
+                        d['date_basis'] = fact['meaning']
+                    else:
+                        discrepancies.append((did, 'date_basis', d['date_basis'], fact['meaning'], 'явное поле не тронуто'))
                 if key == 'stake' and fact.get('value') and d.get('stake_acquired') != fact['value'] \
                         and dm.stake_established(d) != fact['value']:
                     d['stake_acquired'] = fact['value']

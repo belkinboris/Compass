@@ -70,203 +70,27 @@
    ]
   },
   {
-   "draft_id": "d50368153",
-   "title": "Суд обратил в доход государства акции «Уральских заводов»",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/society/news/2026/12/19/1422253-obratil-v-dohod"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d04700251",
-   "title": "Суд обратил в доход государства акции «Уральских заводов»",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1137656"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Суд обратил в доход государства акции «Уральских заводов»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d56594518",
-   "title": "Акции «Уральских заводов» национализировали",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/19/30003073.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Суд обратил в доход государства акции «Уральских заводов»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d49484945",
-   "title": "Суд в Москве обратил в доход государства акции «Уральских заводов»",
+   "draft_id": "d86967762",
+   "title": "Кавказский инвестиционный форум в 2027 году планируют провести в Чечне",
    "date": "2026-12-19",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261219/sud-2139690693.html"
+     "https://ria.ru/20261219/forum-2139789855.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли",
-    "та же новость, что «Суд обратил в доход государства акции «Уральских заводов»» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d61412112",
-   "title": "Прямые инвестиции РФ в Азербайджан за девять месяцев составили $339 млн",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28434925"
-    ]
-   ],
-   "sum": "$339 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Холдинги",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d38667003",
-   "title": "Нидерландский производитель красок Akzo Nobel объявил о продаже российских активов",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/niderlandskiy-proizvoditel-krasok-akzo-nobel-obyavil-o-prodazhe-rossiyskikh-akti-19-dekabrya-2026-285831/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Химия и удобрения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d60817265",
-   "title": "В Новосибирске на аукционе продали корпус Красных казарм за 41 млн — кто его купил",
-   "date": "2026-12-19",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/realty/2026/12/19/76844916/"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-19",
-     "title": "Сделка завершена",
-     "note": "Здание входит в число объекты культурного наследия",
+     "title": "Переговоры",
+     "note": "",
      "source": [
-      "web:ngs.ru",
-      "https://ngs.ru/text/realty/2026/12/19/76844916/"
+      "web:ria.ru",
+      "https://ria.ru/20261219/forum-2139789855.html"
      ]
     }
    ],
@@ -278,7 +102,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Гостиницы и туризм",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"

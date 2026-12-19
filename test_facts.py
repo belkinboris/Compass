@@ -543,3 +543,24 @@ def test_multiple_queue_skips_deals_already_settled_by_two_readings():
     # карточку поправили (другая сумма) — прочитанная цена устарела, сделка снова в очереди
     changed = dict(d, sum='2 000 млн ₽')
     assert not fc.settled_by_multiple_reading(facts.derive(dict(changed, facts=refuted), CTX))
+
+
+def test_confirmed_reading_does_not_overwrite_an_explicit_date_basis(monkeypatch, capsys):
+    """16, 18 и 19 декабря 2026: запись фактов меняла date_basis «closing»,
+    поставленный правкой с цитатой, на «announcement»/«publication» по смыслу
+    читателей. Заполненное явное поле не трогается, расхождение печатается в
+    очередь; пустое — заполняется, как прежде."""
+    def run(card):
+        base = {'deals': [card], 'companies': {'t1': {'name': 'Ромашка'}}}
+        rec = {'value': card['date'], 'meaning': 'announcement', 'quote': 'объявили 1 марта 2024 года',
+               'quote_checked': True, 'source': 'https://example.ru/1'}
+        result = {'d1': [{'reader': 'A', 'date': dict(rec)}, {'reader': 'B', 'date': dict(rec)}]}
+        monkeypatch.setattr(fc, 'load_base', lambda: base)
+        monkeypatch.setattr(fc, 'source_texts', lambda: {})
+        monkeypatch.setattr(fc, 'check_files', lambda paths, b, t: (True, result))
+        monkeypatch.setattr(fc.facts, 'build_ctx', lambda b, r: CTX)
+        assert fc.write_readings([], write=False, asked=('date',)) == 0
+        return card
+    assert run(_deal(date_basis='closing'))['date_basis'] == 'closing'
+    assert 'date_basis | closing | announcement' in capsys.readouterr().out
+    assert run(_deal())['date_basis'] == 'announcement'
