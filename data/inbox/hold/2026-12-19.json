@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-19",
+ "drafts": [
+  {
+   "draft_id": "d71910770",
+   "title": "Россиянам объяснили, как не потерять деньги на распродажах",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261219/rasprodazhi-876115741.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08229153",
+   "title": "Турецкие СМИ рассказали о юридическом согласовании покупки F-35",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261219/turtsiya-2139658701.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51031967",
+   "title": "Кто покинет кабмин РТ, когда в Казани ждать патриарха и какая госкомпания покупает Zeekr за 15 миллионов?",
+   "date": "2026-12-19",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/article/718530"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Zeekr",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Zeekr",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  }
+ ]
+}
