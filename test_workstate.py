@@ -110,13 +110,15 @@ def test_mirror_sends_only_changes_and_the_check_sees_the_main_snapshot(client, 
     assert 'расходилось 1, дослано' in workstate_mirror.line(second.values())
 
 
-def test_after_push_never_raises(monkeypatch):
+def test_after_push_never_raises(monkeypatch, tmp_path):
     assert 'в тестах' in workstate_mirror.after_push('тест')
     monkeypatch.setenv('WORKSTATE_MIRROR_IN_TESTS', '1')
     def boom(*a, **k):
         raise RuntimeError('сеть упала')
     monkeypatch.setattr(workstate_mirror, 'run', boom)
-    assert workstate_mirror.after_push('тест').startswith('Копия на сервере: не сверена')
+    root = _repo(tmp_path, START)                 # копия, где git еще хранит файлы
+    _git(root, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    assert workstate_mirror.after_push('тест', root=root).startswith('Копия на сервере: не сверена')
     monkeypatch.setenv('WORKSTATE_MIRROR', '0')
     assert 'выключена' in workstate_mirror.after_push('тест')
 
@@ -355,3 +357,15 @@ def test_the_hook_never_writes_work_files_while_git_keeps_them(monkeypatch, tmp_
     monkeypatch.setattr(workstate_mirror, 'ensure', lambda root: '')
     assert workstate_mirror.main(['--hook', '--root', root]) == 0
     assert seen == {'pull': True}
+
+
+def test_after_push_stays_quiet_when_git_no_longer_keeps_the_files(monkeypatch, tmp_path):
+    """19 декабря 2026, первый забор после отключения: строка после push
+    писала «не сверена (git не отдал … из origin/main)» — ложная тревога."""
+    root = _repo(tmp_path, START)
+    _git(root, 'rm', '-q', '--cached', *workstate.STORES.values())
+    _git(root, 'commit', '-qm', 'untrack')
+    _git(root, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    monkeypatch.setenv('WORKSTATE_MIRROR_IN_TESTS', '1')
+    note = workstate_mirror.after_push('тест', root=root)
+    assert 'не хранит' in note and 'не сверена' not in note, note
