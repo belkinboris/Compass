@@ -188,8 +188,8 @@
    которые основатели правят в консоли своим текстом, — тесты данных без
    браузера (`ship_decisions.DATA_SUITES`, около 3 минут); решает
    `ship_decisions.founders_text_only` сам. Применялись
-   только решения по сырью — `moderation_state.json` всё равно изменился,
-   его тоже в коммит.
+   только решения по сырью — `moderation_state.json` всё равно изменился;
+   с 19 декабря 2026 он в git не хранится и уходит на сайт сверкой сам.
 10. `git pull origin main`, коммит по-русски, `git push -u origin main`.
     Отклонён — `git pull --rebase origin main`, один повтор.
 11. **Push успешен — только теперь** `python3 pipeline/ingest/approve.py
