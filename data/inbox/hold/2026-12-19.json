@@ -70,19 +70,30 @@
    ]
   },
   {
-   "draft_id": "d18927142",
-   "title": "В Эстонии ограничили покупку недвижимости для граждан России",
+   "draft_id": "d86967762",
+   "title": "Кавказский инвестиционный форум в 2027 году планируют провести в Чечне",
    "date": "2026-12-19",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/19/v-jestonii-ogranichili-pokupku"
+     "web:ria.ru",
+     "https://ria.ru/20261219/forum-2139789855.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-19",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261219/forum-2139789855.html"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -91,7 +102,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": "Гостиницы и туризм",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
