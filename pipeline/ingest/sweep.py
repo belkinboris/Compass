@@ -38,8 +38,9 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 TRACKED = ['static/data/pending.json', 'static/data/signals.json', 'data/inbox/hold', 'data/inbox/duplicates',
-           'data/inbox/moderation_state.json', 'data/inbox/undecided_reminders.json']
+           'data/inbox/moderation_state.json', 'data/inbox/undecided_reminders.json', 'data/workstate']
 REMINDERS = 'data/inbox/undecided_reminders.json'
+WORK_FILES = ('static/data/pending.json', 'data/inbox/moderation_state.json')
 
 
 def run(name, *args, must=True):
@@ -61,7 +62,12 @@ def commit_and_push(message):
     # добавлять ВСЕ (13 ноября 2026: файла напоминаний еще не было, коммит не
     # создавался, а прогон писал «Запушено» — отсев терялся с 12 ноября).
     workstate_sync(ROOT, 'забор')
-    paths = [p for p in TRACKED if os.path.exists(os.path.join(ROOT, p))]
+    workstate_snapshot()
+    # Рабочие файлы — только пока git их хранит (этап 3 шага 7 их отпускает:
+    # `git add` по пути из .gitignore роняет команду целиком).
+    sys.path.insert(0, ROOT)
+    import workstate
+    paths = workstate.git_paths([p for p in TRACKED if os.path.exists(os.path.join(ROOT, p))], ROOT)
     added = git('add', *paths)
     if added.returncode:
         print('git add не прошел: %s' % added.stderr.strip()[:200])
@@ -101,6 +107,26 @@ def workstate_sync(root, source, pull=True):
         print('Сверка с сайтом: не прошла (%s).' % str(e)[:200])
 
 
+SNAPSHOT_EVERY_H = 3
+
+
+def workstate_snapshot(now=None):
+    """Запасная копия очереди и журнала модерации в git (data/workstate/):
+    по ней работают проверка на GitHub, тесты и рутина, у которой сайт не
+    ответил, когда файла еще нет. Пишет только забор (один писатель — нет
+    конфликтов), раз в SNAPSHOT_EVERY_H часа. Сбой не роняет прогон."""
+    from datetime import datetime, timezone
+    now = now or datetime.now(timezone.utc)
+    if now.hour % SNAPSHOT_EVERY_H and os.path.exists(os.path.join(ROOT, 'data/workstate/pending.json')):
+        return
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+        import workstate_mirror
+        print(workstate_mirror.write_snapshot(ROOT))
+    except Exception as e:                                   # noqa: BLE001
+        print('Запасная копия: не обновлена (%s).' % str(e)[:200])
+
+
 def mirror_after_push(source):
     """Шаг 7, этап 1: дослать запушенные рабочие файлы в копию на сайте.
     Сбой копии не роняет прогон — только строка в выводе."""
@@ -132,6 +158,17 @@ def settle_rebase():
                 git('rebase', '--abort')
                 return False
             return True
+        # Очередь карточек и журнал модерации (18–19 декабря 2026: пять раз за
+        # утро сводились вручную) — сводятся по записям, без участия человека.
+        work = [f for f in files if f in WORK_FILES]
+        if work:
+            sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+            import workstate_mirror
+            print(workstate_mirror.resolve(ROOT))
+            files = [f for f in files if f not in WORK_FILES]
+            if [f for f in git('diff', '--name-only', '--diff-filter=U').stdout.split() if f in WORK_FILES]:
+                git('rebase', '--abort')
+                return False
         if not all(f.startswith('data/inbox/hold/') or f == REMINDERS for f in files):
             git('rebase', '--abort')
             return False
@@ -142,7 +179,8 @@ def settle_rebase():
         hold = [f for f in files if f != REMINDERS]
         if hold:
             git('checkout', '--ours', '--', *hold)
-        git('add', '--', *files)
+        if files:
+            git('add', '--', *files)
         r = subprocess.run(['git', 'rebase', '--continue'], cwd=ROOT, capture_output=True, text=True,
                            env=dict(os.environ, GIT_EDITOR='true'))
         if r.returncode and not git('diff', '--name-only', '--diff-filter=U').stdout.strip():

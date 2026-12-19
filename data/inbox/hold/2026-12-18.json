@@ -70,128 +70,42 @@
    ]
   },
   {
-   "draft_id": "d91264546",
-   "title": "Российская ИИ-платформа Lork.dev привлекла 5 млн рублей при оценке в 50 млн рублей Отечественный аналог Lovable - Lork.dev - привлек 5 млн рублей от бизнес-ангела Виктора Христенко [сооснователя серви",
+   "draft_id": "d98280493",
+   "title": "Продал ООО и спишь спокойно? Налоговые долги придут домой к Вам",
    "date": "2026-12-18",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7923"
-    ]
-   ],
-   "sum": "5 млн ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-18",
-     "title": "Переговоры",
-     "note": "Российская ИИ-платформа Lork.dev привлекла 5 млн рублей при оценке в 50 млн рублей Отечественный аналог Lovable - Lork.dev - привлек 5 млн рублей от бизнес-ангела Виктора Христенко [сооснователя сервиса Muzlab, который в 2021 был поглощен Сбером и…",
-     "source": [
-      "tg:rusven",
-      "https://t.me/rusven/7923"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "Российская ИИ-платформа Lork.dev",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Российская ИИ-платформа Lork.dev",
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d97811633",
-   "title": "«Узатом» и Nukem создают СП для техсопровождения строительства АЭС в Узбекистане",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1137586"
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1389628.php"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-18",
+     "title": "Сделка завершена",
+     "note": "Генпрокуратура и ФНС решили прикрыть самую удобную дыру в бюджете и проталкивают через Правительство поправки в Налоговый кодекс о солидарной ответственности бывших владельцев бизнеса История началась с громких дел о передаче предприятий в доход государства.…",
+     "source": [
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/blog/1389628.php"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "ООО и спишь спокойно? Налоговые долги придут домой к Вам",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "ООО и спишь спокойно? Налоговые долги придут домой к Вам",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d64545988",
-   "title": "Ozon начал делать предзаказы у продавцов: селлеры могут передать товар — маркетплейс займётся продажами в праздники",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/ozon-nachal-delat-predzakazy-u-prodavcov-sellery-mogut-peredat-tovar-marketplejs-zajmyotsya-prodazhami-v-prazdniki/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "E-commerce",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d22449917",
-   "title": "Модный виноград снимают с продажи по всей России. Такой есть почти во всех тюменских супермаркетах",
-   "date": "2026-12-18",
-   "src": [
-    [
-     "web:72.ru",
-     "https://72.ru/text/food/2026/12/18/76839067/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]

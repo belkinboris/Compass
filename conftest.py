@@ -59,3 +59,19 @@ os.environ["TELEGRAM_BOT_TOKEN"] = ""
 os.environ["TELEGRAM_CHANNEL_ID"] = ""
 os.environ["TELEGRAM_WEBHOOK_SECRET"] = ""
 os.environ["MODERATION_TOKEN"] = ""
+
+# Шаг 7, этап 3: очередь карточек и журнал модерации git может не хранить —
+# главные они на сайте. В чистой копии (проверка на GitHub, новый контейнер)
+# файлов нет, а тесты данных их читают: берется запасная копия data/workstate/.
+def _workstate_from_snapshot():
+    import shutil
+    here = os.path.dirname(os.path.abspath(__file__))
+    for live, snap in (("static/data/pending.json", "data/workstate/pending.json"),
+                       ("data/inbox/moderation_state.json", "data/workstate/moderation_state.json")):
+        live, snap = os.path.join(here, live), os.path.join(here, snap)
+        if not os.path.exists(live) and os.path.exists(snap):
+            os.makedirs(os.path.dirname(live), exist_ok=True)
+            shutil.copyfile(snap, live)
+
+
+_workstate_from_snapshot()

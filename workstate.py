@@ -32,6 +32,15 @@ STORES = {
     'moderation': 'data/inbox/moderation_state.json',
 }
 
+# Запасная копия в git (шаг 7, этап 3, часть 2): когда рабочие файлы выведены
+# из git, сюда раз в несколько часов кладет снимок с сайта один скрипт
+# (`workstate_mirror.py --snapshot`, зовет забор). Нужна, если сайт недоступен
+# в новом контейнере, и тестам/CI, у которых живого файла нет.
+SNAPSHOTS = {
+    'pending': 'data/workstate/pending.json',
+    'moderation': 'data/workstate/moderation_state.json',
+}
+
 _MARK = '__workstate'
 
 
@@ -176,3 +185,48 @@ def patch(data: dict, rows: dict, deletes: list) -> dict:
 def dump(data: dict) -> str:
     """Тот же вид файла, что пишут скрипты притока (indent=1, кириллица как есть)."""
     return json.dumps(data, indent=1, ensure_ascii=False)
+
+
+def tracked(path: str, root: str = ROOT) -> bool:
+    """Хранит ли git этот путь (в индексе). Рабочие файлы после этапа 3 —
+    нет: скрипты, которые коммитят список путей, берут их через `git_paths`,
+    иначе `git add` по пути из .gitignore роняет команду целиком."""
+    import subprocess
+    r = subprocess.run(['git', 'ls-files', '--error-unmatch', '--', path], cwd=root,
+                       capture_output=True, text=True)
+    return r.returncode == 0
+
+
+def git_paths(paths, root: str = ROOT) -> list:
+    """Пути для `git add`: рабочие файлы — только пока git их хранит."""
+    work = set(STORES.values())
+    return [p for p in paths if p not in work or tracked(p, root)]
+
+
+def _is_marker(row) -> bool:
+    return bool(row) and len(row[0]) == 1 and '"%s"' % _MARK in row[1]
+
+
+def merge3(base: dict, ours: dict, theirs: dict) -> tuple:
+    """Слить две правки одного рабочего файла по записям (конфликт git).
+    Запись поменяла одна сторона — берется ее значение; обе по-разному —
+    значение `theirs` (той стороны, что уже на сервере git), счет таких
+    записей возвращается. Результат строится поверх `theirs`, чтобы не
+    перестраивать порядок файла. Возвращает (файл, число спорных записей)."""
+    b, o, t = split(base or {}), split(ours or {}), split(theirs or {})
+    rows, deletes, clashes = {}, [], 0
+    for k in set(o) | set(b):
+        if o.get(k) == b.get(k):
+            continue                      # наша сторона запись не трогала
+        if t.get(k) == b.get(k):          # тронули только мы
+            if k in o:
+                rows[k] = o[k]
+            elif k in t:
+                deletes.append(t[k][0])
+        elif t.get(k) != o.get(k) and not _is_marker(t.get(k) or o.get(k)):
+            # обе стороны по-разному: остается их. Порядок карточек (маркер
+            # списка) спором не считается: их порядок, свои новые — в конец.
+            clashes += 1
+    merged = json.loads(json.dumps(theirs or {}))
+    patch(merged, rows, deletes)
+    return merged, clashes

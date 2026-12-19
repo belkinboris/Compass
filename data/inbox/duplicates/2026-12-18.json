@@ -166,6 +166,79 @@
     "needs_review": true
    },
    "queued": "2026-12-18"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9203049::g8a67edea",
+   "candidate_id": "g8a67edea",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d84785888",
+    "title": "Голландские краски заиграли триколором // Akzo Nobel продала российские активы",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:kommersant.ru/daily",
+      "https://www.kommersant.ru/doc/9203049"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-18",
+      "title": "Сделка завершена",
+      "note": "Один из крупнейших производителей лакокрасочных материалов Akzo Nobel NV (Нидерланды) продал свои российские подразделения и ушел с рынка РФ. Как и предполагал “Ъ”, снятие внешнего управления было необходимым шагом для продажи. Приобретатель, равно как и цена…",
+      "source": [
+       "web:kommersant.ru/daily",
+       "https://www.kommersant.ru/doc/9203049"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "российские активы",
+    "seller": "Голландские краски заиграли триколором // Akzo Nobel",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российские активы",
+     "seller": "Голландские краски заиграли триколором // Akzo Nobel"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
+  },
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel::gddbebff2",
+   "candidate_id": "gddbebff2",
+   "reason": "общие редкие слова: akzo, nobel",
+   "draft": {
+    "draft_id": "d22294942",
+    "title": "Нидерландский производитель красок Akzo Nobel объявил об уходе из России",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+    "seller": "Нидерландский производитель красок Akzo Nobel",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+     "seller": "Нидерландский производитель красок Akzo Nobel"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-18"
   }
  ]
 }

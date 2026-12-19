@@ -1,0 +1,12 @@
+#!/bin/bash
+# Шаг 7 переезда (этап 3): очередь карточек и журнал модерации главные на
+# сайте. После каждого `git pull` (слияние или перемотка) рабочие файлы
+# сверяются с сайтом: свои правки уходят туда, чужие приходят сюда, а если
+# файла нет (git перестал его хранить) — он забирается с сайта целиком или из
+# запасной копии data/workstate/. Команду git крючок не роняет никогда.
+# Включается вместе с pre-push строкой `git config core.hooksPath .githooks`
+# в .claude/hooks/session-start.sh. Выключить — WORKSTATE_MIRROR=0.
+root="$(git rev-parse --show-toplevel 2>/dev/null)" || exit 0
+[ -f "$root/pipeline/workstate_mirror.py" ] || exit 0
+timeout 300 python3 "$root/pipeline/workstate_mirror.py" --hook --root "$root" --source "git pull" </dev/null 2>&1 | tail -3
+exit 0

@@ -98,8 +98,11 @@ def card_state(card_id):
 
 def commit_queue(message):
     workstate_sync(ROOT, 'отправка карточки')
-    git('add', 'static/data/pending.json', 'pipeline/ingest/fixes')
-    if not git('status', '--porcelain', '--', 'static/data/pending.json', 'pipeline/ingest/fixes'):
+    sys.path.insert(0, ROOT)
+    import workstate
+    paths = workstate.git_paths(['static/data/pending.json', 'pipeline/ingest/fixes'], ROOT)
+    git('add', *paths)
+    if not git('status', '--porcelain', '--', *paths):
         return False
     git('commit', '-q', '-m', message)
     return True

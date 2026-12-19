@@ -11979,6 +11979,37 @@ def test_sweep_settles_rebase_conflict_in_hold_files(tmp_path, monkeypatch):
     assert not sweep.rebasing()
 
 
+def test_sweep_settles_rebase_conflict_in_the_moderation_journal(tmp_path, monkeypatch):
+    """18 декабря 2026: забор пять раз за утро вставал на конфликте в журнале
+    модерации с другим прогоном, и его сводили вручную. Теперь журнал и очередь
+    карточек сводятся по записям: обе правки остаются, ребейз доводится."""
+    import json, subprocess, sys
+    sys.path.insert(0, 'pipeline/ingest')
+    import sweep
+
+    def g(*a, cwd):
+        return subprocess.run(['git', *a], cwd=cwd, capture_output=True, text=True, check=False)
+    up, me = tmp_path / 'up', tmp_path / 'me'
+    up.mkdir(); g('init', '-q', '-b', 'main', cwd=up)
+    g('config', 'user.email', 't@t', cwd=up); g('config', 'user.name', 't', cwd=up)
+    (up / 'data/inbox').mkdir(parents=True)
+    f = up / 'data/inbox/moderation_state.json'
+    dump = lambda d: json.dumps(d, indent=1, ensure_ascii=False)
+    f.write_text(dump({'decided_raw': {'a': 'take', 'b': 'drop'}})); g('add', '.', cwd=up)
+    g('commit', '-qm', 'base', cwd=up)
+    g('clone', '-q', str(up), str(me), cwd=tmp_path)
+    g('config', 'user.email', 't@t', cwd=me); g('config', 'user.name', 't', cwd=me)
+    f.write_text(dump({'decided_raw': {'a': 'take', 'b': 'take'}})); g('commit', '-qam', 'upstream', cwd=up)
+    (me / 'data/inbox/moderation_state.json').write_text(dump({'decided_raw': {'a': 'drop', 'b': 'drop'}}))
+    g('commit', '-qam', 'mine', cwd=me)
+    assert g('pull', '--rebase', 'origin', 'main', cwd=me).returncode
+    monkeypatch.setattr(sweep, 'ROOT', str(me))
+    assert sweep.settle_rebase()
+    assert not sweep.rebasing()
+    got = json.loads((me / 'data/inbox/moderation_state.json').read_text())
+    assert got == {'decided_raw': {'a': 'drop', 'b': 'take'}}
+
+
 def test_title_style_catches_animate_noun_after_numeral():
     """Владелец, 9 ноября 2026: «ГК „ССК“ купила два застройщика» — нужно
     «двух застройщиков». Заводы и бизнес-центры неодушевленные — их не трогаем."""
