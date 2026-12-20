@@ -395077,7 +395077,9 @@
   "ge938abde": null,
   "g48834aa0": null,
   "g034e6e72": 327,
-  "gddbebff2": 328
+  "gddbebff2": 328,
+  "g37b0daa0": 329,
+  "g62e25e21": null
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -400902,6 +400904,21 @@
      "kind": "closed"
     }
    ]
+  },
+  "g37b0daa0": {
+   "buyer_name": "Павел Леонов",
+   "target": "gbfb8cdb5",
+   "asset": "40% PROLABS",
+   "status": "Закрыта",
+   "title": "Павел Леонов купил 40% сервиса сравнения цен на анализы PROLABS",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": []
   }
  },
  "consumed_urls": [
@@ -401331,5 +401348,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-20T16:08:23+00:00"
+ "telegram_last_post_at": "2026-12-20T16:56:46+00:00"
 }
