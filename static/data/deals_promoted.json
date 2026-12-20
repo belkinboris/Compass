@@ -354298,11 +354298,10 @@
     "Правкомиссия / указ президента",
     "Национализация / иск Генпрокуратуры"
    ],
-   "title": "Akzo Nobel продала три лакокрасочные компании в России",
+   "title": "Akzo Nobel продала свои активы в России",
    "type": "M&A",
-   "post_preview": "<b>Akzo Nobel продала три лакокрасочные компании в России</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Продавец:</b> Akzo Nobel\n<b>Предмет:</b> Акции АО «Акзо Нобель Декор» и доли в ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Химия и удобрения\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9203049\">Коммерсантъ</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #химия #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gddbebff2\">карточке сделки</a>\n",
+   "post_preview": "<b>Akzo Nobel продала свои активы в России</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Продавец:</b> Akzo Nobel\n<b>Предмет:</b> Акции АО «Акзо Нобель Декор» и доли в ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Химия и удобрения\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9203049\">Коммерсантъ</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #химия #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gddbebff2\">карточке сделки</a>\n",
    "added": "2026-12-19",
-   "no_post": true,
    "facts": {
     "stake": {
      "value": null,
@@ -354362,7 +354361,18 @@
    },
    "reread": "2026-12-20",
    "reread_hash": "abb165299c4f.abe0bb",
-   "reread_note": "статьи: 8"
+   "reread_note": "статьи: 8",
+   "fact_log": [
+    {
+     "field": "title",
+     "new": "Akzo Nobel продала свои активы в России",
+     "quote": "AkzoNobel has exited the Russian market after selling its subsidiaries in the country.",
+     "url": "https://www.akzonobel.com/en/media/media-releases/akzonobel-exits-from-russia",
+     "by": "владелец и партнер в чате 20.12.2026: «скажем свои активы в России»",
+     "date": "2026-12-20"
+    }
+   ],
+   "post_override": "<b>Akzo Nobel продала свои активы в России</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Продавец:</b> Akzo Nobel\n<b>Предмет:</b> Акции АО «Акзо Нобель Декор» и доли в ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Химия и удобрения\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9203049\">Коммерсантъ</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #химия #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gddbebff2\">карточке сделки</a>\n"
   },
   {
    "accepted": "2026-12-18",
@@ -395063,7 +395073,6 @@
   "g560d113d": 326,
   "ge938abde": null,
   "g48834aa0": null,
-  "gddbebff2": null,
   "g034e6e72": 327
  },
  "telegram_milestones": {
