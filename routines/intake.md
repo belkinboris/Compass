@@ -67,7 +67,10 @@
 1. `git pull --rebase origin main`. Если папки `pipeline/ingest` нет — сначала
    `git clone https://github.com/belkinboris/Compass.git .`. `git push`
    отказал авторизацией или сеть ведёт себя не так, как в прошлый раз, —
-   `docs/intake_run.md`, «Шаг 1: авторизация push и прокси».
+   `docs/intake_run.md`, «Шаг 1: авторизация push и прокси». Меняли ветку
+   (`git checkout main`) — сразу `python3 pipeline/workstate_mirror.py --ensure`:
+   смена ветки стирает очередь и журнал модерации, ворота без них пропускают
+   давно решенное (`known_issues/ops.md`, 20 декабря 2026).
 2. `python3 pipeline/ingest/fetch.py` — новости всех источников в
    `data/inbox/raw/<дата>.jsonl`. Ошибки отдельных источников — норма,
    полный ноль по всем — сбой сети.

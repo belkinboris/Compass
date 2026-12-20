@@ -2,30 +2,19 @@
  "made": "2026-12-20",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d93194514",
+   "title": "В России начали продавать семейный кроссовер Chevrolet Equinox — по цене от 3,25 млн ₽",
+   "date": "2026-12-20",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:rb.ru",
+     "https://rb.ru/news/v-rossii-nachali-prodavat-semejnyj-krossover-chevrolet-equinox-po-cene-ot-325-mln/"
     ]
    ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "sum": "3,25 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -41,13 +30,13 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
+   "draft_id": "d34408613",
+   "title": "В музеях Казанского кремля временно не работают кассы: продажа билетов приостановлена",
+   "date": "2026-12-20",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718599"
     ]
    ],
    "sum": null,
@@ -62,32 +51,31 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Транспорт и логистика",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d43412407",
-   "title": "Астраханский суд признал незаконной информацию о свободной продаже боевого оружия",
-   "date": "2026-12-20",
+   "draft_id": "d35888795",
+   "title": "Продажи электромобилей побили рекорды — что покупают",
+   "date": "2026-12-19",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/astrakhan/2026/12/20/astrahanskij-sud-priznal-nezakonnoj-informacziyu-o-svobodnoj-prodazhe-boevogo-oruzhiya"
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/auto/2026/12/20/76837015/"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": null,
+   "buyer_name": "Продажи электромобилей побили рекорды — что",
    "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
+    "buyer": "Продажи электромобилей побили рекорды — что",
     "asset": null,
     "seller": null
    },
