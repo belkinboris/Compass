@@ -2,99 +2,42 @@
  "made": "2026-12-20",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d21324797",
+   "title": "Продали корону – потеряли лицо: скандал с «Красавицей Азербайджана» дошел до парламента",
+   "date": "2026-12-20",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/article/718594"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
+   "type": "M&A",
    "status": "Закрыта",
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-03",
+     "date": "2026-12-20",
      "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "note": "Организаторы аннулировали итоги финала конкурса красоты в Баку после споров о пластике",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+      "web:business-gazeta.ru",
+      "https://www.business-gazeta.ru/article/718594"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "корона – потеряли лицо: скандал с «Красавицей Азербайджана» дошел до парламента",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "корона – потеряли лицо: скандал с «Красавицей Азербайджана» дошел до парламента",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d27021370",
-   "title": "В АТОР назвали направления, по которым еще можно купить путевки на Новый год",
-   "date": "2026-12-20",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28436095"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
