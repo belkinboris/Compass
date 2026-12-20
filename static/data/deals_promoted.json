@@ -395073,7 +395073,8 @@
   "g560d113d": 326,
   "ge938abde": null,
   "g48834aa0": null,
-  "g034e6e72": 327
+  "g034e6e72": 327,
+  "gddbebff2": 328
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -400880,6 +400881,24 @@
     "finadv": "—"
    },
    "events": []
+  },
+  "gddbebff2": {
+   "seller": "Akzo Nobel",
+   "asset": "АО «Акзо Нобель Декор», ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»",
+   "status": "Закрыта",
+   "title": "Akzo Nobel продала свои активы в России",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "Выручка трех российских компаний в 2025 году снизилась на 18%, до 17 млрд ₽. Их суммарная чистая прибыль составила 2,4 млрд ₽.",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "closed"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -401309,5 +401328,5 @@
   "https://mergers.ru/news/Atomjenergoprom-kupil-IT-integratora-AT-Consulting-za-202-mlrd-rublej-78547",
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519"
  ],
- "telegram_last_post_at": "2026-12-19T12:07:40+00:00"
+ "telegram_last_post_at": "2026-12-20T16:08:23+00:00"
 }
