@@ -564,3 +564,18 @@ def test_confirmed_reading_does_not_overwrite_an_explicit_date_basis(monkeypatch
     assert run(_deal(date_basis='closing'))['date_basis'] == 'closing'
     assert 'date_basis | closing | announcement' in capsys.readouterr().out
     assert run(_deal())['date_basis'] == 'announcement'
+
+
+def test_forward_looking_disclaimer_does_not_name_who_set_the_price():
+    """20 декабря 2026, g91b02f65: оба читателя подтвердили автора цены
+    оговоркой из конца пресс-релиза — в ней есть слово «пресс-релиз», но нет
+    того, кто назвал сумму. Такая attribution_quote не засчитывается."""
+    url = 'https://example.org/release.pdf'
+    quote = 'Общая сумма сделки составила 2 240 млн рублей.'
+    disclaimer = 'Настоящий пресс-релиз содержит заявления прогнозного характера.'
+    texts = {url: quote + ' ' + disclaimer}
+    card = {'id': 'd1', 'src': [{'url': url}]}
+    price = {'meaning': 'disclosed', 'value_rub': 2_240_000_000, 'attribution': 'parties', 'scope': 'equity',
+             'quote': quote, 'source': url, 'event': 'closing', 'attribution_quote': disclaimer}
+    _, problems = fc.check_reading({'id': 'd1', 'reader': 'r1', 'price': price}, card, texts)
+    assert any('attribution' in p for p in problems), problems

@@ -14143,3 +14143,27 @@ def test_an_approved_post_names_a_party_that_became_known_after_the_snapshot():
     assert 'Текст, одобренный владельцем' in text
     unknown = dict(deal, buyer=None)
     assert '<b>Покупатель:</b> не раскрыт' in send_telegram.initial_post_text(unknown, {})
+
+
+def test_pdf_source_is_stored_as_text_not_as_bytes(tmp_path, monkeypatch):
+    """Декабрь 2026: пресс-релиз MD Medical и отчет Росимущества в PDF лежали в
+    кэше потоком байтов («%PDF-1.4 …»), и подтверждение фактов не находило в них
+    ни одной цитаты. PDF переводится в текст, а мусорная запись прежнего кэша не
+    считается скачанной — адрес забирается заново."""
+    import fetch_article_texts as articles
+
+    class Resp:
+        headers = {}
+        def __init__(self, body): self.body = body
+        def read(self): return self.body
+
+    import urllib.request
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout=25: Resp(b"%PDF-1.4\n...binary..."))
+    monkeypatch.setattr(articles, "pdf_text", lambda raw: "Общая сумма сделки составила 2 240 млн рублей." * 8)
+    body = articles._download("https://example.ru/release.pdf")
+    assert "2 240 млн рублей" in articles.article_text(body) and "%PDF" not in body
+
+    monkeypatch.setattr(articles, "RAW", str(tmp_path))
+    (tmp_path / "2026-12-17-articles.jsonl").write_text(json.dumps(
+        {"url": "https://example.ru/release.pdf", "summary": "%PDF-1.4 %\u00e2\u00e3 1 0 obj" * 20}) + "\n", encoding="utf-8")
+    assert "https://example.ru/release.pdf" not in articles.already_fetched()

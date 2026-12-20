@@ -212,7 +212,35 @@ def _download(fetch_url):
     if resp.headers.get('Content-Encoding', '').lower() == 'gzip':
         import gzip as gzip_lib
         raw = gzip_lib.decompress(raw)
+    if is_pdf_bytes(raw):
+        # Пресс-релиз или отчет в PDF (MD Medical, Росимущество, декабрь 2026):
+        # `decode` превращал его в поток байтов, который проходил проверку длины
+        # и оседал в кэше — цитата из документа потом не находилась.
+        return '<html><body><p>%s</p></body></html>' % html_lib.escape(pdf_text(raw))
     return raw.decode('utf-8', 'ignore')
+
+
+def is_pdf_bytes(raw):
+    return raw[:1024].lstrip().startswith(b'%PDF-')
+
+
+def is_pdf_garbage(text):
+    """Запись кэша, где вместо текста лежит PDF как байты (скачано до 20 декабря 2026)."""
+    return str(text or '').lstrip().startswith('%PDF-')
+
+
+def pdf_text(raw):
+    """Текст PDF через pdftotext (poppler). Нет программы или текста — ошибка:
+    честнее не забрать документ, чем положить в кэш нечитаемое."""
+    import shutil
+    import subprocess
+    if not shutil.which('pdftotext'):
+        raise ValueError('PDF: нет программы pdftotext')
+    out = subprocess.run(['pdftotext', '-layout', '-', '-'], input=raw, capture_output=True, timeout=60)
+    text = out.stdout.decode('utf-8', 'ignore')
+    if out.returncode != 0 or len(text.strip()) <= 200:
+        raise ValueError('PDF: текст не извлекается (скан или пустой документ)')
+    return text
 
 
 def already_fetched():
@@ -229,9 +257,11 @@ def already_fetched():
             continue
         for line in open(os.path.join(RAW, name), encoding='utf-8'):
             try:
-                urls.add(str(json.loads(line).get('url')))
+                rec = json.loads(line)
             except ValueError:
                 continue
+            if not is_pdf_garbage(rec.get('summary')):
+                urls.add(str(rec.get('url')))
     return urls
 
 

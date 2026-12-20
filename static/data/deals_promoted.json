@@ -144542,9 +144542,35 @@
     },
     "date": {
      "value": "2023-07-17",
-     "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "d651bdb26072"
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "d651bdb26072",
+     "meaning_variants": [
+      "closing",
+      "publication"
+     ],
+     "quote": "17 июля 2023 г. – Группа компаний «MD Medical» (ГК «MD Medical», «Группа» или «Компания»; МОЕХ: MDMG), один из лидеров на рынке частных медицинских услуг в России, объявляет о завершении сделки по покупке готового госпиталя в Москве.",
+     "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-20",
+     "readings": [
+      {
+       "value": "2023-07-17",
+       "meaning": "publication",
+       "quote": "17 июля 2023 г. – Группа компаний «MD Medical» (ГК «MD Medical», «Группа» или «Компания»; МОЕХ: MDMG), один из лидеров на рынке частных медицинских услуг в России, объявляет о завершении сделки по покупке готового госпиталя в Москве.",
+       "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2023-07-17",
+       "meaning": "closing",
+       "quote": "ГК «MD MEDICAL» ЗАВЕРШИЛА СДЕЛКУ ПО ПРИОБРЕТЕНИЮ ГОСПИТАЛЯ В МОСКВЕ 17 июля 2023 г.",
+       "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -144554,7 +144580,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Семиэтажный медицинский центр общей площадью 8 755 квадратных метров, приобретенный в рамках сделки, расположен по адресу: Мичуринский проспект, 31.",
+     "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-20",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Семиэтажный медицинский центр общей площадью 8 755 квадратных метров, приобретенный в рамках сделки, расположен по адресу: Мичуринский проспект, 31.",
+       "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Семиэтажный медицинский центр общей площадью 8 755 квадратных метров, приобретенный в рамках сделки, расположен по адресу: Мичуринский проспект, 31.",
+       "source": "https://www.mcclinics.ru/upload/iblock/b89/b898ab289e3e562f3b5f4a73cb7ac9ac.pdf",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g8d0573c5",
@@ -334904,6 +334954,18 @@
     [
      "Деловой Петербург, «Перестройку „Невской мануфактуры“ и фабрики Варгуниных утвердили на ПМЭФ» (04.06.2026)",
      "https://www.dp.ru/a/2026/06/04/perestrojku-nevskoj-manufakturi"
+    ],
+    [
+     "Деловой Петербург, «Владелец „Крестов“ может выкупить „Невскую мануфактуру“» (27.05.2026)",
+     "https://www.dp.ru/a/2026/05/27/vladelec-krestov-mozhet-vikupit"
+    ],
+    [
+     "Деловой Петербург, «Сгоревший корпус „Невской мануфактуры“ займут офисы и жилье» (16.12.2026)",
+     "https://dp.ru/a/2026/12/15/sgorevshij-korpus-nevskoj"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Невская мануфактура»",
+     "https://projectcompass.ru/api/companies/g051495e2/fns"
     ]
    ],
    "from_ingest": true,
@@ -335095,6 +335157,14 @@
     [
      "ЕГРЮЛ: история участников ООО «Медскан Лаб»",
      "https://datanewton.ru/api/v2/history?ogrn=1227700484076&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "Zdrav.expert",
+     "https://zdrav.expert/index.php/Компания:KDL_(Кдл-тест)?ptype=news"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Медскан Лаб»",
+     "https://projectcompass.ru/api/companies/g6288a1cc/fns"
     ]
    ],
    "from_ingest": true,
@@ -335522,7 +335592,8 @@
    "reread_hash": "2c555abd34a4.ace5bd",
    "reread_note": "статьи: 1",
    "deep_researched": "2026-11-26",
-   "weekly_researched": "2026-11-27"
+   "weekly_researched": "2026-11-27",
+   "followup_researched": "2026-12-20"
   },
   {
    "id": "g73b6378c",
@@ -335543,6 +335614,22 @@
     [
      "ЕГРЮЛ: история участников ООО «РВБ»",
      "https://datanewton.ru/api/v2/history?ogrn=1247700471919&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "Коммерсантъ",
+     "https://kommersant.ru/doc/9126251"
+    ],
+    [
+     "Expert.ru",
+     "https://expert.ru/news/u-wildberries-poyavilos-dva-novykh-sovladeltsa"
+    ],
+    [
+     "Т—Ж, «Доля компании Татьяны Ким в Wildberries сократилась с 65 до 45%» (20.11.2026)",
+     "https://t-j.ru/news/kim-wb-sokr/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «РВБ»",
+     "https://projectcompass.ru/api/companies/g549ab474/fns"
     ]
    ],
    "from_ingest": true,

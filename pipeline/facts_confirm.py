@@ -87,6 +87,10 @@ ATTRIBUTION_CUE = re.compile(
     # напрямую, та же сила, что «заявил»/«сообщил» (20 ноября 2026, g62698716
     # и g5db4bcc2: оба честных attribution_quote отказали без этой ветки).
     r'рассказ[а-яё]*|прокомментир[а-яё]*|интервью', re.I)
+# Оговорка о прогнозах в конце пресс-релиза («содержит заявления прогнозного
+# характера») называет документ, но не говорит, кто назвал цену: 20 декабря 2026
+# оба читателя g91b02f65 подтвердили ею автора суммы — слово «пресс-релиз» есть.
+DISCLAIMER = re.compile(r'прогнозн[а-яё]* характер|заявлени[а-яё]* прогноз|forward[- ]looking', re.I)
 # «следует из материалов «Квадры»» — эмитент назван именем в кавычках, а не
 # словом «компании» (1 ноября 2026, оба читателя уперлись в это на g552abe79).
 PROD = 'https://projectcompass.ru'
@@ -125,7 +129,9 @@ def source_texts() -> dict[str, str]:
                 rec = json.loads(line)
             except ValueError:
                 continue
-            if rec.get('url') and rec.get('summary'):
+            # PDF, скачанный байтами до 20 декабря 2026, — не текст: пропускаем,
+            # чтобы не перекрыть разобранную запись того же адреса
+            if rec.get('url') and rec.get('summary') and not str(rec['summary']).lstrip().startswith('%PDF-'):
                 out[rec['url']] = rec['summary']
     return out
 
@@ -461,7 +467,7 @@ def check_reading(rec: dict, card: dict, texts: dict[str, str]) -> tuple[dict, l
                 # уверенности читателя. Вторая цитата (attribution_quote) из того
                 # же текста годится, если в первой цитате цифра, а автор — рядом.
                 aq = fact.get('attribution_quote') or ''
-                cue_in = ATTRIBUTION_CUE.search(q) or (aq and ATTRIBUTION_CUE.search(aq))
+                cue_in = ATTRIBUTION_CUE.search(q) or (aq and not DISCLAIMER.search(aq) and ATTRIBUTION_CUE.search(aq))
                 if not cue_in:
                     problems.append('price: attribution %s не подтверждена цитатой — нужна attribution_quote со словами «сообщил/заявил/говорится/пресс-служба/отчетность/протокол»' % attr)
                 elif aq and quote_ok(aq, url) is False:
