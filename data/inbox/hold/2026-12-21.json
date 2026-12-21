@@ -2,6 +2,74 @@
  "made": "2026-12-21",
  "drafts": [
   {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
    "draft_id": "d26137132",
    "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
    "date": "2026-12-21",
@@ -24,129 +92,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d66868886",
-   "title": "Россияне готовятся продать в Китай нейроморфный ИИ собственной разработки. Идут переговоры",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/top/2026-12-21_rossijskaya_kompaniya_vedet"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-21",
-     "title": "Переговоры",
-     "note": "Российская компания «Троичные технологии» ведет переговоры с Китаем о продаже и пилотных испытаниях собственной разработки в области троичного нейроморфного искусственного интеллекта. Первым направлением применения системы может стать геофизическая разведка…",
-     "source": [
-      "web:cnews.ru",
-      "https://www.cnews.ru/news/top/2026-12-21_rossijskaya_kompaniya_vedet"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d48805442",
-   "title": "Орловчане пополнили консолидированный бюджет РФ почти на 63,5 млрд рублей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120451-orlovchane-popolnili-konsolidirovannyy-byudzhet-rf-pochti-na-63-5-mlrd-rubley/"
-    ]
-   ],
-   "sum": "63,5 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d01810294",
-   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322711"
-    ]
-   ],
-   "sum": "€3,2 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24405178",
-   "title": "Дрозденко доложил Путину о росте инвестиций в Ленобласти",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/lenobl/2026/12/21/drozdenko-dolozhil-putinu-o-roste-investiczij-v-lenoblasti"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
@@ -178,6 +123,132 @@
    "needs_review": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+   ]
+  },
+  {
+   "draft_id": "d70941505",
+   "title": "Создатели банка «Тинькофф» собрали 100% виртуального банка «Точка». Свою долю продала «1С»",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/top/2026-12-21_sozdateli_banka_tinkoff"
+    ]
+   ],
+   "sum": "84,8 млрд ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-21",
+     "title": "Сделка завершена",
+     "note": "Группа «Т-Технологии» консолидировала 100% акций виртуального банка для предпринимателей «Точка». Общая сумма сделки составила 84,8 млрд руб. В том числе на выкуп доли «1С» в банке было потрачено 9,3 млрд руб.",
+     "source": [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/top/2026-12-21_sozdateli_banka_tinkoff"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "«1С»",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "«1С»",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку ga7020b5e (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d74767716",
+   "title": "Совместное предприятие AT&T, T-Mobile и Verizon стало партнером AST SpaceMobile",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/att-876213481.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d05952280",
+   "title": "WP: США выделили 10,3 миллиарда долларов на покупку долей в частных компаниях",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/ssha-876212586.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d01810294",
+   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/322711"
+    ]
+   ],
+   "sum": "€3,2 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
