@@ -70,7 +70,9 @@
    `docs/intake_run.md`, «Шаг 1: авторизация push и прокси». Меняли ветку
    (`git checkout main`) — сразу `python3 pipeline/workstate_mirror.py --ensure`:
    смена ветки стирает очередь и журнал модерации, ворота без них пропускают
-   давно решенное (`known_issues/ops.md`, 20 декабря 2026).
+   давно решенное (`known_issues/ops.md`, 20 декабря 2026). Затем всегда
+   `python3 pipeline/workstate_mirror.py --sync`: файл на месте, но может
+   быть старым (`known_issues/ops.md`, 21 декабря 2026).
 2. `python3 pipeline/ingest/fetch.py` — новости всех источников в
    `data/inbox/raw/<дата>.jsonl`. Ошибки отдельных источников — норма,
    полный ноль по всем — сбой сети.

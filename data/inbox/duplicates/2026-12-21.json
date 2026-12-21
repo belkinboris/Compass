@@ -241,6 +241,48 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d42578402",
+    "title": "«Алроса» продала бриллиант редкой огранки",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+     ]
+    ],
+    "sum": "18 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "\"Алроса\" продала розовый бриллиант редкой огранки \"щит\" более чем за 18 млн рублей. Об этом сообщается на сайте компании. Драгоценный камень весом 1,58 карата получил редкий оттенок Fancy Purplish Pink и вошел в ...",
+      "source": [
+       "web:gazeta.ru",
+       "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "бриллиант редкой огранки",
+    "seller": "«Алроса»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "бриллиант редкой огранки",
+     "seller": "«Алроса»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }
