@@ -259269,80 +259269,122 @@
    "facts": {
     "stake": {
      "value": 100.0,
-     "basis": "rule",
-     "card_hash": "1a08e51bc5c0"
+     "basis": "verified",
+     "card_hash": "1a08e51bc5c0",
+     "object": "АО «Точка»",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "«Т-технологии» завершили сделку по приобретению 100% банка «Точка»",
+     "source": "https://frankmedia.ru/322489",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-21",
+     "readings": [
+      {
+       "value": 100.0,
+       "object": "АО «Точка»",
+       "event": "closing",
+       "quote": "«Т-технологии» завершили сделку по приобретению 100% банка «Точка»",
+       "source": "https://frankmedia.ru/322489",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 100.0,
+       "object": "АО «Точка»",
+       "event": "closing",
+       "quote": "«Т-технологии» завершили сделку по приобретению 100% банка «Точка»",
+       "source": "https://frankmedia.ru/322489",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": null,
-     "meaning": "estimate",
+     "value_rub": 84800000000,
+     "meaning": "disclosed",
      "scope": "equity",
-     "basis": "stale",
-     "card_hash": "6b35241c1efa",
+     "basis": "verified",
+     "card_hash": "481c4484b2ed",
      "meaning_variants": [
-      "estimate"
+      "disclosed"
      ],
      "attribution": "parties",
      "attribution_variants": [
       "parties"
      ],
-     "event": "announcement",
+     "event": "closing",
      "event_variants": [
-      "announcement"
+      "closing"
      ],
-     "terms": "unknown",
+     "terms": "fixed",
      "terms_variants": [
-      "unknown"
+      "fixed"
      ],
-     "scope_basis": "read",
-     "quote": "Совет директоров МКПАО \"Т-Технологии\" утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-     "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
-     "verified_by": "model×1",
-     "verified_at": "2026-11-19",
+     "scope_basis": "verified",
+     "quote": "Сумма сделки составила 84,8 млрд руб., сообщила пресс-служба группы.",
+     "source": "https://www.kommersant.ru/doc/9204348",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-21",
      "readings": [
       {
        "value_rub": 84800000000,
-       "meaning": "estimate",
+       "meaning": "disclosed",
        "attribution": "parties",
-       "event": "announcement",
+       "event": "closing",
        "scope": "equity",
-       "terms": "unknown",
-       "quote": "Совет директоров МКПАО \"Т-Технологии\" утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-       "attribution_quote": "утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-       "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
+       "terms": "fixed",
+       "quote": "Сумма сделки составила 84,8 млрд руб., сообщила пресс-служба группы.",
+       "attribution_quote": "сообщила пресс-служба группы",
+       "source": "https://www.kommersant.ru/doc/9204348",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 84800000000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "equity",
+       "terms": "fixed",
+       "quote": "«Т-Технологии» завершили консолидацию 100% акций АО «Точка» (Точка-банк). Сумма сделки составила 84,8 млрд руб., сообщила пресс-служба группы.",
+       "attribution_quote": "Сумма сделки составила 84,8 млрд руб., сообщила пресс-служба группы.",
+       "source": "https://www.kommersant.ru/doc/9204348",
        "quote_checked": true,
        "reader": "B"
       }
      ],
      "stale_from": "read",
-     "attribution_quote": "утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
+     "attribution_quote": "сообщила пресс-служба группы",
      "any_rub": 84800000000.0
     },
     "date": {
-     "value": "2026-09-22",
-     "meaning": "announcement",
-     "basis": "stale",
-     "card_hash": "e7494a6be447",
+     "value": "2026-12-21",
+     "meaning": "publication",
+     "basis": "verified",
+     "card_hash": "65c9b6e6b544",
      "meaning_variants": [
-      "announcement"
+      "publication"
      ],
-     "quote": "AK&M 22 сентября 2026 13:34 Акционеры «Т-Технологий» утвердили размер допэмисии для консолидации «Точки». Об этом говорится в сообщении компании.",
-     "source": "https://www.akm.ru/news/aktsionery_t_tekhnologiy_utverdili_razmer_dopemisii_dlya_konsolidatsii_tochki/",
+     "quote": "Москва. 21 декабря. INTERFAX.RU - МКПАО \"Т-Технологии\" завершило консолидацию 100% АО \"Точка\", говорится в сообщении группы.",
+     "source": "https://www.interfax.ru/business/1137899",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-21",
      "readings": [
       {
-       "value": "2026-09-22",
-       "meaning": "announcement",
-       "quote": "AK&M 22 сентября 2026 13:34 Акционеры «Т-Технологий» утвердили размер допэмисии для консолидации «Точки». Об этом говорится в сообщении компании.",
-       "source": "https://www.akm.ru/news/aktsionery_t_tekhnologiy_utverdili_razmer_dopemisii_dlya_konsolidatsii_tochki/",
+       "value": "2026-12-21",
+       "meaning": "publication",
+       "quote": "Москва. 21 декабря. INTERFAX.RU - МКПАО \"Т-Технологии\" завершило консолидацию 100% АО \"Точка\", говорится в сообщении группы.",
+       "source": "https://www.interfax.ru/business/1137899",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "value": "2026-09-22",
-       "meaning": "announcement",
-       "quote": "Акционеры «Т-Технологий» одобрили допэмиссию акций для консолидации «Точки» 22.09.2026, 14:01 Акционеры «Т-Технологий» на внеочередном собрании поддержали консолидацию АО «Точка» с использованием дополнительной эмиссии акций «Т». Об этом сообщила пресс-служба компании.",
-       "source": "https://www.kommersant.ru/doc/8972311",
+       "value": "2026-12-21",
+       "meaning": "publication",
+       "quote": "Москва. 21 декабря. INTERFAX.RU - МКПАО \"Т-Технологии\" завершило консолидацию 100% АО \"Точка\", говорится в сообщении группы.",
+       "source": "https://www.interfax.ru/business/1137899",
        "quote_checked": true,
        "reader": "B"
       }
@@ -259362,7 +259404,7 @@
      }
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
@@ -259371,25 +259413,25 @@
      "basis": "rule",
      "card_hash": "425530f6d36f",
      "intragroup": false,
-     "control_change_basis": "stale",
-     "quote": "Акционеры «Т-Технологий» одобрили консолидацию до 100% АО «Точка» через допэмиссию.",
-     "source": "https://smart-lab.ru/blog/1354817.php",
+     "control_change_basis": "verified",
+     "quote": "В мае 2025 года «Т-технологии» установили контроль над компанией «Каталитик пипл», которая владела долей 64% в банке «Точка».",
+     "source": "https://frankmedia.ru/322489",
      "verified_by": "model×2",
-     "verified_at": "2026-10-13",
+     "verified_at": "2026-12-21",
      "readings": [
       {
-       "control_change": true,
+       "control_change": false,
        "intragroup": false,
-       "quote": "Акционеры «Т-Технологий» одобрили консолидацию до 100% АО «Точка» через допэмиссию.",
-       "source": "https://smart-lab.ru/blog/1354817.php",
+       "quote": "В мае 2025 года «Т-технологии» установили контроль над компанией «Каталитик пипл», которая владела долей 64% в банке «Точка».",
+       "source": "https://frankmedia.ru/322489",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "control_change": true,
+       "control_change": false,
        "intragroup": false,
-       "quote": "Акционеры «Т-Технологий» на внеочередном собрании поддержали консолидацию АО «Точка» с использованием дополнительной эмиссии акций «Т».",
-       "source": "https://www.kommersant.ru/doc/8972311",
+       "quote": "На данный момент 64% \"Точки\" принадлежит МКООО \"Каталитик Пипл\", в котором 50,01% у \"Т-Технологий\".",
+       "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
        "quote_checked": true,
        "reader": "B"
       }
@@ -259414,7 +259456,7 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "verified",
+     "perimeter": "refuted",
      "card_hash": "99c53d1fea92",
      "perimeter_entity": "АО «Точка»",
      "perimeter_report": {
@@ -259423,16 +259465,20 @@
       "revenue_rub": 9688412000.0,
       "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТОЧКА\""
      },
-     "perimeter_other_entities": [],
-     "quote": "Совет директоров МКПАО \"Т-Технологии\" утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-     "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
+     "perimeter_other_entities": [
+      "банк «Точка» (дочерняя компания АО «Точка»)"
+     ],
+     "quote": "В сделку между \"Трастом\" и консорциумом инвесторов вошли АО \"Точка\" и все его дочерние компании, включая банк \"Точка\".",
+     "source": "https://www.interfax.ru/business/1137899",
      "verified_by": "model×2",
-     "verified_at": "2026-11-19",
+     "verified_at": "2026-12-21",
      "readings": [
       {
-       "ok": true,
-       "covers_business": true,
-       "other_entities": [],
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "банк «Точка» (дочерняя компания АО «Точка»)"
+       ],
        "entity": "АО «Точка»",
        "report": {
         "inn": "9705120864",
@@ -259440,23 +259486,27 @@
         "revenue_rub": 9688412000.0,
         "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТОЧКА\""
        },
-       "quote": "Совет директоров МКПАО \"Т-Технологии\" утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-       "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
+       "quote": "В сделку между \"Трастом\" и консорциумом инвесторов вошли АО \"Точка\" и все его дочерние компании, включая банк \"Точка\".",
+       "source": "https://www.interfax.ru/business/1137899",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "ok": true,
-       "covers_business": true,
-       "other_entities": [],
-       "entity": "АО «Точка»",
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "банк «Точка» (дочерняя компания АО «Точка»)",
+        "прочие дочерние компании АО «Точка»"
+       ],
+       "entity": "АО \"Точка\"",
        "report": {
         "inn": "9705120864",
         "year": 2025,
-        "revenue_rub": 9688412000.0
+        "revenue_rub": 9688412000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТОЧКА\""
        },
-       "quote": "Совет директоров МКПАО \"Т-Технологии\" утвердил оценку 100% долей в капитале АО \"Точка\" для консолидации в размере 84,8 млрд руб.",
-       "source": "https://www.comnews.ru/content/247669/2026-10-02/2026-w40/1007/do-konca-2026-g-t-tekhnologii-zaberet-tochku-za-848-mlrd-rub",
+       "quote": "В сделку между \"Трастом\" и консорциумом инвесторов вошли АО \"Точка\" и все его дочерние компании, включая банк \"Точка\".",
+       "source": "https://www.interfax.ru/business/1137899",
        "quote_checked": true,
        "reader": "B"
       }
@@ -259477,17 +259527,17 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_disclosed",
-     "top_purchases": "price_not_disclosed",
-     "multiple_text": "price_not_disclosed",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },
@@ -336010,6 +336060,10 @@
     [
      "ЕГРЮЛ и отчетность ООО «РЕ Трэйдинг» (сведения ФНС)",
      "https://projectcompass.ru/api/companies/g03e5be54/fns"
+    ],
+    [
+     "Retail.ru (04.12.2026)",
+     "https://www.retail.ru/news/fes-retail-podvela-itogi-2026-goda-zapusk-click-collect-rost-prodazh-na-marketpl-4-dekabrya-2026-285298/"
     ]
    ],
    "from_ingest": true,
@@ -349241,6 +349295,14 @@
     [
      "RETAILER.ru",
      "https://retailer.ru/vladelica-finn-flare-gotova-prodat-50-kompanii/"
+    ],
+    [
+     "Business FM (11.12.2026)",
+     "https://www.bfm.ru/news/626529"
+    ],
+    [
+     "Ведомости (15.12.2026)",
+     "https://www.vedomosti.ru/business/articles/2026/12/15/1420789-vladelets-tts-aura"
     ]
    ],
    "from_ingest": true,
@@ -349618,7 +349680,8 @@
    },
    "reread": "2026-12-19",
    "reread_hash": "902880e9b765.09596c",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "g5a625326",
@@ -349639,6 +349702,10 @@
     [
      "47news",
      "https://47news.ru/articles/296963/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Кириши Леспром»",
+     "https://projectcompass.ru/api/companies/gb382fc6c/fns"
     ]
    ],
    "from_ingest": true,
@@ -349812,7 +349879,8 @@
    "no_post": true,
    "reread": "2026-12-19",
    "reread_hash": "a4312fc54fe7.8c0968",
-   "reread_note": "статьи: 3"
+   "reread_note": "статьи: 3",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "g4ac1f541",
@@ -350005,7 +350073,11 @@
    },
    "reread": "2026-12-19",
    "reread_hash": "29a8cd969880.e7c81e",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "themes": [
+    "Венчур / раунд"
+   ],
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "g9f87ccde",
@@ -350050,6 +350122,18 @@
     [
      "The National (23.02.2026)",
      "https://www.thenationalnews.com/business/energy/2026/02/23/iraq-and-chevron-sign-initial-deal-to-develop-lukoil-run-west-qurna-2-oilfield"
+    ],
+    [
+     "The National (11.12.2026)",
+     "https://www.thenationalnews.com/business/energy/2026/12/11/lukoil-says-it-has-sold-iraqs-west-qurna-2-stake-to-chevron/"
+    ],
+    [
+     "Zawya (Reuters, 16.12.2026)",
+     "https://www.zawya.com/en/business/investment/iraq-signs-agreements-with-us-oil-majors-to-advance-projects-boost-output-2996301"
+    ],
+    [
+     "The National (16.12.2026)",
+     "https://thenationalnews.com/news/mena/2026/12/16/iraq-signs-agreements-with-chevron-and-exxonmobil-to-develop-major-oilfields"
     ]
    ],
    "from_ingest": true,
@@ -350401,7 +350485,8 @@
    ],
    "reread": "2026-12-19",
    "reread_hash": "a1660cdff981.5930ae",
-   "reread_note": "статьи: 2"
+   "reread_note": "статьи: 2",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "ge5894f78",
@@ -350576,7 +350661,8 @@
    "no_post": true,
    "reread": "2026-12-19",
    "reread_hash": "024a3375882d.0b09fc",
-   "reread_note": "статьи: 3"
+   "reread_note": "статьи: 3",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "ga60008a8",
@@ -350767,7 +350853,8 @@
    "no_post": true,
    "reread": "2026-12-19",
    "reread_hash": "4af0fce3c748.ace5bd",
-   "reread_note": "статьи: 9"
+   "reread_note": "статьи: 9",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "g5253dc2a",
@@ -350965,7 +351052,8 @@
    "no_post": true,
    "reread": "2026-12-19",
    "reread_hash": "944ac7967fca.508ccc",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "weekly_researched": "2026-12-21"
   },
   {
    "id": "gd5a7c34e",
