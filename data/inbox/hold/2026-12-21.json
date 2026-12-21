@@ -2,16 +2,55 @@
  "made": "2026-12-21",
  "drafts": [
   {
-   "draft_id": "d68658438",
-   "title": "Altria и Japan Tobacco повысили предложение о покупке Imperial Brands до $38 млрд",
-   "date": "2026-12-21",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9204751"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
-   "sum": "$38 млрд",
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -23,95 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d20821144",
-   "title": "ВТБ начал сбор заявок на участие в допэмиссии",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9204287"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d44985495",
-   "title": "Суд обратил в доход государства активы экс-замгубернатора ЯНАО",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/society/news/2026/12/21/1422609-aktivi-eks-zamgubernatora-yanao"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d70780977",
-   "title": "Рябков: дата нового раунда переговоров по Украине пока не определена",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/21/1422551-data-peregovorov"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -139,1069 +94,6 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d14265969",
-   "title": "Мажоритариям разрешили принудительно выкупать акции у нерезидентов",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/investments/articles/2026/12/21/1422421-mazhoritariyam-razreshili-vikupat-aktsii"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d66868886",
-   "title": "Россияне готовятся продать в Китай нейроморфный ИИ собственной разработки. Идут переговоры",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/top/2026-12-21_rossijskaya_kompaniya_vedet"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-21",
-     "title": "Переговоры",
-     "note": "Российская компания «Троичные технологии» ведет переговоры с Китаем о продаже и пилотных испытаниях собственной разработки в области троичного нейроморфного искусственного интеллекта. Первым направлением применения системы может стать геофизическая разведка…",
-     "source": [
-      "web:cnews.ru",
-      "https://www.cnews.ru/news/top/2026-12-21_rossijskaya_kompaniya_vedet"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d70941505",
-   "title": "Создатели банка «Тинькофф» собрали 100% виртуального банка «Точка». Свою долю продала «1С»",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/top/2026-12-21_sozdateli_banka_tinkoff"
-    ]
-   ],
-   "sum": "84,8 млрд ₽",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "Группа «Т-Технологии» консолидировала 100% акций виртуального банка для предпринимателей «Точка». Общая сумма сделки составила 84,8 млрд руб. В том числе на выкуп доли «1С» в банке было потрачено 9,3 млрд руб.",
-     "source": [
-      "web:cnews.ru",
-      "https://www.cnews.ru/news/top/2026-12-21_sozdateli_banka_tinkoff"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "«1С»",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "«1С»",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "похоже на уже описанную сделку ga7020b5e (общее название в кавычках) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d39772986",
-   "title": "Медтех-стартап Prolabs привлек раунд инвестиций на развитие маркетплейса медицинских анализов в 13 городах",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_medteh-startap_prolabs_privlek"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Медтех-стартап Prolabs",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Медтех-стартап Prolabs",
-    "seller": null
-   },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "похоже на уже описанную сделку g37b0daa0 (по всей базе: та же сторона и редкое слово: анализ) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d67585384",
-   "title": "«М.Видео»: за 11 месяцев россияне купили более 7 млн смартфонов с поддержкой 5G",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_mvideo_za_11_mesyatsev_rossiyane"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "Компания «М.Видео», мультикатегорийный маркетплейс с опорой на собственную розницу и сеть партнерских ПВЗ, проанализировала...",
-     "source": [
-      "web:cnews.ru",
-      "https://www.cnews.ru/news/line/2026-12-21_mvideo_za_11_mesyatsev_rossiyane"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "более 7 млн смартфонов с поддержкой 5G",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "более 7 млн смартфонов с поддержкой 5G",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d98376528",
-   "title": "«Яндекс» открыл продажи «Маяка» — устройства, которое помогает сориентироваться при сбоях геолокации",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_yandeks_otkryl_prodazhi"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d67067887",
-   "title": "В НИУ ВШЭ создали платформу для группового управления роботами на основе больших языковых моделей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_v_niu_vshe_sozdali_platformu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d30227488",
-   "title": "В МФТИ создали платформу для разработки нейроуправляемых протезов",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_v_mfti_sozdali_platformu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d45697749",
-   "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vc.ru",
-     "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Яндекс» открыл продажи «Маяка» — устройства, которое помога» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d24837814",
-   "title": "Иран заявил об открытости к инвестициям РФ в разработку новых нефтеместорождений",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28439671"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d01107133",
-   "title": "Суд обратил в доход государства 9,7 млрд рублей экс-замгубернатора Мискевича",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/21/sud-obratil-v-dohod-gosudarstva"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d64898968",
-   "title": "«Т-Технологии» завершили консолидацию банка «Точка»",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/t-tekhnologii-zavershili-konsolidatsiyu-banka-tochka-89656.html"
-    ]
-   ],
-   "sum": "84 млрд ₽",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "Сумма сделки превысила 84 млрд рублей",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/t-tekhnologii-zavershili-konsolidatsiyu-banka-tochka-89656.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку ga7020b5e (общее название в кавычках) — проверьте, не дубль ли",
-    "та же новость, что «Создатели банка «Тинькофф» собрали 100% виртуального банка «» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d55077487",
-   "title": "Акции Anthropic дешевеют на 11%, став самым сильным падением с момента IPO",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/aktsii-876216459.html"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d74767716",
-   "title": "Совместное предприятие AT&T, T-Mobile и Verizon стало партнером AST SpaceMobile",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/att-876213481.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d05952280",
-   "title": "WP: США выделили 10,3 миллиарда долларов на покупку долей в частных компаниях",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/ssha-876212586.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d09476994",
-   "title": "Девелоперы Петербурга увеличили инвестиции в землю на 30%",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261221/developery-2140106092.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d13909411",
-   "title": "Asterus: проект «Алиа» нарастил долю продаж в Покровском-Стрешнево в Москве",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261221/asterus-2140060739.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d44738106",
-   "title": "Ценник от 4 млрд рублей. За сколько продают ультрадорогие квартиры в Москве",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261221/moskva-2138713847.html"
-    ]
-   ],
-   "sum": "4 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d48805442",
-   "title": "Орловчане пополнили консолидированный бюджет РФ почти на 63,5 млрд рублей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120451-orlovchane-popolnili-konsolidirovannyy-byudzhet-rf-pochti-na-63-5-mlrd-rubley/"
-    ]
-   ],
-   "sum": "63,5 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d66638834",
-   "title": "Липецкая больница привлекла боливийского нейрохирурга за 3 млн рублей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120444-lipetskaya-bolnitsa-privlekla-boliviyskogo-neyrokhirurga-za-3-mln-rubley/"
-    ]
-   ],
-   "sum": "3 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Липецкая больница",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Липецкая больница",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d04256683",
-   "title": "Суд в Москве обратил в доход государства активы экс-вице-губернатора ЯНАО Мискевича на 9,7 млрд рублей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120440-sud-v-moskve-obratil-v-dokhod-gosudarstva-aktivy-eks-vitse-gubernatora-yanao-miskevicha-na-9-7-mlrd/"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d15338792",
-   "title": "В новостройках Москвы стало вдвое меньше квартир стоимостью меньше 15 млн ₽: в продаже всего 1 927 объектов",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/v-novostrojkah-moskvy-stalo-vdvoe-menshe-kvartir-stoimostyu-menshe-15-mln-v-prodazhe-vsego-1-927-obektov/"
-    ]
-   ],
-   "sum": "15 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d15553163",
-   "title": "Запрет продажи вейпов поддержали более чем 75 процентов регионов",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261221/veypy-2140185591.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d01810294",
-   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322711"
-    ]
-   ],
-   "sum": "€3,2 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d10333774",
-   "title": "Суд обратил в доход государства имущество бывшего вице-губернатора ЯНАО на 9,7 млрд руб.",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/news/267307/"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d82038448",
-   "title": "Последний рейс из Аракчино? Паромы в Верхний Услон требуют продать за долги",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/article/718633"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d16365151",
-   "title": "В Челябинске продается баня на понтоне за 1,5 млн. Скрин",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154851"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d57945878",
-   "title": "Свердловчане массово распродают елочные раритеты — от крокодила Гены до фарфоровых космонавтов. Фото",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154731"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19479649",
-   "title": "Тюменским чиновникам станет проще выкупать служебное жилье",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154807"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d94609542",
-   "title": "Россиянам рассказали, как купить стильную и недорогую шубу",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/21/rossiyanam-rasskazali-kak-kupit-stilnuyu-i-nedoroguyu-shubu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24405178",
-   "title": "Дрозденко доложил Путину о росте инвестиций в Ленобласти",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/lenobl/2026/12/21/drozdenko-dolozhil-putinu-o-roste-investiczij-v-lenoblasti"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Агро",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99303508",
-   "title": "Налог на шопинг: почему покупки на иностранных маркетплейсах станут дороже",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/21/nalog-na-shoping-pochemu-pokupki-na-inostrannyh-marketplejsah-stanut-dorozhe"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d33811521",
-   "title": "Пугачева продала виллу в Израиле",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/21/pugacheva-prodala-villu-v-izraile"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "Дом в Израиле, принадлежавший певице Алле Пугачевой и ее семье с 2022 года, продан за миллионы долларов.",
-     "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/news/2026/12/21/pugacheva-prodala-villu-v-izraile"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "вилла в Израиле",
-   "seller": "Пугачева",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "вилла в Израиле",
-    "seller": "Пугачева"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d78860715",
-   "title": "В Калининграде открылась продажа льготных авиабилетов",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/kaliningrad/2026/12/21/v-kaliningrade-otkrylas-prodazha-lgotnyh-aviabiletov"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d46177734",
-   "title": "⚡️ ГК ФСК не оставляет попыток продать торгово-развлекательный комплекса Mari (88 500 кв. м) на Поречной улице в Марьине. Цену снизили до 3,25 млрд руб., хотя изначально продавали за 6,6 млрд руб. А п",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7731"
-    ]
-   ],
-   "sum": "3,25 млрд ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "⚡️ ГК ФСК не оставляет попыток продать торгово-развлекательный комплекса Mari (88 500 кв. м) на Поречной улице в Марьине. Цену снизили до 3,25 млрд руб., хотя изначально продавали за 6,6 млрд руб. А последние торги прошли со стартовой ценой в 3,38 млрд руб.…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7731"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
@@ -1234,16 +126,16 @@
    ]
   },
   {
-   "draft_id": "d52717366",
-   "title": "Команда Better Chance сообщает, что она обеспечила полное юридическое сопровождение сделки ГК «Просвещение» по приобретению группы IThub, объединенной с EdTech‑холдингом Ultimate Education, в экосисте",
+   "draft_id": "d01810294",
+   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
    "date": "2026-12-21",
    "src": [
     [
-     "tg:LawFirms",
-     "https://t.me/LawFirms/11818"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/322711"
     ]
    ],
-   "sum": null,
+   "sum": "€3,2 млрд",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -1255,22 +147,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g61390795 (по всей базе: та же сторона и редкое слово: ithub) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d23645862",
-   "title": "Продажи лекарств в Новосибирской области замедлились после резкого роста: данные Новосибирскстата",
+   "draft_id": "d01815232",
+   "title": "Распродажа акций и ОФЗ",
    "date": "2026-12-21",
    "src": [
     [
-     "web:ngs.ru",
-     "https://ngs.ru/text/health/2026/12/21/76846572/"
+     "web:rbc.ru",
+     "https://www.rbc.ru/tv/21/12/2026/6b2952b1c0d030a9ba28a40e"
     ]
    ],
    "sum": null,
@@ -1292,30 +182,19 @@
    ]
   },
   {
-   "draft_id": "d04202106",
-   "title": "Созданный в Екатеринбурге бизнес продан Т-Банку за 85 млрд рублей",
+   "draft_id": "d50586509",
+   "title": "Инвестиции «Северстали» в 2027 году будут ниже уровня 2026 года",
    "date": "2026-12-21",
    "src": [
     [
-     "web:eanews.ru",
-     "https://eanews.ru/ekaterinburg/20261221133820/sozdannyy-v-ekaterinburge-biznes-prodan-t-banku-za-85-mlrd-rubley"
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/investitsii-876218731.html"
     ]
    ],
-   "sum": "85 млрд ₽",
+   "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "«Т-Технологии» завершили консолидацию 100% акций банка «Точка», который основали предприниматели из Екатеринбурга. Стоимость сделки составила 84,8 млрд рублей, сообщили в пресс-службе компании.",
-     "source": [
-      "web:eanews.ru",
-      "https://eanews.ru/ekaterinburg/20261221133820/sozdannyy-v-ekaterinburge-biznes-prodan-t-banku-za-85-mlrd-rubley"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -1324,23 +203,23 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Банки",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d27319221",
-   "title": "В Челябинске продают девятиметровый лимузин Bentley Николая Баскова",
+   "draft_id": "d88826819",
+   "title": "RENI отчиталась за 9 м. 2026 г. — инвестиционная часть в минусе, но прибыль вышла в плюс. Портфель растёт, а скоро гашение казначеек",
    "date": "2026-12-21",
    "src": [
     [
-     "web:eanews.ru",
-     "https://eanews.ru/chelyabinsk/20261221131541/v-chelyabinske-prodayut-devyatimetrovyy-limuzin-bentley-nikolaya-baskova"
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1390421.php"
     ]
    ],
-   "sum": "€1 млн",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
