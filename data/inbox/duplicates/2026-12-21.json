@@ -126,6 +126,37 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-21_viktor_hristenko_i_boris::g48834aa0",
+   "candidate_id": "g48834aa0",
+   "reason": "общие слова заголовка: 6",
+   "draft": {
+    "draft_id": "d83945034",
+    "title": "Виктор Христенко и Борис Курбатов инвестировали в российский аналог Lovable — Lork.dev",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-21_viktor_hristenko_i_boris"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "Виктор Христенко и Борис Курбатов",
+    "asset": "российский аналог Lovable — Lork.dev",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Виктор Христенко и Борис Курбатов",
+     "asset": "российский аналог Lovable — Lork.dev",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }
