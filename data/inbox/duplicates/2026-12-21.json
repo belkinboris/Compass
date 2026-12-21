@@ -84,6 +84,48 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d71568884",
+    "title": "«Т-Технологии» консолидировали 100% банка «Точка»",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/"
+     ]
+    ],
+    "sum": "84,8 млрд ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "МКПАО «Т-Технологии» завершило консолидацию всех 100% АО «Точка», одного из самых крупных российских цифровых банков для предпринимателей. Об этом технологическая компания, которая развивает финансовую и транзакционную экосистему, объявила 21 декабря. Общая…",
+      "source": [
+       "web:abn.agency",
+       "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/"
+      ]
+     }
+    ],
+    "buyer_name": "«Т-Технологии»",
+    "asset": "«Точка»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Т-Технологии»",
+     "asset": "«Точка»",
+     "seller": null
+    },
+    "ind": "Банки",
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }
