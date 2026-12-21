@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-21",
+ "items": [
+  {
+   "key": "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki::g6d73538c",
+   "candidate_id": "g6d73538c",
+   "reason": "по всей базе: та же сторона и редкое слово: бывшей",
+   "draft": {
+    "draft_id": "d46940451",
+    "title": "Новые владельцы бывшей фабрики на Уральской улице купили соседний актив",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:dp.ru",
+       "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki"
+      ]
+     }
+    ],
+    "buyer_name": "Новые владельцы бывшей фабрики на Уральской улице",
+    "asset": "соседний актив",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые владельцы бывшей фабрики на Уральской улице",
+     "asset": "соседний актив",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  }
+ ]
+}

@@ -70,13 +70,13 @@
    ]
   },
   {
-   "draft_id": "d06311510",
-   "title": "В Крыму площадь национализированных земель приблизилась к размерам Копенгагена",
+   "draft_id": "d26137132",
+   "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
    "date": "2026-12-21",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28437413"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/21/1422475-vtb-nachal-sbor"
     ]
    ],
    "sum": null,
@@ -98,158 +98,13 @@
    ]
   },
   {
-   "draft_id": "d44738106",
-   "title": "Ценник от 4 млрд рублей. За сколько продают ультрадорогие квартиры в Москве",
+   "draft_id": "d30227488",
+   "title": "В МФТИ создали платформу для разработки нейроуправляемых протезов",
    "date": "2026-12-21",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261221/moskva-2138713847.html"
-    ]
-   ],
-   "sum": "4 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d79887379",
-   "title": "СМИ: виллу в Израиле, где жили Галкин* и Пугачева, продали паре из Британии",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261221/villa-2139936316.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261221/villa-2139936316.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "пара из Британии",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "пара из Британии",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d68232456",
-   "title": "Дом Пугачевой и Галкина в Израиле продали",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/21/dom-pugachevoy-i-galkina-v-izraile-prodali/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/21/dom-pugachevoy-i-galkina-v-izraile-prodali/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": "Дом Пугачевой и Галкина в Израиле",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": "Дом Пугачевой и Галкина в Израиле"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d33534072",
-   "title": "В Израиле продали элитный особняк Пугачевой и Галкина*",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154691"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "В израильской Герцлии продали трехэтажный особняк, в котором с 2022 года жили певица Алла Пугачева и юморист Максим Галкин* (признан Минюстом иностранным агентом на территории РФ). С 2009 года недвижимость принадлежала старшему брату артиста, бизнесмену…",
-     "source": [
-      "web:ura.news",
-      "https://ura.news/news/1053154691"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "элитный особняк Пугачевой и Галкина*",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "элитный особняк Пугачевой и Галкина*",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d20821144",
-   "title": "ВТБ начал сбор заявок на участие в допэмиссии",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9204287"
+     "web:cnews.ru",
+     "https://www.cnews.ru/news/line/2026-12-21_v_mfti_sozdali_platformu"
     ]
    ],
    "sum": null,
@@ -264,161 +119,38 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "ИТ и интернет",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d90301319",
-   "title": "Начался период сбора заявок на допэмиссию акций ВТБ",
+   "draft_id": "d83910503",
+   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
    "date": "2026-12-21",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/period-876186164.html"
+     "tg:rusven",
+     "https://t.me/rusven/7926"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "€1,1 млн",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
+   "buyer_name": "Constructor Capital Сержа Белла [основател",
+   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": null,
+    "buyer": "Constructor Capital Сержа Белла [основател",
+    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d65705462",
-   "title": "Мой портфель облигаций на 21 декабря 2026. Что изменилось за месяц? Покупки и планы на январь",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1390016.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-21",
-     "title": "Переговоры",
-     "note": "Раз в месяц анализирую облигационную часть своего портфеля, пишу о том какие изменения произошли за месяц, о покупках и продажах, показываю состав портфеля: выпуски с указанием даты погашения, величины купона, ISIN, наличия оферты, текущей доходности и…",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1390016.php"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d82038448",
-   "title": "Последний рейс из Аракчино? Паромы в Верхний Услон требуют продать за долги",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/article/718633"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d00425332",
-   "title": "Продажи российских невоенных дронов рухнули",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/21/drone/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23645862",
-   "title": "Продажи лекарств в Новосибирской области замедлились после резкого роста: данные Новосибирскстата",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ngs.ru",
-     "https://ngs.ru/text/health/2026/12/21/76846572/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
    ]
   }
  ]
