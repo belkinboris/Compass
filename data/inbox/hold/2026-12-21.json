@@ -2,74 +2,6 @@
  "made": "2026-12-21",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d26137132",
    "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
    "date": "2026-12-21",
@@ -98,6 +30,146 @@
    ]
   },
   {
+   "draft_id": "d84863141",
+   "title": "«Газпром нефть» хочет сконцентрировать инвестиции в том числе на проектах добычи на Ямале",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28439325"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d31779183",
+   "title": "АСИ разрабатывает новые инструменты для привлечения инвестиций в ОКН",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/asja-876204841.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03565680",
+   "title": "Иран готов предоставить России возможность для инвестиций в новые месторождения",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/iran-876204540.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ГМК и добыча",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09476994",
+   "title": "Девелоперы Петербурга увеличили инвестиции в землю на 30%",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261221/developery-2140106092.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d66638834",
+   "title": "Липецкая больница привлекла боливийского нейрохирурга за 3 млн рублей",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120444-lipetskaya-bolnitsa-privlekla-boliviyskogo-neyrokhirurga-za-3-mln-rubley/"
+    ]
+   ],
+   "sum": "3 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Липецкая больница",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Липецкая больница",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
    "draft_id": "d83910503",
    "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
    "date": "2026-12-21",
@@ -123,326 +195,6 @@
    "needs_review": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d44985495",
-   "title": "Суд обратил в доход государства активы экс-замгубернатора ЯНАО",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/society/news/2026/12/21/1422609-aktivi-eks-zamgubernatora-yanao"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d74380239",
-   "title": "Посол США пригрозил Бельгии последствиями при срыве контракта на покупку 11 F-35",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28439175"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d63212901",
-   "title": "Фонд Blackstone закрыл сделку по кампусам ЦОД для Amazon на $5 млрд",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28439151"
-    ]
-   ],
-   "sum": "$5 млрд",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "Речь идет о 13 новых дата-центрах общей мощностью 647 МВт в северной Индиане и Миссисипи",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28439151"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d01107133",
-   "title": "Суд обратил в доход государства 9,7 млрд рублей экс-замгубернатора Мискевича",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/21/sud-obratil-v-dohod-gosudarstva"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d76875395",
-   "title": "Red Wings начала продавать авиабилеты через национальную платформу «Макс»",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/aviabilety-876203311.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d69282980",
-   "title": "«Шоколадница» приостановила продажи пасты карбонара после жалобы на отравление",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/shokoladnitsa-876201641.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35430147",
-   "title": "Суд обратил в доход государства 9,7 миллиарда рублей по иску к экс-замглавы ЯНАО",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/sud-876200191.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d04256683",
-   "title": "Суд в Москве обратил в доход государства активы экс-вице-губернатора ЯНАО Мискевича на 9,7 млрд рублей",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120440-sud-v-moskve-obratil-v-dokhod-gosudarstva-aktivy-eks-vitse-gubernatora-yanao-miskevicha-na-9-7-mlrd/"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d01349711",
-   "title": "Суд обратил в доход государства 9,7 млрд рублей экс-первого замгубернатора ЯНАО Мискевича и соответчиков",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/21/sud-obratil-v-dohod-gosudarstva-97-mlrd-rublej-eks-pervogo-zamgubernatora-yanao-miskevicha-i-sootvetchikov/"
-    ]
-   ],
-   "sum": "9,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d55794550",
-   "title": "Суд обратил в доход государства имущество экс-замглавы ЯНАО",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261221/miskevich-2140095809.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d35863202",
-   "title": "В российском городе выставили на продажу Nissan 2012 года с небольшим пробегом",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/21/v-rossiyskom-gorode-vystavili-na-prodazhu-nissan-2012-goda-s-nebolshim-probegom/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
