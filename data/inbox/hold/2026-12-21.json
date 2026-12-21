@@ -2,30 +2,47 @@
  "made": "2026-12-21",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d88143730",
+   "title": "Глава «Северстали» спрогнозировал сокращение инвестиций компании в 2027 году",
+   "date": "2026-12-21",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9205170"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ГМК и добыча",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d26137132",
+   "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/21/1422475-vtb-nachal-sbor"
+    ]
    ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -41,45 +58,16 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d26137132",
-   "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
+   "draft_id": "d01810294",
+   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
    "date": "2026-12-21",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/21/1422475-vtb-nachal-sbor"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/322711"
     ]
    ],
-   "sum": null,
+   "sum": "€3,2 млрд",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -123,118 +111,6 @@
    "needs_review": true,
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d01810294",
-   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322711"
-    ]
-   ],
-   "sum": "€3,2 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d01815232",
-   "title": "Распродажа акций и ОФЗ",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/tv/21/12/2026/6b2952b1c0d030a9ba28a40e"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50586509",
-   "title": "Инвестиции «Северстали» в 2027 году будут ниже уровня 2026 года",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261221/investitsii-876218731.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88826819",
-   "title": "RENI отчиталась за 9 м. 2026 г. — инвестиционная часть в минусе, но прибыль вышла в плюс. Портфель растёт, а скоро гашение казначеек",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1390421.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]

@@ -283,6 +283,37 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28440011::ged52243b",
+   "candidate_id": "ged52243b",
+   "reason": "общие слова заголовка: 7",
+   "draft": {
+    "draft_id": "d55969960",
+    "title": "РЖД вложили 93,5 млрд рублей в электрификацию пути между Транссибом и БАМом",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28440011"
+     ]
+    ],
+    "sum": "93,5 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "РЖД",
+    "asset": "электрификация пути между Транссибом и БАМом",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "РЖД",
+     "asset": "электрификация пути между Транссибом и БАМом",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }
