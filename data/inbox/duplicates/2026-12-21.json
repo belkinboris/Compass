@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/::ge938abde",
+   "candidate_id": "ge938abde",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d73978754",
+    "title": "ДОМ.РФ продал особняк Штиглица в Петербурге за 966,6 млн рублей",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/"
+     ]
+    ],
+    "sum": "966,6 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "ДОМ.РФ продал особняк Штиглица в Петербурге за 966,6 млн рублей",
+      "source": [
+       "web:abireg.ru",
+       "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "особняк Штиглица в Петербурге",
+    "seller": "ДОМ.РФ",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "особняк Штиглица в Петербурге",
+     "seller": "ДОМ.РФ"
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }

@@ -152,6 +152,92 @@
    "hold_reasons": [
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
    ]
+  },
+  {
+   "draft_id": "d98498150",
+   "title": "Эксперт предупредил о схеме кражи денег под видом покупки подарков в школы",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2222903/ekspert-predupredil-o-skheme-krazhi-deneg-pod-vidom-pokupki-podarkov-v-shkoly-izi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78860715",
+   "title": "В Калининграде открылась продажа льготных авиабилетов",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/kaliningrad/2026/12/21/v-kaliningrade-otkrylas-prodazha-lgotnyh-aviabiletov"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d52717366",
+   "title": "Команда Better Chance сообщает, что она обеспечила полное юридическое сопровождение сделки ГК «Просвещение» по приобретению группы IThub, объединенной с EdTech‑холдингом Ultimate Education, в экосисте",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "tg:LawFirms",
+     "https://t.me/LawFirms/11818"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g61390795 (по всей базе: та же сторона и редкое слово: ithub) — проверьте, не дубль ли"
+   ]
   }
  ]
 }
