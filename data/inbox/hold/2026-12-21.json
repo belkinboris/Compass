@@ -126,13 +126,136 @@
    ]
   },
   {
-   "draft_id": "d45697749",
-   "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+   "draft_id": "d44985495",
+   "title": "Суд обратил в доход государства активы экс-замгубернатора ЯНАО",
    "date": "2026-12-21",
    "src": [
     [
-     "web:vc.ru",
-     "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/society/news/2026/12/21/1422609-aktivi-eks-zamgubernatora-yanao"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d74380239",
+   "title": "Посол США пригрозил Бельгии последствиями при срыве контракта на покупку 11 F-35",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28439175"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d63212901",
+   "title": "Фонд Blackstone закрыл сделку по кампусам ЦОД для Amazon на $5 млрд",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28439151"
+    ]
+   ],
+   "sum": "$5 млрд",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-21",
+     "title": "Сделка завершена",
+     "note": "Речь идет о 13 новых дата-центрах общей мощностью 647 МВт в северной Индиане и Миссисипи",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28439151"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01107133",
+   "title": "Суд обратил в доход государства 9,7 млрд рублей экс-замгубернатора Мискевича",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/21/sud-obratil-v-dohod-gosudarstva"
+    ]
+   ],
+   "sum": "9,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76875395",
+   "title": "Red Wings начала продавать авиабилеты через национальную платформу «Макс»",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/aviabilety-876203311.html"
     ]
    ],
    "sum": null,
@@ -154,17 +277,17 @@
    ]
   },
   {
-   "draft_id": "d08309934",
-   "title": "АСИ предложит регионам новые инструменты для привлечения инвестиций в ОКН",
+   "draft_id": "d69282980",
+   "title": "«Шоколадница» приостановила продажи пасты карбонара после жалобы на отравление",
    "date": "2026-12-21",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/obschestvo/28438855"
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/shokoladnitsa-876201641.html"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -182,16 +305,16 @@
    ]
   },
   {
-   "draft_id": "d15338792",
-   "title": "В новостройках Москвы стало вдвое меньше квартир стоимостью меньше 15 млн ₽: в продаже всего 1 927 объектов",
+   "draft_id": "d35430147",
+   "title": "Суд обратил в доход государства 9,7 миллиарда рублей по иску к экс-замглавы ЯНАО",
    "date": "2026-12-21",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/v-novostrojkah-moskvy-stalo-vdvoe-menshe-kvartir-stoimostyu-menshe-15-mln-v-prodazhe-vsego-1-927-obektov/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261221/sud-876200191.html"
     ]
    ],
-   "sum": "15 млн ₽",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -203,7 +326,120 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04256683",
+   "title": "Суд в Москве обратил в доход государства активы экс-вице-губернатора ЯНАО Мискевича на 9,7 млрд рублей",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120440-sud-v-moskve-obratil-v-dokhod-gosudarstva-aktivy-eks-vitse-gubernatora-yanao-miskevicha-na-9-7-mlrd/"
+    ]
+   ],
+   "sum": "9,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d01349711",
+   "title": "Суд обратил в доход государства 9,7 млрд рублей экс-первого замгубернатора ЯНАО Мискевича и соответчиков",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/21/sud-obratil-v-dohod-gosudarstva-97-mlrd-rublej-eks-pervogo-zamgubernatora-yanao-miskevicha-i-sootvetchikov/"
+    ]
+   ],
+   "sum": "9,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d55794550",
+   "title": "Суд обратил в доход государства имущество экс-замглавы ЯНАО",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261221/miskevich-2140095809.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d35863202",
+   "title": "В российском городе выставили на продажу Nissan 2012 года с небольшим пробегом",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/21/v-rossiyskom-gorode-vystavili-na-prodazhu-nissan-2012-goda-s-nebolshim-probegom/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
