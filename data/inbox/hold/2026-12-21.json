@@ -2,13 +2,52 @@
  "made": "2026-12-21",
  "drafts": [
   {
-   "draft_id": "d14265969",
-   "title": "Мажоритариям разрешили принудительно выкупать акции у нерезидентов",
-   "date": "2026-12-21",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/investments/articles/2026/12/21/1422421-mazhoritariyam-razreshili-vikupat-aktsii"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -23,40 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d32255639",
-   "title": "Новосибирский бизнес увеличил инвестиции в цифровизацию жилых и гостиничных помещений",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-21_novosibirskij_biznes_uvelichil"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -155,34 +165,6 @@
    ]
   },
   {
-   "draft_id": "d82038448",
-   "title": "Последний рейс из Аракчино? Паромы в Верхний Услон требуют продать за долги",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/article/718633"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d68232456",
    "title": "Дом Пугачевой и Галкина в Израиле продали",
    "date": "2026-12-21",
@@ -214,62 +196,6 @@
     "buyer": null,
     "asset": null,
     "seller": "Дом Пугачевой и Галкина в Израиле"
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d49920803",
-   "title": "Это отличная машина, но вы ее не купите. Тест-драйв нового и теперь очень-очень дорогого Subaru Outback",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/articles/2026/12/21/subaru/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d63841285",
-   "title": "Составлен рейтинг самых дорогих квартир Москвы, выставленных на продажу",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053154710"
-    ]
-   ],
-   "sum": "10,1 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
    },
    "ind": null,
    "needs_review": true,
@@ -317,19 +243,30 @@
    ]
   },
   {
-   "draft_id": "d23645862",
-   "title": "Продажи лекарств в Новосибирской области замедлились после резкого роста: данные Новосибирскстата",
+   "draft_id": "d46177734",
+   "title": "⚡️ ГК ФСК не оставляет попыток продать торгово-развлекательный комплекса Mari (88 500 кв. м) на Поречной улице в Марьине. Цену снизили до 3,25 млрд руб., хотя изначально продавали за 6,6 млрд руб. А п",
    "date": "2026-12-21",
    "src": [
     [
-     "web:ngs.ru",
-     "https://ngs.ru/text/health/2026/12/21/76846572/"
+     "tg:dealsma",
+     "https://t.me/dealsma/7731"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": "3,25 млрд ₽",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-21",
+     "title": "Сделка завершена",
+     "note": "⚡️ ГК ФСК не оставляет попыток продать торгово-развлекательный комплекса Mari (88 500 кв. м) на Поречной улице в Марьине. Цену снизили до 3,25 млрд руб., хотя изначально продавали за 6,6 млрд руб. А последние торги прошли со стартовой ценой в 3,38 млрд руб.…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7731"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -338,9 +275,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
