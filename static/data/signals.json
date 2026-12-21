@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "signals": [
   {
    "id": "s82acc68c9",
@@ -1797,34 +1797,6 @@
    "origin": "card",
    "deal_id": "g8a67edea",
    "strength": "normal"
-  },
-  {
-   "id": "sbbb554fec",
-   "company_id": "g65d1691b",
-   "date": "2026-02-03",
-   "kind": "buy",
-   "summary": "Группа Т-Технологии — обсуждается покупка: АО «Точка»",
-   "source": [
-    "ПРАЙМ",
-    "https://1prime.ru/20260922/bank-873538558.html"
-   ],
-   "origin": "card",
-   "deal_id": "ga7020b5e",
-   "strength": "normal"
-  },
-  {
-   "id": "s270c533dd",
-   "company_id": "g599e8557",
-   "date": "2026-02-03",
-   "kind": "for_sale",
-   "summary": "АО «Точка» — обсуждается продажа компании или доли; возможный покупатель — Группа Т-Технологии",
-   "source": [
-    "ПРАЙМ",
-    "https://1prime.ru/20260922/bank-873538558.html"
-   ],
-   "origin": "card",
-   "deal_id": "ga7020b5e",
-   "strength": "strong"
   },
   {
    "id": "s9d3e8f35a",

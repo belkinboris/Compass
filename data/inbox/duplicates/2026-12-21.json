@@ -1,0 +1,131 @@
+{
+ "made": "2026-12-21",
+ "items": [
+  {
+   "key": "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki::g6d73538c",
+   "candidate_id": "g6d73538c",
+   "reason": "по всей базе: та же сторона и редкое слово: бывшей",
+   "draft": {
+    "draft_id": "d46940451",
+    "title": "Новые владельцы бывшей фабрики на Уральской улице купили соседний актив",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:dp.ru",
+       "https://www.dp.ru/a/2026/12/21/novie-vladelci-bivshej-fabriki"
+      ]
+     }
+    ],
+    "buyer_name": "Новые владельцы бывшей фабрики на Уральской улице",
+    "asset": "соседний актив",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Новые владельцы бывшей фабрики на Уральской улице",
+     "asset": "соседний актив",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/::ge938abde",
+   "candidate_id": "ge938abde",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d73978754",
+    "title": "ДОМ.РФ продал особняк Штиглица в Петербурге за 966,6 млн рублей",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/"
+     ]
+    ],
+    "sum": "966,6 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "ДОМ.РФ продал особняк Штиглица в Петербурге за 966,6 млн рублей",
+      "source": [
+       "web:abireg.ru",
+       "https://abireg.ru/newsitem/120421-dom-rf-prodal-osobnyak-shtiglitsa-v-peterburge-za-966-6-mln-rubley/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "особняк Штиглица в Петербурге",
+    "seller": "ДОМ.РФ",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "особняк Штиглица в Петербурге",
+     "seller": "ДОМ.РФ"
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d71568884",
+    "title": "«Т-Технологии» консолидировали 100% банка «Точка»",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/"
+     ]
+    ],
+    "sum": "84,8 млрд ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "МКПАО «Т-Технологии» завершило консолидацию всех 100% АО «Точка», одного из самых крупных российских цифровых банков для предпринимателей. Об этом технологическая компания, которая развивает финансовую и транзакционную экосистему, объявила 21 декабря. Общая…",
+      "source": [
+       "web:abn.agency",
+       "https://abn.agency/2026/12/21/t-tehnologii-konsolidirovali-100-banka-tochka/"
+      ]
+     }
+    ],
+    "buyer_name": "«Т-Технологии»",
+    "asset": "«Точка»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Т-Технологии»",
+     "asset": "«Точка»",
+     "seller": null
+    },
+    "ind": "Банки",
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  }
+ ]
+}
