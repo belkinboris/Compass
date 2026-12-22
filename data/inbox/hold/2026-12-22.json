@@ -251,13 +251,13 @@
    ]
   },
   {
-   "draft_id": "d61757850",
-   "title": "Минобороны Финляндии проверит сделку по продаже аутлета Zsar инвестору из России",
-   "date": "2026-12-22",
+   "draft_id": "d95860012",
+   "title": "В России упростили принудительный выкуп акций у иностранных миноритариев. Кому это важно",
+   "date": "2026-12-21",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/22/minoboroni-finljandii-proverit"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/v-rossii-uprostili-prinuditelnyj-vykup-aktsij-u-inostrannyh-minoritariev-komu-eto-vazhno/"
     ]
    ],
    "sum": null,
@@ -275,21 +275,20 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gd639ad70 (общие редкие слова: zsar, аутлет) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d36744984",
-   "title": "Эксперты спрогнозировали объем инвестиций в недвижимость России в 2027 году",
+   "draft_id": "d82994757",
+   "title": "Инвестиции в недвижимость России в 2027 году составят 800 млрд рублей",
    "date": "2026-12-22",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261222/eksperty-876236783.html"
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261222/core-2140310893.html"
     ]
    ],
-   "sum": null,
+   "sum": "800 млрд ₽",
    "type": "Инвестиция",
    "status": null,
    "events": [],
@@ -308,69 +307,42 @@
    ]
   },
   {
-   "draft_id": "d18350685",
-   "title": "Глава ТПП призвал активнее привлекать инвестиции в основной капитал",
+   "draft_id": "d73929360",
+   "title": "Имущество экс-владельцев тамбовского оператора «Ланта» обращено в доход государства",
    "date": "2026-12-22",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261222/glava-876236220.html"
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120478-imushchestvo-eks-vladeltsev-tambovskogo-operatora-lanta-obrashcheno-v-dokhod-gosudarstva/"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Глава ТПП призвал активнее",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Глава ТПП призвал активнее",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d38237001",
-   "title": "Энергетики привлекли в МСП Банке 224,5 млн рублей кредитов",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/22/energetiki-privlekli-v-msp-banke-2245-mln-rublej-kreditov/"
-    ]
-   ],
-   "sum": "224,5 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "Энергетики",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Энергетики",
+    "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Телеком",
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gf2b576fb (общие слова заголовка: 3) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d32747385",
-   "title": "В России обрушились продажи одной отечественной машины",
+   "draft_id": "d54802296",
+   "title": "30 тысяч за дерево — перебор. Где в Краснодаре купить дешевую живую елку к Новому году? Советы от местных",
    "date": "2026-12-22",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/22/v-rossii-obrushilis-prodazhi-odnoy-otechestvennoy-mashiny/"
+     "web:93.ru",
+     "https://93.ru/text/gorod/2026/12/22/76849485/"
     ]
    ],
    "sum": null,
