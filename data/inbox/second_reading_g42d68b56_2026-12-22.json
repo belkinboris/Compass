@@ -1,0 +1,26 @@
+[
+ {
+  "id": "g42d68b56",
+  "fields": {
+   "title": "ok",
+   "asset": "ok",
+   "eco.share": "ok",
+   "eco.context": "Первое предложение: написано «программ расписок… закрыли после 2022 года, когда были введены санкции» — выходит, что закрывали с 2023 года, и это спорит со следующим же предложением (ЛУКОЙЛ закрывал программы с 30 декабря 2022 года). В источниках — в 2022 году, после введения санкций: Reuters (aol.com) «were terminated following Russia's invasion of Ukraine in 2022 and subsequent financial sanctions»; Sostav «были прекращены в 2022 году из-за введения санкций». Должно быть: «закрыли в 2022 году, после введения санкций» (или «начиная с 2022 года»). Остальное в поле сверено и верно.",
+   "law.struct": "ok",
+   "law.appr": "ok",
+   "law.terms": "Первое предложение: написано «Держатели расписок получат выручку от продажи…» — как решенное дело. В уведомлении Citibank (depositaryreceipts.citi.com, idf=8236) это намерение с оговоркой: «The Depositary intends to facilitate this distribution… Any such distribution would, however, remain subject to applicable law and regulatory approvals, including from OFAC»; у ТАСС — «планируется распределить». Должно быть: «Банк намерен распределить между держателями расписок выручку от продажи за вычетом…». Остальное в поле сверено с уведомлением и верно.",
+   "extra": "Повтор контекста: «Citibank продает… вслед за двумя другими американскими депозитариями — JPMorgan и BNY» — то же самое, только подробнее, сказано во втором абзаце «Контекста» («Два других американских банка объявили о таких же продажах раньше. JPMorgan продал… BNY 3 декабря объявил…»). Нового в поле нет — снять или заменить тем, чего нет в других полях."
+  },
+  "general": {
+   "verbatim": "ok",
+   "parties": "Продавец на «Обзоре» и в посте — «Citigroup», а заголовок и весь текст карточки говорят «Citibank» / «Citibank, N.A.». Читатель видит два разных имени продавца. По уведомлению соглашение заключил банк-депозитарий, а не головная группа: «Citibank, N.A. (the \"Depositary\"), as depositary for certain terminated Depositary Receipt (\"DR\") programs… has entered into definitive agreement to sell the shares» (depositaryreceipts.citi.com, idf=8236); «Citigroup» пишет только Reuters. Должно быть: продавец — Citibank (Citibank, N.A.) и в строке «Продавец» на «Обзоре», и в строке «Продавец» поста.",
+   "status_date": "ok",
+   "post": "ok",
+   "language": "ok",
+   "modality": "ok",
+   "coherent": "ok",
+   "party_words": "ok"
+  },
+  "verdict": "fix"
+ }
+]
