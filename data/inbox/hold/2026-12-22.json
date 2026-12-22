@@ -2,31 +2,71 @@
  "made": "2026-12-22",
  "drafts": [
   {
-   "draft_id": "d97027702",
-   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
-   "date": "2026-12-22",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
-   "sum": "$56 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -58,119 +98,31 @@
    ]
   },
   {
-   "draft_id": "d55356178",
-   "title": "Госдума отклонила законопроект о возвращении продажи пива на стадионах",
-   "date": "2026-12-22",
+   "draft_id": "d83910503",
+   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
+   "date": "2026-12-21",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1138209"
+     "tg:rusven",
+     "https://t.me/rusven/7926"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "€1,1 млн",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
+   "buyer_name": "Constructor Capital Сержа Белла [основател",
+   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": null,
+    "buyer": "Constructor Capital Сержа Белла [основател",
+    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d66968961",
-   "title": "Госдума отклонила законопроект о продаже пива на стадионах",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28442983"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d62578618",
-   "title": "Госдума отклонила законопроект о продаже пива на стадионах",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261222/gosduma-876257435.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d56913244",
-   "title": "Госдума отклонила законопроект о продаже пива на стадионах во время футбола",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261222/gosduma-2140405786.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
    ]
   },
   {
@@ -199,36 +151,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50276499",
-   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155144"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
    ]
   },
   {
@@ -271,31 +193,213 @@
    ]
   },
   {
-   "draft_id": "d83910503",
-   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
-   "date": "2026-12-21",
+   "draft_id": "d97027702",
+   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
+   "date": "2026-12-22",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7926"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
     ]
    ],
-   "sum": "€1,1 млн",
-   "type": "Инвестиция",
+   "sum": "$56 млн",
+   "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "Constructor Capital Сержа Белла [основател",
-   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+   "buyer_name": null,
+   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
    "seller": null,
    "parsed_parties": {
-    "buyer": "Constructor Capital Сержа Белла [основател",
-    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+    "buyer": null,
+    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d50276499",
+   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155144"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
+    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d04397558",
+   "title": "Госдума отклонила законопроект о продаже пива на футбольных стадионах",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/society/news/2026/12/22/1422988-o-prodazhe-piva"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d98265913",
+   "title": "ИИ Сбера научился оформлять покупки в интернете без перехода на сайты",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28443125"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d23530673",
+   "title": "Минфин отметил сохранение инвестиционного ресурса в экономике России",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261222/minfin-876259244.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d53843934",
+   "title": "Арабские страны сохраняют интерес к инвестициям в Россию, заявил глава РАДС",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261222/strany-876258811.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d33659313",
+   "title": "«Она прямо стекала с хлеба»: красноярка заподозрила, что ей продали поддельную икру в магазине",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:ngs24.ru",
+     "https://ngs24.ru/text/food/2026/12/22/76849705/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-22",
+     "title": "Сделка завершена",
+     "note": "Женщина утверждает, что на пробу ей дали совсем другую икру",
+     "source": [
+      "web:ngs24.ru",
+      "https://ngs24.ru/text/food/2026/12/22/76849705/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "поддельная икра в магазине",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "поддельная икра в магазине",
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
