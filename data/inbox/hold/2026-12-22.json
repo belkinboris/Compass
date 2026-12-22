@@ -70,157 +70,6 @@
    ]
   },
   {
-   "draft_id": "d26137132",
-   "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/21/1422475-vtb-nachal-sbor"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d83910503",
-   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7926"
-    ]
-   ],
-   "sum": "€1,1 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": "Constructor Capital Сержа Белла [основател",
-   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Constructor Capital Сержа Белла [основател",
-    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d01810294",
-   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322711"
-    ]
-   ],
-   "sum": "€3,2 млрд",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d61497239",
-   "title": "ГК ВСК выкупила оставшиеся 50% пермского производителя компрессорного оборудования у британской John Crane 🟢 Статус сделки: закрыта 18 декабря 2026 Объект сделки 50% долей ООО ДКИ «Компрессорное обору",
-   "date": "2026-12-21",
-   "src": [
-    [
-     "tg:dealsma",
-     "https://t.me/dealsma/7734"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-21",
-     "title": "Сделка завершена",
-     "note": "ГК ВСК выкупила оставшиеся 50% пермского производителя компрессорного оборудования у британской John Crane 🟢 Статус сделки: закрыта 18 декабря 2026 Объект сделки 50% долей ООО ДКИ «Компрессорное оборудование» (до переименования — ООО «Джон Крейн Искра»).…",
-     "source": [
-      "tg:dealsma",
-      "https://t.me/dealsma/7734"
-     ]
-    }
-   ],
-   "buyer_name": "ГК ВСК",
-   "asset": "оставшиеся 50% пермского производителя компрессорного оборудования",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "ГК ВСК",
-    "asset": "оставшиеся 50% пермского производителя компрессорного оборудования",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d97027702",
-   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
-    ]
-   ],
-   "sum": "$56 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
    "draft_id": "d50276499",
    "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
    "date": "2026-12-22",
@@ -251,13 +100,13 @@
    ]
   },
   {
-   "draft_id": "d87839265",
-   "title": "Тюменцы устроили охоту за красной рыбой с икрой. Где ее продают и за сколько",
+   "draft_id": "d90956785",
+   "title": "В Литве ограничили покупку недвижимости для россиян с ВНЖ и ПМЖ",
    "date": "2026-12-22",
    "src": [
     [
-     "web:72.ru",
-     "https://72.ru/text/food/2026/12/22/76850494/"
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28443879"
     ]
    ],
    "sum": null,
@@ -272,11 +121,38 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76619514",
+   "title": "ЕАЭС проведет третий раунд переговоров по торговому соглашению с Индией",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28443759"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
