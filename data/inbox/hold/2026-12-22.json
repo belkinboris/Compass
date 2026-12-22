@@ -1,0 +1,252 @@
+{
+ "made": "2026-12-22",
+ "drafts": [
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d26137132",
+   "title": "ВТБ начал сбор заявок на участие в допэмиссии акций",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/21/1422475-vtb-nachal-sbor"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d83910503",
+   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "tg:rusven",
+     "https://t.me/rusven/7926"
+    ]
+   ],
+   "sum": "€1,1 млн",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": "Constructor Capital Сержа Белла [основател",
+   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Constructor Capital Сержа Белла [основател",
+    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+   ]
+  },
+  {
+   "draft_id": "d01810294",
+   "title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/322711"
+    ]
+   ],
+   "sum": "€3,2 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d61497239",
+   "title": "ГК ВСК выкупила оставшиеся 50% пермского производителя компрессорного оборудования у британской John Crane 🟢 Статус сделки: закрыта 18 декабря 2026 Объект сделки 50% долей ООО ДКИ «Компрессорное обору",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7734"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-21",
+     "title": "Сделка завершена",
+     "note": "ГК ВСК выкупила оставшиеся 50% пермского производителя компрессорного оборудования у британской John Crane 🟢 Статус сделки: закрыта 18 декабря 2026 Объект сделки 50% долей ООО ДКИ «Компрессорное оборудование» (до переименования — ООО «Джон Крейн Искра»).…",
+     "source": [
+      "tg:dealsma",
+      "https://t.me/dealsma/7734"
+     ]
+    }
+   ],
+   "buyer_name": "ГК ВСК",
+   "asset": "оставшиеся 50% пермского производителя компрессорного оборудования",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "ГК ВСК",
+    "asset": "оставшиеся 50% пермского производителя компрессорного оборудования",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+   ]
+  },
+  {
+   "draft_id": "d34486739",
+   "title": "Оператору Yandex Go в Молдавии дали 90 дней на смену владельца или структуры контроля",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/21/76848872/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d38044765",
+   "title": "NYP: Глава OpenAI вложил $30 миллионов в убежище на случай конца света",
+   "date": "2026-12-21",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718707"
+    ]
+   ],
+   "sum": "$30 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "убежище на случай конца света",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "убежище на случай конца света",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  }
+ ]
+}
