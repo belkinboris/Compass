@@ -70,120 +70,6 @@
    ]
   },
   {
-   "draft_id": "d50276499",
-   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155144"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d38354589",
-   "title": "«Балтика» вышла из бизнеса «Горьковских Пивоварен»",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b2a9c1a4b31c7fe5f604863"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26517434",
-   "title": "Литва ограничила покупку недвижимости даже для россиян с ВНЖ",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/politics/22/12/2026/6b2a98201fb6726fc01cecaf"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d49264574",
-   "title": "Токаев назвал Россию лидером по инвестициям в экономику Казахстана",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/mezhdunarodnaya-panorama/28444029"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d09726247",
    "title": "«Горьковские пивоварни» сменили владельца после выхода из бизнеса «Балтики» | New Retail",
    "date": "2026-12-22",
@@ -207,10 +93,103 @@
    },
    "ind": "Пищепром и напитки",
    "needs_review": true,
-   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Балтика» вышла из бизнеса «Горьковских Пивоварен»» — второе издание, в группу не шлем"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d70042101",
+   "title": "Литва ужесточила ограничения на покупку недвижимости для россиян и белорусов",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9206335"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d04476816",
+   "title": "Российская игра «Война Миров: Сибирь» привлекла 100 тыс. пользователей Steam за неделю — ещё до официального релиза",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/rossijskaya-igra-vojna-mirov-sibir-privlekla-100-tys-polzovatelej-steam-za-nedelyu-eshyo-do-oficialnogo-reliza/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-22",
+     "title": "Переговоры",
+     "note": "В открытом тестировании российской видеоигры «Война Миров: Сибирь» за первую неделю приняли участие 100 тыс. пользователей Steam, сообщили разработчики в официальном канале проекта. Студия МГЛА получила десятки тысяч заполненных анкет и комментариев в…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/rossijskaya-igra-vojna-mirov-sibir-privlekla-100-tys-polzovatelej-steam-za-nedelyu-eshyo-do-oficialnogo-reliza/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "Российская игра «Война Миров: Сибирь»",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Российская игра «Война Миров: Сибирь»",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d22270923",
+   "title": "Каждый второй россиянин после снижения доходов отказывается от покупки техники — столько же экономят на поездках",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/kazhdyj-vtoroj-rossiyanin-posle-snizheniya-dohodov-otkazyvaetsya-ot-pokupki-tehniki-stolko-zhe-ekonomyat-na-poezdkah/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
