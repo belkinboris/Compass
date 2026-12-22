@@ -251,13 +251,13 @@
    ]
   },
   {
-   "draft_id": "d55100246",
-   "title": "Верховный суд допустил выкуп земли под ИЖС компаниями",
+   "draft_id": "d87839265",
+   "title": "Тюменцы устроили охоту за красной рыбой с икрой. Где ее продают и за сколько",
    "date": "2026-12-22",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9206127"
+     "web:72.ru",
+     "https://72.ru/text/food/2026/12/22/76850494/"
     ]
    ],
    "sum": null,
@@ -272,95 +272,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d62994659",
-   "title": "Китайские военные пытались купить чипы Nvidia, пишет Newsweek",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261222/kitay-876259921.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
+   "ind": "Пищепром и напитки",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d42367270",
-   "title": "Россияне сохраняют традиции домашнего новогоднего стола, но все чаще покупают готовые блюда",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:retailer.ru",
-     "https://retailer.ru/rossijane-sohranjajut-tradicii-domashnego-novogodnego-stola-no-vse-chashhe-pokupajut-gotovye-bljuda/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "готовые блюда",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "готовые блюда",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d47109555",
-   "title": "Россияне смогут получить скидку до 40% при покупке автомобиля",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/22/rossiyane-smogut-poluchit-skidku-do-40-pri-pokupke-avtomobilya"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]

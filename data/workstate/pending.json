@@ -528,8 +528,8 @@
    "type": "M&A"
   },
   {
-   "asset": "SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд",
-   "buyer_name": "Более 9 млн детей в США",
+   "asset": "подарки и продажа здания автосалона: главное в Кургане",
+   "buyer_name": "Шумков",
    "date": "2026-12-22",
    "eco": {
     "context": "—",
@@ -537,13 +537,13 @@
     "finadv": "—",
     "rationale": "—",
     "share": "—",
-    "sum": "$2,8 млрд",
+    "sum": "—",
     "target_fin": "—",
     "val": "—"
    },
    "from_ingest": true,
-   "id": "g902a78c2",
-   "ind": "Не определена",
+   "id": "g8f587d7c",
+   "ind": "Автопром",
    "law": {
     "adv": [],
     "appr": "—",
@@ -555,29 +555,28 @@
      {
       "field": "buyer_name",
       "method": "explicit_news_title",
-      "url": "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/",
-      "value": "Более 9 млн детей в США"
+      "url": "https://ura.news/news/1053155369",
+      "value": "Шумков"
      }
     ],
     "target": [
      {
       "field": "asset",
       "method": "explicit_news_title",
-      "url": "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/",
-      "value": "SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд"
+      "url": "https://ura.news/news/1053155369",
+      "value": "подарки и продажа здания автосалона: главное в Кургане"
      }
     ]
    },
-   "pending_since": "2026-12-22T12:54:23+00:00",
+   "pending_since": "2026-12-22T15:54:25+00:00",
    "src": [
     [
-     "Rusbase",
-     "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/"
+     "URA.RU",
+     "https://ura.news/news/1053155369"
     ]
    ],
    "status": "Обсуждается",
-   "sum": "$2,8 млрд",
-   "title": "Более 9 млн детей в США получили акции SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд",
+   "title": "Шумков покупает подарки и продажа здания автосалона: главное в Кургане за 22 декабря",
    "type": "M&A"
   }
  ]
