@@ -2,31 +2,71 @@
  "made": "2026-12-22",
  "drafts": [
   {
-   "draft_id": "d97027702",
-   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
-   "date": "2026-12-22",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
-   "sum": "$56 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
    "buyer_name": null,
-   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   },
   {
@@ -58,71 +98,31 @@
    ]
   },
   {
-   "draft_id": "d75563421",
-   "title": "Риелтор дала советы, как выгодно продать квартиру зимой",
-   "date": "2026-12-22",
+   "draft_id": "d83910503",
+   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
+   "date": "2026-12-21",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261222/rieltor-2140373811.html"
+     "tg:rusven",
+     "https://t.me/rusven/7926"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "€1,1 млн",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
+   "buyer_name": "Constructor Capital Сержа Белла [основател",
+   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": null,
+    "buyer": "Constructor Capital Сержа Белла [основател",
+    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d81578826",
-   "title": "Кто заберет себе 70% от триллионной сделки по продаже зарубежных активов Лукойла?",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1390738.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-22",
-     "title": "Сделка завершена",
-     "note": "Ну что, у нас вышли интересные новости о том, что крупнейшие американские банки продали акции российских компаний кому-то? Citibank, JPM и BONY. Эти новости выходят не одномоментно, но последовательно с небольшим интервалом по времени. Дисконт 70%. Покупатель…",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1390738.php"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
    ]
   },
   {
@@ -151,64 +151,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d86834811",
-   "title": "В России спрогнозировали обрушение инвестиций в недвижимость",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/22/v-rossii-sprognozirovali-obrushenie-investitsiy-v-nedvizhimost/"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50276499",
-   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155144"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
    ]
   },
   {
@@ -251,31 +193,157 @@
    ]
   },
   {
-   "draft_id": "d83910503",
-   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
-   "date": "2026-12-21",
+   "draft_id": "d97027702",
+   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
+   "date": "2026-12-22",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7926"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
     ]
    ],
-   "sum": "€1,1 млн",
-   "type": "Инвестиция",
+   "sum": "$56 млн",
+   "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "Constructor Capital Сержа Белла [основател",
-   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+   "buyer_name": null,
+   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
    "seller": null,
    "parsed_parties": {
-    "buyer": "Constructor Capital Сержа Белла [основател",
-    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+    "buyer": null,
+    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d50276499",
+   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155144"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
+    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d81578826",
+   "title": "Кто заберет себе 70% от триллионной сделки по продаже зарубежных активов Лукойла?",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1390738.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-22",
+     "title": "Сделка завершена",
+     "note": "Ну что, у нас вышли интересные новости о том, что крупнейшие американские банки продали акции российских компаний кому-то? Citibank, JPM и BONY. Эти новости выходят не одномоментно, но последовательно с небольшим интервалом по времени. Дисконт 70%. Покупатель…",
+     "source": [
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/blog/1390738.php"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d81319819",
+   "title": "Национализированные «Уральские заводы» продолжают штатную работу",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1138195"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d66771113",
+   "title": "Субсидированные авиабилеты на 2027 год: как купить, цены, направления и льготы",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/articles/2026/12/22/subsidirovannye-aviabilety-2027/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]

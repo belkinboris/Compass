@@ -525,6 +525,59 @@
    "status": "Подписана",
    "title": "У Citibank покупают акции ЛУКОЙЛа, ММК, «Ростелекома» и АФК «Система», оставшиеся под расписками",
    "type": "M&A"
+  },
+  {
+   "asset": "SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд",
+   "buyer_name": "Более 9 млн детей в США",
+   "date": "2026-12-22",
+   "eco": {
+    "context": "—",
+    "fin": "—",
+    "finadv": "—",
+    "rationale": "—",
+    "share": "—",
+    "sum": "$2,8 млрд",
+    "target_fin": "—",
+    "val": "—"
+   },
+   "from_ingest": true,
+   "id": "g902a78c2",
+   "ind": "Не определена",
+   "law": {
+    "adv": [],
+    "appr": "—",
+    "struct": "—",
+    "terms": "—"
+   },
+   "party_evidence": {
+    "buyer": [
+     {
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/",
+      "value": "Более 9 млн детей в США"
+     }
+    ],
+    "target": [
+     {
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/",
+      "value": "SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд"
+     }
+    ]
+   },
+   "pending_since": "2026-12-22T12:54:23+00:00",
+   "src": [
+    [
+     "Rusbase",
+     "https://rb.ru/news/bolee-9-mln-detej-v-ssha-poluchili-akcii-spacex-ot-ilona-maska-i-samoj-kompanii-obshaya-stoimost-bumag-dostigla-28-mlrd/"
+    ]
+   ],
+   "status": "Обсуждается",
+   "sum": "$2,8 млрд",
+   "title": "Более 9 млн детей в США получили акции SpaceX от Илона Маска и самой компании — стоимость бумаг достигла $2,8 млрд",
+   "type": "M&A"
   }
  ]
 }
