@@ -2,71 +2,31 @@
  "made": "2026-12-22",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d97027702",
+   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
+   "date": "2026-12-22",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
     ]
    ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "sum": "$56 млн",
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
@@ -98,31 +58,116 @@
    ]
   },
   {
-   "draft_id": "d83910503",
-   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
-   "date": "2026-12-21",
+   "draft_id": "d61757850",
+   "title": "Минобороны Финляндии проверит сделку по продаже аутлета Zsar инвестору из России",
+   "date": "2026-12-22",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7926"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/22/minoboroni-finljandii-proverit"
     ]
    ],
-   "sum": "€1,1 млн",
-   "type": "Инвестиция",
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": "Constructor Capital Сержа Белла [основател",
-   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Constructor Capital Сержа Белла [основател",
-    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gd639ad70 (общие редкие слова: zsar, аутлет) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d36744984",
+   "title": "Эксперты спрогнозировали объем инвестиций в недвижимость России в 2027 году",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261222/eksperty-876236783.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d18350685",
+   "title": "Глава ТПП призвал активнее привлекать инвестиции в основной капитал",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261222/glava-876236220.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Глава ТПП призвал активнее",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Глава ТПП призвал активнее",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d82994757",
+   "title": "Инвестиции в недвижимость России в 2027 году составят 800 млрд рублей",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261222/core-2140310893.html"
+    ]
+   ],
+   "sum": "800 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -151,6 +196,64 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d32747385",
+   "title": "В России обрушились продажи одной отечественной машины",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/22/v-rossii-obrushilis-prodazhi-odnoy-otechestvennoy-mashiny/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d50276499",
+   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155144"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
+    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
    ]
   },
   {
@@ -193,270 +296,31 @@
    ]
   },
   {
-   "draft_id": "d97027702",
-   "title": "Криптовалютный фонд экс-советника штаба Трампа привлек почти $56 млн",
-   "date": "2026-12-22",
+   "draft_id": "d83910503",
+   "title": "Нидерландский стартап Quantum Logic Артема Никитина привлек €1,1 млн Диптех-стартап Quantum Logic Артема Никитина в посевном раунде привлек €1,1 млн от фонда Constructor Capital Сержа Белла [основател",
+   "date": "2026-12-21",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/22/1422793-kriptovalyutnii-fond-eks-sovetnika"
+     "tg:rusven",
+     "https://t.me/rusven/7926"
     ]
    ],
-   "sum": "$56 млн",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Криптовалютный фонд экс-советника штаба Трампа",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Криптовалютный фонд экс-советника штаба Трампа",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d50276499",
-   "title": "Британская компания-гигант вышла из состава собственников успешного пермского завода",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155144"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку g15971164 (общие редкие слова: вышла, состав) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d71632177",
-   "title": "«Ламбумиз» по предварительным итогам нарастил продажи на 43% в IV квартале",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/22/1422831-lambumiz-narastil-prodazhi"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60946406",
-   "title": "«Перекресток»: в последние часы перед Новым годом россияне чаще всего покупают напитки",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28441717"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "напитки",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "напитки",
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d91955101",
-   "title": "CORE.XP: инвестиции в недвижимость РФ в 2027 году составят 800 млрд рублей",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28441685"
-    ]
-   ],
-   "sum": "800 млрд ₽",
+   "sum": "€1,1 млн",
    "type": "Инвестиция",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
+   "buyer_name": "Constructor Capital Сержа Белла [основател",
+   "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d87092793",
-   "title": "Больше 9 миллионов детей в США получили акции SpaceX",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/22/76849282/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-22",
-     "title": "Переговоры",
-     "note": "Раздачу ценных бумаг планируется продолжить",
-     "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/22/76849282/"
-     ]
-    }
-   ],
-   "buyer_name": "Больше 9 миллионов детей в США",
-   "asset": "SpaceX",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Больше 9 миллионов детей в США",
-    "asset": "SpaceX",
+    "buyer": "Constructor Capital Сержа Белла [основател",
+    "asset": "Нидерландский стартап Quantum Logic Артема Никитина",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d02967094",
-   "title": "Инвестиционная программа «Россетей» в 2026 году выросла почти на треть",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261222/programma-876233776.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d57474872",
-   "title": "«Ламбумиз» увеличил продажи упаковки Gable Top на 43%",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/22/lambumiz-uvelichil-prodazhi-upakovki-gable-top-na-43/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Производство тары",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что ««Ламбумиз» по предварительным итогам нарастил продажи на 43%» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d15229734",
-   "title": "В США резко раскритиковали требование Конгресса продать Киеву больше F-16",
-   "date": "2026-12-22",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/22/v-ssha-rezko-raskritikovali-trebovanie-kongressa-prodat-kievu-bolshe-f-16/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
    ]
   }
  ]
