@@ -396,6 +396,58 @@
    ],
    "title": "ГК ВСК купила у John Crane 50% пермского завода «ДКИ Компрессорное оборудование»",
    "type": "M&A"
+  },
+  {
+   "asset": "первые пять авто Senat для нужд безопасности",
+   "buyer_name": "Власти Петербурга",
+   "date": "2026-12-23",
+   "eco": {
+    "context": "—",
+    "fin": "—",
+    "finadv": "—",
+    "rationale": "—",
+    "share": "—",
+    "sum": "—",
+    "target_fin": "—",
+    "val": "—"
+   },
+   "from_ingest": true,
+   "id": "gbaec0fb4",
+   "ind": "Недвижимость",
+   "law": {
+    "adv": [],
+    "appr": "—",
+    "struct": "—",
+    "terms": "—"
+   },
+   "party_evidence": {
+    "buyer": [
+     {
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/23/vlasti-peterburga-kupjat-pervie",
+      "value": "Власти Петербурга"
+     }
+    ],
+    "target": [
+     {
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.dp.ru/a/2026/12/23/vlasti-peterburga-kupjat-pervie",
+      "value": "первые пять авто Senat для нужд безопасности"
+     }
+    ]
+   },
+   "pending_since": "2026-12-23T15:54:01+00:00",
+   "src": [
+    [
+     "Деловой Петербург",
+     "https://www.dp.ru/a/2026/12/23/vlasti-peterburga-kupjat-pervie"
+    ]
+   ],
+   "status": "Обсуждается",
+   "title": "Власти Петербурга купят первые пять авто Senat для нужд безопасности",
+   "type": "M&A"
   }
  ]
 }
