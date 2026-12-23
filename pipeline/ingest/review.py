@@ -104,6 +104,9 @@ STATUS_WORDS = {
     # разговорное подтверждение не обязано совпадать с формой из словаря.
     'Закрыта': ('закрыл', 'закрыт', 'заверш', 'купил', 'приобрел', 'приобрел',
                 'продал', 'выкупил', 'привлек', 'привлек', 'стал владельцем',
+                # «стал единственным владельцем» — та же формула со словом между
+                # (23 декабря 2026, «Горьковская пивоварня», gdd0de3e8).
+                'стал единственным владельцем',
                 'перешл', 'перешел',
                 # Отчеты иностранных продавцов (26 ноября 2026, Oerlikon): «have been
                 # sold», «completed the sale», «closed the transaction».
@@ -547,6 +550,29 @@ from prose_gate import (PROSE_WRITTEN, PROSE_MAX_RUN, QUOTE_SEP,  # noqa: E402,F
                         plain_words, prose_problems)
 
 
+def inserted_text(old, new):
+    """Что правка добавила к прежнему тексту поля, если она только дописывает
+    (в конец, в начало или между абзацами), — иначе весь новый текст.
+    Границы расширяются до пробела: вставка одной цифры внутрь числа
+    («200» → «2100») проверяется как новое число целиком."""
+    if not isinstance(old, str) or old.strip() in ('', '—') or len(new) <= len(old):
+        return new
+    p = 0
+    while p < len(old) and old[p] == new[p]:
+        p += 1
+    s = 0
+    while s < len(old) - p and old[len(old) - 1 - s] == new[len(new) - 1 - s]:
+        s += 1
+    if p + s != len(old):
+        return new
+    start, end = p, len(new) - s
+    while start > 0 and not new[start - 1].isspace():
+        start -= 1
+    while end < len(new) and not new[end].isspace():
+        end += 1
+    return new[start:end].strip()
+
+
 def check(fix, card, texts, companies, inds, urls=frozenset()):
     """Список причин, по которым правку принимать НЕЛЬЗЯ."""
     bad = []
@@ -635,7 +661,10 @@ def check(fix, card, texts, companies, inds, urls=frozenset()):
         if problem:
             bad.append(problem)
     elif field in PROSE_WRITTEN and isinstance(new, str) and new.strip() not in ('', '—'):
-        bad.extend(prose_problems(new, quote))
+        # Дописка к принятому тексту проверяется по дописанному куску: числа
+        # прежнего текста подтверждены прежними правками и в цитату новой не
+        # попадают (17–22 декабря 2026 так не записались шесть находок, G70).
+        bad.extend(prose_problems(inserted_text(fix['old'], new), quote))
     elif field == 'title':
         bad.extend(title_problems(str(new or ''), quote, card))
     elif new is not None:

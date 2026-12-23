@@ -7263,8 +7263,10 @@ def test_fix_batches_live_in_separate_files():
     assert "FIXES = load_fixes()" in src, "review.py снова держит таблицу в себе"
     # 62 000 с 14 октября 2026 (ветка текстовых полей, +700 к 59 985); 63 000
     # с 12 ноября 2026 — кэш сплющенных текстов и правило заголовка вехи
-    # (обе правки кода, не таблицы правок) подняли файл до 62 440.
-    assert len(src) < 63000, (
+    # (обе правки кода, не таблицы правок) подняли файл до 62 440. 64 000 с
+    # 23 декабря 2026 — inserted_text (дописка к прозе проверяется по вставке),
+    # тоже код, не таблица: файл 63 849.
+    assert len(src) < 64000, (
         f"review.py разбух до {len(src)} знаков — правки снова пишут в него, "
         "а не в отдельный файл партии")
 
@@ -14167,3 +14169,18 @@ def test_pdf_source_is_stored_as_text_not_as_bytes(tmp_path, monkeypatch):
     (tmp_path / "2026-12-17-articles.jsonl").write_text(json.dumps(
         {"url": "https://example.ru/release.pdf", "summary": "%PDF-1.4 %\u00e2\u00e3 1 0 obj" * 20}) + "\n", encoding="utf-8")
     assert "https://example.ru/release.pdf" not in articles.already_fetched()
+
+
+def test_appending_to_prose_checks_only_the_appended_numbers():
+    """G70, 17–22 декабря 2026: дописка абзаца к «Контексту», где уже стоят
+    числа, отклонялась — числа ПРЕЖНЕГО текста не лежат в цитате новой правки.
+    Дописка проверяется по дописанному; подмена цифры внутри числа — нет."""
+    import review
+    old = 'Сделку оценили в 200 млн руб. в 2025 году.'
+    quote = 'Выкуп прошел в два раунда — на 48,5 млрд и 17,5 млрд рублей.'
+    card = {'id': 'g1', 'eco': {'context': old}}
+    fix = {'id': 'g1', 'field': 'eco.context', 'old': old, 'quote': quote,
+           'new': old + '\n\nВыкуп прошел в два раунда: на 48,5 и 17,5 млрд ₽.'}
+    assert not [b for b in review.check(fix, card, {}, {}, set()) if 'числа' in b]
+    sneaky = dict(fix, new=old.replace('200', '2100'))
+    assert [b for b in review.check(sneaky, card, {}, {}, set()) if 'числа' in b]

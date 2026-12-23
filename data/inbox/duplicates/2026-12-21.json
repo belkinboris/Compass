@@ -126,6 +126,194 @@
     "needs_review": true
    },
    "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-21_viktor_hristenko_i_boris::g48834aa0",
+   "candidate_id": "g48834aa0",
+   "reason": "общие слова заголовка: 6",
+   "draft": {
+    "draft_id": "d83945034",
+    "title": "Виктор Христенко и Борис Курбатов инвестировали в российский аналог Lovable — Lork.dev",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-21_viktor_hristenko_i_boris"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "Виктор Христенко и Борис Курбатов",
+    "asset": "российский аналог Lovable — Lork.dev",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Виктор Христенко и Борис Курбатов",
+     "asset": "российский аналог Lovable — Lork.dev",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.sostav.ru/publication/bumerang-kapital-priobr-l-set-kofeen-kofeport-89668.html::g56989e44",
+   "candidate_id": "g56989e44",
+   "reason": "по всей базе: та же сторона и редкое слово: кофеен",
+   "draft": {
+    "draft_id": "d14324023",
+    "title": "«Бумеранг капитал» приобрел сеть кофеен «Кофепорт»",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/bumerang-kapital-priobr-l-set-kofeen-kofeport-89668.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "В нее входят более 100 заведений",
+      "source": [
+       "web:sostav.ru",
+       "https://www.sostav.ru/publication/bumerang-kapital-priobr-l-set-kofeen-kofeport-89668.html"
+      ]
+     }
+    ],
+    "buyer_name": "«Бумеранг капитал»",
+    "asset": "сеть кофеен «Кофепорт»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Бумеранг капитал»",
+     "asset": "сеть кофеен «Кофепорт»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml::g32e0ac8f",
+   "candidate_id": "g32e0ac8f",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d42578402",
+    "title": "«Алроса» продала бриллиант редкой огранки",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+     ]
+    ],
+    "sum": "18 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "\"Алроса\" продала розовый бриллиант редкой огранки \"щит\" более чем за 18 млн рублей. Об этом сообщается на сайте ...",
+      "source": [
+       "web:gazeta.ru",
+       "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "бриллиант редкой огранки",
+    "seller": "«Алроса»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "бриллиант редкой огранки",
+     "seller": "«Алроса»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d42578402",
+    "title": "«Алроса» продала бриллиант редкой огранки",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:gazeta.ru",
+      "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+     ]
+    ],
+    "sum": "18 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-21",
+      "title": "Сделка завершена",
+      "note": "\"Алроса\" продала розовый бриллиант редкой огранки \"щит\" более чем за 18 млн рублей. Об этом сообщается на сайте компании. Драгоценный камень весом 1,58 карата получил редкий оттенок Fancy Purplish Pink и вошел в ...",
+      "source": [
+       "web:gazeta.ru",
+       "https://www.gazeta.ru/business/news/2026/12/21/30015451.shtml"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "бриллиант редкой огранки",
+    "seller": "«Алроса»",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "бриллиант редкой огранки",
+     "seller": "«Алроса»"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28440011::ged52243b",
+   "candidate_id": "ged52243b",
+   "reason": "общие слова заголовка: 7",
+   "draft": {
+    "draft_id": "d55969960",
+    "title": "РЖД вложили 93,5 млрд рублей в электрификацию пути между Транссибом и БАМом",
+    "date": "2026-12-21",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28440011"
+     ]
+    ],
+    "sum": "93,5 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "РЖД",
+    "asset": "электрификация пути между Транссибом и БАМом",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "РЖД",
+     "asset": "электрификация пути между Транссибом и БАМом",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-21"
   }
  ]
 }

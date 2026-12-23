@@ -1,0 +1,78 @@
+{
+ "made": "2026-12-22",
+ "items": [
+  {
+   "key": "https://www.vedomosti.ru/finance/news/2026/12/22/1422812-sitibank-prodast::g42d68b56",
+   "candidate_id": "g42d68b56",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d91808839",
+    "title": "Ситибанк продаст замороженные акции четырех российских компаний",
+    "date": "2026-12-22",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/finance/news/2026/12/22/1422812-sitibank-prodast"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "замороженные акции четырех российских компаний",
+    "seller": "Ситибанк",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "замороженные акции четырех российских компаний",
+     "seller": "Ситибанк"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-22"
+  },
+  {
+   "key": "https://mergers.ru/news/Bumerang-kapital-kupil-set-kofeen-Kofeport-87923::gd8efc91a",
+   "candidate_id": "gd8efc91a",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d35254366",
+    "title": "«Бумеранг капитал» купил сеть кофеен «Кофепорт»",
+    "date": "2026-12-22",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Bumerang-kapital-kupil-set-kofeen-Kofeport-87923"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-22",
+      "title": "Сделка завершена",
+      "note": "Условия сделки не раскрываются. «Кофепорт» — российская сеть кофеен, основанная в 2010 г. Львом Копыловым и Владимиром Мильрудом. Заведения расположены преимущественно в бизнес-центрах Москвы и Московской области. Помимо кофе и напитков, в меню есть завтраки…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Bumerang-kapital-kupil-set-kofeen-Kofeport-87923"
+      ]
+     }
+    ],
+    "buyer_name": "«Бумеранг капитал»",
+    "asset": "сеть кофеен «Кофепорт»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Бумеранг капитал»",
+     "asset": "сеть кофеен «Кофепорт»",
+     "seller": null
+    },
+    "ind": "Пищепром и напитки",
+    "needs_review": true
+   },
+   "queued": "2026-12-22"
+  }
+ ]
+}
