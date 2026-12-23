@@ -126,63 +126,6 @@
    ]
   },
   {
-   "draft_id": "d52413433",
-   "title": "Oracle может сократить более 41 тысячи сотрудников на фоне инвестиций в ИИ",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/oracle-mozhet-sokratit-bolee-41-tysyachi-sotrudnikov-na-fone-masshtabnykh-investitsij-v-ii-89739.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d28739108",
-   "title": "В Крыму назвали сумму от продажи активов украинских олигархов",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261223/krym-2140567946.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d78436790",
    "title": "В Крыму назвали самые крупные национализированные активы",
    "date": "2026-12-23",
@@ -211,17 +154,17 @@
    ]
   },
   {
-   "draft_id": "d05673767",
-   "title": "В российском городе выставили на продажу Volkswagen с маленьким пробегом",
+   "draft_id": "d99102727",
+   "title": "Собянин: объем инвестиций в экономику Москвы превысит 9,5 трлн рублей за год",
    "date": "2026-12-23",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/23/v-rossiyskom-gorode-vystavili-na-prodazhu-volkswagen-s-malenkim-probegom/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9206782"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -239,16 +182,74 @@
    ]
   },
   {
-   "draft_id": "d78209481",
-   "title": "Исследование: C января по  сентябрь 2026 года объем венчурных инвестиций в российские робототехнические компании упал почти на 40% « Акселератор ФРИИ» и Московский венчурный фонд провели совместное ис",
+   "draft_id": "d79017746",
+   "title": "Москва привлекла более 9,5 трлн рублей инвестиций",
    "date": "2026-12-23",
    "src": [
     [
-     "tg:rusven",
-     "https://t.me/rusven/7932"
+     "web:interfax.ru",
+     "https://www.interfax.ru/moscow/1138399"
     ]
    ],
-   "sum": "1,45 млрд ₽",
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Москва",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Москва",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "похоже на уже описанную сделку c76599765 (тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d72950859",
+   "title": "Продажи московских новостроек показали худший результат за десятилетие",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/23/prodazhi-moskovskih-novostroek"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d95166407",
+   "title": "Собянин рассказал об объеме инвестиций в московскую экономику",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261223/moskva-2140597263.html"
+    ]
+   ],
+   "sum": null,
    "type": "Инвестиция",
    "status": null,
    "events": [],
@@ -263,7 +264,35 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d63002551",
+   "title": "В Крыму назвали самые крупные национализированные активы украинцев",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/23/30030397.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
