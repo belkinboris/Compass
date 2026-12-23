@@ -2,6 +2,383 @@
  "made": "2026-12-23",
  "drafts": [
   {
+   "draft_id": "d92477946",
+   "title": "Инвестиции в площадки под девелопмент в РФ могут увеличиться на 22% в 2027 году",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9206362"
+    ]
+   ],
+   "sum": "275 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87161284",
+   "title": "Дистрибутор бытовой техники Giper.fm получил контроль над брендом Moroshka",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9206361"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": "Дистрибутор бытовой техники Giper.fm",
+   "asset": "над брендом Moroshka",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Дистрибутор бытовой техники Giper.fm",
+    "asset": "над брендом Moroshka",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d99297371",
+   "title": "Китайские компании хотят купить более 2 млн ИИ-чипов Intel",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/22/1423107-kitaiskie-kompanii"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d45101617",
+   "title": "Венчурные инвестиции в российскую робототехнику сократились",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/technology/articles/2026/12/23/1423089-venchurnie-investitsii-v-robototehniku"
+    ]
+   ],
+   "sum": "1,45 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d95267086",
+   "title": "Даже с видом на жительство. Литва ужесточит правила покупки недвижимости для россиян и белорусов",
+   "date": "2026-12-22",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/23/76851254/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21481827",
+   "title": "Россельхознадзор предупредил о рисках покупки икры в соцсетях",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261223/rosselhoznadzor-876276092.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d86952060",
+   "title": "Эксперты: продажи новостроек Москвы в 2026 году рухнули, вторичка держалась",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:realty.ria.ru",
+     "https://realty.ria.ru/20261223/moskva-2139967241.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03710007",
+   "title": "В Россельхознадзоре предупредили об опасности покупки икры в соцсетях",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261223/ikra-2140527996.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d37591908",
+   "title": "Россияне намного чаще покупают новогодние елки",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/22/30022705.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "новогодние елки",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "новогодние елки",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d21552561",
+   "title": "На Украине решили продать инвесторам из США торговые центры и колонию",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/23/na-ukraine-reshili-prodat-investoram-iz-ssha-torgovye-tsentry-i-koloniyu/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d98175619",
+   "title": "В Россельхознадзоре рассказали о последствиях покупки икры в соцсетях",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/23/v-rosselhoznadzore-rasskazali-o-posledstviyah-pokupki-ikry-v-sotssetyah/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d63834680",
+   "title": "В Перми продают огромный VIP-коттедж со спортзалом и зимним садом. Фото",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155360"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d24377400",
+   "title": "МЧС изучит возможность покупки российских самолетов МС-21",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/rossiya/20261223090824/mchs-izuchit-vozmozhnost-pokupki-rossiyskih-samoletov-ms-21"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-23",
+     "title": "Переговоры",
+     "note": "МЧС России рассматривает возможность приобретения самолетов МС-21. Об этом сообщил глава ведомства Александр Куренков. «Мы рассматриваем возможность оснащения нашей авиации и новыми отечественными самолетами типа МС-21», — заявил он ТАСС. Сейчас авиация МЧС…",
+     "source": [
+      "web:eanews.ru",
+      "https://eanews.ru/rossiya/20261223090824/mchs-izuchit-vozmozhnost-pokupki-rossiyskih-samoletov-ms-21"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
    "draft_id": "d23494756",
    "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
    "date": "2026-12-03",
@@ -67,62 +444,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d87161284",
-   "title": "Дистрибутор бытовой техники Giper.fm получил контроль над брендом Moroshka",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9206361"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": "Дистрибутор бытовой техники Giper.fm",
-   "asset": "над брендом Moroshka",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Дистрибутор бытовой техники Giper.fm",
-    "asset": "над брендом Moroshka",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d21552561",
-   "title": "На Украине решили продать инвесторам из США торговые центры и колонию",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/23/na-ukraine-reshili-prodat-investoram-iz-ssha-torgovye-tsentry-i-koloniyu/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {

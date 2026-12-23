@@ -554,6 +554,27 @@ REGISTRY += [
      "date": '2026-12-22'},
 ]
 
+# Приемка карточки gdd0de3e8 — 2026-12-23 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gb39794ad', "decision": "confirmed", "inn": '7802955142',
+     "reason": 'Приемка карточки gdd0de3e8 (2026-12-23): юрлицо ООО «ЦРП» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-23'},
+]
+
+# Приемка карточки gcc325315 — 2026-12-23 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g9c1849c1', "decision": "confirmed", "inn": '7725769396',
+     "reason": 'Приемка карточки gcc325315 (2026-12-23): юрлицо ООО «Люсиновская 57» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-23'},
+]
+
+# Приемка карточки gcc325315 — 2026-12-23 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g7d21cff8', "decision": "confirmed", "inn": '9704275431',
+     "reason": 'Приемка карточки gcc325315 (2026-12-23): юрлицо ООО «СЗ Селенга» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-23'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
