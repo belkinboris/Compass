@@ -2,6 +2,74 @@
  "made": "2026-12-23",
  "drafts": [
   {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
    "draft_id": "d87161284",
    "title": "Дистрибутор бытовой техники Giper.fm получил контроль над брендом Moroshka",
    "date": "2026-12-23",
@@ -30,16 +98,16 @@
    ]
   },
   {
-   "draft_id": "d95182141",
-   "title": "Собянин: инвестиции в экономику Москвы за год превысили 9,5 трлн рублей",
+   "draft_id": "d73340405",
+   "title": "NF Group: инвестиции в площадки под девелопмент в РФ могут вырасти на 22%",
    "date": "2026-12-23",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/economics/news/2026/12/23/1423250-sobyanin-otsenil-investitsii"
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28446577"
     ]
    ],
-   "sum": null,
+   "sum": "275 млрд ₽",
    "type": "Инвестиция",
    "status": null,
    "events": [],
@@ -58,16 +126,16 @@
    ]
   },
   {
-   "draft_id": "d96258759",
-   "title": "Проект по росту вычислительных мощностей с инвестициями свыше 100 млрд рублей реализуют в Тверской области",
+   "draft_id": "d60626401",
+   "title": "Трамп выступил против продажи Китаю чипов Blackwell от Nvidia",
    "date": "2026-12-23",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120512-sber-postroit-v-tverskoy-oblasti-tsod-s-investitsiyami-svyshe-100-mlrd-rubley/"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28446507"
     ]
    ],
-   "sum": "100 млрд ₽",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -79,7 +147,63 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Агро",
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71741395",
+   "title": "МСП привлек за 11 месяцев более 230 млрд рублей с «зонтичными» поручительствами",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28446423"
+    ]
+   ],
+   "sum": "230 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "МСП",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "МСП",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d38134437",
+   "title": "Исследование: венчурные инвестиции в российскую робототехнику выросли, но сделок стало меньше",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/issledovanie-venchurnye-investitsii-v-rossijskuyu-robototehniku-vyrosli-no-sdelok-stalo-menshe/"
+    ]
+   ],
+   "sum": "3,37 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
