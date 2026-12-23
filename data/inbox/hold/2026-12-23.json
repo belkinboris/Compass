@@ -2,74 +2,6 @@
  "made": "2026-12-23",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d87161284",
    "title": "Дистрибутор бытовой техники Giper.fm получил контроль над брендом Moroshka",
    "date": "2026-12-23",
@@ -98,13 +30,13 @@
    ]
   },
   {
-   "draft_id": "d97629352",
-   "title": "Кремль назвал «чувствительным» вопрос продажи российской дочки Raiffeisen",
+   "draft_id": "d49574877",
+   "title": "Китайская Booster Robotics начала продавать «домашнего» человекоподобного робота",
    "date": "2026-12-23",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/23/12/2026/6b2bb87be16faaba9da4d762"
+     "web:1prime.ru",
+     "https://1prime.ru/20261223/roboty-876300102.html"
     ]
    ],
    "sum": null,
@@ -126,27 +58,27 @@
    ]
   },
   {
-   "draft_id": "d03030430",
-   "title": "«Гельтек-медика» сохранила планы на IPO вопреки ситуации на рынке",
+   "draft_id": "d96779178",
+   "title": "Jetour представил в России премиальный внедорожник G700 — продажи стартуют в начале 2027 года",
    "date": "2026-12-23",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/23/geltek-medika-sohranila-plany-na-ipo-vopreki-situaczii-na-rynke/"
+     "web:rb.ru",
+     "https://rb.ru/news/jetour-predstavil-v-rossii-premialnyj-vnedorozhnik-g700-prodazhi-startuyut-v-nachale-2027-goda/"
     ]
    ],
    "sum": null,
-   "type": "IPO",
+   "type": "M&A",
    "status": "Обсуждается",
    "events": [
     {
      "kind": "negotiations",
      "date": "2026-12-23",
      "title": "Переговоры",
-     "note": "Медико-косметическая компания «Гельтек-медика» (Geltek) сохраняет намерение провести первичное размещение акций. Как рассказала «Интерфаксу» финансовый директор Марьяна Коваленко, подготовка к выходу на биржу продолжается. «Текущая конъюнктура рынка, а также…",
+     "note": "Китайский бренд Jetour анонсировал автомобиль G700 для российского рынка. Компания позиционирует модель как премиальный гибридный внедорожник. Старт продаж запланирован на I квартал 2027 года.",
      "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/23/geltek-medika-sohranila-plany-na-ipo-vopreki-situaczii-na-rynke/"
+      "web:rb.ru",
+      "https://rb.ru/news/jetour-predstavil-v-rossii-premialnyj-vnedorozhnik-g700-prodazhi-startuyut-v-nachale-2027-goda/"
      ]
     }
    ],
@@ -165,16 +97,44 @@
    ]
   },
   {
-   "draft_id": "d14862590",
-   "title": "В МИД России высказались о новом раунде переговоров по Украине",
+   "draft_id": "d09562085",
+   "title": "Роспотребнадзор разработал изменения в КоАП РФ за нарушения при продаже маркированных товаров",
    "date": "2026-12-23",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/23/v-mid-rossii-vyskazalis-o-novom-raunde-peregovorov-po-ukraine/"
+     "web:pharmvestnik.ru",
+     "https://pharmvestnik.ru/content/news/rospotrebnadzor-razrabotal-izmeneniya-v-koap-rf-za-narusheniya-pri-prodaje-markirovannyh-tovarov.html"
     ]
    ],
    "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d17477522",
+   "title": "Собянин оценил инвестиции в экономику Москвы в 9,5 трлн рублей",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/msk/2026/12/23/sobyanin-oczenil-investiczii-v-ekonomiku-moskvy-v-95-trln-rublej"
+    ]
+   ],
+   "sum": "$300 млрд",
    "type": "Инвестиция",
    "status": null,
    "events": [],
