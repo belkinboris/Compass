@@ -336242,6 +336242,10 @@
     [
      "Деловой Петербург",
      "https://www.dp.ru/a/2026/11/13/kollektorskoe-agentstvo-iz"
+    ],
+    [
+     "Деловой Петербург (05.08.2020)",
+     "https://www.dp.ru/a/2020/08/05/Kollektorov_pribavilos"
     ]
    ],
    "from_ingest": true,
@@ -336714,7 +336718,8 @@
      "by": "приток 1 декабря 2026, переприемка",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "followup_researched": "2026-12-23"
   },
   {
    "id": "gba506a58",
@@ -336920,7 +336925,8 @@
    "reread": "2026-12-14",
    "reread_hash": "0b41b9296e82.0ee728",
    "reread_note": "статьи: 3",
-   "weekly_researched": "2026-11-30"
+   "weekly_researched": "2026-11-30",
+   "followup_researched": "2026-12-23"
   },
   {
    "id": "g9b852635",
@@ -336941,6 +336947,10 @@
     [
      "Московская перспектива, «„Эталон“ выставил на продажу землю в Нагатинской пойме» (18.11.2026)",
      "https://mperspektiva.ru/topics/etalon-vystavil-na-prodazhu-zemlyu-v-nagatinskoy-poyme/"
+    ],
+    [
+     "Строительный бизнес, «Группа „Эталон“ распродает земельные участки в Нагатинской пойме» (25.11.2026)",
+     "https://ancb.ru/news/read/22725"
     ]
    ],
    "from_ingest": true,
@@ -337111,7 +337121,8 @@
    "deep_researched": "2026-11-26",
    "proofread": "2026-11-26",
    "date_basis": "announcement",
-   "weekly_researched": "2026-11-30"
+   "weekly_researched": "2026-11-30",
+   "followup_researched": "2026-12-23"
   },
   {
    "id": "g74f067d8",
@@ -337133,6 +337144,14 @@
     [
      "Atnow.ru",
      "https://atnow.ru/deals/ai-semantica-free"
+    ],
+    [
+     "Инк., «Разработчик GEO-платформы Semantica AI привлек финансирование ФРИИ» (26.11.2026)",
+     "https://incrussia.ru/pnews/razrabotchik-geo-platformy-semantica-ai-privlek-finansirovanie-frii/"
+    ],
+    [
+     "Sostav, блог компании: «Semantica AI первой на рынке GEO в России получила венчурные инвестиции» (20.11.2026)",
+     "https://www.sostav.ru/blogs/285283/121835"
     ]
    ],
    "from_ingest": true,
@@ -337308,6 +337327,10 @@
     [
      "Банк России, «О предоставлении лицензии ООО ИК «Управление частным капиталом»» (23.10.2026)",
      "https://cbr.ru/rbr/rbr_fr/doc?id=51738"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «ИК „8 элемент“»",
+     "https://projectcompass.ru/api/companies/g29eeaeb1/fns"
     ]
    ],
    "from_ingest": true,
@@ -337508,7 +337531,8 @@
    "extra": "Уже при новом владельце, в октябре 2026 года, Банк России выдал ООО ИК «Управление частным капиталом» новую лицензию на брокерскую деятельность. Она заменила прежнюю, по которой компания не могла пользоваться деньгами клиентов в своих интересах и торговать за их счет без другого брокера.",
    "deep_researched": "2026-11-26",
    "proofread": "2026-11-26",
-   "weekly_researched": "2026-11-30"
+   "weekly_researched": "2026-11-30",
+   "followup_researched": "2026-12-23"
   },
   {
    "id": "g7ad2f3e2",
@@ -337525,6 +337549,10 @@
     [
      "Telegram: rusven",
      "https://t.me/rusven/7863"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Чатикс»",
+     "https://projectcompass.ru/api/companies/g1bbc8348/fns"
     ]
    ],
    "from_ingest": true,
@@ -337695,6 +337723,10 @@
     [
      "РБК Недвижимость, «Москва выставила на торги купеческий особняк на Пятницкой за ₽263 млн» (18.09.2026)",
      "https://realty.rbc.ru/news/6aad0fe739f83eb70d0c9aec"
+    ],
+    [
+     "Москвич Mag, «Колбасный гигант „Велком“ купил усадьбу XVIII века на Пятницкой» (23.11.2026)",
+     "https://moskvichmag.ru/?p=537381"
     ]
    ],
    "from_ingest": true,
@@ -351974,6 +352006,10 @@
     [
      "ЕГРЮЛ (API-ФНС)",
      "https://api-fns.ru/api/egr?req=9727036285"
+    ],
+    [
+     "УкрАгроКонсалт (18.12.2026)",
+     "https://ukragroconsult.com/ru/news/v-rf-vozobnovili-zakupki-zerna-dlya-terminala-v-tamani-posle-pochti-pyatimesyachnogo-pereryva/"
     ]
    ],
    "from_ingest": true,
@@ -352392,7 +352428,8 @@
    "sum_basis": "estimate",
    "reread": "2026-12-18",
    "reread_hash": "177b1ded5a07.f3d129",
-   "reread_note": "статьи: 8"
+   "reread_note": "статьи: 8",
+   "weekly_researched": "2026-12-23"
   },
   {
    "accepted": "2026-12-18",

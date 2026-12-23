@@ -14167,3 +14167,18 @@ def test_pdf_source_is_stored_as_text_not_as_bytes(tmp_path, monkeypatch):
     (tmp_path / "2026-12-17-articles.jsonl").write_text(json.dumps(
         {"url": "https://example.ru/release.pdf", "summary": "%PDF-1.4 %\u00e2\u00e3 1 0 obj" * 20}) + "\n", encoding="utf-8")
     assert "https://example.ru/release.pdf" not in articles.already_fetched()
+
+
+def test_appending_to_prose_checks_only_the_appended_numbers():
+    """G70, 17–22 декабря 2026: дописка абзаца к «Контексту», где уже стоят
+    числа, отклонялась — числа ПРЕЖНЕГО текста не лежат в цитате новой правки.
+    Дописка проверяется по дописанному; подмена цифры внутри числа — нет."""
+    import review
+    old = 'Сделку оценили в 200 млн руб. в 2025 году.'
+    quote = 'Выкуп прошел в два раунда — на 48,5 млрд и 17,5 млрд рублей.'
+    card = {'id': 'g1', 'eco': {'context': old}}
+    fix = {'id': 'g1', 'field': 'eco.context', 'old': old, 'quote': quote,
+           'new': old + '\n\nВыкуп прошел в два раунда: на 48,5 и 17,5 млрд ₽.'}
+    assert not [b for b in review.check(fix, card, {}, {}, set()) if 'числа' in b]
+    sneaky = dict(fix, new=old.replace('200', '2100'))
+    assert [b for b in review.check(sneaky, card, {}, {}, set()) if 'числа' in b]
