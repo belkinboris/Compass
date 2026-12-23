@@ -2,6 +2,74 @@
  "made": "2026-12-23",
  "drafts": [
   {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
    "draft_id": "d87161284",
    "title": "Дистрибутор бытовой техники Giper.fm получил контроль над брендом Moroshka",
    "date": "2026-12-23",
@@ -27,6 +95,115 @@
    "needs_review": true,
    "hold_reasons": [
     "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d18927289",
+   "title": "Песков раскрыл новые подробности о продаже российской дочки Raiffeisen Bank",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155651"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-23",
+     "title": "Переговоры",
+     "note": "В России не станут публично обсуждать возможную продажу активов австрийского Raiffeisen Bank. Об этом заявил пресс-секретарь президента РФ Дмитрий Песков.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/news/1053155651"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d24773933",
+   "title": "Песков назвал чувствительной тему продажи активов Raiffeisen Bank",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9207100"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-23",
+     "title": "Переговоры",
+     "note": "Кремль не имеет права публично обсуждать сообщения о возможной продаже российских активов Raiffeisen Bank International, поскольку этот вопрос относится к категории очень чувствительных деловых тем. Так пресс-секретарь президента Дмитрий Песков во время…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9207100"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "та же новость, что «Песков раскрыл новые подробности о продаже российской дочки » — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d96727852",
+   "title": "В Крыму назвали «Виллу Елена» одним из крупнейших национализированных активов",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9207117"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -70,8 +247,38 @@
    ]
   },
   {
+   "draft_id": "d97629352",
+   "title": "Кремль назвал «чувствительным» вопрос продажи российской дочки Raiffeisen",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/23/12/2026/6b2bb87be16faaba9da4d762"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Песков раскрыл новые подробности о продаже российской дочки » — второе издание, в группу не шлем"
+   ]
+  },
+  {
    "draft_id": "d64516060",
-   "title": "Песков не комментирует о возможности приобретения российских активов Райффайзенбанка",
+   "title": "Песков не комментирует возможность приобретения российских активов Райффайзенбанка",
    "date": "2026-12-23",
    "src": [
     [
@@ -87,7 +294,7 @@
      "kind": "negotiations",
      "date": "2026-12-23",
      "title": "Переговоры",
-     "note": "В Кремле не комментируют информацию о возможности приобретения российских активов Райффайзенбанка покупателем из Казахстана, так как это очень чувствительная тема, заявил пресс-секретарь президента Дмитрий Песков.\"Эта тема относится к категории очень…",
+     "note": "В Кремле не комментируют информацию о возможности приобретения российских активов Райффайзенбанка покупателем из Казахстана, так как это очень чувствительная тема, заявил пресс-секретарь президента РФ Дмитрий Песков.\"Эта тема относится к категории очень…",
      "source": [
       "web:interfax.ru",
       "https://www.interfax.ru/russia/1138475"
@@ -103,34 +310,6 @@
     "seller": null
    },
    "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d79331602",
-   "title": "Рябков: пока нет пониманий по срокам нового раунда переговоров по Украине",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28447103"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
@@ -188,8 +367,10 @@
    },
    "ind": null,
    "needs_review": true,
+   "dup_in_batch": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Песков раскрыл новые подробности о продаже российской дочки » — второе издание, в группу не шлем"
    ]
   },
   {
@@ -246,47 +427,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d18927289",
-   "title": "Песков раскрыл новые подробности о продаже российской дочки Raiffeisen Bank",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155651"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-23",
-     "title": "Переговоры",
-     "note": "В России не станут публично обсуждать возможную продажу активов австрийского Raiffeisen Bank. Об этом заявил пресс-секретарь президента РФ Дмитрий Песков.",
-     "source": [
-      "web:ura.news",
-      "https://ura.news/news/1053155651"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «В Кремле ответили на вопрос о продаже активов Raiffeisen Ban» — второе издание, в группу не шлем"
    ]
   }
  ]
