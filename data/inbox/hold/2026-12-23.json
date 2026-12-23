@@ -193,42 +193,87 @@
    ]
   },
   {
-   "draft_id": "d40782352",
-   "title": "Впервые купил криптовалюты...",
+   "draft_id": "d69108708",
+   "title": "Путин предложил представителям бизнеса обсудить инвестиционный климат в РФ",
    "date": "2026-12-23",
    "src": [
     [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1391519.php"
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1138582"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-23",
-     "title": "Сделка завершена",
-     "note": "Сбер начал продавать криптовалюту… Прошел тестирование, открыл криптокошелек, Сбер написал, что купить можно будет позже, и вот сегодня появилась кнопка «купить»… Мин. сумма 500 руб… Теперь я криптовалютчик...",
-     "source": [
-      "web:smart-lab.ru",
-      "https://smart-lab.ru/blog/1391519.php"
-     ]
-    }
-   ],
-   "buyer_name": "Впервые",
-   "asset": "криптовалюты...",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Впервые",
-    "asset": "криптовалюты...",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d22235978",
+   "title": "Структуры семьи Бернара Арно предлагают выкупить акции Christian Dior",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261223/arno-876312139.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d30620941",
+   "title": "Пять серебряных монет с эмблемами футбольных клубов продают в Новосибирске — за них просят 110 тысяч рублей",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/entertainment/2026/12/23/76853854/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Развлечения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
