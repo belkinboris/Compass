@@ -98,34 +98,6 @@
    ]
   },
   {
-   "draft_id": "d49574877",
-   "title": "Китайская Booster Robotics начала продавать «домашнего» человекоподобного робота",
-   "date": "2026-12-23",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261223/roboty-876300102.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d96779178",
    "title": "Jetour представил в России премиальный внедорожник G700 — продажи стартуют в начале 2027 года",
    "date": "2026-12-23",
@@ -260,13 +232,80 @@
    ]
   },
   {
-   "draft_id": "d08866370",
-   "title": "Пенсионные баллы: сколько нужно для пенсии и можно ли их купить",
+   "draft_id": "d59051533",
+   "title": "«Романов» нарастил инвестиции в проект БАЗ до 38 млрд рублей",
    "date": "2026-12-23",
    "src": [
     [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/321841"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9207417"
+    ]
+   ],
+   "sum": "38 млрд ₽",
+   "type": "Инвестиция",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-23",
+     "title": "Переговоры",
+     "note": "Инвестиции в проект производства грузовиков БАЗ выросли с изначально планировавшихся 17 млрд до 38 млрд руб., из которых 23 млрд уже вложены, рассказал в интервью «Ъ» гендиректор АО «Романов» Дмитрий Гречухин. По его словам, в следующем году планируется…",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9207417"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d77487459",
+   "title": "Инвестиции в коммерческую недвижимость под аренду достигли 603 млрд рублей — это рекорд за 15 лет",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/investicii-v-kommercheskuyu-nedvizhimost-pod-arendu-dostigli-603-mlrd-rublej-eto-rekord-za-15-let/"
+    ]
+   ],
+   "sum": "603 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d32771015",
+   "title": "Запрет розничной продажи вейпов утвердили более чем в 75% регионов РФ | New Retail",
+   "date": "2026-12-23",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/zapret_roznichnoy_prodazhi_veypov_utverdili_bolee_chem_v_75_regionov_rf/"
     ]
    ],
    "sum": null,
@@ -284,8 +323,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
