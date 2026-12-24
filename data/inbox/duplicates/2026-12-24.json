@@ -42,6 +42,37 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-24_fond_imeni_viktora_eremeeva::g48834aa0",
+   "candidate_id": "g48834aa0",
+   "reason": "общие редкие слова: виктор, проект",
+   "draft": {
+    "draft_id": "d74098975",
+    "title": "Фонд имени Виктора Еремеева инвестировал сразу в два технологических проекта",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-24_fond_imeni_viktora_eremeeva"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "имени Виктора Еремеева",
+    "asset": "два технологических проекта",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "имени Виктора Еремеева",
+     "asset": "два технологических проекта",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }
