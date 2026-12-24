@@ -70,152 +70,16 @@
    ]
   },
   {
-   "draft_id": "d20825072",
-   "title": "В Крыму национализировали объекты компаний с Кипра и из ОАЭ",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28448905"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d25993179",
-   "title": "Дочке «Газпрома» удалось продать конную базу в Сургуте",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155724"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Нефть и газ",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d15832582",
-   "title": "ПСМ приобретает БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленные силовые машины» (ПСМ) приобрела 60% управляющей компании Балтийского электромехан",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "tg:atomic_capital_channel",
-     "https://t.me/atomic_capital_channel/595"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-24",
-     "title": "Сделка завершена",
-     "note": "ПСМ приобретает БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленные силовые машины» (ПСМ) приобрела 60% управляющей компании Балтийского электромеханического предприятия (БЭМП). В течение 2027 года покупатель…",
-     "source": [
-      "tg:atomic_capital_channel",
-      "https://t.me/atomic_capital_channel/595"
-     ]
-    }
-   ],
-   "buyer_name": "ПСМ",
-   "asset": "БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленн",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "ПСМ",
-    "asset": "БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленн",
-    "seller": null
-   },
-   "ind": "Управление активами",
-   "needs_review": true,
-   "hold_reasons": [
-    "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
-   ]
-  },
-  {
-   "draft_id": "d96116027",
-   "title": "Мебельная фабрика «Мария» договорилась об отсрочке платежей со Сбербанком в рамках сделки по передаче бизнеса новому инвестору",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
-    ]
-   ],
-   "sum": "2,5 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-24",
-     "title": "Переговоры",
-     "note": "Имя потенциального инвестора в «Марии» не раскрывают, но говорят о наличии четырех кандидатов. Предполагается, что партнер предоставит компании дополнительное финансирование на пополнение оборотных средств и развитие бизнеса. Предполагается, что сам бренд…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d92096796",
-   "title": "Хуснуллин сообщил о развитии альтернативного механизма покупки жилья в России",
+   "draft_id": "d20812205",
+   "title": "Imperial Brands согласилась на слияние с Altria и Japan Tobacco за $38,5 млрд",
    "date": "2026-12-24",
    "src": [
     [
      "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9207852"
+     "https://www.kommersant.ru/doc/9207860"
     ]
    ],
-   "sum": null,
+   "sum": "$38,5 млрд",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -227,32 +91,33 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Пищепром и напитки",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d24151869",
-   "title": "Малый и средний турбизнес привлек 27 млрд рублей с господдержкой в 2026 году",
+   "draft_id": "d81794668",
+   "title": "В экономику ДФО вложили почти 6 трлн рублей инвестиций в 2026 году",
    "date": "2026-12-24",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1138676"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28450233"
     ]
    ],
-   "sum": "27 млрд ₽",
-   "type": "M&A",
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "Малый и средний турбизнес",
+   "asset": "2026 году",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Малый и средний турбизнес",
+    "asset": "2026 году",
     "seller": null
    },
    "ind": null,
@@ -262,70 +127,13 @@
    ]
   },
   {
-   "draft_id": "d45920859",
-   "title": "Хуснуллин рассказал об альтернативном способе покупки жилья в 2027 году",
+   "draft_id": "d50744019",
+   "title": "Где в Москве выгоднее всего купить красную икру к Новому году",
    "date": "2026-12-24",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261224/husnullin-2140955108.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d63583355",
-   "title": "Семья миллиардера Бернара Арно хочет выкупить оставшиеся акции Christian Dior — по цене €426 за бумагу",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/semya-milliardera-bernara-arno-hochet-vykupit-ostavshiesya-akcii-christian-dior-po-cene-426-za-bumagu/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59307373",
-   "title": "Хуснуллин анонсировал запуск в России альтернативного механизма покупки жилья",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/24/30039427.shtml"
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/msk/2026/12/24/gde-v-moskve-vygodnee-vsego-kupit-krasnuyu-ikru-k-novomu-godu"
     ]
    ],
    "sum": null,

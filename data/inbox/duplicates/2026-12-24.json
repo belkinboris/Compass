@@ -73,6 +73,48 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://1prime.ru/20261224/gruppa-876328274.html::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: та же сторона и редкое слово: ммк",
+   "draft": {
+    "draft_id": "d58568877",
+    "title": "Группа ММК приобрела компанию «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261224/gruppa-876328274.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261224/gruppa-876328274.html"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "компания «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "компания «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }
