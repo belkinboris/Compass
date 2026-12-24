@@ -126,42 +126,13 @@
    ]
   },
   {
-   "draft_id": "d87203475",
-   "title": "Хуснуллин анонсировал запуск альтернативного механизма приобретения жилья",
+   "draft_id": "d09743229",
+   "title": "Решетников: передача рутинных дел ИИ поможет преодолеть экономические трудности",
    "date": "2026-12-24",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28449379"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d41121710",
-   "title": "Amazon снимает с продажи в Австралии детские игрушки с искусственным интеллектом",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261224/abc-876317606.html"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/economics/news/2026/12/24/1423528-ekonomicheskie-trudnosti"
     ]
    ],
    "sum": null,
@@ -179,23 +150,35 @@
    "ind": "Искусственный интеллект",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d43929750",
-   "title": "Россиянам назвали способ ускорить регистрацию при продаже жилья",
+   "draft_id": "d18604694",
+   "title": "США рассчитывают продать Европе СПГ на $45 млрд после отказа от газа из РФ",
    "date": "2026-12-24",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/24/rossiyanam-nazvali-sposob-uskorit-registratsiyu-pri-prodazhe-zhilya/"
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/business/articles/2026/12/24/1423526-ssha-prodat-spg"
     ]
    ],
-   "sum": null,
+   "sum": "$45 млрд",
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "США намерены поставить Европе сжиженный природный газ (СПГ) на $45 млрд в течение ближайших 13 лет на фоне вступления в силу нового запрета Евросоюза на импорт российского топлива. Об этом сообщает Financial Times со ссылкой на посла США в Бельгии Билла Уайта.",
+     "source": [
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/business/articles/2026/12/24/1423526-ssha-prodat-spg"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -204,20 +187,100 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Нефть и газ",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d07258308",
-   "title": "В Нижнем Новгороде купить банку икры можно более чем за 2,5 тысячи рублей",
+   "draft_id": "d74994148",
+   "title": "США планируют продать Европе СПГ на 45 миллиардов долларов в течение 13 лет",
    "date": "2026-12-24",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/24/v-nizhnem-novgorode-kupit-banku-ikry-mozhno-bolee-chem-za-25-tysyachi-rublej"
+     "web:ria.ru",
+     "https://ria.ru/20261224/ssha-2140911392.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:ria.ru",
+      "https://ria.ru/20261224/ssha-2140911392.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d15832582",
+   "title": "ПСМ приобретает БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленные силовые машины» (ПСМ) приобрела 60% управляющей компании Балтийского электромехан",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "tg:atomic_capital_channel",
+     "https://t.me/atomic_capital_channel/595"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-24",
+     "title": "Сделка завершена",
+     "note": "ПСМ приобретает БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленные силовые машины» (ПСМ) приобрела 60% управляющей компании Балтийского электромеханического предприятия (БЭМП). В течение 2027 года покупатель…",
+     "source": [
+      "tg:atomic_capital_channel",
+      "https://t.me/atomic_capital_channel/595"
+     ]
+    }
+   ],
+   "buyer_name": "ПСМ",
+   "asset": "БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленн",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "ПСМ",
+    "asset": "БЭМП: консолидация рынка энергетического оборудования продолжается Инжиниринговая группа «Промышленн",
+    "seller": null
+   },
+   "ind": "Управление активами",
+   "needs_review": true,
+   "hold_reasons": [
+    "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
+   ]
+  },
+  {
+   "draft_id": "d88753415",
+   "title": "Свердловский культуролог объяснила, почему снимают с продажи книгу про Чайковского",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/ekaterinburg/20261224123117/sverdlovskiy-kulturolog-ob-yasnila-pochemu-snimayut-s-prodazhi-knigu-pro-chaykovskogo"
     ]
    ],
    "sum": null,
