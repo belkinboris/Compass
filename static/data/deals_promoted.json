@@ -337788,6 +337788,14 @@
     [
      "New Retail",
      "https://new-retail.ru/novosti/retail/whoosh_otozval_svoe_khodataystvo_o_pogloshchenii_mts_yurent/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Юрентбайк.ру» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/g30d7fdce/fns"
+    ],
+    [
+     "Коммерсантъ (05.02.2026)",
+     "https://www.kommersant.ru/doc/8401325"
     ]
    ],
    "from_ingest": true,
@@ -337972,6 +337980,14 @@
     [
      "Абирег",
      "https://abireg.ru/newsitem/119482-logistika-lebedyanmoloko-pereshla-k-upravlyayushchemu-aktsioneru-kholdinga-igoryu-kremnevu/"
+    ],
+    [
+     "Абирег (30.11.2026)",
+     "https://abireg.ru/newsitem/119700-lipetskoe-lebedyanmoloko-razdelilo-biznes-popolam-mezhdu-kremnevymi/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Молочная столица»",
+     "https://projectcompass.ru/api/companies/g7adfb574/fns"
     ]
    ],
    "from_ingest": true,
@@ -356226,7 +356242,8 @@
    },
    "reread": "2026-12-24",
    "reread_hash": "49481fc989c6.5ae834",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "deep_researched": "2026-12-24"
   },
   {
    "accepted": "2026-12-22",

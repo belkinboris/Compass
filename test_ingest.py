@@ -14189,3 +14189,10 @@ def test_appending_to_prose_checks_only_the_appended_numbers():
     assert not [b for b in review.check(fix, card, {}, {}, set()) if 'числа' in b]
     sneaky = dict(fix, new=old.replace('200', '2100'))
     assert [b for b in review.check(sneaky, card, {}, {}, set()) if 'числа' in b]
+    # 24 декабря 2026: прежний текст кончается числом («1,47%.»), дописка
+    # через пробел — граница не уходит назад в старое число
+    tail_old = 'Миноритариям осталось 1,47%.'
+    tail = dict(fix, old=tail_old, new=tail_old + ' Выкуп прошел на 48,5 млрд ₽.')
+    assert review.inserted_text(tail['old'], tail['new']) == 'Выкуп прошел на 48,5 млрд ₽.'
+    assert not [b for b in review.check(tail, dict(card, eco={'context': tail_old}),
+                                        {}, {}, set()) if 'числа' in b]
