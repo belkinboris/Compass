@@ -603,6 +603,34 @@ REGISTRY += [
      "date": '2026-12-24'},
 ]
 
+# Приемка карточки g6f0439e1 — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gb9cb033e', "decision": "confirmed", "inn": '7718134701',
+     "reason": 'Приемка карточки g6f0439e1 (2026-12-24): юрлицо АО «Металлокомплект-М» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
+# Приемка карточки g6f0439e1 — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g5df638d4', "decision": "confirmed", "inn": '7414003633',
+     "reason": 'Приемка карточки g6f0439e1 (2026-12-24): юрлицо ПАО «ММК» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
+# Приемка карточки g1f306a4e — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g6ab0e812', "decision": "confirmed", "inn": '7816234648',
+     "reason": 'Приемка карточки g1f306a4e (2026-12-24): юрлицо ООО «Управляющая компания БЭМП» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
+# Приемка карточки g1f306a4e — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gae33d727', "decision": "confirmed", "inn": '7604223919',
+     "reason": 'Приемка карточки g1f306a4e (2026-12-24): юрлицо ООО «Завод ПСМ» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
