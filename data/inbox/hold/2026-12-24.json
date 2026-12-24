@@ -70,13 +70,13 @@
    ]
   },
   {
-   "draft_id": "d66468170",
-   "title": "В России с января 2027 года запустят жилищные вклады для покупки жилья",
+   "draft_id": "d83653755",
+   "title": "Джерси Овечкина вошло в тройку лидеров по продажам в НХЛ в 2026 году",
    "date": "2026-12-24",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120557-v-rossii-s-yanvarya-2027-goda-zapustyat-zhilishchnye-vklady-dlya-pokupki-zhilya/"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9208129"
     ]
    ],
    "sum": null,
@@ -98,13 +98,175 @@
    ]
   },
   {
-   "draft_id": "d62370450",
-   "title": "«Губка Боб» уйдет из России",
+   "draft_id": "d57319879",
+   "title": "В Германии депутату Фронмайеру не продали костюм из-за членства в АдГ",
    "date": "2026-12-24",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/24/gubka-bob-uydet-iz-rossii/"
+     "web:tass.ru",
+     "https://tass.ru/mezhdunarodnaya-panorama/28450897"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-24",
+     "title": "Сделка завершена",
+     "note": "Магазин и швейная мастерская прислали политику письмо, в котором говорится, что ценности партии \"Альтернатива для Германии\" несовместимы с ценностями их бизнеса, рассказал депутат",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/mezhdunarodnaya-panorama/28450897"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08882078",
+   "title": "Число сделок по покупке квартир в новостройках в России снизилось на 12%",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261224/chislo-876336013.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d37781082",
+   "title": "Российский МСП в туризме привлек 27 млрд руб при помощи господдержки",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261224/msp-2141017585.html"
+    ]
+   ],
+   "sum": "27 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Российский МСП в туризме",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Российский МСП в туризме",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d11094053",
+   "title": "Семья Арно планирует консолидировать акции Dior | New Retail",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/semya_arno_predlozhit_aktsioneram_christian_dior_vykupit_ikh_aktsii/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "Семья французского миллиардера Бернара Арно намерена выкупить у миноритарных акционеров принадлежащие им акции Christian Dior. За каждую бумагу предложат 426 евро.",
+     "source": [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/semya_arno_predlozhit_aktsioneram_christian_dior_vykupit_ikh_aktsii/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d13285621",
+   "title": "Турбизнес Татарстана привлек 859 миллионов заемного финансирования с господдержкой – регион занял 5-е место в РФ",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/718938"
+    ]
+   ],
+   "sum": "859 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Турбизнес Татарстана",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Турбизнес Татарстана",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d02699500",
+   "title": "В центре Челябинска продают суперквартиру за 50 млн. Фото",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155800"
     ]
    ],
    "sum": null,
