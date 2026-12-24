@@ -157,6 +157,90 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://1prime.ru/20261224/b4com-876330415.html::gc6a0a5de",
+   "candidate_id": "gc6a0a5de",
+   "reason": "общее название в кавычках и общие слова: 5",
+   "draft": {
+    "draft_id": "d52698105",
+    "title": "«ВИМ Инвестиций» купили 11,2% в производителе сетевого оборудования «Бифорком»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261224/b4com-876330415.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261224/b4com-876330415.html"
+      ]
+     }
+    ],
+    "buyer_name": "«ВИМ Инвестиций»",
+    "asset": "производитель сетевого оборудования «Бифорком»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«ВИМ Инвестиций»",
+     "asset": "производитель сетевого оборудования «Бифорком»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d85760899",
+    "title": "ММК приобрел металлотрейдера «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "ММК приобрел металлотрейдера «Металлокомплект-М»",
+      "source": [
+       "web:abireg.ru",
+       "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "металлотрейдер «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "металлотрейдер «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": "ГМК и добыча",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }
