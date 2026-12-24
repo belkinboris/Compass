@@ -2,48 +2,30 @@
  "made": "2026-12-24",
  "drafts": [
   {
-   "draft_id": "d69887370",
-   "title": "Структуры главы LVMH предложили выкупить акции Christian Dior",
-   "date": "2026-12-24",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9207623"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d57638319",
-   "title": "Инвестиции амурских компаний в виртуальные АТС выросли в 1,7 раза",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-24_investitsii_amurskih_kompanij"
-    ]
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -59,70 +41,42 @@
    ]
   },
   {
-   "draft_id": "d12003183",
-   "title": "«RWB Исследования» выяснил, где россияне предпочитают совершать все новогодние покупки",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d20825072",
+   "title": "В Крыму национализировали объекты компаний с Кипра и из ОАЭ",
    "date": "2026-12-24",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28449257"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gca369d72 (по всей базе: та же сторона и редкое слово: россия) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d45473589",
-   "title": "Суд отправил на пересмотр дело о продаже носков с надписью «Слово пацана»",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/sud-otpravil-na-peresmotr-delo-o-noskakh-s-nadpisyu-slovo-patsana-89779.html"
-    ]
-   ],
-   "sum": "3,8 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d62144098",
-   "title": "Не бит, не крашен: какие автомобили в Зауралье чаще продают без истории ДТП",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155813"
+     "https://tass.ru/nedvizhimost/28448905"
     ]
    ],
    "sum": null,
@@ -166,6 +120,119 @@
     "seller": null
    },
    "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d87203475",
+   "title": "Хуснуллин анонсировал запуск альтернативного механизма приобретения жилья",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28449379"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d41121710",
+   "title": "Amazon снимает с продажи в Австралии детские игрушки с искусственным интеллектом",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261224/abc-876317606.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43929750",
+   "title": "Россиянам назвали способ ускорить регистрацию при продаже жилья",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/24/rossiyanam-nazvali-sposob-uskorit-registratsiyu-pri-prodazhe-zhilya/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d07258308",
+   "title": "В Нижнем Новгороде купить банку икры можно более чем за 2,5 тысячи рублей",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/24/v-nizhnem-novgorode-kupit-banku-ikry-mozhno-bolee-chem-za-25-tysyachi-rublej"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
