@@ -2,30 +2,19 @@
  "made": "2026-12-24",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d96132281",
+   "title": "Суд в Нидерландах обязал Meta* остановить продажи «умных» очков в стране из-за возможности скрытой съёмки",
+   "date": "2026-12-24",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:vc.ru",
+     "https://vc.ru/tech/3351188-sud-v-niderlandah-zapretil-meta-prodazhi-umnyh-ochkov?from=rss"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "type": "M&A",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -41,42 +30,13 @@
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
+   "draft_id": "d47390863",
+   "title": "Кейс S7 Airlines и «Яндекс Рекламы»: как связать показы наружной рекламы с покупкой",
+   "date": "2026-12-24",
    "src": [
     [
      "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d58973139",
-   "title": "Путин предложил направить доходы от продажи госимущества на спасение памятников",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9208226"
+     "https://www.sostav.ru/publication/kejs-s7-airlines-i-yandeks-reklamy-89725.html"
     ]
    ],
    "sum": null,
@@ -94,87 +54,17 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d44655394",
-   "title": "Риелтор назвала удачное время для покупки жилья в 2027 году",
+   "draft_id": "d09363337",
+   "title": "Выкупили все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
    "date": "2026-12-24",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261224/zhile-2141040790.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d95322912",
-   "title": "Tesla продала первый Cybercab без руля и педалей частному клиенту — машина сама доехала с завода до дома покупателя",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:rb.ru",
-     "https://rb.ru/news/tesla-prodala-pervyj-cybercab-bez-rulya-i-pedalej-chastnomu-klientu-mashina-sama-doehala-s-zavoda-do-doma-pokupatelya/"
-    ]
-   ],
-   "sum": "$30 тыс",
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-24",
-     "title": "Сделка завершена",
-     "note": "Tesla продала первый Cybercab частному клиенту: беспилотный автомобиль без руля и педалей получил риелтор из Остина Мэтт Холм, сообщили в компании. Стоимость машины составила $30 тыс. Автомобиль без водителя проехал от завода до дома владельца, однако заехать…",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/tesla-prodala-pervyj-cybercab-bez-rulya-i-pedalej-chastnomu-klientu-mashina-sama-doehala-s-zavoda-do-doma-pokupatelya/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "первый Cybercab без руля и педалей частному клиенту — машина сама доехала с завода до дома покупател",
-   "seller": "Tesla",
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "первый Cybercab без руля и педалей частному клиенту — машина сама доехала с завода до дома покупател",
-    "seller": "Tesla"
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "предмет сделки обрезан на полуслове — это кусок фразы, а не название",
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
-   ]
-  },
-  {
-   "draft_id": "d14864419",
-   "title": "Депутат от АдГ заявил, что ему не продали костюм из-за членства в партии",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261224/fronmajer-2141060754.html"
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/24/76856219/"
     ]
    ],
    "sum": null,
@@ -187,90 +77,33 @@
      "title": "Сделка завершена",
      "note": "",
      "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261224/fronmajer-2141060754.html"
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/24/76856219/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d54759749",
-   "title": "Мединский прокомментировал снятие с продажи биографии Чайковского",
+   "draft_id": "d70578922",
+   "title": "Коза обгоняет лошадь: символ 2027 года продается в 2,5 раза лучше предшественника",
    "date": "2026-12-24",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261224/medinskij-2141045177.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d45057691",
-   "title": "Мурманчанам рассказали, где подешевле купить красную икру к Новому году",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/murmansk/2026/12/24/murmanchanam-rasskazali-gde-podeshevle-kupit-krasnuyu-ikru-k-novomu-godu"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d58642581",
-   "title": "Отдельные покупки уходят в прошлое: почему торговые комплексы объединяют товары и услуги",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/24/otdelnye-pokupki-uhodyat-v-proshloe-pochemu-torgovye-kompleksy-obedinyayut-tovary-i-uslugi"
+     "web:retailer.ru",
+     "https://retailer.ru/koza-obgonjaet-loshad-simvol-2027-goda-prodaetsja-v-2-5-raza-luchshe-predshestvennika/"
     ]
    ],
    "sum": null,
@@ -293,13 +126,13 @@
    ]
   },
   {
-   "draft_id": "d53955365",
-   "title": "Петербуржцам рассказали, как купить качественную красную икру к Новому году",
+   "draft_id": "d51079084",
+   "title": "В российском городе выставили на продажу лоурайдер на базе советской машины",
    "date": "2026-12-24",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/24/peterburzhczam-rasskazali-kak-kupit-kachestvennuyu-krasnuyu-ikru-k-novomu-godu"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/24/v-rossiyskom-gorode-vystavili-na-prodazhu-lourayder-na-baze-sovetskoy-mashiny/"
     ]
    ],
    "sum": null,
