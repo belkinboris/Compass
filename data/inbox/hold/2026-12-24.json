@@ -2,27 +2,27 @@
  "made": "2026-12-24",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d96116027",
+   "title": "Мебельная фабрика «Мария» договорилась об отсрочке платежей со Сбербанком в рамках сделки по передаче бизнеса новому инвестору",
+   "date": "2026-12-24",
    "src": [
     [
      "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
     ]
    ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
+   "sum": "2,5 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "Имя потенциального инвестора в «Марии» не раскрывают, но говорят о наличии четырех кандидатов. Предполагается, что партнер предоставит компании дополнительное финансирование на пополнение оборотных средств и развитие бизнеса. Предполагается, что сам бренд…",
      "source": [
       "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+      "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
      ]
     }
    ],
@@ -34,20 +34,59 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Банки",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
+   "draft_id": "d24512842",
+   "title": "«Некоторые уже приобрели собственное жильё»: блогеры заработали на шопсах в VK более 3 млрд ₽ в 2026 году",
+   "date": "2026-12-24",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
+     "web:rb.ru",
+     "https://rb.ru/news/nekotorye-uzhe-priobreli-sobstvennoe-zhilyo-blogery-zarabotali-na-shopsah-v-vk-bolee-3-mlrd-v-2026-godu/"
+    ]
+   ],
+   "sum": "3 млрд ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-24",
+     "title": "Сделка завершена",
+     "note": "Авторы ВКонтакте с начала 2026 года заработали более 3 млрд ₽ на шопсах — публикациях с рекомендациями товаров Ozon, сообщили Russian Business в пресс-службе социальной сети. В рамках программы монетизации авторы получают процент с каждой покупки по ссылке из…",
+     "source": [
+      "web:rb.ru",
+      "https://rb.ru/news/nekotorye-uzhe-priobreli-sobstvennoe-zhilyo-blogery-zarabotali-na-shopsah-v-vk-bolee-3-mlrd-v-2026-godu/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "собственное жильё»: блогеры заработали на шопсах в VK более 3 млрд ₽ в 2026 году",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "собственное жильё»: блогеры заработали на шопсах в VK более 3 млрд ₽ в 2026 году",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d70695572",
+   "title": "В Европе продажи одного вида машин установили рекорд",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/24/v-evrope-prodazhi-odnogo-vida-mashin-ustanovili-rekord/"
     ]
    ],
    "sum": null,
@@ -62,21 +101,21 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Транспорт и логистика",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d20825072",
-   "title": "В Крыму национализировали объекты компаний с Кипра и из ОАЭ",
+   "draft_id": "d91666916",
+   "title": "Курганца обманули при покупке 100 килограмм форели к Новому году",
    "date": "2026-12-24",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28448905"
+     "web:ura.news",
+     "https://ura.news/news/1053155891"
     ]
    ],
    "sum": null,
@@ -164,103 +203,6 @@
     "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
     "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "предмет сделки обрезан на полуслове — это кусок фразы, а не название"
-   ]
-  },
-  {
-   "draft_id": "d96116027",
-   "title": "Мебельная фабрика «Мария» договорилась об отсрочке платежей со Сбербанком в рамках сделки по передаче бизнеса новому инвестору",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
-    ]
-   ],
-   "sum": "2,5 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-24",
-     "title": "Переговоры",
-     "note": "Имя потенциального инвестора в «Марии» не раскрывают, но говорят о наличии четырех кандидатов. Предполагается, что партнер предоставит компании дополнительное финансирование на пополнение оборотных средств и развитие бизнеса. Предполагается, что сам бренд…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/Mebelnaya-fabrika-Mariya-dogovorilas-ob-otsrochke-platezhej-so-Sberbankom-v-ramkah-sdelki-po-peredache-biznesa-novomu-investoru-87925"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88271572",
-   "title": "Печатаю на 44 млн в год, но всё, на чём заработал, пришлось продать",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1391686.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d46555695",
-   "title": "Как продать квартиру с материнским капиталом: доли детям, разрешение опеки и налоги",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/320996"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
