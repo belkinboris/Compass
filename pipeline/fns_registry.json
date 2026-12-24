@@ -6317,10 +6317,11 @@
  },
  {
   "company_id": "g39cb6128",
-  "decision": "foreign",
-  "inn": null,
-  "reason": "RBI (Raiffeisen Bank International) — австрийский банковский концерн, обсуждавший (и отказавшийся от) выкуп доли в Strabag SE у структуры Дерипаски; нероссийское юрлицо.",
-  "date": "2026-08-28"
+  "decision": "bank",
+  "inn": "7744000302",
+  "cbr_regnum": 3292,
+  "reason": "Вычитка k1224a (2026-12-24): профиль — российский АО «Райффайзенбанк», а не австрийский RBI (прежняя запись «foreign» от 2026-08-28 описывала Raiffeisen Bank International). ИНН 7744000302, ОГРН 1027739326449 — API-ФНС (действующее, учредители при регистрации — Raiffeisen International Beteiligungs, Raiffeisen Zentralbank Osterreich), карточка Банка России (cbr.ru/finorg/foinfo/?ogrn=1027739326449, регистрационный номер 3292) и реквизиты на raiffeisen.ru; форма 806 по regnum 3292 — «Акционерное общество «Райффайзенбанк»».",
+  "date": "2026-12-24"
  },
  {
   "company_id": "g40580395",

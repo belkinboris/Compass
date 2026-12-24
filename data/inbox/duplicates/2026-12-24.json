@@ -1,0 +1,445 @@
+{
+ "made": "2026-12-24",
+ "items": [
+  {
+   "key": "https://www.e1.ru/text/gorod/2026/12/24/76847752/::g339cd2f8",
+   "candidate_id": "g339cd2f8",
+   "reason": "по всей базе: та же сторона и редкое слово: центры",
+   "draft": {
+    "draft_id": "d47034828",
+    "title": "Вы подарки всем купили? Как торговые центры в Екатеринбурге будут работать в Новый год",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:e1.ru",
+      "https://www.e1.ru/text/gorod/2026/12/24/76847752/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "Публикуем график на 31 декабря и 1 января",
+      "source": [
+       "web:e1.ru",
+       "https://www.e1.ru/text/gorod/2026/12/24/76847752/"
+      ]
+     }
+    ],
+    "buyer_name": "Вы подарки всем",
+    "asset": "? Как торговые центры в Екатеринбурге будут работать в Новый год",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Вы подарки всем",
+     "asset": "? Как торговые центры в Екатеринбурге будут работать в Новый год",
+     "seller": null
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.cnews.ru/news/line/2026-12-24_fond_imeni_viktora_eremeeva::g48834aa0",
+   "candidate_id": "g48834aa0",
+   "reason": "общие редкие слова: виктор, проект",
+   "draft": {
+    "draft_id": "d74098975",
+    "title": "Фонд имени Виктора Еремеева инвестировал сразу в два технологических проекта",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:cnews.ru",
+      "https://www.cnews.ru/news/line/2026-12-24_fond_imeni_viktora_eremeeva"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "имени Виктора Еремеева",
+    "asset": "два технологических проекта",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "имени Виктора Еремеева",
+     "asset": "два технологических проекта",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://1prime.ru/20261224/gruppa-876328274.html::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: та же сторона и редкое слово: ммк",
+   "draft": {
+    "draft_id": "d58568877",
+    "title": "Группа ММК приобрела компанию «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261224/gruppa-876328274.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261224/gruppa-876328274.html"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "компания «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "компания «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d77986949",
+    "title": "ММК приобрел металлоторговца АО «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "металлоторговец АО «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "металлоторговец АО «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": "ГМК и добыча",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://1prime.ru/20261224/b4com-876330415.html::gc6a0a5de",
+   "candidate_id": "gc6a0a5de",
+   "reason": "общее название в кавычках и общие слова: 5",
+   "draft": {
+    "draft_id": "d52698105",
+    "title": "«ВИМ Инвестиций» купили 11,2% в производителе сетевого оборудования «Бифорком»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261224/b4com-876330415.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261224/b4com-876330415.html"
+      ]
+     }
+    ],
+    "buyer_name": "«ВИМ Инвестиций»",
+    "asset": "производитель сетевого оборудования «Бифорком»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«ВИМ Инвестиций»",
+     "asset": "производитель сетевого оборудования «Бифорком»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d85760899",
+    "title": "ММК приобрел металлотрейдера «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:abireg.ru",
+      "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "ММК приобрел металлотрейдера «Металлокомплект-М»",
+      "source": [
+       "web:abireg.ru",
+       "https://abireg.ru/newsitem/120560-mmk-priobrel-metallotreydera-metallokomplekt-m/"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "металлотрейдер «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "металлотрейдер «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": "ГМК и добыча",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9208149::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d43589626",
+    "title": "ММК приобрел крупного участника рынка металлоторговли «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9208149"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "Магнитогорский металлургический комбинат (ММК) купил бизнес «Металлокомплект-М», входящего в десятку крупнейших российских металлотрейдеров. Об этом сообщила пресс-служба комбината.",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9208149"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "крупный участник рынка металлоторговли «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "крупный участник рынка металлоторговли «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": "ГМК и добыча",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d38068548",
+    "title": "«Глоракс» выкупил у акционеров 2,36% от всех ценных бумаг компании",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+      ]
+     }
+    ],
+    "buyer_name": "«Глоракс»",
+    "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Глоракс»",
+     "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://abn.agency/2026/12/24/fond-imeni-viktora-eremeeva-vlozhil-8-mln-rublej-v-marketplejs-odezhdy-i-finteh-servis-dlya-dolzhnikov/::g9f4b4aeb",
+   "candidate_id": "g9f4b4aeb",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d62497878",
+    "title": "Фонд имени Виктора Еремеева вложил 8 млн рублей в маркетплейс одежды и финтех-сервис для должников",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/24/fond-imeni-viktora-eremeeva-vlozhil-8-mln-rublej-v-marketplejs-odezhdy-i-finteh-servis-dlya-dolzhnikov/"
+     ]
+    ],
+    "sum": "8 млн ₽",
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "имени Виктора Еремеева",
+    "asset": "маркетплейс одежды и финтех-сервис для должников",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "имени Виктора Еремеева",
+     "asset": "маркетплейс одежды и финтех-сервис для должников",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil::ga900e320",
+   "candidate_id": "ga900e320",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d38068548",
+    "title": "«Глоракс» выкупил у акционеров 2,36% от всех ценных бумаг компании",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+      ]
+     }
+    ],
+    "buyer_name": "«Глоракс»",
+    "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Глоракс»",
+     "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935::gc6a0a5de",
+   "candidate_id": "gc6a0a5de",
+   "reason": "общее название в кавычках и общие слова: 6",
+   "draft": {
+    "draft_id": "d23591862",
+    "title": "Фонды «ВИМ Инвестиций» купили 11,2% в производителе сетевого оборудования «Бифорком»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "В управляющей компании назвали сделку крупнейшей с момента запуска направления Private Equity в 2019 году. Ее сумма не раскрывается. B4COM разрабатывает и производит сетевое и телекоммуникационное оборудование для центров обработки данных (ЦОДы), операторов…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935"
+      ]
+     }
+    ],
+    "buyer_name": "Фонды «ВИМ Инвестиций»",
+    "asset": "производитель сетевого оборудования «Бифорком»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Фонды «ВИМ Инвестиций»",
+     "asset": "производитель сетевого оборудования «Бифорком»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  }
+ ]
+}

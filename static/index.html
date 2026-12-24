@@ -8316,7 +8316,7 @@ function renderDeal(id, qs, previewCard){
           : d.buyer_name
             ? `<div class="dp-party"><span class="dp-role">${buyerRole(d)}</span><span class="dp-name">${d.buyer_name}</span></div>`
             : (d.buyer_is_target && targetName)
-              ? `<div class="dp-party"><span class="dp-role">${buyerRole(d)}</span><span class="dp-name">сама «${targetName}» (выкуп собственной доли)</span></div>`
+              ? `<div class="dp-party"><span class="dp-role">${buyerRole(d)}</span><span class="dp-name">${/^(ПАО|АО|НАО|ЗАО|ОАО)(\s|$)/.test((COMPANIES[d.target]||{}).legal_short||"") ? `«${targetName}» (выкуп собственных акций)` : `сама «${targetName}» (выкуп собственной доли)`}</span></div>`
               : `<div class="dp-party is-empty"><span class="dp-role">${buyerRole(d)}</span><span class="dp-name">Не раскрыт</span></div>`;
         // предмет сделки: карточка компании, иначе название, вытащенное из
         // заголовка (pipeline/fix_target_roles.py), иначе короткое eco.share

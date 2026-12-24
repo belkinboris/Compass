@@ -245,6 +245,134 @@
    "status": "Обсуждается",
    "title": "Татьяна Филева вышла из состава акционеров S7 Group",
    "type": "M&A"
+  },
+  {
+   "asset": "у несогласных с реорганизацией",
+   "buyer": "g545a6a28",
+   "date": "2026-12-24",
+   "eco": {
+    "context": "—",
+    "fin": "—",
+    "finadv": "—",
+    "rationale": "—",
+    "share": "—",
+    "sum": "—",
+    "target_fin": "—",
+    "val": "—"
+   },
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "closed",
+     "note": "ПАО «Глоракс» приобрело 6,6 млн собственных акций. Речь идет о бумагах, выкупленных у акционеров, не согласных с решением о реорганизации, сообщили «Интерфаксу» в компании.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9208309"
+     ],
+     "title": "Сделка завершена"
+    }
+   ],
+   "from_ingest": true,
+   "id": "ga900e320",
+   "ind": "Не определена",
+   "law": {
+    "adv": [],
+    "appr": "—",
+    "struct": "—",
+    "terms": "—"
+   },
+   "party_evidence": {
+    "buyer": [
+     {
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9208309",
+      "value": "«Глоракс»"
+     }
+    ],
+    "target": [
+     {
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://www.kommersant.ru/doc/9208309",
+      "value": "у несогласных с реорганизацией"
+     }
+    ]
+   },
+   "pending_since": "2026-12-24T14:54:40+00:00",
+   "src": [
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9208309"
+    ]
+   ],
+   "status": "Закрыта",
+   "title": "«Глоракс» выкупил 2,36% акций у несогласных с реорганизацией",
+   "type": "M&A"
+  },
+  {
+   "asset": "одного из крупных металлотрейдеров с продажами 1,1 млн тонн",
+   "buyer_name": "ММК",
+   "date": "2026-12-24",
+   "eco": {
+    "context": "—",
+    "fin": "—",
+    "finadv": "—",
+    "rationale": "—",
+    "share": "—",
+    "sum": "—",
+    "target_fin": "—",
+    "val": "—"
+   },
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "closed",
+     "note": "Магнитогорский металлургический комбинат объявил о приобретении бизнеса АО «Металлокомплект-М» (МКМ), заметного игрока российского рынка металлоторговли. По объему продаж, который в 2025 году составил 1,1 млн тонн, МКМ входит в десятку крупнейших…",
+     "source": [
+      "АБН",
+      "https://abn.agency/2026/12/24/mmk-kupil-odnogo-iz-krupnyh-metallotrejderov-s-prodazhami-11-mln-tonn/"
+     ],
+     "title": "Сделка завершена"
+    }
+   ],
+   "from_ingest": true,
+   "id": "ga54ae042",
+   "ind": "Не определена",
+   "law": {
+    "adv": [],
+    "appr": "—",
+    "struct": "—",
+    "terms": "—"
+   },
+   "party_evidence": {
+    "buyer": [
+     {
+      "field": "buyer_name",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/24/mmk-kupil-odnogo-iz-krupnyh-metallotrejderov-s-prodazhami-11-mln-tonn/",
+      "value": "ММК"
+     }
+    ],
+    "target": [
+     {
+      "field": "asset",
+      "method": "explicit_news_title",
+      "url": "https://abn.agency/2026/12/24/mmk-kupil-odnogo-iz-krupnyh-metallotrejderov-s-prodazhami-11-mln-tonn/",
+      "value": "одного из крупных металлотрейдеров с продажами 1,1 млн тонн"
+     }
+    ]
+   },
+   "pending_since": "2026-12-24T14:54:40+00:00",
+   "src": [
+    [
+     "АБН",
+     "https://abn.agency/2026/12/24/mmk-kupil-odnogo-iz-krupnyh-metallotrejderov-s-prodazhami-11-mln-tonn/"
+    ]
+   ],
+   "status": "Закрыта",
+   "title": "ММК купил одного из крупных металлотрейдеров с продажами 1,1 млн тонн",
+   "type": "M&A"
   }
  ]
 }
