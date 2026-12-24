@@ -70,42 +70,59 @@
    ]
   },
   {
-   "draft_id": "d41611809",
-   "title": "АвтоВАЗ отчитался о продажах внедорожника Lada Niva Sport: за год бренд реализовал 1000 автомобилей",
+   "draft_id": "d63372151",
+   "title": "Россельхознадзор выявил схему незаконной продажи крупного скота через «Авито»",
    "date": "2026-12-24",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/avtovaz-otchitalsya-o-prodazhah-vnedorozhnika-lada-niva-sport-za-god-brend-realizoval-1000-avtomobilej/"
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28451959"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-24",
-     "title": "Сделка завершена",
-     "note": "В 2026 году АвтоВАЗ продал 1000 автомобилей Lada Niva Sport, сообщила пресс-служба автопроизводителя. Внедорожник отличается от базовой модели повышенной мощностью двигателя и изменёнными настройками подвески.",
-     "source": [
-      "web:rb.ru",
-      "https://rb.ru/news/avtovaz-otchitalsya-o-prodazhah-vnedorozhnika-lada-niva-sport-za-god-brend-realizoval-1000-avtomobilej/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": "1000 автомобилей",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "1000 автомобилей",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43789520",
+   "title": "M&A Новости pinned « 10 тыс. подписчиков. Отметили сегодня чисткой базы от ботов, а не розыгрышем айфона — так честнее. Живых просмотров на пост 3 -3,5 тыс. как то так. »",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "tg:dealsma",
+     "https://t.me/dealsma/7762"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
