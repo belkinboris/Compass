@@ -283,6 +283,79 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d38068548",
+    "title": "«Глоракс» выкупил у акционеров 2,36% от всех ценных бумаг компании",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+      ]
+     }
+    ],
+    "buyer_name": "«Глоракс»",
+    "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Глоракс»",
+     "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://abn.agency/2026/12/24/fond-imeni-viktora-eremeeva-vlozhil-8-mln-rublej-v-marketplejs-odezhdy-i-finteh-servis-dlya-dolzhnikov/::g9f4b4aeb",
+   "candidate_id": "g9f4b4aeb",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d62497878",
+    "title": "Фонд имени Виктора Еремеева вложил 8 млн рублей в маркетплейс одежды и финтех-сервис для должников",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/24/fond-imeni-viktora-eremeeva-vlozhil-8-mln-rublej-v-marketplejs-odezhdy-i-finteh-servis-dlya-dolzhnikov/"
+     ]
+    ],
+    "sum": "8 млн ₽",
+    "type": "Инвестиция",
+    "status": null,
+    "events": [],
+    "buyer_name": "имени Виктора Еремеева",
+    "asset": "маркетплейс одежды и финтех-сервис для должников",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "имени Виктора Еремеева",
+     "asset": "маркетплейс одежды и финтех-сервис для должников",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }
