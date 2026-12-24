@@ -631,6 +631,27 @@ REGISTRY += [
      "date": '2026-12-24'},
 ]
 
+# Приемка карточки g9f4b4aeb — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'g0c23420b', "decision": "confirmed", "inn": '6670528453',
+     "reason": 'Приемка карточки g9f4b4aeb (2026-12-24): юрлицо ООО «Лутон Маркет» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
+# Приемка карточки g9f4b4aeb — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gc002fc36', "decision": "confirmed", "inn": '6162089518',
+     "reason": 'Приемка карточки g9f4b4aeb (2026-12-24): юрлицо ОПФРП имени В. Еремеева и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
+# Приемка карточки g9f4b4ae5 — 2026-12-24 (pipeline/ingest/accept_card.py).
+REGISTRY += [
+    {"company_id": 'gd95e9ae1', "decision": "confirmed", "inn": '1900013283',
+     "reason": 'Приемка карточки g9f4b4ae5 (2026-12-24): юрлицо ООО «ЦСКН1» и его ИНН названы читателем прямо в ответе (обоснование — в accepted_notes карточки, не автопоиск по ЕГРЮЛ).',
+     "date": '2026-12-24'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 
