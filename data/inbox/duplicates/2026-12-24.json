@@ -115,6 +115,48 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel::g6f0439e1",
+   "candidate_id": "g6f0439e1",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d77986949",
+    "title": "ММК приобрел металлоторговца АО «Металлокомплект-М»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/business/news/2026/12/24/1423616-mmk-priobrel"
+      ]
+     }
+    ],
+    "buyer_name": "ММК",
+    "asset": "металлоторговец АО «Металлокомплект-М»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ММК",
+     "asset": "металлоторговец АО «Металлокомплект-М»",
+     "seller": null
+    },
+    "ind": "ГМК и добыча",
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }
