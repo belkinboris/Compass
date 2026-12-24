@@ -1,0 +1,292 @@
+{
+ "made": "2026-12-24",
+ "drafts": [
+  {
+   "draft_id": "d20825072",
+   "title": "В Крыму национализировали объекты компаний с Кипра и из ОАЭ",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28448905"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d41726080",
+   "title": "Петербуржцы купили почти восемь тысяч электрокаров и гибридов с начала года",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/23/peterburzhci-kupili-pochti-vosem"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-24",
+     "title": "Сделка завершена",
+     "note": "Каждый 12–й электрифицированный автомобиль в России стали продавать в Петербурге.",
+     "source": [
+      "web:dp.ru",
+      "https://www.dp.ru/a/2026/12/23/peterburzhci-kupili-pochti-vosem"
+     ]
+    }
+   ],
+   "buyer_name": "Петербуржцы",
+   "asset": "почти восемь тысяч электрокаров и гибридов с начала года",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Петербуржцы",
+    "asset": "почти восемь тысяч электрокаров и гибридов с начала года",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d39428275",
+   "title": "Семья Арно намерена выкупить еще часть акций Christian Dior",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/semya-arno-namerena-vykupit-ostavshuyusya-dolyu-v-christian-dior-89771.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "Это позволит усилить прямой контроль над бизнесом",
+     "source": [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/semya-arno-namerena-vykupit-ostavshuyusya-dolyu-v-christian-dior-89771.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d34661001",
+   "title": "Amazon снимет с продажи в Австралии ИИ-игрушки",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261224/amazon-2140870952.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d89210732",
+   "title": "В Госдуме предупредили о мошенничестве с продажей елок",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261224/gosduma-2140864873.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d25693244",
+   "title": "Раскрыта опасность покупки умных устройств в подарок",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/24/bad-gift/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d25993179",
+   "title": "Дочке «Газпрома» удалось продать конную базу в Сургуте",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155724"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Нефть и газ",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19130084",
+   "title": "В РФ раскрыли новую схему мошенничества с продажей елок",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155754"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43098157",
+   "title": "Россиянам посоветовали не тянуть с покупкой авто в кредит",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/articles/1053155527"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-24",
+     "title": "Переговоры",
+     "note": "Тем, кто планирует купить новую или подержанную автомашину в кредит, стоит поторопиться.",
+     "source": [
+      "web:ura.news",
+      "https://ura.news/articles/1053155527"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}
