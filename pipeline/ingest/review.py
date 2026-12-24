@@ -551,10 +551,8 @@ from prose_gate import (PROSE_WRITTEN, PROSE_MAX_RUN, QUOTE_SEP,  # noqa: E402,F
 
 
 def inserted_text(old, new):
-    """Что правка добавила к прежнему тексту поля, если она только дописывает
-    (в конец, в начало или между абзацами), — иначе весь новый текст.
-    Границы расширяются до пробела: вставка одной цифры внутрь числа
-    («200» → «2100») проверяется как новое число целиком."""
+    """Дописанное правкой к прежнему тексту (иначе весь новый текст); вставка,
+    приклеенная к слову («200» → «2100»), расширяется до пробела."""
     if not isinstance(old, str) or old.strip() in ('', '—') or len(new) <= len(old):
         return new
     p = 0
@@ -566,10 +564,12 @@ def inserted_text(old, new):
     if p + s != len(old):
         return new
     start, end = p, len(new) - s
-    while start > 0 and not new[start - 1].isspace():
-        start -= 1
-    while end < len(new) and not new[end].isspace():
-        end += 1
+    if start < end and not new[start].isspace():
+        while start > 0 and not new[start - 1].isspace():
+            start -= 1
+    if start < end and not new[end - 1].isspace():
+        while end < len(new) and not new[end].isspace():
+            end += 1
     return new[start:end].strip()
 
 
