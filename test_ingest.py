@@ -1041,6 +1041,11 @@ def test_post_names_a_treasury_buyback_buyer_instead_of_not_disclosed():
     text = format_post.render(deal, companies)
     assert "<b>Покупатель:</b> сама «Красная звезда» (выкуп собственной доли)\n" in text, text
     assert "не раскрыт" not in text, text
+    # У акционерного общества выкупают акции, не долю, и слово «сама» с названием
+    # мужского рода не согласуется («Глоракс», ga900e320, 24 декабря 2026).
+    jsc = format_post.render(dict(deal, title="«Глоракс» купил 2,36% своих акций"),
+                             {"t1": {"name": "Глоракс", "legal_short": "ПАО «Глоракс»"}})
+    assert "<b>Покупатель:</b> «Глоракс» (выкуп собственных акций)\n" in jsc, jsc
 
 
 def test_post_marks_a_sum_reported_by_unnamed_sources():

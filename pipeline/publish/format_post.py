@@ -444,7 +444,13 @@ def party_names(deal, companies):
     # card_parties.md, «Казначейский выкуп общество собственной доли»,
     # 2026-11-14/15/22) — без него пост молчал бы «не раскрыт» неверно.
     if not buyer and deal.get('buyer_is_target') and deal.get('target') and companies.get(deal['target']):
-        buyer = 'сама «%s» (выкуп собственной доли)' % companies[deal['target']]['name']
+        co = companies[deal['target']]
+        # У акционерного общества выкупают акции, не долю («Глоракс», ga900e320,
+        # 24 декабря 2026); слово «сама» с названием мужского рода не согласуется.
+        if re.match(r'(ПАО|АО|НАО|ЗАО|ОАО)\b', (co.get('legal_short') or '').strip()):
+            buyer = '«%s» (выкуп собственных акций)' % co['name']
+        else:
+            buyer = 'сама «%s» (выкуп собственной доли)' % co['name']
     return seller, asset, buyer
 
 
