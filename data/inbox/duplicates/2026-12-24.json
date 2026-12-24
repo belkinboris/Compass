@@ -356,6 +356,90 @@
     "needs_review": true
    },
    "queued": "2026-12-24"
+  },
+  {
+   "key": "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil::ga900e320",
+   "candidate_id": "ga900e320",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d38068548",
+    "title": "«Глоракс» выкупил у акционеров 2,36% от всех ценных бумаг компании",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil"
+      ]
+     }
+    ],
+    "buyer_name": "«Глоракс»",
+    "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Глоракс»",
+     "asset": "у акционеров 2,36% от всех ценных бумаг компании",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
+  },
+  {
+   "key": "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935::gc6a0a5de",
+   "candidate_id": "gc6a0a5de",
+   "reason": "общее название в кавычках и общие слова: 6",
+   "draft": {
+    "draft_id": "d23591862",
+    "title": "Фонды «ВИМ Инвестиций» купили 11,2% в производителе сетевого оборудования «Бифорком»",
+    "date": "2026-12-24",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-24",
+      "title": "Сделка завершена",
+      "note": "В управляющей компании назвали сделку крупнейшей с момента запуска направления Private Equity в 2019 году. Ее сумма не раскрывается. B4COM разрабатывает и производит сетевое и телекоммуникационное оборудование для центров обработки данных (ЦОДы), операторов…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Fondy-VIM-Investicij-kupili-112-v-proizvoditele-setevogo-oborudovaniya-Biforkom-87935"
+      ]
+     }
+    ],
+    "buyer_name": "Фонды «ВИМ Инвестиций»",
+    "asset": "производитель сетевого оборудования «Бифорком»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Фонды «ВИМ Инвестиций»",
+     "asset": "производитель сетевого оборудования «Бифорком»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-24"
   }
  ]
 }

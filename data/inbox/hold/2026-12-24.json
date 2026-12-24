@@ -70,16 +70,16 @@
    ]
   },
   {
-   "draft_id": "d26980992",
-   "title": "Citibank объявил о продаже акций ЛУКОЙЛа и «Ростелекома»",
+   "draft_id": "d90546223",
+   "title": "«Марсель» готовит предложение о покупке футболиста ЦСКА Данилова",
    "date": "2026-12-24",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/Citibank-obyavil-o-prodazhe-akcij-LUKOJLa-i-Rostelekoma-87931"
+     "web:tass.ru",
+     "https://tass.ru/sport/28451601"
     ]
    ],
-   "sum": null,
+   "sum": "€10 млн",
    "type": "M&A",
    "status": "Обсуждается",
    "events": [
@@ -87,10 +87,10 @@
      "kind": "negotiations",
      "date": "2026-12-24",
      "title": "Переговоры",
-     "note": "Американский Citibank договорился о продаже акций российских компаний, в том числе ЛУКОЙЛа, на которые ранее были выпущены депозитарные расписки. Об этом говорится в уведомлении банка. Согласно уведомлению, сделка также предусматривает продажу акций…",
+     "note": "По информации журналиста Бурле Жуниора, французский клуб намерен предложить за защитника около €10 млн",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/Citibank-obyavil-o-prodazhe-akcij-LUKOJLa-i-Rostelekoma-87931"
+      "web:tass.ru",
+      "https://tass.ru/sport/28451601"
      ]
     }
    ],
@@ -102,23 +102,23 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Телеком",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d96132281",
-   "title": "Суд в Нидерландах обязал Meta* остановить продажи «умных» очков в стране из-за возможности скрытой съёмки",
+   "draft_id": "d86708101",
+   "title": "В Рязани имущество экс-замгубернатора Грекова обратили в доход государства",
    "date": "2026-12-24",
    "src": [
     [
-     "web:vc.ru",
-     "https://vc.ru/tech/3351188-sud-v-niderlandah-zapretil-meta-prodazhi-umnyh-ochkov?from=rss"
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28451501"
     ]
    ],
-   "sum": null,
+   "sum": "8,61 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -137,17 +137,17 @@
    ]
   },
   {
-   "draft_id": "d93650012",
-   "title": "Дюмин назвал сохранение культурного наследия инвестицией в будущее",
+   "draft_id": "d11869631",
+   "title": "Инвесторы нашли способ заработать на недвижимости без покупки квартиры",
    "date": "2026-12-24",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/politika/28451429"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/24/investori-nashli-sposob-zarabotat"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -158,7 +158,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
@@ -166,13 +166,13 @@
    ]
   },
   {
-   "draft_id": "d47390863",
-   "title": "Кейс S7 Airlines и «Яндекс Рекламы»: как связать показы наружной рекламы с покупкой",
+   "draft_id": "d88798707",
+   "title": "В Госдуме назвали преимущества нового механизма покупки жилья",
    "date": "2026-12-24",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/kejs-s7-airlines-i-yandeks-reklamy-89725.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261224/gosduma-876343940.html"
     ]
    ],
    "sum": null,
@@ -194,59 +194,143 @@
    ]
   },
   {
-   "draft_id": "d09363337",
-   "title": "Выкупили все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
+   "draft_id": "d13456144",
+   "title": "РЖД упростили покупку билетов для животных на сайте",
    "date": "2026-12-24",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/24/76856219/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261224/rzhd-876343809.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d40763294",
+   "title": "В Госдуме назвали преимущества нового механизма покупки жилья",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261224/zhile-2141090640.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d98524514",
+   "title": "РЖД упростили покупку билетов для животных на сайте",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261224/rzhd-2141090462.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d76425368",
+   "title": "Калининградцам рассказали, как купить качественную икру к Новому году",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/kaliningrad/2026/12/24/kaliningradczam-rasskazali-kak-kupit-kachestvennuyu-ikru-k-novomu-godu"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d96674539",
+   "title": "Обзор изменений законодательства РФ с 9 по 24 декабря 2026 года В выпуске: 💟 Правительственная комиссия разрешила выкуп акций у иностранных акционеров при переходе порога в 95% акций 💟 Продлён временн",
+   "date": "2026-12-24",
+   "src": [
+    [
+     "tg:stonebridge_legal",
+     "https://t.me/stonebridge_legal/483"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Согласование получено",
    "events": [
     {
-     "kind": "closed",
+     "kind": "approval",
      "date": "2026-12-24",
-     "title": "Сделка завершена",
-     "note": "",
+     "title": "Президент разрешил сделку",
+     "note": "Обзор изменений законодательства РФ с 9 по 24 декабря 2026 года В выпуске: 💟 Правительственная комиссия разрешила выкуп акций у иностранных акционеров при переходе порога в 95% акций 💟 Продлён временный порядок принятия корпоративных решений без учёта голосов…",
      "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/24/76856219/"
+      "tg:stonebridge_legal",
+      "https://t.me/stonebridge_legal/483"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "все ложи. Стало известно, за что «Зенит» судится с организаторами концертов Канье Уэста",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d90131738",
-   "title": "В Ивановской области приняли закон о запрете продажи вейпов с сентября",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261224/veypy-876342352.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
    "asset": null,
    "seller": null,
    "parsed_parties": {
@@ -257,63 +341,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d96098123",
-   "title": "Imperial рекомендует 5-е предложение о поглощении от Altria и Japan Tobacco",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261224/sigarety-876341970.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d51079084",
-   "title": "В российском городе выставили на продажу лоурайдер на базе советской машины",
-   "date": "2026-12-24",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/24/v-rossiyskom-gorode-vystavili-na-prodazhu-lourayder-na-baze-sovetskoy-mashiny/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
