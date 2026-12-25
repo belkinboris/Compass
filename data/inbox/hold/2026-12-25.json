@@ -70,52 +70,13 @@
    ]
   },
   {
-   "draft_id": "d67020230",
-   "title": "Итальянский парфюмерный бренд Santa Maria Novella уходит с российского рынка",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:kommersant.ru/daily",
-     "https://www.kommersant.ru/doc/9208523"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-25",
-     "title": "Переговоры",
-     "note": "По информации «Ъ», холдинг Italmobiliare, которому принадлежит бренд Santa Maria Novella, решил уйти российского рынка из-за «репутационных рисков». Санкции ЕС формально не запрещают поставки в РФ нишевой парфюмерии и косметики, однако европейские компании…",
-     "source": [
-      "web:kommersant.ru/daily",
-      "https://www.kommersant.ru/doc/9208523"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Потребительские товары",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d54395222",
-   "title": "В Крыму национализировали винодельни площадью свыше 19 тыс. кв. м",
+   "draft_id": "d87578229",
+   "title": "Акции ЮГК на Мосбирже перешли к снижению после новости о шахте «Восточная»",
    "date": "2026-12-25",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28452553"
+     "https://tass.ru/ekonomika/28453515"
     ]
    ],
    "sum": null,
@@ -130,105 +91,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Пищепром и напитки",
+   "ind": "Уголь",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d31928525",
-   "title": "В Крыму национализировали три винодельни",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/25/30045697.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99115480",
-   "title": "БКС опроверг информацию о продаже бизнеса группе ВТБ",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28452883"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d35736134",
-   "title": "БКС опровергла информацию о переговорах о продаже компании",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261225/bks-876356967.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d12519571",
-   "title": "В БКС опровергли информацию о продаже компании",
+   "draft_id": "d27413673",
+   "title": "Предпродажа билетов на «Чебурашку 3» превысила 44 миллиона рублей",
    "date": "2026-12-25",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261225/bks-2141186793.html"
+     "https://ria.ru/20261225/sbory-2141238981.html"
     ]
    ],
    "sum": null,
@@ -250,70 +126,13 @@
    ]
   },
   {
-   "draft_id": "d07032905",
-   "title": "Производитель роботов-пылесосов Dreame отложил IPO на фоне массовых сокращений и долгов перед поставщиками — Reuters",
+   "draft_id": "d51965636",
+   "title": "Петербуржцам рассказали, где легально купить елку на Новый год",
    "date": "2026-12-25",
    "src": [
     [
-     "web:vc.ru",
-     "https://vc.ru/money/3352898-proizvoditel-robotov-pylesosov-dreame-otlozhil-ipo-na-fone-massovyh-sokrashenii-i-dolgov-pered-postavshikami-reuters?from=rss"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d23424825",
-   "title": "Зима в кроссовках. Зачем петербуржцы покупают недвижимость на юге России",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/25/76854960/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "недвижимость на юге России",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "недвижимость на юге России",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d40063312",
-   "title": "СМИ: россияне назвали импульсивные покупки главной финансовой ошибкой года",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261225/pokupki-2141219881.html"
+     "web:abnews.ru",
+     "https://abnews.ru/szfo/news/spb/2026/12/25/peterburzhczam-rasskazali-gde-legalno-kupit-elku-na-novyj-god"
     ]
    ],
    "sum": null,
@@ -332,64 +151,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d34738856",
-   "title": "БКС ответили на сообщения о продаже бизнеса группе ВТБ",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/25/30047125.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d97382868",
-   "title": "Российская компания Neiry привлекла 400 млн рублей Разработчик IT-продуктов и платформенных решений на базе нейротехнологий Neiry привлек 400 млн рублей, говорится на сайте «ВТБ Регистратора». Предлож",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7935"
-    ]
-   ],
-   "sum": "400 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Российская компания Neiry",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Российская компания Neiry",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
