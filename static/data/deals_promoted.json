@@ -222677,6 +222677,10 @@
     [
      "РБК",
      "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9224434"
     ]
    ],
    "from_compact": "bulk",
@@ -222732,7 +222736,7 @@
      "value": "2026",
      "meaning": "unknown",
      "basis": "rule",
-     "card_hash": "6b242b6aed03"
+     "card_hash": "663eb562bfa6"
     },
     "nature": {
      "control_change": false,
@@ -222832,6 +222836,16 @@
      "source": [
       "Интерфакс",
       "https://www.interfax.ru/business/1133231"
+     ]
+    },
+    {
+     "kind": "negotiations",
+     "date": "2026-12-25",
+     "title": "ВТБ завершил допэмиссию под сделку",
+     "note": "Банк продал 4,3 млрд новых акций по 87 рублей и получил 374,9 млрд рублей. Эти деньги предназначены для сделки с группой Wildberries & Russ.",
+     "source": [
+      "Коммерсантъ",
+      "https://www.kommersant.ru/doc/9224434"
      ]
     }
    ],
