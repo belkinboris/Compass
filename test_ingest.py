@@ -9,6 +9,7 @@
 """
 import argparse
 import json
+import os
 import re
 import sys
 import tempfile
@@ -4644,6 +4645,13 @@ def test_review_flags_cash_in_and_unlinked_party_without_blocking():
     assert review.advisories(clean_card, companies) == [], "честная карточка не должна получать подсказок"
 
 
+def _queue_is_a_stale_copy():
+    """Очередь взята из запасной копии (GitHub): она отстает от таблицы правок до трех
+    часов, и каждый коммит притока краснел (24–25 декабря 2026). Карточки очереди там не
+    сверяем — это делает та же проверка перед push, где очередь живая."""
+    return os.environ.get("COMPASS_QUEUE_FROM_SNAPSHOT") == "1"
+
+
 def test_review_table_is_applied_and_not_pending(base):
     """Таблица правок применена: сухой прогон обязан быть пустым.
 
@@ -4660,11 +4668,14 @@ def test_review_table_is_applied_and_not_pending(base):
     # что «проверка „чем дополнить" не должна быть уже, чем карточка».
     cards = {d["id"]: d for d in base["deals"]}
     pending_file = ROOT / "static" / "data" / "pending.json"
-    if pending_file.exists():
+    stale = _queue_is_a_stale_copy()
+    if pending_file.exists() and not stale:
         cards.update({c["id"]: c for c in
                       json.loads(pending_file.read_text(encoding="utf-8"))["cards"]})
     for fix in review.FIXES:
         card = cards.get(fix["id"])
+        if stale and not card:
+            continue
         assert card, (f"карточки {fix['id']} нет ни в базе, ни в очереди "
                       f"предпросмотра — правку надо снять вместе с карточкой")
         # `src` дописывается в список, а не присваивается, поэтому «применено ли»
@@ -7124,7 +7135,8 @@ def test_no_duplicate_fix_for_one_field():
     base = json.loads((ROOT / "static" / "data" / "deals_promoted.json").read_text(encoding="utf-8"))
     cards = {d["id"]: d for d in base["deals"]}
     pending_file = ROOT / "static" / "data" / "pending.json"
-    if pending_file.exists():
+    stale = _queue_is_a_stale_copy()
+    if pending_file.exists() and not stale:
         cards.update({c["id"]: c for c in
                       json.loads(pending_file.read_text(encoding="utf-8"))["cards"]})
 
@@ -7146,7 +7158,8 @@ def test_no_duplicate_fix_for_one_field():
         live = [f for f in recs if review.fix_fingerprint(f["new"]) not in marks]
         return not live or (len(live) == 1 and review.already_applied(live[0], card, base["companies"]))
 
-    dups = [k for k, n in seen.items() if n > 1 and not absorbed_chain(k)]
+    dups = [k for k, n in seen.items() if n > 1 and not absorbed_chain(k)
+            and (k[0] in cards or not stale)]
     assert not dups, f"на одно поле приходится больше одной правки: {dups[:5]}"
 
 

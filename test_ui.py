@@ -4645,8 +4645,10 @@ def test_feed_marks_a_card_with_a_fresh_stage_as_updated(page, base_url):
     page.wait_for_function("typeof bulkLoaded !== 'undefined' && bulkLoaded", timeout=30000)
     got = page.evaluate("""() => {
       const today = new Date().toISOString().slice(0, 10);
-      const was = noRealty; noRealty = false;
-      try { return probe(); } finally { noRealty = was; }
+      // страница одна на все тесты: соседний тест оставляет период «3 месяца», и
+      // 25 декабря 2026 карточка от 25 сентября из него выпала
+      const was = [noRealty, feedFrom, feedTo]; noRealty = false; feedFrom = feedTo = "";
+      try { return probe(); } finally { [noRealty, feedFrom, feedTo] = was; }
       function probe(){
       const fresh = {id:'x1', title:'Т', date:'2026-01-10', added:'2026-01-12', type:'M&A', events:[{date:today, kind:'closed'}]};
       const stale = {id:'x2', title:'Т', date:'2026-01-10', added:'2026-01-12', type:'M&A', events:[{date:'2026-02-01', kind:'closed'}]};
