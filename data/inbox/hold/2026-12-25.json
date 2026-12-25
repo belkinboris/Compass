@@ -250,17 +250,74 @@
    ]
   },
   {
-   "draft_id": "d95797024",
-   "title": "В МИД РФ отметили, что сроки нового раунда переговоров по Украине пока не определены",
+   "draft_id": "d07032905",
+   "title": "Производитель роботов-пылесосов Dreame отложил IPO на фоне массовых сокращений и долгов перед поставщиками — Reuters",
    "date": "2026-12-25",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1138855"
+     "web:vc.ru",
+     "https://vc.ru/money/3352898-proizvoditel-robotov-pylesosov-dreame-otlozhil-ipo-na-fone-massovyh-sokrashenii-i-dolgov-pered-postavshikami-reuters?from=rss"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d23424825",
+   "title": "Зима в кроссовках. Зачем петербуржцы покупают недвижимость на юге России",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/25/76854960/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "недвижимость на юге России",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "недвижимость на юге России",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d40063312",
+   "title": "СМИ: россияне назвали импульсивные покупки главной финансовой ошибкой года",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261225/pokupki-2141219881.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -278,13 +335,13 @@
    ]
   },
   {
-   "draft_id": "d32821761",
-   "title": "ВТБ может выкупить брокерский бизнес БКС",
+   "draft_id": "d34738856",
+   "title": "БКС ответили на сообщения о продаже бизнеса группе ВТБ",
    "date": "2026-12-25",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/vtb-mozhet-vykupit-brokerskij-biznes-bks-89815.html"
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/25/30047125.shtml"
     ]
    ],
    "sum": null,
@@ -299,7 +356,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Рынок ценных бумаг",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
@@ -307,87 +364,32 @@
    ]
   },
   {
-   "draft_id": "d20841686",
-   "title": "Эксперт оценил идею целевых накоплений для покупки жилья",
+   "draft_id": "d97382868",
+   "title": "Российская компания Neiry привлекла 400 млн рублей Разработчик IT-продуктов и платформенных решений на базе нейротехнологий Neiry привлек 400 млн рублей, говорится на сайте «ВТБ Регистратора». Предлож",
    "date": "2026-12-25",
    "src": [
     [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/25/30046459.shtml"
+     "tg:rusven",
+     "https://t.me/rusven/7935"
     ]
    ],
-   "sum": null,
+   "sum": "400 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "Российская компания Neiry",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d54174169",
-   "title": "Думбе нокаутировал Джейка Пола в шестом раунде",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/25/dumbe-nokautiroval-dzheyka-pola-v-shestom-raunde/"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
+    "asset": "Российская компания Neiry",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d88994988",
-   "title": "Под Курганом выставили на продажу коттедж в немецком стиле за 26 млн рублей. Фото",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053155574"
-    ]
-   ],
-   "sum": "26 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
