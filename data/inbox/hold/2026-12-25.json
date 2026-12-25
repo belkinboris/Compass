@@ -2,48 +2,30 @@
  "made": "2026-12-25",
  "drafts": [
   {
-   "draft_id": "d42668684",
-   "title": "Сенаторы одобрили внесудебную блокировку сайтов о продаже закиси азота",
-   "date": "2026-12-25",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1138917"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Химия и удобрения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d51786598",
-   "title": "Суд в Нидерландах приостановил продажи умных очков Meta* из-за угрозы приватности",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/sud-v-niderlandakh-priostanovil-prodazhi-umnykh-ochkov-meta-iz-za-ugrozy-privatnosti-89831.html"
-    ]
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -59,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d11806009",
-   "title": "В самом центре Челябинска продают двухэтажный магазин. Фото",
-   "date": "2026-12-25",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053156213"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -80,7 +62,171 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Ритейл",
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d90833419",
+   "title": "Фонды денежного рынка привлекли в декабре рекордные 259 млрд рублей",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9224109"
+    ]
+   ],
+   "sum": "259 млрд ₽",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Фонды денежного рынка",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Фонды денежного рынка",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d04507058",
+   "title": "Деньги собрались на Рождество // Фонды денежного рынка привлекли в декабре рекордные 259 млрд рублей",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:kommersant.ru/business",
+     "https://www.kommersant.ru/doc/9214078"
+    ]
+   ],
+   "sum": "259 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "Деньги собрались на Рождество // Фонды денежного рынка",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "Деньги собрались на Рождество // Фонды денежного рынка",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d34813594",
+   "title": "Суд снял арест с имущества Блиновской. Теперь его сможет продать государство",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/25/76858409/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-25",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/25/76858409/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d05207629",
+   "title": "Астрономы обнаружили признаки поглощения звездой атмосферы планеты",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2225919/astronomy-obnaruzhili-priznaki-pogloshcheniia-zvezdoi-atmosfery-planety-izi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-25",
+     "title": "Переговоры",
+     "note": "Международная группа астрономов под руководством специалистов Научного института космического телескопа ( США ) обнаружила необычный механизм взаимодействия звезд и экзопланет. С помощью космического телескопа «Хаббл» исследователи установили, что атмосфера…",
+     "source": [
+      "web:iz.ru",
+      "https://iz.ru/2225919/astronomy-obnaruzhili-priznaki-pogloshcheniia-zvezdoi-atmosfery-planety-izi"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d02145423",
+   "title": "«Между найденной машиной и решением о покупке — репутация продавца» Сергей Хахулин из «Авито Авто» — о рынке авто с пробегом",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/articles/2026/12/25/mezhdu-naydennoy-mashinoi-i-resheniem-o-pokupke-reputatsya-prodavtsa/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
