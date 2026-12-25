@@ -68,63 +68,6 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
-  },
-  {
-   "draft_id": "d01048914",
-   "title": "Имущество экс-вице-губернатора Оренбуржья требуют обратить в доход государства",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/proisshestviya/28454383"
-    ]
-   ],
-   "sum": "4,9 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d90239880",
-   "title": "Компания Nissan возобновила переговоры о слиянии с Honda",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/kompaniya-nissan-vozobnovila-peregovory-o-sliyanii-s-honda-25-dekabrya-2026-286178/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
   }
  ]
 }
