@@ -2,109 +2,97 @@
  "made": "2026-12-25",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d50733255",
+   "title": "ВТБ привлек 375 млрд рублей по итогам допэмиссии",
+   "date": "2026-12-25",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9224434"
     ]
    ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
+   "sum": "375 млрд ₽",
+   "type": "IPO",
+   "status": null,
+   "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "ВТБ",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "ВТБ",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d29561350",
-   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
-   "date": "2026-12-16",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d17094562",
-   "title": "НДФЛ при продаже жилья будут считать по-новому с 2027 года",
+   "draft_id": "d08652358",
+   "title": "ВТБ в рамках SPO привлек в капитал 375 млрд рублей",
    "date": "2026-12-25",
    "src": [
     [
-     "web:realty.ria.ru",
-     "https://realty.ria.ru/20261225/ndfl-2141384144.html"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1138991"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "375 млрд ₽",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "ВТБ в рамках SPO",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "ВТБ в рамках SPO",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d12564351",
-   "title": "Курганские власти в четвертый раз пытаются продать больницу, где бунтовали врачи. Фото",
+   "draft_id": "d66166480",
+   "title": "ВТБ привлек 375 млрд рублей в рамках допэмиссии акций",
    "date": "2026-12-25",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053156394"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28454999"
+    ]
+   ],
+   "sum": "375 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "ВТБ",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "ВТБ",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d79447289",
+   "title": "В Госдуме рассказали, какие квартиры легче перепродать",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261225/kvartira-876392358.html"
     ]
    ],
    "sum": null,
@@ -126,32 +114,31 @@
    ]
   },
   {
-   "draft_id": "d77844432",
-   "title": "Матвиенко поручила следить за передвижными аптеками. 🟢 На пленарном заседании палаты регионов сенатор Светлана Кириллова рассказала председателю Совфеда, как идут дела с экспериментом по продаже лекар",
+   "draft_id": "d48262434",
+   "title": "ВТБ привлек 375 млрд рублей в рамках допэмиссии",
    "date": "2026-12-25",
    "src": [
     [
-     "tg:bezrec",
-     "https://t.me/bezrec/8426"
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/324017"
     ]
    ],
-   "sum": null,
+   "sum": "375 млрд ₽",
    "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "ВТБ",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "ВТБ",
     "seller": null
    },
-   "ind": "Фармацевтика",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
