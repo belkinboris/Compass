@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "signals": [
+  {
+   "id": "sf7d7f9601",
+   "company_id": "gcafc31dc",
+   "date": "2026-12-25",
+   "kind": "buy",
+   "summary": "ВТБ — возможная покупка: БКС",
+   "source": [
+    "sostav.ru",
+    "https://www.sostav.ru/publication/vtb-mozhet-vykupit-brokerskij-biznes-bks-89815.html"
+   ],
+   "origin": "news",
+   "strength": "normal",
+   "object_id": "gc2d91a68"
+  },
+  {
+   "id": "s3e5f76fb1",
+   "company_id": "gcafc31dc",
+   "date": "2026-12-25",
+   "kind": "buy",
+   "summary": "ВТБ — возможная покупка: БКС",
+   "source": [
+    "business-gazeta.ru",
+    "https://www.business-gazeta.ru/news/718985"
+   ],
+   "origin": "news",
+   "strength": "normal",
+   "object_id": "gc2d91a68"
+  },
   {
    "id": "sffd9d1e3a",
    "company_id": "rosatom",

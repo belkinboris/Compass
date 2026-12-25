@@ -1356,7 +1356,7 @@ def main(write, ignore_pace=False, skip_ids=frozenset(), wait_for_site=0):
                 # гейт его не перекрывает; правки уже вышедших постов
                 # (`to_edit`) — тоже не здесь.
                 needs_acceptance.append(did)
-            elif not (deal.get('post_approved') or deal.get('post_override') or did in post_yes_cards):
+            elif not (deal.get('post_approved') or format_post.is_owner_text(deal) or did in post_yes_cards):
                 # ПОСТ — ТОЛЬКО ПО КНОПКЕ (владелец, 3 ноября 2026: «вышел пост,
                 # который я не одобрял»; «без кнопки никогда»). Одобренная
                 # карточка выходит на сайт, первый пост ждет «📣 Пост в канал»

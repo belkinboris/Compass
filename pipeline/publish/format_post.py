@@ -1664,6 +1664,13 @@ def card_link_line(deal):
     return ('Подробнее в <a href="%s/#/deal/%s">карточке сделки</a>' % (SITE, did)) if did else ''
 
 
+def is_owner_text(deal):
+    """Текст поста прислал владелец — это и есть его согласие на пост. Текст, который
+    написали мы (`post_text_draft`, 25 декабря 2026, ВТБ/БКС: опровержение не ложится в
+    автоформат), лежит в том же `post_override`, но ждет кнопки «Пост в канал»."""
+    return bool(deal.get('post_override')) and not deal.get('post_text_draft')
+
+
 def is_joint_post(deal):
     """Общий пост на несколько карточек (`post_covers` — их id). Решение
     владельца 16 октября 2026: пять компаний указа № 738 — пять карточек на

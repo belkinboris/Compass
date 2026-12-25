@@ -8805,6 +8805,20 @@ def test_first_post_waits_for_the_post_button_not_for_the_card_approval(monkeypa
     assert "Новых постов: 0" in out
 
 
+def test_our_own_preset_post_text_still_waits_for_the_button(monkeypatch, tmp_path, capsys):
+    """25 декабря 2026, ВТБ/БКС: пост об опровержении написали мы, он лежит в
+    `post_override`, как и текст владельца. Без `post_text_draft` он ушел бы в канал
+    сразу после одобрения карточки, без кнопки «Пост в канал»."""
+    ours = dict(_realty_deal("gW2", "2 млрд ₽"), post_override="<b>Наш текст</b>\n\n<b>Сумма:</b> 2 млрд ₽\n<b>Статус:</b> Закрыта", post_text_draft=True)
+    owner = dict(_realty_deal("gW3", "2 млрд ₽"), post_override="<b>Текст владельца</b>\n\n<b>Сумма:</b> 2 млрд ₽\n<b>Статус:</b> Закрыта")
+    ours.pop("post_approved"), owner.pop("post_approved")
+    _channels_world(monkeypatch, tmp_path, [ours, owner])
+    send_telegram.main(write=False, ignore_pace=True)
+    out = capsys.readouterr().out
+    assert "Ждут кнопки «Пост в канал» в консоли: 1 — gW2" in out, out[-600:]
+    assert "Новых постов: 1" in out
+
+
 def _realty_deal(did, sum_, status="Закрыта", ind="Недвижимость", type_="M&A"):
     return {"id": did, "title": "«Ромашка» купила бизнес-центр «Лютик»", "ind": ind,
             "type": type_, "status": status, "sum": sum_, "date": FRESH_DATE,

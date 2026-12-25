@@ -627,7 +627,8 @@ def waiting_posts(base):
     realty = base.get('telegram_posts_realty') or {}
     return [d for d in base.get('deals') or []
             if d.get('id') not in posted and not realty.get(d.get('id'))
-            and not (d.get('post_approved') or d.get('no_post') or d.get('post_held') or d.get('post_override'))
+            and not (d.get('post_approved') or d.get('no_post') or d.get('post_held')
+                     or (d.get('post_override') and not d.get('post_text_draft')))
             and send_drafts.goes_to_channel(d)]
 
 

@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-25",
+ "items": [
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/25/1423861-kompaniya-kupila::ga7cabf20",
+   "candidate_id": "ga7cabf20",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d88141745",
+    "title": "Русская промышленная компания купила «Донуголь» у Паланкоева",
+    "date": "2026-12-25",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/25/1423861-kompaniya-kupila"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-25",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/business/news/2026/12/25/1423861-kompaniya-kupila"
+      ]
+     }
+    ],
+    "buyer_name": "Русская промышленная компания",
+    "asset": "«Донуголь»",
+    "seller": "Паланкоева",
+    "parsed_parties": {
+     "buyer": "Русская промышленная компания",
+     "asset": "«Донуголь»",
+     "seller": "Паланкоева"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-25"
+  }
+ ]
+}

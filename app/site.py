@@ -105,7 +105,7 @@ def data_base_file(request: Request, token: str = ""):
 PAGE_DROP_TOP = ("consumed_urls", "telegram_post_state", "telegram_posts", "telegram_posts_realty",
                  "telegram_milestones", "telegram_digests", "telegram_last_post_at")
 PAGE_DROP_DEAL = ("proofread_absorbed", "accepted_notes", "party_evidence", "post_preview", "discovery_src",
-                  "post_override", "gate_baseline_hash", "proofread")
+                  "post_override", "post_text_draft", "gate_baseline_hash", "proofread")
 # История чтений факта (readings) и отпечаток карточки нужны проверкам базы,
 # экран показывает только итог: значение, цитату, источник.
 PAGE_DROP_FACT = ("readings", "reading", "card_hash")

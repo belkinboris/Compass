@@ -1203,7 +1203,8 @@ def _waiting_posts() -> list:
     sd = _send_drafts_module()
     return [d for d in base.get("deals") or []
             if d.get("id") not in posted and not realty.get(d.get("id"))
-            and not (d.get("post_approved") or d.get("no_post") or d.get("post_held") or d.get("post_override"))
+            and not (d.get("post_approved") or d.get("no_post") or d.get("post_held")
+                     or (d.get("post_override") and not d.get("post_text_draft")))
             and sd.goes_to_channel(d)]
 
 
