@@ -338392,6 +338392,10 @@
     [
      "Ведомости",
      "https://www.vedomosti.ru/realty/articles/2026/11/24/1414554-eks-vladelets-mits-prodal-proekt"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «СЗ «Бачурино»",
+     "https://projectcompass.ru/api/companies/ga6e5f9f2/fns"
     ]
    ],
    "from_ingest": true,
@@ -338571,6 +338575,10 @@
     [
      "РБК",
      "https://www.rbc.ru/business/25/11/2026/6b066d8d974136f5634674b0"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Национальный конкурс красоты»",
+     "https://projectcompass.ru/api/companies/gf47ba29f/fns"
     ]
    ],
    "from_ingest": true,
@@ -338782,7 +338790,8 @@
    "reread": "2026-12-15",
    "reread_hash": "083946c8ae2b.3c04f1",
    "reread_note": "статьи: 3",
-   "weekly_researched": "2026-12-02"
+   "weekly_researched": "2026-12-02",
+   "followup_researched": "2026-12-25"
   },
   {
    "id": "g542addc3",
@@ -338807,6 +338816,14 @@
     [
      "Smart-lab (со ссылкой на «Интерфакс»)",
      "https://smart-lab.ru/blog/news/1336892.php"
+    ],
+    [
+     "ЕГРЮЛ: история участников АО «Газпром трубинвест»",
+     "https://projectcompass.ru/api/companies/g42c3950e/fns"
+    ],
+    [
+     "SteelOrbis (26.11.2026)",
+     "https://www.steelorbis.com/steel-news/latest-news/omk-expands-pipe-business-with-acquisition-of-volgorechensk-pipe-plant-1493730.htm"
     ]
    ],
    "from_ingest": true,
@@ -338990,7 +339007,8 @@
    "reread_hash": "a8764d103ff9.88c25f",
    "reread_scope": "short",
    "reread_note": "статьи: 4",
-   "weekly_researched": "2026-12-02"
+   "weekly_researched": "2026-12-02",
+   "followup_researched": "2026-12-25"
   },
   {
    "id": "ga5198c41",
@@ -339007,6 +339025,10 @@
     [
      "ТАСС (Рамблер/спорт)",
      "https://sport.rambler.ru/football/57478871-sergey-semak-priobrel-dolyu-v-kompanii-rabotayuschey-v-sfere-estestvennyh-nauk/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Юхата»",
+     "https://projectcompass.ru/api/companies/g85035f89/fns"
     ]
    ],
    "from_ingest": true,
@@ -339383,7 +339405,8 @@
    "reread_hash": "3ae04c1d22d7.343a72",
    "reread_note": "статьи: 1",
    "proofread": "2026-11-27",
-   "weekly_researched": "2026-12-02"
+   "weekly_researched": "2026-12-02",
+   "followup_researched": "2026-12-25"
   },
   {
    "id": "g707211ba",
@@ -352452,6 +352475,10 @@
     [
      "КП-Челябинск",
      "https://www.chel.kp.ru/online/news/5088095/"
+    ],
+    [
+     "Коммерсантъ (17.12.2026)",
+     "https://www.kommersant.ru/doc/9186723"
     ]
    ],
    "status": "Закрыта",
@@ -352760,6 +352787,10 @@
     [
      "Спецэнерго",
      "https://specenergo.com/about/"
+    ],
+    [
+     "BigpowerNews (16.12.2026)",
+     "https://www.bigpowernews.ru/news/document128104.phtml"
     ]
    ],
    "stake_acquired": 100,
@@ -353008,6 +353039,14 @@
     [
      "Air Cargo News",
      "https://www.aircargonews.net/freighter-operator/2026/12/rmp-avia-targets-heavylift-cargo-with-three-antonov-an-124s/"
+    ],
+    [
+     "www1.ru (22.12.2026)",
+     "https://www1.ru/news/2026/12/22/inostrancam-prodali-dva-an-124-ruslan-bez-dvigatelei.html"
+    ],
+    [
+     "Aviacionline (22.12.2026)",
+     "https://www.aviacionline.com/english/commercial-aviation/europe/germany/three-volga-dnepr-an-124s-stranded-in-leipzig-since-2022-pass-to-a-uae-investment-group_a6b2a590e1892a7a2e7aada47"
     ]
    ],
    "stake_acquired": 100,
@@ -353340,7 +353379,8 @@
      "LawFirms",
      "https://t.me/LawFirms/11818"
     ]
-   ]
+   ],
+   "weekly_researched": "2026-12-25"
   },
   {
    "accepted": "2026-12-18",
@@ -353425,6 +353465,10 @@
     [
      "Русский венчур",
      "https://t.me/rusven/7922"
+    ],
+    [
+     "CNews (21.12.2026)",
+     "https://www.cnews.ru/news/line/2026-12-21_medteh-startap_prolabs_privlek"
     ]
    ],
    "status": "Закрыта",
@@ -353621,6 +353665,10 @@
     [
      "Коммерсантъ",
      "https://www.kommersant.ru/doc/8397176"
+    ],
+    [
+     "Телеканал «Санкт-Петербург» (07.12.2026)",
+     "https://tvspb.ru/news/2026/12/7/byvshuyu-voinskuyu-chast-v-sapernom-prodayut-za-366-mln-rublej"
     ]
    ],
    "status": "Закрыта",
@@ -353998,7 +354046,8 @@
    },
    "reread": "2026-12-20",
    "reread_hash": "3e722b6b6fc1.d357b9",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "weekly_researched": "2026-12-25"
   },
   {
    "id": "ge938abde",
@@ -354051,6 +354100,10 @@
     [
      "Galernaya.ru",
      "https://galernaya.ru/2026/10/01/domrf-vystavit-na-torgi-odin-iz-krasivejshih-dvorcov-centra-peterburga-osobnjak-barona-shtiglica.html"
+    ],
+    [
+     "Finance.mail.ru (19.12.2026)",
+     "https://finance.mail.ru/article/osobnyak-shtiglica-v-peterburge-prodali-za-9666-mln-69243431/"
     ]
    ],
    "from_ingest": true,
@@ -354412,6 +354465,10 @@
     [
      "AdIndex",
      "https://adindex.ru/news/releases/2019/11/6/276846.phtml"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Рекламное Агентство ЛБЛ»",
+     "https://projectcompass.ru/api/companies/g154882db/fns"
     ]
    ],
    "status": "Закрыта",
@@ -354509,6 +354566,10 @@
     [
      "Сайт Lork, история клиента PRAVDA",
      "https://lork.dev/customers/pravda"
+    ],
+    [
+     "CNews",
+     "https://www.cnews.ru/news/line/2026-12-21_viktor_hristenko_i_boris"
     ]
    ],
    "from_ingest": true,
@@ -357269,6 +357330,10 @@
     [
      "Smart-Lab",
      "https://smart-lab.ru/blog/news/1391810.php"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9208149"
     ]
    ],
    "status": "Закрыта",
@@ -357469,6 +357534,10 @@
     [
      "App Store, страница приложения Looton",
      "https://apps.apple.com/app/looton/id6745035545"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Лутон Маркет» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/g0c23420b/fns"
     ]
    ],
    "status": "Закрыта",
@@ -357537,7 +357606,8 @@
    },
    "reread": "2026-12-25",
    "reread_hash": "93c1718b4dd2.cfe7a3",
-   "reread_note": "статьи: 8"
+   "reread_note": "статьи: 8",
+   "deep_researched": "2026-12-25"
   },
   {
    "accepted": "2026-12-24",
@@ -357657,6 +357727,10 @@
     [
      "Телеграм-канал: Русский Венчур, о Vitame",
      "https://t.me/rusven/6971"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «ЦСКН1» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/gd95e9ae1/fns"
     ]
    ],
    "status": "Закрыта",
@@ -357725,7 +357799,8 @@
    "no_post": true,
    "reread": "2026-12-25",
    "reread_hash": "c97015e74976.d0ee8b",
-   "reread_note": "статьи: 7"
+   "reread_note": "статьи: 7",
+   "deep_researched": "2026-12-25"
   },
   {
    "accepted": "2026-12-25",
