@@ -137,45 +137,6 @@
    ]
   },
   {
-   "draft_id": "d03839053",
-   "title": "«Ъ»: ВТБ может купить БКС – сделку оценивают в 70–80 миллиардов",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/718985"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-25",
-     "title": "Переговоры",
-     "note": "Крупнейшая российская брокерская компания «БКС» может перейти под контроль ВТБ. О возможной продаже «Брокеркредитсервиса» сообщили три источника « Ъ » на фондовом рынке. По их данным, владельцы «БКС Холдинга» ищут стратегического инвестора, а покупателем…",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/718985"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d31928525",
    "title": "В Крыму национализировали три винодельни",
    "date": "2026-12-25",
@@ -228,7 +189,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
    ]
   },
   {
@@ -288,13 +250,41 @@
    ]
   },
   {
-   "draft_id": "d09887194",
-   "title": "Россиянам рассказали, как ИИ изменит покупки в 2027 году",
+   "draft_id": "d95797024",
+   "title": "В МИД РФ отметили, что сроки нового раунда переговоров по Украине пока не определены",
    "date": "2026-12-25",
    "src": [
     [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/24/30040333.shtml"
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1138855"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d32821761",
+   "title": "ВТБ может выкупить брокерский бизнес БКС",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/vtb-mozhet-vykupit-brokerskij-biznes-bks-89815.html"
     ]
    ],
    "sum": null,
@@ -309,49 +299,95 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Искусственный интеллект",
+   "ind": "Рынок ценных бумаг",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d20841686",
+   "title": "Эксперт оценил идею целевых накоплений для покупки жилья",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/25/30046459.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d45537672",
-   "title": "Северянин купил мотоблок через мессенджер, но остался без товара",
+   "draft_id": "d54174169",
+   "title": "Думбе нокаутировал Джейка Пола в шестом раунде",
    "date": "2026-12-25",
    "src": [
     [
-     "web:krasrab.ru",
-     "https://krasrab.ru/news/biznes/61802"
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/25/dumbe-nokautiroval-dzheyka-pola-v-shestom-raunde/"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-25",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:krasrab.ru",
-      "https://krasrab.ru/news/biznes/61802"
-     ]
-    }
-   ],
-   "buyer_name": "Северянин",
-   "asset": "мотоблок через мессенджер, но остался без товара",
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "Северянин",
-    "asset": "мотоблок через мессенджер, но остался без товара",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d88994988",
+   "title": "Под Курганом выставили на продажу коттедж в немецком стиле за 26 млн рублей. Фото",
+   "date": "2026-12-25",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053155574"
+    ]
+   ],
+   "sum": "26 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
