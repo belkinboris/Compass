@@ -16,6 +16,48 @@
    "object_id": "gc2d91a68"
   },
   {
+   "id": "sed276bd68",
+   "company_id": "g743a138b",
+   "date": "2026-12-25",
+   "kind": "sell",
+   "summary": "Финансовая группа БКС — обсуждается продажа: БКС",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9208509"
+   ],
+   "origin": "card",
+   "deal_id": "g5a866fd1",
+   "strength": "strong"
+  },
+  {
+   "id": "sb793f9218",
+   "company_id": "gc2d91a68",
+   "date": "2026-12-25",
+   "kind": "for_sale",
+   "summary": "БКС — обсуждается продажа компании или доли; возможный покупатель — ВТБ",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9208509"
+   ],
+   "origin": "card",
+   "deal_id": "g5a866fd1",
+   "strength": "strong"
+  },
+  {
+   "id": "s7be2ff9db",
+   "company_id": "gcafc31dc",
+   "date": "2026-12-25",
+   "kind": "buy",
+   "summary": "ВТБ — обсуждается покупка: БКС",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9208509"
+   ],
+   "origin": "card",
+   "deal_id": "g5a866fd1",
+   "strength": "normal"
+  },
+  {
    "id": "s3e5f76fb1",
    "company_id": "gcafc31dc",
    "date": "2026-12-25",
