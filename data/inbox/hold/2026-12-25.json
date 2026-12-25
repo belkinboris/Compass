@@ -70,41 +70,13 @@
    ]
   },
   {
-   "draft_id": "d50733255",
-   "title": "ВТБ привлек 375 млрд рублей по итогам допэмиссии",
+   "draft_id": "d31193588",
+   "title": "Квартиры на средних этажах перепродать легче всего, рассказали в Госдуме",
    "date": "2026-12-25",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9224434"
-    ]
-   ],
-   "sum": "375 млрд ₽",
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d77907093",
-   "title": "Акции ВТБ дорожают более чем на 4% на новостях об итогах размещения допэмиссии",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1138996"
+     "web:ria.ru",
+     "https://ria.ru/20261225/kvartiry-2141408231.html"
     ]
    ],
    "sum": null,
@@ -123,146 +95,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08652358",
-   "title": "ВТБ в рамках SPO привлек в капитал 375 млрд рублей",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1138991"
-    ]
-   ],
-   "sum": "375 млрд ₽",
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ в рамках SPO",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ в рамках SPO",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d72863075",
-   "title": "Акции ВТБ на Мосбирже росли более чем на 4% после допэмиссии",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28455051"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d66166480",
-   "title": "ВТБ привлек 375 млрд рублей в рамках допэмиссии акций",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28454999"
-    ]
-   ],
-   "sum": "375 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d71062342",
-   "title": "ВТБ в рамках допэмиссии привлек в капитал 375 млрд руб",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261225/vtb-876395074.html"
-    ]
-   ],
-   "sum": "375 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ в рамках допэмиссии",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ в рамках допэмиссии",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d48262434",
-   "title": "ВТБ привлек 375 млрд рублей в рамках допэмиссии",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/324017"
-    ]
-   ],
-   "sum": "375 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "ВТБ",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "ВТБ",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
