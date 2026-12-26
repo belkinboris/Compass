@@ -70,41 +70,13 @@
    ]
   },
   {
-   "draft_id": "d92780703",
-   "title": "В Ассоциации рыбопромышленников не видят оснований для продажи красной икры по 30-40 тыс. руб./кг",
+   "draft_id": "d07977031",
+   "title": "Europe 1: французы перепродают рождественские подарки для оплаты счетов",
    "date": "2026-12-26",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1139038"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d53645760",
-   "title": "Россиянам рассказали, что нужно обязательно учитывать при покупке автомобиля с пробегом",
-   "date": "2026-12-26",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053156489"
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28455987"
     ]
    ],
    "sum": null,
@@ -122,74 +94,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d11299860",
-   "title": "Минобороны Индонезии опровергло планы покупки российских С-400 у Турции",
-   "date": "2026-12-26",
-   "src": [
-    [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9224927"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-26",
-     "title": "Переговоры",
-     "note": "Министерство обороны Индонезии заявило, что страна не планирует покупать у Турции российские зенитные ракетные системы С-400. Ранее Reuters со ссылкой на источники сообщил, что Турция начнет отправлять комплексы Индонезии в ближайшее время.",
-     "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9224927"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50799952",
-   "title": "В Минобороны Индонезии опровергли сообщения о покупке у Турции ЗРС С-400",
-   "date": "2026-12-26",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/world/1139064"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   }
  ]
