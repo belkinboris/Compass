@@ -108,6 +108,7 @@ STATUS_WORDS = {
                 # (23 декабря 2026, «Горьковская пивоварня», gdd0de3e8).
                 'стал единственным владельцем',
                 'перешл', 'перешел',
+                'новыми совладельцами',  # g8e229a7f
                 # Отчеты иностранных продавцов (26 ноября 2026, Oerlikon): «have been
                 # sold», «completed the sale», «closed the transaction».
                 'been sold', 'was sold', 'were sold', 'completed the sale', 'completed the divestment',
