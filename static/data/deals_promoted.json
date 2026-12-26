@@ -399912,7 +399912,8 @@
   "g5a866fd1": 332,
   "ga900e320": null,
   "g05c1fb62": 333,
-  "g2c826fcd": null
+  "g2c826fcd": null,
+  "g28be1f56": 334
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -405865,6 +405866,22 @@
     "finadv": "—"
    },
    "events": []
+  },
+  "g28be1f56": {
+   "sum": "150 млн ₽",
+   "buyer": "g785ca67f",
+   "target": "g742aef31",
+   "asset": "доля в «Рапид Био»",
+   "status": "Закрыта",
+   "title": "Московский венчурный фонд купил долю в разработчике тест-систем «Рапид Био»",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "ООО «Рапид Био» в 2025 году выручило 612 млн ₽, на 13% больше, чем годом ранее, и получило 113 млн ₽ чистого убытка (СПАРК). Предыдущий год компания закончила с прибылью.",
+    "finadv": "—"
+   },
+   "events": []
   }
  },
  "consumed_urls": [
@@ -406295,5 +406312,5 @@
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519",
   "https://ura.news/news/1053141355"
  ],
- "telegram_last_post_at": "2026-12-26T07:06:13+00:00"
+ "telegram_last_post_at": "2026-12-26T15:11:00+00:00"
 }
