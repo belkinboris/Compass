@@ -399284,7 +399284,8 @@
   "gc6a0a5de": null,
   "g9f4b4ae5": null,
   "g5a866fd1": 332,
-  "ga900e320": null
+  "ga900e320": null,
+  "g05c1fb62": 333
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -405221,6 +405222,21 @@
      "kind": "closed"
     }
    ]
+  },
+  "g05c1fb62": {
+   "sum": "374,9 млрд ₽",
+   "target": "gcafc31dc",
+   "asset": "акции ВТБ",
+   "status": "Закрыта",
+   "title": "ВТБ провел SPO на 374,9 млрд ₽",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "—",
+    "finadv": "—"
+   },
+   "events": []
   }
  },
  "consumed_urls": [
@@ -405651,5 +405667,5 @@
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519",
   "https://ura.news/news/1053141355"
  ],
- "telegram_last_post_at": "2026-12-25T17:11:36+00:00"
+ "telegram_last_post_at": "2026-12-26T07:06:13+00:00"
 }
