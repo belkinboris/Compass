@@ -431,6 +431,37 @@ def plan_actions(cards, decisions, now, comps=None):
 REF_FIELDS = ('buyer', 'target', 'seller_id', 'asset_id')
 
 
+def drafts_from_history(ids, root=None, days=8):
+    """Черновики сырья из ПРЕЖНИХ версий `data/inbox/hold/` в истории git.
+
+    Файл дня каждый прогон собирает заново, и забор перезаписывает черновик,
+    который полчаса назад показал приток. Владелец нажал «в работу» (26 декабря
+    2026, «Электроагрегат»), а черновика уже не было ни на одном диске: приток
+    каждый час стартует с чистой папки, и решение висело без движения."""
+    want, found = {str(i) for i in ids}, {}
+    if not want:
+        return []
+
+    def git(*args):
+        r = subprocess.run(['git'] + list(args), cwd=root or ROOT, capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else ''
+
+    for sha in git('log', '--since=%d.days' % days, '--format=%H', '--', 'data/inbox/hold').split():
+        for path in git('diff-tree', '--root', '--no-commit-id', '--name-only', '-r', '-m', sha,
+                        '--', 'data/inbox/hold').split():
+            try:
+                drafts = json.loads(git('show', '%s:%s' % (sha, path)) or '{}').get('drafts', [])
+            except ValueError:
+                continue
+            for draft in drafts:
+                did = str(draft.get('draft_id'))
+                if did in want:
+                    found.setdefault(did, draft)
+        if len(found) == len(want):
+            break
+    return list(found.values())
+
+
 def plan_raw(drafts, decisions, decided_raw=None, sent_titles=None):
     """(в работу, отброшено) для сырья. По молчанию сырье НЕ публикуется:
     ворота его не пропустили, и молчание не делает его сделкой.
@@ -538,6 +569,12 @@ def main(write=False):
                     if did not in seen_draft_ids:
                         seen_draft_ids.add(did)
                         raw_all.append(draft)
+    # Черновик показали, а файл дня с тех пор перезаписан — достать из истории.
+    lost = {str(d['deal_id']) for d in decisions if d['verdict'] in RAW_VERDICTS} \
+        - seen_draft_ids - set(decided_raw)
+    for draft in drafts_from_history(lost):
+        seen_draft_ids.add(str(draft['draft_id']))
+        raw_all.append(draft)
     taken, dropped = plan_raw(raw_all, decisions, decided_raw, state.get('raw_sent_titles') or {})
     # ПРЕДЛОЖЕНИЯ «К КАРТОЧКЕ … ДОБАВИТЬ» (card_news.py, 6 ноября 2026):
     # кнопки «Добавить в карточку» / «Новый этап сделки» / «Это другая
@@ -553,9 +590,9 @@ def main(write=False):
         elif entry.get('outcome') != 'decided':
             offers.append((entry, d))
     # РЕШЕНИЕ, КОТОРОЕ НЕКУДА ПРИМЕНИТЬ, НЕЛЬЗЯ ОБЪЯВЛЯТЬ ПРИМЕНЕННЫМ.
-    # Сырье лежит в `data/inbox/hold/` — а эта папка не хранится в git и
-    # живет на диске той рутины, которая ее создала. Прогон в другом
-    # контейнере черновика не видит, `plan_raw` его молча пропускает — и до
+    # Сырье лежит в `data/inbox/hold/`; что приток не закоммитил, живет только
+    # на диске той рутины, которая его создала. Прогон в другом
+    # контейнере такого черновика не видит, `plan_raw` его молча пропускает — и до
     # 7 сентября 2026 `--consume` все равно подтверждал сайту ВСЕ решения
     # подряд, включая непримененные: нажатие владельца исчезало без следа и
     # без единой строки в отчете. Такие решения оставляем сайту живыми (их

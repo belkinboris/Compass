@@ -225,7 +225,8 @@
    "deals_seen": 28,
    "enabled": true,
    "last_check": "2026-07-31",
-   "last_error": null
+   "last_error": null,
+   "broken_note": "лента отвечает, но пустая: rss.xml и все варианты адреса (/rss, /rss/news, /rss/all, /rss/yandex) отдают канал без записей, другого адреса на сайте нет, с 25 декабря 2026"
   },
   {
    "id": "web:interfax.com",

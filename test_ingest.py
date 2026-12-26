@@ -9,6 +9,7 @@
 """
 import argparse
 import json
+import os
 import re
 import sys
 import tempfile
@@ -4644,6 +4645,13 @@ def test_review_flags_cash_in_and_unlinked_party_without_blocking():
     assert review.advisories(clean_card, companies) == [], "честная карточка не должна получать подсказок"
 
 
+def _queue_is_a_stale_copy():
+    """Очередь взята из запасной копии (GitHub): она отстает от таблицы правок до трех
+    часов, и каждый коммит притока краснел (24–25 декабря 2026). Карточки очереди там не
+    сверяем — это делает та же проверка перед push, где очередь живая."""
+    return os.environ.get("COMPASS_QUEUE_FROM_SNAPSHOT") == "1"
+
+
 def test_review_table_is_applied_and_not_pending(base):
     """Таблица правок применена: сухой прогон обязан быть пустым.
 
@@ -4660,11 +4668,14 @@ def test_review_table_is_applied_and_not_pending(base):
     # что «проверка „чем дополнить" не должна быть уже, чем карточка».
     cards = {d["id"]: d for d in base["deals"]}
     pending_file = ROOT / "static" / "data" / "pending.json"
-    if pending_file.exists():
+    stale = _queue_is_a_stale_copy()
+    if pending_file.exists() and not stale:
         cards.update({c["id"]: c for c in
                       json.loads(pending_file.read_text(encoding="utf-8"))["cards"]})
     for fix in review.FIXES:
         card = cards.get(fix["id"])
+        if stale and not card:
+            continue
         assert card, (f"карточки {fix['id']} нет ни в базе, ни в очереди "
                       f"предпросмотра — правку надо снять вместе с карточкой")
         # `src` дописывается в список, а не присваивается, поэтому «применено ли»
@@ -7124,7 +7135,8 @@ def test_no_duplicate_fix_for_one_field():
     base = json.loads((ROOT / "static" / "data" / "deals_promoted.json").read_text(encoding="utf-8"))
     cards = {d["id"]: d for d in base["deals"]}
     pending_file = ROOT / "static" / "data" / "pending.json"
-    if pending_file.exists():
+    stale = _queue_is_a_stale_copy()
+    if pending_file.exists() and not stale:
         cards.update({c["id"]: c for c in
                       json.loads(pending_file.read_text(encoding="utf-8"))["cards"]})
 
@@ -7146,7 +7158,8 @@ def test_no_duplicate_fix_for_one_field():
         live = [f for f in recs if review.fix_fingerprint(f["new"]) not in marks]
         return not live or (len(live) == 1 and review.already_applied(live[0], card, base["companies"]))
 
-    dups = [k for k, n in seen.items() if n > 1 and not absorbed_chain(k)]
+    dups = [k for k, n in seen.items() if n > 1 and not absorbed_chain(k)
+            and (k[0] in cards or not stale)]
     assert not dups, f"на одно поле приходится больше одной правки: {dups[:5]}"
 
 
@@ -14027,6 +14040,30 @@ def test_fns_owners_reads_history_from_our_paid_registry():
     assert "Участники сейчас: АО \"А\" (ИНН 7736328675) 51%; ПИФ под управлением" in text
 
 
+def test_fns_owners_cache_is_only_good_for_today(tmp_path, monkeypatch):
+    """26 декабря 2026: снимок реестра от 3 декабря выдавался за свежий — сессия
+    рутины живет месяц, а кэш не старел; декабрьские записи «Бифоркома» не видны.
+    Кэш годен в тот же день; вчерашний запрашивается заново (повтор за год бесплатен)."""
+    import sys as _sys, os as _os, json as _json, time as _time, types
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "pipeline"))
+    import fns_owners
+    monkeypatch.setattr(fns_owners, "CACHE", str(tmp_path))
+    calls = []
+
+    class Client:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def egr(self, req): calls.append(req); return {"fresh": True}
+        def changes(self, req): return {}
+    monkeypatch.setitem(_sys.modules, "fns_client", types.SimpleNamespace(ApiFnsClient=Client))
+    path = tmp_path / "7728313442.json"
+    path.write_text(_json.dumps({"egr": {"fresh": False}, "changes": {}}), encoding="utf-8")
+    old = _time.time() - 23 * 86400
+    _os.utime(path, (old, old))
+    assert fns_owners.fetch("7728313442")["egr"] == {"fresh": True} and calls == ["7728313442"]
+    assert fns_owners.fetch("7728313442")["egr"] == {"fresh": True} and calls == ["7728313442"]
+
+
 def test_post_quotes_are_all_guillemets():
     """Владелец, 4 декабря 2026: «Кавычки одинаковые сделай» — вложенные „лапки“ в посте становятся «елочками»."""
     import format_post
@@ -14210,3 +14247,24 @@ def test_appending_to_prose_checks_only_the_appended_numbers():
     assert review.inserted_text(tail['old'], tail['new']) == 'Выкуп прошел на 48,5 млрд ₽.'
     assert not [b for b in review.check(tail, dict(card, eco={'context': tail_old}),
                                         {}, {}, set()) if 'числа' in b]
+
+
+def test_shown_draft_is_found_after_the_day_file_was_overwritten(tmp_path):
+    """26 декабря 2026: приток показал «Электроагрегат», забор перезаписал файл
+    дня, владелец нажал «в работу» — и применить решение было не к чему."""
+    import subprocess
+    import approve
+
+    def git(*args):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
+                       + list(args), cwd=tmp_path, check=True, capture_output=True)
+    day = tmp_path / "data" / "inbox" / "hold" / "2026-12-26.json"
+    day.parent.mkdir(parents=True)
+    git("init", "-q")
+    for drafts in ([{"draft_id": "d1", "title": "показан"}], [{"draft_id": "d2", "title": "новый"}]):
+        day.write_text(json.dumps({"drafts": drafts}, ensure_ascii=False), encoding="utf-8")
+        git("add", "-A")
+        git("commit", "-q", "-m", "hold")
+    assert [d["title"] for d in approve.drafts_from_history({"d1"}, root=str(tmp_path))] == ["показан"]
+    assert approve.drafts_from_history({"d9"}, root=str(tmp_path)) == []
+    assert approve.drafts_from_history(set(), root=str(tmp_path)) == []

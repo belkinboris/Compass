@@ -63,6 +63,8 @@ os.environ["MODERATION_TOKEN"] = ""
 # Шаг 7, этап 3: очередь карточек и журнал модерации git может не хранить —
 # главные они на сайте. В чистой копии (проверка на GitHub, новый контейнер)
 # файлов нет, а тесты данных их читают: берется запасная копия data/workstate/.
+# Она снимается раз в три часа и отстает от таблицы правок: метка
+# COMPASS_QUEUE_FROM_SNAPSHOT велит тестам таблицы сверять только карточки базы.
 def _workstate_from_snapshot():
     import shutil
     here = os.path.dirname(os.path.abspath(__file__))
@@ -72,6 +74,11 @@ def _workstate_from_snapshot():
         if not os.path.exists(live) and os.path.exists(snap):
             os.makedirs(os.path.dirname(live), exist_ok=True)
             shutil.copyfile(snap, live)
+            os.environ["COMPASS_QUEUE_FROM_SNAPSHOT"] = "1"
+
 
 
 _workstate_from_snapshot()
+# На GitHub pytest запускается дважды подряд: во втором запуске копия уже лежит на месте.
+if os.environ.get("GITHUB_ACTIONS") == "true":
+    os.environ["COMPASS_QUEUE_FROM_SNAPSHOT"] = "1"
