@@ -68,6 +68,46 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
+  },
+  {
+   "draft_id": "d50440637",
+   "title": "Китайский стартап PettiChat представил ИИ-переводчик для кошек и собак, который уже есть в продаже",
+   "date": "2026-12-26",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/kitajskij-startap-pettichat-predstavil-ii-perevodchik-dlya-koshek-i-sobak-kotoryj-uzhe-est-v-prodazhe/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-26",
+     "title": "Переговоры",
+     "note": "Китайский стартап PettiChat разработал ИИ-переводчик, который помогает владельцам понимать кошек и собак. Устройство анализирует звуки и поведение питомцев, пытаясь распознавать их эмоции и потребности. Теперь компания намерена пойти дальше и научить…",
+     "source": [
+      "web:incrussia.ru",
+      "https://incrussia.ru/news/kitajskij-startap-pettichat-predstavil-ii-perevodchik-dlya-koshek-i-sobak-kotoryj-uzhe-est-v-prodazhe/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
   }
  ]
 }
