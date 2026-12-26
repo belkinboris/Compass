@@ -14223,3 +14223,24 @@ def test_appending_to_prose_checks_only_the_appended_numbers():
     assert review.inserted_text(tail['old'], tail['new']) == 'Выкуп прошел на 48,5 млрд ₽.'
     assert not [b for b in review.check(tail, dict(card, eco={'context': tail_old}),
                                         {}, {}, set()) if 'числа' in b]
+
+
+def test_shown_draft_is_found_after_the_day_file_was_overwritten(tmp_path):
+    """26 декабря 2026: приток показал «Электроагрегат», забор перезаписал файл
+    дня, владелец нажал «в работу» — и применить решение было не к чему."""
+    import subprocess
+    import approve
+
+    def git(*args):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
+                       + list(args), cwd=tmp_path, check=True, capture_output=True)
+    day = tmp_path / "data" / "inbox" / "hold" / "2026-12-26.json"
+    day.parent.mkdir(parents=True)
+    git("init", "-q")
+    for drafts in ([{"draft_id": "d1", "title": "показан"}], [{"draft_id": "d2", "title": "новый"}]):
+        day.write_text(json.dumps({"drafts": drafts}, ensure_ascii=False), encoding="utf-8")
+        git("add", "-A")
+        git("commit", "-q", "-m", "hold")
+    assert [d["title"] for d in approve.drafts_from_history({"d1"}, root=str(tmp_path))] == ["показан"]
+    assert approve.drafts_from_history({"d9"}, root=str(tmp_path)) == []
+    assert approve.drafts_from_history(set(), root=str(tmp_path)) == []
