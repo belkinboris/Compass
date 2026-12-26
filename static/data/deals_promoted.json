@@ -339970,7 +339970,8 @@
    "reread": "2026-12-19",
    "reread_hash": "c5ad5ab0d49e.e26678",
    "reread_note": "статьи: 14",
-   "weekly_researched": "2026-12-03"
+   "weekly_researched": "2026-12-03",
+   "followup_researched": "2026-12-26"
   },
   {
    "id": "gd1bf6d5e",
@@ -340015,6 +340016,10 @@
     [
      "Finance.mail.ru",
      "https://finance.mail.ru/article/na-tsian-podpisalis-novyie-aktsioneryi-69239731/"
+    ],
+    [
+     "Inc. Russia",
+     "https://incrussia.ru/news/osnovnye-aktsionery-tsiana-prodali-svoi-doli-novym-investoram/"
     ]
    ],
    "from_ingest": true,
@@ -340568,7 +340573,8 @@
    "weekly_researched": "2026-12-03",
    "reread": "2026-12-15",
    "reread_hash": "060b76ce3007.002849",
-   "reread_note": "статьи: 3"
+   "reread_note": "статьи: 3",
+   "followup_researched": "2026-12-26"
   },
   {
    "id": "g9368796b",
@@ -340747,7 +340753,8 @@
    "weekly_researched": "2026-12-03",
    "reread": "2026-12-15",
    "reread_hash": "dfa6221227ce.571f1a",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "followup_researched": "2026-12-26"
   },
   {
    "id": "gc1037ea9",
@@ -340760,6 +340767,10 @@
     [
      "CNews",
      "https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Бифорком Тек» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/g4e114774/fns"
     ]
    ],
    "from_ingest": true,
@@ -341016,6 +341027,10 @@
     [
      "ARMTORG",
      "https://armtorg.ru/news/43618/"
+    ],
+    [
+     "ЕГРЮЛ: история участников ООО «Гусар» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/g536b8ff4/fns"
     ]
    ],
    "from_ingest": true,
@@ -341161,7 +341176,8 @@
    ],
    "reread": "2026-12-15",
    "reread_hash": "1dce98489b3f.3cbc79",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "followup_researched": "2026-12-26"
   },
   {
    "id": "ge341b8c9",
@@ -355209,7 +355225,8 @@
      "date": "2026-12-25"
     }
    ],
-   "post_override": "<b>Akzo Nobel продала свои активы в России</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Продавец:</b> Akzo Nobel\n<b>Предмет:</b> Акции АО «Акзо Нобель Декор» и доли в ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Химия и удобрения\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9203049\">Коммерсантъ</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #химия #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gddbebff2\">карточке сделки</a>\n"
+   "post_override": "<b>Akzo Nobel продала свои активы в России</b>\n\n<b>Покупатель:</b> не раскрыт\n<b>Продавец:</b> Akzo Nobel\n<b>Предмет:</b> Акции АО «Акзо Нобель Декор» и доли в ООО «Акзо Нобель Коутингс» и ООО «Акзо Нобель Лакокраска»\n<b>Статус:</b> Закрыта · декабрь 2026\n<b>Отрасль:</b> Химия и удобрения\n\n<b>Источник:</b> <a href=\"https://www.kommersant.ru/doc/9203049\">Коммерсантъ</a>\nЕще 7 источников — в карточке сделки\n\n#промышленность #химия #MA\n\nПодробнее в <a href=\"https://projectcompass.ru/#/deal/gddbebff2\">карточке сделки</a>\n",
+   "weekly_researched": "2026-12-26"
   },
   {
    "accepted": "2026-12-18",
@@ -355424,7 +355441,8 @@
    "reread": "2026-12-20",
    "reread_hash": "7d4df81b95c3.395e31",
    "reread_note": "статьи: 4",
-   "no_post": true
+   "no_post": true,
+   "weekly_researched": "2026-12-26"
   },
   {
    "accepted": "2026-12-19",
@@ -355627,7 +355645,8 @@
    "post_approved": true,
    "reread": "2026-12-20",
    "reread_hash": "014307846faa.59fffa",
-   "reread_note": "статьи: 12"
+   "reread_note": "статьи: 12",
+   "weekly_researched": "2026-12-26"
   },
   {
    "accepted": "2026-12-21",
@@ -358673,32 +358692,159 @@
    "facts": {
     "stake": {
      "value": 2.36,
-     "basis": "rule",
-     "card_hash": "2402b184f4f0"
+     "basis": "verified",
+     "card_hash": "2402b184f4f0",
+     "object": "ПАО «Глоракс»",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "Таким образом, компания выкупила 2,36% своего капитала.",
+     "source": "https://www.kommersant.ru/doc/9208309",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-26",
+     "readings": [
+      {
+       "value": 2.36,
+       "object": "ПАО «Глоракс»",
+       "event": "closing",
+       "quote": "Таким образом, компания выкупила 2,36% своего капитала.",
+       "source": "https://www.kommersant.ru/doc/9208309",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 2.36,
+       "object": "ПАО «Глоракс»",
+       "event": "closing",
+       "quote": "Компания выкупила 2,36% акций.",
+       "source": "https://www.vedomosti.ru/investments/news/2026/12/24/1423726-gloraks-vikupil",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": 297200000.0,
+     "value_rub": 297200000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "fe2bbf8c1c35",
-     "any_rub": 297200000.0
+     "any_rub": 297200000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "paid",
+     "terms_variants": [
+      "paid"
+     ],
+     "attribution_quote": "Подробности раскрыли в сообщении о существенном факте",
+     "scope_basis": "verified",
+     "quote": "GloraX выкупил 6 669 190 собственных акций на общую сумму 297,2 млн руб. в соответствии с законом «Об акционерных обществах».",
+     "source": "https://smart-lab.ru/forum/GLRX",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-26",
+     "readings": [
+      {
+       "value_rub": 297200000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "package",
+       "terms": "paid",
+       "quote": "GloraX выкупил 6 669 190 собственных акций на общую сумму 297,2 млн руб. в соответствии с законом «Об акционерных обществах».",
+       "attribution_quote": "Подробности раскрыли в сообщении о существенном факте",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 297200000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "package",
+       "terms": "paid",
+       "quote": "GloraX выкупил 6 669 190 собственных акций на общую сумму 297,2 млн руб. в соответствии с законом «Об акционерных обществах».",
+       "attribution_quote": "Подробности раскрыли в сообщении о существенном факте .",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-23",
      "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "1d0549427687"
+     "basis": "verified",
+     "card_hash": "1d0549427687",
+     "meaning_variants": [
+      "closing"
+     ],
+     "quote": "BUYBACK ГЛОРАКС: 23.12.2026 - Дата покупки",
+     "source": "https://smart-lab.ru/forum/GLRX",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-26",
+     "readings": [
+      {
+       "value": "2026-12-23",
+       "meaning": "closing",
+       "quote": "BUYBACK ГЛОРАКС: 23.12.2026 - Дата покупки",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-23",
+       "meaning": "closing",
+       "quote": "BUYBACK ГЛОРАКС: 23.12.2026 - Дата покупки Количество приобретенных акций: 6 669 190 шт",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Выкуп проведен по требованию акционеров в соответствии со ст. 75–76 закона об АО.",
+     "source": "https://smart-lab.ru/blog/1391970.php",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-26",
+     "readings": [
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Выкуп проведен по требованию акционеров в соответствии со ст. 75–76 закона об АО.",
+       "source": "https://smart-lab.ru/blog/1391970.php",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "ПАО «Глоракс» приобрело 6,6 млн собственных акций. Речь идет о бумагах, выкупленных у акционеров, не согласных с решением о реорганизации, сообщили «Интерфаксу» в компании.",
+       "source": "https://www.kommersant.ru/doc/9208309",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "g545a6a28",
@@ -358707,23 +358853,78 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "750c6c8e2020"
+     "perimeter": "refuted",
+     "card_hash": "750c6c8e2020",
+     "perimeter_entity": "ПАО «Глоракс»",
+     "perimeter_report": {
+      "inn": "9729387137",
+      "year": 2025,
+      "revenue_rub": 3057693000.0,
+      "legal_name": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ГЛОРАКС\""
+     },
+     "perimeter_other_entities": [
+      "ООО «СЗ «НТВО»",
+      "специализированный застройщик «Антарес»"
+     ],
+     "quote": "5 октября 2026 года акционеры GloraX одобрили присоединение 100%-ной дочерней компании ООО «СЗ «НТВО».",
+     "source": "https://smart-lab.ru/forum/GLRX",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-26",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «СЗ «НТВО»",
+        "специализированный застройщик «Антарес»"
+       ],
+       "entity": "ПАО «Глоракс»",
+       "report": {
+        "inn": "9729387137",
+        "year": 2025,
+        "revenue_rub": 3057693000.0,
+        "legal_name": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ГЛОРАКС\""
+       },
+       "quote": "5 октября 2026 года акционеры GloraX одобрили присоединение 100%-ной дочерней компании ООО «СЗ «НТВО».",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «СЗ «НТВО»",
+        "СЗ «Антарес»"
+       ],
+       "entity": "ПАО «Глоракс»",
+       "report": {
+        "inn": "9729387137",
+        "year": 2025,
+        "revenue_rub": 3057693000.0,
+        "legal_name": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ГЛОРАКС\""
+       },
+       "quote": "5 октября 2026 года акционеры GloraX одобрили присоединение 100%-ной дочерней компании ООО «СЗ «НТВО». Реорганизация носит технический характер и направлена на упрощение корпоративной структуры.",
+       "source": "https://smart-lab.ru/forum/GLRX",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },

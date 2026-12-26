@@ -34,7 +34,7 @@
 
 КВОТА. По 3000 обществ в год на `egr` и на `changes`; повторный запрос того же
 общества в течение года бесплатен. Ответ кладется в `data/inbox/fns_cache/<ИНН>.json`
-и в пределах сессии берется оттуда. Остаток квоты печатается в конце (метод
+и в тот же день берется оттуда (вчерашний снимок запрашивается заново). Остаток квоты печатается в конце (метод
 `stat` бесплатный).
 """
 from __future__ import annotations
@@ -106,7 +106,10 @@ def fetch(req, refresh=False):
     """egr + changes: из кэша сессии или из API (повтор того же общества за год бесплатен)."""
     os.makedirs(CACHE, exist_ok=True)
     path = os.path.join(CACHE, '%s.json' % req)
-    if os.path.exists(path) and not refresh:
+    # кэш годен только за сегодняшний день: сессия рутины живет месяц, и
+    # снимок 3 декабря 26-го выдавался за свежий (повтор запроса за год бесплатен)
+    if (os.path.exists(path) and not refresh
+            and date.fromtimestamp(os.path.getmtime(path)) == date.today()):
         return json.load(open(path, encoding='utf-8'))
     from fns_client import ApiFnsClient
     with ApiFnsClient() as c:

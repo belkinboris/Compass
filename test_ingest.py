@@ -14040,6 +14040,30 @@ def test_fns_owners_reads_history_from_our_paid_registry():
     assert "Участники сейчас: АО \"А\" (ИНН 7736328675) 51%; ПИФ под управлением" in text
 
 
+def test_fns_owners_cache_is_only_good_for_today(tmp_path, monkeypatch):
+    """26 декабря 2026: снимок реестра от 3 декабря выдавался за свежий — сессия
+    рутины живет месяц, а кэш не старел; декабрьские записи «Бифоркома» не видны.
+    Кэш годен в тот же день; вчерашний запрашивается заново (повтор за год бесплатен)."""
+    import sys as _sys, os as _os, json as _json, time as _time, types
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "pipeline"))
+    import fns_owners
+    monkeypatch.setattr(fns_owners, "CACHE", str(tmp_path))
+    calls = []
+
+    class Client:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def egr(self, req): calls.append(req); return {"fresh": True}
+        def changes(self, req): return {}
+    monkeypatch.setitem(_sys.modules, "fns_client", types.SimpleNamespace(ApiFnsClient=Client))
+    path = tmp_path / "7728313442.json"
+    path.write_text(_json.dumps({"egr": {"fresh": False}, "changes": {}}), encoding="utf-8")
+    old = _time.time() - 23 * 86400
+    _os.utime(path, (old, old))
+    assert fns_owners.fetch("7728313442")["egr"] == {"fresh": True} and calls == ["7728313442"]
+    assert fns_owners.fetch("7728313442")["egr"] == {"fresh": True} and calls == ["7728313442"]
+
+
 def test_post_quotes_are_all_guillemets():
     """Владелец, 4 декабря 2026: «Кавычки одинаковые сделай» — вложенные „лапки“ в посте становятся «елочками»."""
     import format_post
