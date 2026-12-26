@@ -2,19 +2,30 @@
  "made": "2026-12-26",
  "drafts": [
   {
-   "draft_id": "d70359574",
-   "title": "Воронежское АО «Электроагрегат» вышло из состава участников оптовой структуры",
-   "date": "2026-12-26",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120635-voronezhskoe-ao-elektroagregat-vyshlo-iz-sostava-uchastnikov-optovoy-struktury/"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -30,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d69233530",
-   "title": "В Самаре продают кусочек городской думы: сколько он стоит — фото",
-   "date": "2026-12-26",
+   "draft_id": "d29561350",
+   "title": "Татьяна Филева вышла из состава акционеров S7 Group",
+   "date": "2026-12-16",
    "src": [
     [
-     "web:63.ru",
-     "https://63.ru/text/realty/2026/12/26/76860893/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/tatyana-fileva-vyshla-iz-sostava-aktsionerov-s7-group-89517.html"
     ]
    ],
    "sum": null,
@@ -51,10 +62,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Транспорт и логистика",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
   }
  ]
