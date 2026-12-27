@@ -39,6 +39,46 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d46074743",
+   "title": "Sumitomo Mitsui планирует приобрести контрольный пакет акций Yes Bank",
+   "date": "2026-12-27",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/finance/news/2026/12/27/1424334-kontrolnii-paket-aktsii"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-27",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/finance/news/2026/12/27/1424334-kontrolnii-paket-aktsii"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
   }
  ]
 }
