@@ -68,62 +68,6 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "похоже на уже описанную сделку g15971164 (общие слова заголовка: 5) — проверьте, не дубль ли"
    ]
-  },
-  {
-   "draft_id": "d03262851",
-   "title": "В ГД предложили ввести льготу на покупку авиабилетов в праздники",
-   "date": "2026-12-27",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28457037"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d47887012",
-   "title": "У трехуровневой развязки в Тюмени распродадут земли и здания",
-   "date": "2026-12-27",
-   "src": [
-    [
-     "web:72.ru",
-     "https://72.ru/text/realty/2026/12/27/76837301/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
