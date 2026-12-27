@@ -39,34 +39,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
-  },
-  {
-   "draft_id": "d51840403",
-   "title": "Кремль отреагировал на призыв Лондона к передаче Киеву российских активов",
-   "date": "2026-12-27",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/politics/27/12/2026/6b311ed01024fa5b190daecd"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
