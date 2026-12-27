@@ -177,58 +177,6 @@
    "target": "g213cfc39",
    "title": "АО «Электроагрегат» вышло из капитала воронежского ООО «Электроагрегат»",
    "type": "M&A"
-  },
-  {
-   "asset": "оружие и товары для выживания, пишут СМИ",
-   "buyer_name": "Американцы активно",
-   "date": "2026-12-27",
-   "eco": {
-    "context": "—",
-    "fin": "—",
-    "finadv": "—",
-    "rationale": "—",
-    "share": "—",
-    "sum": "—",
-    "target_fin": "—",
-    "val": "—"
-   },
-   "from_ingest": true,
-   "id": "g0193abe0",
-   "ind": "Не определена",
-   "law": {
-    "adv": [],
-    "appr": "—",
-    "struct": "—",
-    "terms": "—"
-   },
-   "party_evidence": {
-    "buyer": [
-     {
-      "field": "buyer_name",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261227/amerikantsy-2141642648.html",
-      "value": "Американцы активно"
-     }
-    ],
-    "target": [
-     {
-      "field": "asset",
-      "method": "explicit_news_title",
-      "url": "https://ria.ru/20261227/amerikantsy-2141642648.html",
-      "value": "оружие и товары для выживания, пишут СМИ"
-     }
-    ]
-   },
-   "pending_since": "2026-12-27T12:54:24+00:00",
-   "src": [
-    [
-     "РИА Новости",
-     "https://ria.ru/20261227/amerikantsy-2141642648.html"
-    ]
-   ],
-   "status": "Обсуждается",
-   "title": "Американцы активно покупают оружие и товары для выживания, пишут СМИ",
-   "type": "M&A"
   }
  ]
 }
