@@ -39,6 +39,131 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d51039370",
+   "title": "Народный фронт передал новогодние подарки бойцам 39 подразделений СВО",
+   "date": "2026-12-27",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28457795"
+    ]
+   ],
+   "sum": "50 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d21910065",
+   "title": "Народный фронт передал гумпомощь к Новому году бойцам 39 подразделений",
+   "date": "2026-12-27",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261227/gumpomosch-2141682952.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d15682482",
+   "title": "Проектная команда Latham & Watkins в одной сделке включает 63 юриста На днях пришла информация, что компания Trane Technologies заключила обязывающее соглашение о приобретении Baltimore Aircoil Compan",
+   "date": "2026-12-27",
+   "src": [
+    [
+     "tg:LawFirms",
+     "https://t.me/LawFirms/11845"
+    ]
+   ],
+   "sum": "$6,75 млрд",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d29195789",
+   "title": "«Цены сейчас такие». Новосибирцу продали «Ниву» в во много раз дороже обещанного — автосалон уже был замечен в конфликтах",
+   "date": "2026-12-27",
+   "src": [
+    [
+     "web:ngs.ru",
+     "https://ngs.ru/text/auto/2026/12/27/76857102/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-27",
+     "title": "Сделка завершена",
+     "note": "Мужчина хотел отказаться от покупки, но менеджерам удалось его уговорить",
+     "source": [
+      "web:ngs.ru",
+      "https://ngs.ru/text/auto/2026/12/27/76857102/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "«Ниву» в во много раз дороже обещанного — автосалон уже был замечен в конфликтах",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "«Ниву» в во много раз дороже обещанного — автосалон уже был замечен в конфликтах",
+    "seller": null
+   },
+   "ind": "Автопром",
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
   }
  ]
 }
