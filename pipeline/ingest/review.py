@@ -109,6 +109,7 @@ STATUS_WORDS = {
                 'стал единственным владельцем',
                 'перешл', 'перешел',
                 'новыми совладельцами',  # g8e229a7f
+                'вышла из состава акционеров', 'вышел из состава акционеров',  # S7 Group, g15971164
                 # Отчеты иностранных продавцов (26 ноября 2026, Oerlikon): «have been
                 # sold», «completed the sale», «closed the transaction».
                 'been sold', 'was sold', 'were sold', 'completed the sale', 'completed the divestment',
