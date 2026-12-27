@@ -341551,6 +341551,14 @@
     [
      "ЕГРЮЛ: история участников ООО «Эдисонэнерго»",
      "https://projectcompass.ru/api/companies/gd8a4d27c/fns"
+    ],
+    [
+     "Коммерсантъ (30 апреля 2026)",
+     "https://kommersant.ru/doc/8632630"
+    ],
+    [
+     "Retail.ru (23 декабря 2026)",
+     "https://www.retail.ru/news/pyat-raytsentrov-mesto-vstrechi-na-7-9-mlrd-rubley-pereshli-v-novyy-fond-sfn-23-dekabrya-2026-286053/"
     ]
    ],
    "from_ingest": true,
@@ -341718,6 +341726,10 @@
     [
      "ЕГРЮЛ: история участников ООО «Алварус Капитал»",
      "https://datanewton.ru/api/v2/history?ogrn=1227700514370&startDate=2000-01-01&attributes=OWNERS"
+    ],
+    [
+     "Anti-Malware (11 мая 2023)",
+     "https://www.anti-malware.ru/news/2023-05-11-118537/41136"
     ]
    ],
    "from_ingest": true,
@@ -341884,6 +341896,10 @@
     [
      "РБК Недвижимость",
      "https://realty.rbc.ru/news/693c00079a79475e5b2e7993"
+    ],
+    [
+     "Market Power",
+     "https://marketpower.pro/publications/mosbirzha-otsenila-kapitalnye-zatraty-na-2026-god-v-13-17-mlrd"
     ]
    ],
    "from_ingest": true,
@@ -342070,6 +342086,10 @@
     [
      "ЕГРЮЛ: история участников ООО «Евразия Трейдинг»",
      "https://projectcompass.ru/api/companies/gb1f408bf/fns"
+    ],
+    [
+     "Коммерсантъ (декабрь 2026)",
+     "https://www.kommersant.ru/doc/9207301"
     ]
    ],
    "from_ingest": true,
@@ -342425,7 +342445,8 @@
    "post_subject": "20,7% АО «Бит за Бид»",
    "reread": "2026-12-16",
    "reread_hash": "0581bdd6f4e0.1ecd3c",
-   "reread_note": "статьи: 9"
+   "reread_note": "статьи: 9",
+   "followup_researched": "2026-12-27"
   },
   {
    "id": "gb88e1cdc",
@@ -342474,6 +342495,10 @@
     [
      "Деловой Петербург",
      "https://www.dp.ru/a/2026/11/27/imperatorskie-konjushni-v-petergofe"
+    ],
+    [
+     "ЕГРЮЛ: учредитель АО «ОЗ8» (API-ФНС)",
+     "https://projectcompass.ru/api/companies/gac82e456/fns"
     ]
    ],
    "from_ingest": true,
@@ -342937,7 +342962,8 @@
    "weekly_researched": "2026-12-04",
    "reread": "2026-12-16",
    "reread_hash": "b6aa309f1315.be33d3",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "followup_researched": "2026-12-27"
   },
   {
    "id": "gc22a59b1",
