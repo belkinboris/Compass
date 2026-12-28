@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-28",
+ "items": [
+  {
+   "key": "https://realty.ria.ru/20261228/sklad-2141771925.html::gfb1e90dc",
+   "candidate_id": "gfb1e90dc",
+   "reason": "общие слова заголовка: 7",
+   "draft": {
+    "draft_id": "d86119051",
+    "title": "Parus Asset Management купила строящийся в Красноярске складской комплекс",
+    "date": "2026-12-28",
+    "src": [
+     [
+      "web:realty.ria.ru",
+      "https://realty.ria.ru/20261228/sklad-2141771925.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-28",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:realty.ria.ru",
+       "https://realty.ria.ru/20261228/sklad-2141771925.html"
+      ]
+     }
+    ],
+    "buyer_name": "Parus Asset Management",
+    "asset": "строящийся в Красноярске складской комплекс",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Parus Asset Management",
+     "asset": "строящийся в Красноярске складской комплекс",
+     "seller": null
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-28"
+  }
+ ]
+}
