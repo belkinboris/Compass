@@ -39,62 +39,6 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
-  },
-  {
-   "draft_id": "d27140529",
-   "title": "В Мурманске создали первую в РФ платформу для мониторинга северного сияния",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/nauka/28461017"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19113801",
-   "title": "Жилье подождет: большинство россиян отложили покупку квартиры на год и более",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261228/zhile-876424308.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
   }
  ]
 }
