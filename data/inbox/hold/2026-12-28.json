@@ -2,56 +2,17 @@
  "made": "2026-12-28",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d10258347",
-   "title": "В Республике Алтай инвестиции бизнеса в развитие связи для туристов выросли в 25 раз",
+   "draft_id": "d29004972",
+   "title": "Анапа: инвестиции в курортную недвижимость у моря",
    "date": "2026-12-28",
    "src": [
     [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-28_v_respublike_altaj_investitsii"
+     "web:rbc.ru",
+     "https://www.rbc.ru/tv/28/12/2026/6b3231181bcbcde11c6f0d10"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -62,81 +23,25 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Гостиницы и туризм",
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23982166",
-   "title": "Слуцкий: США перешли от политики «удушения» Кубы к агрессии",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28459787"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d32676863",
-   "title": "Китайский стартап привлек инвестиции на развитие переводчика для домашних животных",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/kitajskij-startap-privlek-investitsii-na-razvitie-perevodchika-dlya-domashnikh-zhivotnykh-89877.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Китайский стартап",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Китайский стартап",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d51855297",
-   "title": "«Галатасарай» разработал схему приобретения Кисляка, пишут СМИ",
+   "draft_id": "d06531814",
+   "title": "Сальвадор решил до конца 2026 года отменить ускоренную выдачу гражданства за инвестиции в криптовалюте",
    "date": "2026-12-28",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261228/haberturk-2141839896.html"
+     "web:vc.ru",
+     "https://vc.ru/migration/3358944-salvador-otmenyaet-programmu-grazhdanstva-za-investitsii-v-kryptovalyutu?from=rss"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
+   "sum": "$1 млрд",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -150,21 +55,22 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d91055485",
-   "title": "Россиянам объяснили, как импульсивные покупки портят кредитную историю",
+   "draft_id": "d37298404",
+   "title": "Выход на биржу по новым правилам: что изменится для компаний. Комментарий Анастасии Сперанской для Право.ru 💼 Центробанк хочет пересмотреть требования, которые компании обязаны соблюсти перед выходом ",
    "date": "2026-12-28",
    "src": [
     [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/28/30062719.shtml"
+     "tg:alumnipartnerslawfirm",
+     "https://t.me/alumnipartnerslawfirm/2948"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "IPO",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -178,6 +84,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
