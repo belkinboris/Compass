@@ -28864,23 +28864,23 @@
    "facts": {
     "stake": {
      "value": 100.0,
-     "basis": "stale",
-     "card_hash": "a0d2f1609742",
+     "basis": "verified",
+     "card_hash": "29325cb657db",
      "object": "ООО «Пансионат Камелия»",
      "event": "closing",
      "event_variants": [
       "closing"
      ],
-     "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\"",
+     "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
      "source": "https://www.interfax.ru/business/1040232",
      "verified_by": "model×2",
-     "verified_at": "2026-11-07",
+     "verified_at": "2026-12-28",
      "readings": [
       {
        "value": 100.0,
        "object": "ООО «Пансионат Камелия»",
        "event": "closing",
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\"",
+       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
        "source": "https://www.interfax.ru/business/1040232",
        "quote_checked": true,
        "reader": "A"
@@ -28889,7 +28889,7 @@
        "value": 100.0,
        "object": "ООО «Пансионат Камелия»",
        "event": "closing",
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ. Победителем торгов стала компания \"Правильные решения\".",
+       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
        "source": "https://www.interfax.ru/business/1040232",
        "quote_checked": true,
        "reader": "B"
@@ -28913,16 +28913,16 @@
      "value_rub": 10000000000,
      "meaning": "disclosed",
      "scope": "equity",
-     "basis": "stale",
-     "card_hash": "7b80e1017674",
+     "basis": "verified",
+     "card_hash": "c42040ef0ad4",
      "meaning_variants": [
       "disclosed"
      ],
      "scope_basis": "verified",
-     "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО «Пансионат Камелия», владеющем и управляющем пятизвездочным курортным отелем Swissotel Resort Сочи Камелия. Стоимость сделки составила 10 млрд руб. Об этом говорится в сообщении банка.",
-     "source": "https://www.akm.ru/news/vtb_prodal_swissotel_resort_sochi_kameliya/",
+     "quote": "\"Мы успешно реализовали один из наших крупнейших непрофильных активов, стоимость сделки составила 10 млрд рублей.",
+     "source": "https://www.interfax.ru/business/1040232",
      "verified_by": "model×2",
-     "verified_at": "2026-10-14",
+     "verified_at": "2026-12-28",
      "readings": [
       {
        "value_rub": 10000000000,
@@ -28931,9 +28931,9 @@
        "event": "closing",
        "scope": "equity",
        "terms": "fixed",
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО «Пансионат Камелия», владеющем и управляющем пятизвездочным курортным отелем Swissotel Resort Сочи Камелия. Стоимость сделки составила 10 млрд руб. Об этом говорится в сообщении банка.",
-       "attribution_quote": null,
-       "source": "https://www.akm.ru/news/vtb_prodal_swissotel_resort_sochi_kameliya/",
+       "quote": "\"Мы успешно реализовали один из наших крупнейших непрофильных активов, стоимость сделки составила 10 млрд рублей.",
+       "attribution_quote": "заявил первый зампред правления ВТБ Дмитрий Пьянов, чьи слова приводятся в релизе.",
+       "source": "https://www.interfax.ru/business/1040232",
        "quote_checked": true,
        "reader": "A"
       },
@@ -28944,9 +28944,9 @@
        "event": "closing",
        "scope": "equity",
        "terms": "fixed",
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО «Пансионат Камелия», владеющем и управляющем пятизвездочным курортным отелем Swissotel Resort Сочи Камелия. Стоимость сделки составила 10 млрд руб. Об этом говорится в сообщении банка.",
-       "attribution_quote": null,
-       "source": "https://www.akm.ru/news/vtb_prodal_swissotel_resort_sochi_kameliya/",
+       "quote": "\"Мы успешно реализовали один из наших крупнейших непрофильных активов, стоимость сделки составила 10 млрд рублей.",
+       "attribution_quote": "заявил первый зампред правления ВТБ Дмитрий Пьянов, чьи слова приводятся в релизе.",
+       "source": "https://www.interfax.ru/business/1040232",
        "quote_checked": true,
        "reader": "B"
       }
@@ -28963,7 +28963,7 @@
      "terms_variants": [
       "fixed"
      ],
-     "attribution_quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
+     "attribution_quote": "заявил первый зампред правления ВТБ Дмитрий Пьянов, чьи слова приводятся в релизе.",
      "reading": {
       "result": "not_in_source",
       "at": "2026-11-07",
@@ -28990,7 +28990,7 @@
      "quote": "8 августа. INTERFAX.RU - Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
      "source": "https://www.interfax.ru/business/1040232",
      "verified_by": "model×2",
-     "verified_at": "2026-10-12",
+     "verified_at": "2026-12-28",
      "readings": [
       {
        "value": "2025-08-08",
@@ -29031,29 +29031,29 @@
      "own_shares": false,
      "basis": "rule",
      "card_hash": "bdebc5e6b104",
-     "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ. Победителем торгов стала компания \"Правильные решения\".",
-     "source": "https://www.interfax.ru/business/1040232",
+     "quote": "Теперь контроль над этим активом перешел к компании г-на Демуры.",
+     "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
      "verified_by": "model×2",
-     "verified_at": "2026-11-07",
+     "verified_at": "2026-12-28",
      "readings": [
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ. Победителем торгов стала компания \"Правильные решения\".",
-       "source": "https://www.interfax.ru/business/1040232",
+       "quote": "Теперь контроль над этим активом перешел к компании г-на Демуры.",
+       "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
        "quote_checked": true,
        "reader": "A"
       },
       {
        "control_change": true,
        "intragroup": false,
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ. Победителем торгов стала компания \"Правильные решения\".",
-       "source": "https://www.interfax.ru/business/1040232",
+       "quote": "Теперь контроль над этим активом перешел к компании г-на Демуры.",
+       "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
        "quote_checked": true,
        "reader": "B"
       }
      ],
-     "control_change_basis": "stale",
+     "control_change_basis": "verified",
      "intragroup": false,
      "reading": {
       "result": "not_in_source",
@@ -29072,18 +29072,20 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "verified",
+     "perimeter": "refuted",
      "card_hash": "ea70f4e8963f",
      "perimeter_entity": "ООО «Пансионат Камелия»",
-     "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\"",
-     "source": "https://www.interfax.ru/business/1040232",
+     "quote": "Две эти компании – ООО «Пансионат Камелия» и ООО «УК Камелия» – владеют и управляют пятизвездочным курортным отелем Swissotel Resort Сочи Камелия.",
+     "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
      "verified_by": "model×2",
-     "verified_at": "2026-10-12",
+     "verified_at": "2026-12-28",
      "readings": [
       {
-       "ok": true,
-       "covers_business": true,
-       "other_entities": [],
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «УК Камелия»"
+       ],
        "entity": "ООО «Пансионат Камелия»",
        "report": {
         "inn": "2367010060",
@@ -29091,15 +29093,17 @@
         "revenue_rub": 261242000.0,
         "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ПАНСИОНАТ \"КАМЕЛИЯ\""
        },
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\"",
-       "source": "https://www.interfax.ru/business/1040232",
+       "quote": "Две эти компании – ООО «Пансионат Камелия» и ООО «УК Камелия» – владеют и управляют пятизвездочным курортным отелем Swissotel Resort Сочи Камелия.",
+       "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
        "quote_checked": true,
        "reader": "A"
       },
       {
-       "ok": true,
-       "covers_business": true,
-       "other_entities": [],
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «УК Камелия»"
+       ],
        "entity": "ООО «Пансионат Камелия»",
        "report": {
         "inn": "2367010060",
@@ -29107,8 +29111,8 @@
         "revenue_rub": 261242000.0,
         "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ПАНСИОНАТ \"КАМЕЛИЯ\""
        },
-       "quote": "Группа ВТБ реализовала на торгах 100% долей в ООО \"Пансионат Камелия\", владеющем и управляющем пятизвездочным отелем \"Swissotel Resort Сочи Камелия\", говорится в сообщении ВТБ.",
-       "source": "https://www.interfax.ru/business/1040232",
+       "quote": "Две эти компании – ООО «Пансионат Камелия» и ООО «УК Камелия» – владеют и управляют пятизвездочным курортным отелем Swissotel Resort Сочи Камелия.",
+       "source": "https://www.atorus.ru/article/pyatizvezdochnyy-kurort-swissotel-resort-sochi-kameliya-5-pereshel-v-ruki-izvestnoy-figury-v-63476",
        "quote_checked": true,
        "reader": "B"
       }
@@ -29119,7 +29123,9 @@
       "revenue_rub": 261242000.0,
       "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ПАНСИОНАТ \"КАМЕЛИЯ\""
      },
-     "perimeter_other_entities": [],
+     "perimeter_other_entities": [
+      "ООО «УК Камелия»"
+     ],
      "reading": {
       "result": "not_in_source",
       "at": "2026-11-07",
@@ -29136,16 +29142,16 @@
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "stale",
-     "top_purchases": "stale",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
      "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
@@ -343644,6 +343650,10 @@
     [
      "Life.ru",
      "https://life.ru/p/sud-v-chelyabinske-izyal-v-polzu-gosudarstva-aktivy-semi-dorozhnyh-kompaniy"
+    ],
+    [
+     "Коммерсантъ (8 декабря 2026)",
+     "https://www.kommersant.ru/doc/9165741"
     ]
    ],
    "from_ingest": true,
@@ -344171,7 +344181,8 @@
    "weekly_researched": "2026-12-05",
    "reread": "2026-12-16",
    "reread_hash": "9a8c16a171a3.c86081",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "followup_researched": "2026-12-28"
   },
   {
    "id": "gd3822922",
@@ -356480,7 +356491,8 @@
    ],
    "reread": "2026-12-22",
    "reread_hash": "bbeb8168005e.5f6cd3",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "weekly_researched": "2026-12-28"
   },
   {
    "accepted": "2026-12-21",

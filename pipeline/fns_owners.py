@@ -75,6 +75,12 @@ def _wrappers(value):
 
 def owner_line(w):
     """Один участник строкой: имя (ИНН) доля."""
+    if isinstance(w.get('УчрРФСубМО'), str):
+        # РФ, субъект или МО строкой, а ведомство — в СвОргОсущПр (28.12.2026: печаталось «?»)
+        org = (w.get('СвОргОсущПр') or {}).get('УчрЮЛ') or {}
+        who = org.get('НаимСокрЮЛ') or org.get('НаимПолнЮЛ')
+        b = {'НаимПолн': w['УчрРФСубМО'] + (' в лице %s' % who if who else ''), 'ИНН': org.get('ИНН')}
+        w = dict(w, УчрРФ=b)
     for key, kind in OWNER_BLOCKS:
         b = w.get(key)
         if isinstance(b, dict):
