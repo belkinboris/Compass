@@ -2,45 +2,6 @@
  "made": "2026-12-28",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d17392394",
    "title": "Инвесторы завернули к автоматам // Uvenco может быть продан структурам «Мултона»",
    "date": "2026-12-28",
@@ -69,13 +30,13 @@
    ]
   },
   {
-   "draft_id": "d80119078",
-   "title": "Здание шведской религиозной общины в Петербурге перешло в собственность России",
+   "draft_id": "d91217843",
+   "title": "Брокер: срочная продажа квартиры может указывать на мошенническую схему",
    "date": "2026-12-28",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261228/zdanie-876433693.html"
+     "web:ria.ru",
+     "https://ria.ru/20261228/kvartira-2142030059.html"
     ]
    ],
    "sum": null,
@@ -90,66 +51,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Рынок ценных бумаг",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24054617",
-   "title": "Lexus начал продавать автомобили с «запахом роскоши»",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/lexus-nachal-prodavat-avtomobili-s-zapahom-roskoshi/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d41766805",
-   "title": "В Волгограде можно приобрести новогодние ели и сосны до 31 декабря",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/volgograd/2026/12/28/v-volgograde-mozhno-priobresti-novogodnie-eli-i-sosny-do-31-dekabrya"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
