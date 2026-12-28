@@ -89,6 +89,12 @@ def _bridge_to(client, monkeypatch):
 def test_mirror_sends_only_changes_and_the_check_sees_the_main_snapshot(client, monkeypatch):
     _bridge_to(client, monkeypatch)
     files = {s: workstate.read_file(s) for s in workstate.STORES}
+    if not files['pending'].get('cards'):
+        # очередь бывает пустой (28 декабря 2026: все карточки разобраны) — тесту нужна хотя бы одна
+        files['pending']['cards'] = [{'id': 'gtest00001', 'title': 'заголовок'}]
+        seeded, real_read = json.loads(json.dumps(files['pending'])), workstate.read_file
+        monkeypatch.setattr(workstate, 'read_file', lambda store, *a, **k: (
+            json.loads(json.dumps(seeded)) if store == 'pending' else real_read(store, *a, **k)))
     monkeypatch.setattr(workstate_mirror, 'snapshot', lambda store, ref='', root='': (files[store], 'c' * 40))
 
     first = workstate_mirror.run(write=True, source='тест')

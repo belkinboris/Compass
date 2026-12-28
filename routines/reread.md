@@ -15,7 +15,9 @@
 
 0. Нет записи с ключом `reread` в `pipeline/mass_edit_approvals.json` — владелец
    еще не одобрил пробу на первых десяти: прогон окончен, ничего не делать.
-1. `git pull --rebase origin main`; `python3 pipeline/reread_queue.py --stats`.
+1. `git pull --rebase origin main`; `python3 pipeline/workstate_mirror.py --sync` (очередь модерации — с сайта:
+   устаревшая копия роняет тесты таблицы правок перед push, `known_issues/ops.md`, 28 декабря 2026);
+   `python3 pipeline/reread_queue.py --stats`.
 2. `python3 pipeline/reread_queue.py --next 20 > <скретч>/dossier.txt` — досье:
    карточка, как ее видит читатель, находки приемки (`!` — держат отметку),
    подсказки, вопросы второго чтения и вопросы по статье. Первыми идут

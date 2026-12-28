@@ -917,12 +917,15 @@ def test_colloquial_company_names(idx):
 
 
 def test_reverse_buyback_option_finds_the_foreign_exits(idx):
-    """№4: «опцион на обратный выкуп» — Mercedes-Benz, Hyundai, Michelin,
-    Faurecia среди сделок для модели; «обратного выкупа нет» не засчитывается."""
+    """№4: «опцион на обратный выкуп» — Mercedes-Benz, Hyundai, Faurecia среди
+    сделок для модели; «обратного выкупа нет» не засчитывается. Michelin (g688aa290)
+    снят вычиткой 28 декабря 2026: обратного выкупа нет ни в пресс-релизе Michelin,
+    ни в статьях (BFM: «неизвестны… оставила ли за собой… право обратного выкупа»)."""
     r = ar.retrieve("Какие сделки предусматривали опцион на обратный выкуп?", idx=idx)
     assert r.intent == "term"
     model = {d.id for d in r.docs}
-    assert {"mercedes", "g7bffe474", "g688aa290"} <= model, model
+    assert {"mercedes", "g7bffe474"} <= model, model
+    assert "g688aa290" not in model, model
     assert model & {"g282be68a", "g8de46135"}
     assert "citibank" not in {d.id for d in r.pool}        # «Обратный выкуп банка не предусмотрен»
     assert f"— {len(r.pool)}." in r.answer

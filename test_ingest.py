@@ -14040,6 +14040,17 @@ def test_fns_owners_reads_history_from_our_paid_registry():
     assert "Участники сейчас: АО \"А\" (ИНН 7736328675) 51%; ПИФ под управлением" in text
 
 
+def test_fns_owners_names_the_state_as_owner():
+    """28 декабря 2026: изъятые в доход государства челябинские дорожные компании —
+    участник «УчрРФСубМО» строкой, ведомство в «СвОргОсущПр»; печаталось «?»."""
+    import sys as _sys, os as _os
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "pipeline"))
+    import fns_owners
+    w = {"УчрРФСубМО": "Российская Федерация", "Процент": "100",
+         "СвОргОсущПр": {"УчрЮЛ": {"ИНН": "7710723134", "НаимСокрЮЛ": "РОСИМУЩЕСТВО"}}}
+    assert fns_owners.owner_line(w) == "Российская Федерация в лице РОСИМУЩЕСТВО (ИНН 7710723134) 100%"
+
+
 def test_fns_owners_cache_is_only_good_for_today(tmp_path, monkeypatch):
     """26 декабря 2026: снимок реестра от 3 декабря выдавался за свежий — сессия
     рутины живет месяц, а кэш не старел; декабрьские записи «Бифоркома» не видны.
