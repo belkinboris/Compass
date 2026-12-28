@@ -727,3 +727,8 @@ API/SQLite». Ждать фоновую задачу, не проверять г
 
 ## GitHub присылает «Run failed» на каждый коммит, а локально все зеленое (24–25 декабря 2026)
 Симптом: после 19:55 UTC 24 декабря падают `test_review_table_is_applied_and_not_pending`, `test_no_duplicate_fix_for_one_field` и `test_feed_marks_a_card_with_a_fresh_stage_as_updated`. Причины две. Очередь карточек в git больше не хранится, на GitHub берется запасная копия `data/workstate/`, а она отстает от таблицы правок до трех часов. Тест ленты ловил период «3 месяца», оставленный соседним тестом: 25 декабря карточка от 25 сентября из него выпала. Чем исправлено: метка `COMPASS_QUEUE_FROM_SNAPSHOT` (`conftest.py`) — на копии сверяются только карточки базы, живую очередь проверяет push; тест ленты сбрасывает период. Воспроизвести: чистый `git clone` и `GITHUB_ACTIONS=true`.
+
+## Push вычитки остановлен: три теста таблицы правок красные из-за старой очереди (28 декабря 2026)
+Симптом: `prepush_check.py` и pre-push в вычитке — `test_review_table_is_applied_and_not_pending`, `test_every_fixed_card_carries_a_reviewed_mark`, `test_no_duplicate_fix_for_one_field` падают на карточках очереди (g15971164, g8e229a7f), которых вычитка не трогала; на чистом `origin/main` с тем же `pending.json` — так же.
+Причина: `static/data/pending.json` в копии рутины отстал от сайта (6 карточек против 1); `prepush_check.py` досылает свои правки (`sync(pull=False)`), но чужих не забирает. Тот же класс, что 21 декабря у притока.
+Исправлено: `routines/reread.md`, шаг 1 — `python3 pipeline/workstate_mirror.py --sync` в начале прогона; перед push при таком падении — тот же `--sync` и повтор тестов.
