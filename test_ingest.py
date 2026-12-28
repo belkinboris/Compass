@@ -11206,6 +11206,27 @@ def test_card_news_known_source_without_new_facts_is_dropped_with_a_reason():
     assert state["auto_drop_reasons"]["d-bee"] == entry["reason"]
 
 
+def test_card_news_changed_stake_is_read_not_dropped_as_a_repeat():
+    """28 декабря 2026: «Альфа-банк увеличил долю в «Медси» почти в полтора раза»
+    снята повтором октябрьской карточки — числа в заголовке нет, а факт новый."""
+    import card_news
+    from datetime import timedelta
+    base = {"companies": {}, "merged": {}, "deals": [
+        {"id": "gmed0001", "date": "2026-10-13", "title": "Альфа-Банк купил долю в «Медси»",
+         "buyer_name": "Альфа-Банк", "asset": "доля в АО «Группа компаний «Медси»»", "status": "Закрыта",
+         "type": "M&A", "src": [["Коммерсантъ", "https://www.kommersant.ru/doc/9025051"]], "eco": {}, "law": {"adv": []}}]}
+    news = {"title": "Альфа-банк увеличил долю в сети клиник «Медси» почти в полтора раза",
+            "url": "https://www.rbc.ru/medsi", "date": "2026-12-28", "draft_id": "d-med"}
+    entry = card_news.sort_news(news, "gmed0001", "похожий заголовок", base, [], "raw")
+    assert entry["outcome"] == "read" and entry["stake_move"]
+    late = datetime_utc("2026-12-30") + timedelta(days=400)
+    assert card_news.escalate(entry, late) and entry["outcome"] == "new_deal"
+    repeat = dict(news, title="Альфа-банк купил долю в сети клиник «Медси»")
+    assert card_news.sort_news(repeat, "gmed0001", "похожий заголовок", base, [], "raw")["outcome"] == "same"
+    base["deals"][0]["events"] = [{"date": "2026-12-28", "title": "Банк увеличил долю", "note": ""}]
+    assert card_news.sort_news(news, "gmed0001", "похожий заголовок", base, [], "raw")["outcome"] == "same"
+
+
 def test_card_news_wrong_card_goes_the_new_deal_way():
     """DDX/Vesper (6 ноября 2026): ворота привязали две новости о покупке
     здания структурой DDX к карточке офиса «Билайна» по общим словам
