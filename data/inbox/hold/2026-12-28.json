@@ -41,13 +41,13 @@
    ]
   },
   {
-   "draft_id": "d56162331",
-   "title": "TotalEnergies продолжит продавать российский СПГ после запрета на поставки в ЕС",
+   "draft_id": "d27140529",
+   "title": "В Мурманске создали первую в РФ платформу для мониторинга северного сияния",
    "date": "2026-12-28",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28460797"
+     "https://tass.ru/nauka/28461017"
     ]
    ],
    "sum": null,
@@ -62,77 +62,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Нефть и газ",
+   "ind": "ИТ и интернет",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d50902370",
-   "title": "Poetti выяснил, что влияет на выбор магазина для покупки кофе",
+   "draft_id": "d19113801",
+   "title": "Жилье подождет: большинство россиян отложили покупку квартиры на год и более",
    "date": "2026-12-28",
    "src": [
     [
-     "web:retail.ru",
-     "https://www.retail.ru/news/poetti-vyyasnil-chto-vliyaet-na-vybor-magazina-dlya-pokupki-kofe-28-dekabrya-2026-286275/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d46700490",
-   "title": "Продажи зоотоваров в «М.Видео» в ноябре выросли на 281% | New Retail",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/prodazhi_zootovarov_v_m_video_v_noyabre_vyrosli_na_281/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99786421",
-   "title": "🔥 Еженедельные инвестиции №276. Покупки под пассивный доход (Акции, облигации, фонды комнедвиги)",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1393166.php"
+     "web:1prime.ru",
+     "https://1prime.ru/20261228/zhile-876424308.html"
     ]
    ],
    "sum": null,
@@ -148,73 +91,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d52105742",
-   "title": "Большинство планирующих приобрести квартиру россиян отложили покупку до лучших времен",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/28/bolshinstvo-planiruyuschih-priobresti-kvartiru-rossiyan-otlozhili-pokupku-do-luchshih-vremen/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-28",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/28/bolshinstvo-planiruyuschih-priobresti-kvartiru-rossiyan-otlozhili-pokupku-do-luchshih-vremen/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d87262952",
-   "title": "Ипотечный брокер назвал признаки «схемы Долиной» при покупке квартиры",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/rossiya/20261228172109/ipotechnyy-broker-nazval-priznaki-shemy-dolinoy-pri-pokupke-kvartiry"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Рынок ценных бумаг",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
