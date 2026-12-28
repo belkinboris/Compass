@@ -2,75 +2,30 @@
  "made": "2026-12-28",
  "drafts": [
   {
-   "draft_id": "d04745811",
-   "title": "Два пишем, один в уме // Российские компании почти перестали выходить на IPO",
-   "date": "2026-12-28",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9206426"
-    ]
-   ],
-   "sum": "4,5 млрд ₽",
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60474391",
-   "title": "Электрическая тяга // Продажи электромобилей и гибридов установили рекорд",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9206421"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d89095264",
-   "title": "Билет оправдывает средства // Покупку новых российских самолетов поддержат за счет пассажиров",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:kommersant.ru/business",
-     "https://www.kommersant.ru/doc/9206420"
-    ]
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -86,44 +41,16 @@
    ]
   },
   {
-   "draft_id": "d21781147",
-   "title": "Шахназаров: после начала СВО россияне избавились от иллюзии любви Запада к РФ",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/kultura/28458557"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60145342",
-   "title": "Застройщики в Петербурге перешли к точечной скупке готовых проектов",
+   "draft_id": "d09431852",
+   "title": "Частные клиники Петербурга перешли к оптимизации бизнес-процессов",
    "date": "2026-12-28",
    "src": [
     [
      "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/23/zastrojshhiki-v-peterburge-pereshli"
+     "https://www.dp.ru/a/2026/12/28/tochnost-vmesto-masshtaba"
     ]
    ],
-   "sum": "80 млрд ₽",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -135,23 +62,51 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Строительство",
+   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d08617433",
-   "title": "Портфель лучших ОФЗ и корпоратов под пассивный доход на 3,528 млн. Новые покупки на 28.12",
+   "draft_id": "d23252949",
+   "title": "Наряжаем елку за 500 рублей. Можно ли купить полноценный набор украшений в самарских магазинах у дома — обзор",
    "date": "2026-12-28",
    "src": [
     [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1392963.php"
+     "web:63.ru",
+     "https://63.ru/text/entertainment/2026/12/28/76853907/"
     ]
    ],
-   "sum": "3,528 млн ₽",
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d05119862",
+   "title": "В Дудинке многодетным начали выдавать ваучеры на покупку лекарств",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261228/vaucher-2141756932.html"
+    ]
+   ],
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -170,13 +125,41 @@
    ]
   },
   {
-   "draft_id": "d68243478",
-   "title": "Лавров высказался об инвестициях России в Армению",
+   "draft_id": "d88821758",
+   "title": "Эксперт предупредил о рисках альтернативных способов покупки жилья",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/28/30060919.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d80588793",
+   "title": "Мировым продажам одного вида машин предсказали рост",
    "date": "2026-12-28",
    "src": [
     [
      "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/28/lavrov-vyskazalsya-o-sotrudnichestve-s-armeniey/"
+     "https://lenta.ru/news/2026/12/28/mirovym-prodazham-odnogo-vida-mashin-predskazali-rost/"
     ]
    ],
    "sum": null,
@@ -191,133 +174,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Агро",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d24763278",
-   "title": "Глава крупного модного дома заявила об обмане покупателей при продаже сумок",
-   "date": "2026-12-27",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/27/glava-gucci-rasskazala-ob-obmane-pokupateley-pri-prodazhe-sumok/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d75191732",
-   "title": "В поселке под Пермью продают коттедж с террасой для семейных ужинов",
+   "draft_id": "d24207537",
+   "title": "«Финансово не тянем»: миллиардеру Малашкину хотят продать дом мертвого купца на его родине под Волгоградом",
    "date": "2026-12-28",
    "src": [
     [
-     "web:ura.news",
-     "https://ura.news/news/1053156822"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d77448625",
-   "title": "Взрыв газа, национализированные миллиарды и рокировки в правительстве: предновогодняя неделя в ЯНАО",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053156829"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d42964863",
-   "title": "Около 50 брендов могут уйти из России в 2027 году",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053156838"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24083849",
-   "title": "Большинство россиян отложили покупку квартиры минимум на год",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053156345"
+     "web:v1.ru",
+     "https://v1.ru/text/culture/2026/12/28/76856948/"
     ]
    ],
    "sum": null,
