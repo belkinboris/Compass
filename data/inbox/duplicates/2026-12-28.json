@@ -84,6 +84,48 @@
     "needs_review": true
    },
    "queued": "2026-12-28"
+  },
+  {
+   "key": "https://mergers.ru/news/Parus-Asset-Management-priobrela-krupnyj-sklad-v-Krasnoyarske-87939::gfb1e90dc",
+   "candidate_id": "gfb1e90dc",
+   "reason": "общие слова заголовка: 5",
+   "draft": {
+    "draft_id": "d06729720",
+    "title": "Parus Asset Management приобрела крупный склад в Красноярске",
+    "date": "2026-12-28",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Parus-Asset-Management-priobrela-krupnyj-sklad-v-Krasnoyarske-87939"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-28",
+      "title": "Сделка завершена",
+      "note": "Parus Asset Management приобрела строящийся склад площадью 200 000 кв. м. в Красноярске, сообщил «Ведомостям» ее представитель. Речь идет о логопарке компании «Мегастрой», уточнили два работавших с ней консультанта. В NF Group, которая выступала консультантом…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Parus-Asset-Management-priobrela-krupnyj-sklad-v-Krasnoyarske-87939"
+      ]
+     }
+    ],
+    "buyer_name": "Parus Asset Management",
+    "asset": "крупный склад в Красноярске",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Parus Asset Management",
+     "asset": "крупный склад в Красноярске",
+     "seller": null
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-28"
   }
  ]
 }
