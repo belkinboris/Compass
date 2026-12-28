@@ -732,3 +732,9 @@ API/SQLite». Ждать фоновую задачу, не проверять г
 Симптом: `prepush_check.py` и pre-push в вычитке — `test_review_table_is_applied_and_not_pending`, `test_every_fixed_card_carries_a_reviewed_mark`, `test_no_duplicate_fix_for_one_field` падают на карточках очереди (g15971164, g8e229a7f), которых вычитка не трогала; на чистом `origin/main` с тем же `pending.json` — так же.
 Причина: `static/data/pending.json` в копии рутины отстал от сайта (6 карточек против 1); `prepush_check.py` досылает свои правки (`sync(pull=False)`), но чужих не забирает. Тот же класс, что 21 декабря у притока.
 Исправлено: `routines/reread.md`, шаг 1 — `python3 pipeline/workstate_mirror.py --sync` в начале прогона; перед push при таком падении — тот же `--sync` и повтор тестов.
+
+## test_workstate падает, когда очередь карточек пуста (28 декабря 2026)
+
+Симптом: полный pytest — `test_mirror_sends_only_changes_and_the_check_sees_the_main_snapshot`, `IndexError` на `files['pending']['cards'][0]`; правок прогона тест не касается.
+Причина: тест правит первую карточку настоящей очереди, а очередь была пуста и на сайте (все карточки разобраны).
+Исправлено: `test_workstate.py` — при пустой очереди тест подставляет одну карточку и себе, и чтению файла с диска.
