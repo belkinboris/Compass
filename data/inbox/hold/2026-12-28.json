@@ -95,6 +95,102 @@
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
+  },
+  {
+   "draft_id": "d43915417",
+   "title": "Альфа-банк увеличил долю в сети клиник «Медси» почти в полтора раза",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-28",
+     "title": "Сделка завершена",
+     "note": "Альфа-банк увеличил количество голосов в сети клиник «Медси» с 3,98 млн до 5,78 млн. Ранее банк приобрел долю в медицинской группе у АФК «Система», а в декабре предложил инвесторам вложиться в нее перед возможным IPO",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d58800794",
+   "title": "Подписан закон о внесудебной блокировке сайтов с продажей закиси азота",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261228/putin-2142059535.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Химия и удобрения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d64900585",
+   "title": "📉Итоги дня в ВДО 🎁Предновогодние распродажи, о которых вы и не мечтали…",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1393461.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
   }
  ]
 }
