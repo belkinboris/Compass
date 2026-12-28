@@ -2,27 +2,27 @@
  "made": "2026-12-28",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d60856980",
+   "title": "Habertürk: «Галатасарай» планирует арендовать Кисляка с условием выкупа",
+   "date": "2026-12-28",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     "web:tass.ru",
+     "https://tass.ru/sport/28460279"
     ]
    ],
    "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
+   "type": "M&A",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "kind": "negotiations",
+     "date": "2026-12-28",
+     "title": "Переговоры",
+     "note": "Контракт футболиста с ЦСКА рассчитан до 2029 года",
      "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+      "web:tass.ru",
+      "https://tass.ru/sport/28460279"
      ]
     }
    ],
@@ -41,69 +41,13 @@
    ]
   },
   {
-   "draft_id": "d36825899",
-   "title": "Хинштейн пообещал вернуть городу скандальное здание музея, выкупленное за 13 млн рублей",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120665-khinshteyn-poobeshchal-vernut-gorodu-skandalnoe-zdanie-muzeya-vykuplennoe-za-13-mln-rubley/"
-    ]
-   ],
-   "sum": "13 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d87726993",
-   "title": "Оценка по Стандарту общественного капитала привлекла около 2,5 тыс компаний",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261228/kapital-2141859099.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "Оценка по Стандарту общественного капитала",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Оценка по Стандарту общественного капитала",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d47410297",
-   "title": "Saint Laurent начал продавать наборы карандашей за 14 тысяч рублей",
+   "draft_id": "d84219504",
+   "title": "Жена арестованного экс-губернатора Чибиса заявила о ценных приобретениях",
    "date": "2026-12-28",
    "src": [
     [
      "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/28/saint-laurent-nachal-prodavat-nabory-karandashey-za-14-tysyach-rubley/"
+     "https://lenta.ru/news/2026/12/28/zhena-arestovannogo-eks-gubernatora-chibisa-zayavila-o-tsennyh-priobreteniyah/"
     ]
    ],
    "sum": null,
@@ -121,35 +65,6 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d67894489",
-   "title": "Выход на биржу по новым правилам: комментарии Романа Прудентова и Кирилла Ракова Центробанк готовит два новых положения — о раскрытии информации эмитентами эмиссионных ценных бумаг (взамен № 714-П) и ",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "tg:stonebridge_legal",
-     "https://t.me/stonebridge_legal/484"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
