@@ -125,42 +125,70 @@
    ]
   },
   {
-   "draft_id": "d65443512",
-   "title": "200 тысяч пассажиров казанского метро купили QR-билеты",
+   "draft_id": "d68120148",
+   "title": "РБК: «Магнит» может продать недвижимость почти на 65 млрд рублей",
    "date": "2026-12-29",
    "src": [
     [
-     "web:116.ru",
-     "https://116.ru/text/gorod/2026/12/29/76868383/"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/29/1424970-mozhet-prodat"
+    ]
+   ],
+   "sum": "65 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-29",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/29/1424970-mozhet-prodat"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d61694698",
+   "title": "В России протестировали покупку товаров с возрастными ограничениями по биометрии",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/29/30073363.shtml"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "С сентября по декабрь порядка 200 тысяч человек оплатили проезд в казанском метрополитене с помощью QR-билетов. Услуга действует на всех 11 станциях.",
-     "source": [
-      "web:116.ru",
-      "https://116.ru/text/gorod/2026/12/29/76868383/"
-     ]
-    }
-   ],
-   "buyer_name": "200 тысяч пассажиров казанского метро",
-   "asset": "QR-билеты",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "200 тысяч пассажиров казанского метро",
-    "asset": "QR-билеты",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
