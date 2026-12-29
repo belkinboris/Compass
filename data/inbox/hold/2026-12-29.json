@@ -125,72 +125,16 @@
    ]
   },
   {
-   "draft_id": "d19708650",
-   "title": "В ВТБ ожидают кратную экономическую выгоду от приобретения доли в финтех-активах RWB",
+   "draft_id": "d21961552",
+   "title": "Объем инвестиций нерезидентов в ОФЗ в ноябре вырос на 32 млрд руб.",
    "date": "2026-12-29",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28464155"
+     "web:interfax.ru",
+     "https://www.interfax.ru/business/1139624"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d09623955",
-   "title": "В Крыму под национализацию попали пансионат, гостиница, склады и автозаправка",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/krym-876460828.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d97458027",
-   "title": "В Крыму национализировали 23 помещения Октябрьского коньячного завода",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b33a86e217e73cf101afb03"
-    ]
-   ],
-   "sum": null,
+   "sum": "32 млрд ₽",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -209,44 +153,16 @@
    ]
   },
   {
-   "draft_id": "d10382809",
-   "title": "Россия станет партнером крупного инвестиционного форума Vibrant Gujarat в Индии",
+   "draft_id": "d23090859",
+   "title": "Погранслужбе Латвии выделили €40 млн на приобретение БПЛА",
    "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28464319"
+     "https://tass.ru/mezhdunarodnaya-panorama/28464571"
     ]
    ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Гостиницы и туризм",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d00951829",
-   "title": "«Ружье на стене висит, но в покупателей еще не стреляли». Юристы — о рисках покупки игр Metro",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/29/76867101/"
-    ]
-   ],
-   "sum": null,
+   "sum": "€40 млн",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -265,27 +181,27 @@
    ]
   },
   {
-   "draft_id": "d71016670",
-   "title": "ВТБ направил почти все средства от SPO на долю в финтех-активах Wildberries-Russ",
+   "draft_id": "d33866447",
+   "title": "ВТБ направил почти 375 млрд рублей на покупку доли в «WB-банке»",
    "date": "2026-12-29",
    "src": [
     [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/29/vtb-napravil-pochti-vse-sredstva-ot-spo-na-dolyu-v-finteh-aktivah-wildberries-russ/"
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/vtb-potratil-pochti-375-mlrd-rublej-na-pokupku-doli-v-fintekh-aktivakh-wildberries-89938.html"
     ]
    ],
-   "sum": null,
-   "type": "IPO",
+   "sum": "375 млрд ₽",
+   "type": "M&A",
    "status": "Закрыта",
    "events": [
     {
      "kind": "closed",
      "date": "2026-12-29",
      "title": "Сделка завершена",
-     "note": "ВТБ закрыл сделку по приобретению миноритарного пакета в финтех-активах объединенной компании Wildberries-Russ (РВБ), ключевой из которых — «Вайлдберриз банк». На покупку пошли практически все деньги, привлеченные в ходе допэмиссии. При этом в ВТБ…",
+     "note": "Банк завершил сделку по приобретению миноритарной доли в финтех-активах Wildberries",
      "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/29/vtb-napravil-pochti-vse-sredstva-ot-spo-na-dolyu-v-finteh-aktivah-wildberries-russ/"
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/vtb-potratil-pochti-375-mlrd-rublej-na-pokupku-doli-v-fintekh-aktivakh-wildberries-89938.html"
      ]
     }
    ],
@@ -297,21 +213,171 @@
     "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку pending-2 (общие слова заголовка: 4) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d14000952",
-   "title": "В Крыму пансионат и земельные участки попали под национализацию",
+   "draft_id": "d96088948",
+   "title": "В России предлагают выставлять на продажу единственное жильё банкротов — должникам предоставят замену",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:rb.ru",
+     "https://rb.ru/news/v-rossii-predlagayut-vystavlyat-na-prodazhu-edinstvennoe-zhilyo-bankrotov-dolzhnikam-predostavyat-zamenu/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d00527435",
+   "title": "В Крыму национализировали около 140 объектов имущества украинских олигархов",
    "date": "2026-12-29",
    "src": [
     [
      "web:ria.ru",
-     "https://ria.ru/20261229/krym-2142216606.html"
+     "https://ria.ru/20261229/krym-2142253364.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d86784760",
+   "title": "В МИД ответили на вопрос о сроках нового раунда переговоров по Украине",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261229/peregovory-2142249182.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12647987",
+   "title": "ВТБ после допэмиссии – кто купил акции по 87 рублей и что будет дальше",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/finam/blog/1393839.php"
+    ]
+   ],
+   "sum": "375 млрд ₽",
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-29",
+     "title": "Сделка завершена",
+     "note": "ВТБ удалось привлечь 375 млрд рублей в результате допэмиссии — банк разместил 4,31 млрд акций по цене 87 рублей за бумагу. Акции банка на бирже в пятницу на фоне этой информации краткосрочно выросли выше 54 рублей, но затем скорректировались вниз и сегодня…",
+     "source": [
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/company/finam/blog/1393839.php"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "по 87 рублей и что будет дальше",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "по 87 рублей и что будет дальше",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
+   ]
+  },
+  {
+   "draft_id": "d70022353",
+   "title": "В России начали продавать надежные праворульные компактвэны Toyota",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/29/v-rossii-nachali-prodavat-nadezhnye-pravorulnye-kompaktveny-toyota/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d42857155",
+   "title": "Где строить, кому сдавать и когда продавать: законодательные тренды недвижимости. Комментарий Юрия Чернобривцева для Право.ru В 2027 году девелоперам и собственникам коммерческой недвижимости придется",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "tg:alumnipartnerslawfirm",
+     "https://t.me/alumnipartnerslawfirm/2951"
     ]
    ],
    "sum": null,
@@ -329,90 +395,7 @@
    "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d22323271",
-   "title": "В Крыму национализировали коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/29/30071725.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71440245",
-   "title": "«Красная икра с подвохом»: как не купить подделку и что изучить на банке",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157435"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d50466166",
-   "title": "Суд в Краснодаре постановил передать государству активы на 160 млрд рублей",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/krasnodar/2026/12/29/sud-v-krasnodare-postanovil-peredat-gosudarstvu-aktivy-na-160-mlrd-rublej"
-    ]
-   ],
-   "sum": "160 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
