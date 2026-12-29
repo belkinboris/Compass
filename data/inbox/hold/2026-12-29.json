@@ -153,73 +153,6 @@
    ]
   },
   {
-   "draft_id": "d97294116",
-   "title": "На торгах в Петербурге и области за год продали недвижимости на 14,9 млрд рублей",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/29/na-torgah-v-peterburge-i-oblasti"
-    ]
-   ],
-   "sum": "14,9 млрд ₽",
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "",
-     "source": [
-      "web:dp.ru",
-      "https://www.dp.ru/a/2026/12/29/na-torgah-v-peterburge-i-oblasti"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "недвижимости на 14,9 млрд рублей",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "недвижимости на 14,9 млрд рублей",
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d42221519",
-   "title": "ЦБ будет продавать валюту вне бюджетного правила в I полугодии 2027 г. на ₽2 млрд в день",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/324596"
-    ]
-   ],
-   "sum": "1,97 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71624891",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
@@ -248,13 +181,69 @@
    ]
   },
   {
-   "draft_id": "d59259920",
-   "title": "Мурманчанам рассказали, где выгодно купить новогоднюю ель",
+   "draft_id": "d41899182",
+   "title": "В Ялте национализировали элитную недвижимость",
    "date": "2026-12-29",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/murmansk/2026/12/29/murmanchanam-rasskazali-gde-vygodno-kupit-novogodnyuyu-el"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28463849"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d54914741",
+   "title": "Сбербанк и НСПК тестируют покупку товаров по биометрии с подтверждением возраста",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/sberbank-876459879.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51849924",
+   "title": "Срок приобретения самолетов Ил-114-300 сдвинулся с 2026 на 2027 год",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/srok-876458447.html"
     ]
    ],
    "sum": null,
@@ -277,13 +266,110 @@
    ]
   },
   {
-   "draft_id": "d63256646",
-   "title": "Где купить елку со скидкой перед Новым годом в Крыму",
+   "draft_id": "d72227952",
+   "title": "Бывшие активы Akzo Nobel сменили владельца после отмены временного управления | New Retail",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/novosti/retail/byvshie_aktivy_akzo_nobel_smenili_vladeltsa_posle_otmeny_vremennogo_upravleniya/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-29",
+     "title": "Сделка завершена",
+     "note": "Компания «Глобал Энерджи» приобрела два российских предприятия нидерландского производителя лакокрасочных материалов Akzo Nobel. Смена собственника произошла 25 декабря, следует из данных ЕГРЮЛ.",
+     "source": [
+      "web:new-retail.ru",
+      "https://new-retail.ru/novosti/retail/byvshie_aktivy_akzo_nobel_smenili_vladeltsa_posle_otmeny_vremennogo_upravleniya/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Химия и удобрения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
+    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d61753492",
+   "title": "Акции Т-Технологий растут на новости о покупке Селектела",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/company/freedom_finance_global/blog/1393737.php"
+    ]
+   ],
+   "sum": "46,4 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90883994",
+   "title": "Более 167 млрд руб. активов экс-судей Кубани и Ставрополья обратили в доход государства",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:pravo.ru",
+     "https://pravo.ru/news/267423/"
+    ]
+   ],
+   "sum": "167 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19655997",
+   "title": "Где в Уфе купить живую елку и сколько она стоит",
    "date": "2026-12-29",
    "src": [
     [
      "web:abnews.ru",
-     "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/29/gde-kupit-elku-so-skidkoj-pered-novym-godom-v-krymu"
+     "https://abnews.ru/volga/news/bashkortostan/2026/12/29/gde-v-ufe-kupit-zhivuyu-elku-i-skolko-ona-stoit"
     ]
    ],
    "sum": null,
@@ -305,17 +391,74 @@
    ]
   },
   {
-   "draft_id": "d71125638",
-   "title": "За рулем ездила только девушка. В Екатеринбурге выставили на продажу дорогущую Lamborghini",
+   "draft_id": "d92086023",
+   "title": "Цена скользкая: за что россияне переплачивают при покупке зимней обуви",
    "date": "2026-12-29",
    "src": [
     [
-     "web:e1.ru",
-     "https://www.e1.ru/text/auto/2026/12/29/76865958/"
+     "web:abnews.ru",
+     "https://abnews.ru/news/2026/12/29/czena-skolzkaya-za-chto-rossiyane-pereplachivayut-pri-pokupke-zimnej-obuvi"
     ]
    ],
    "sum": null,
    "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d18493900",
+   "title": "Репутация продавца становится важным фактором при покупке авто с пробегом",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/rossiya/20261229151545/reputatsiya-prodavtsa-stanovitsya-vazhnym-faktorom-pri-pokupke-avto-s-probegom"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d08229487",
+   "title": "В МИД России рассказали о перспективах нового раунда переговоров по Украине",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:eanews.ru",
+     "https://eanews.ru/mir/20261229144925/v-mid-rossii-rasskazali-o-perspektivah-novogo-raunda-peregovorov-po-ukraine"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
