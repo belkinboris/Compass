@@ -1190,7 +1190,9 @@ CHECKED_CODES = ('registry_owners', 'disclosure', 'date_not_in_source', 'custody
                  'share_form',
                  # Двойник в базе оказался другой сделкой (второй пакет, новый покупатель) —
                  # card_twin.py, 13 ноября 2026.
-                 'duplicate_card')
+                 'duplicate_card',
+                 # Предмет — имущество или проект, а не общество из записи доли (deal_lines.field_questions).
+                 'subject_field_needed')
 
 
 def _url_key(url):
