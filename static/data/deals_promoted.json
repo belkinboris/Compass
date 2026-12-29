@@ -223494,6 +223494,10 @@
       [
        "Business-gazeta.ru",
        "https://www.business-gazeta.ru/news/719329"
+      ],
+      [
+       "Rusbase",
+       "https://rb.ru/news/vtb-zavershil-sdelku-po-pokupke-doli-v-finteh-aktivah-wildberries-bank-vlozhil-pochti-375-mlrd/"
       ]
      ]
     }
@@ -362000,7 +362004,25 @@
       "Раскрытие «Магнита»",
       "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D"
      ],
-     "title": "Документы подписаны"
+     "title": "Документы подписаны",
+     "sources": [
+      [
+       "Раскрытие «Магнита»",
+       "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D"
+      ],
+      [
+       "Коммерсантъ",
+       "https://www.kommersant.ru/doc/9226771"
+      ],
+      [
+       "Ведомости",
+       "https://www.vedomosti.ru/business/news/2026/12/29/1424970-mozhet-prodat"
+      ],
+      [
+       "РИА Новости",
+       "https://ria.ru/20261229/magnit-2142319576.html"
+      ]
+     ]
     }
    ],
    "from_ingest": true,
@@ -362083,6 +362105,18 @@
     [
      "Market Power",
      "https://marketpower.pro/publications/aktsii-magnita-rezko-vyrosli-na-novostiakh-o-prodazhe-nedvizhimosti"
+    ],
+    [
+     "Коммерсантъ",
+     "https://www.kommersant.ru/doc/9226771"
+    ],
+    [
+     "РИА Новости",
+     "https://ria.ru/20261229/magnit-2142319576.html"
+    ],
+    [
+     "Gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/29/30074161.shtml"
     ]
    ],
    "status": "Подписана",
