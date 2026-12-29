@@ -1103,5 +1103,30 @@
   "verdict": "same_fact",
   "candidate_id": "g44155306",
   "day": "2026-12-29"
+ },
+ "https://frankmedia.ru/324397::g05c1fb62": {
+  "verdict": "same_fact",
+  "candidate_id": "g05c1fb62",
+  "day": "2026-12-29"
+ },
+ "https://www.business-gazeta.ru/news/719329::pending-1": {
+  "verdict": "same_fact",
+  "candidate_id": "pending-1",
+  "day": "2026-12-29"
+ },
+ "https://www.interfax.ru/business/1139603::g43b0394d": {
+  "verdict": "separate",
+  "candidate_id": "g43b0394d",
+  "day": "2026-12-29"
+ },
+ "https://www.interfax.ru/business/1139599::gaffa94b9": {
+  "verdict": "same_fact",
+  "candidate_id": "gaffa94b9",
+  "day": "2026-12-29"
+ },
+ "https://www.business-gazeta.ru/news/719329::gaffa94b9": {
+  "verdict": "same_fact",
+  "candidate_id": "gaffa94b9",
+  "day": "2026-12-29"
  }
 }
