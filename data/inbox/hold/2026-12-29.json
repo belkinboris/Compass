@@ -164,19 +164,129 @@
    ]
   },
   {
-   "draft_id": "d61694698",
-   "title": "В России протестировали покупку товаров с возрастными ограничениями по биометрии",
+   "draft_id": "d91475318",
+   "title": "РБК: «Магнит» продаст недвижимость на 65 млрд руб. и возьмет ее в аренду",
    "date": "2026-12-29",
    "src": [
     [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/29/30073363.shtml"
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9226771"
+    ]
+   ],
+   "sum": "65 млрд ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-29",
+     "title": "Переговоры",
+     "note": "До конца 2026 года «Магнит» может продать недвижимость почти на 65 млрд руб., которую потом ретейлер будет арендовать. Об этом сообщил РБК со ссылкой на источники.",
+     "source": [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9226771"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": "недвижимость на 65 млрд руб. и возьмет ее в аренду",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "недвижимость на 65 млрд руб. и возьмет ее в аренду",
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "та же новость, что «РБК: «Магнит» может продать недвижимость почти на 65 млрд ру» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d21076108",
+   "title": "Совет директоров «Евраза» определил цену выкупа акций",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28465157"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d90908530",
+   "title": "Совет директоров «Евраза» определил цену выкупа акций при делистинге в 50 рублей",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/sovet-876474945.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Совет директоров «Евраза» определил цену выкупа акций» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d05975185",
+   "title": "ВТБ потратил часть денег от допэмиссии.",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1393906.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-29",
+     "title": "Сделка завершена",
+     "note": "ВТБ купил долю в финтех-активах РВБ, направив на это почти все средства от допэмиссии на 374,9 миллиардов рублей В допэмиссии ВТБ участвовали до 10 инвесторов, в сумме они получили 24,9% увеличенного капитала. Уставный капитал ВТБ вырос на треть, доля…",
+     "source": [
+      "web:smart-lab.ru",
+      "https://smart-lab.ru/blog/1393906.php"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
