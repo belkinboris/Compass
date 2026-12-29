@@ -1,0 +1,420 @@
+{
+ "made": "2026-12-29",
+ "drafts": [
+  {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d17392394",
+   "title": "Инвесторы завернули к автоматам // Uvenco может быть продан структурам «Мултона»",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:kommersant.ru/daily",
+     "https://www.kommersant.ru/doc/9225903"
+    ]
+   ],
+   "sum": "7,7 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d80119078",
+   "title": "Здание шведской религиозной общины в Петербурге перешло в собственность России",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261228/zdanie-876433693.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d43915417",
+   "title": "Альфа-банк увеличил долю в сети клиник «Медси» почти в полтора раза",
+   "date": "2026-12-28",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-28",
+     "title": "Сделка завершена",
+     "note": "Альфа-банк увеличил количество голосов в сети клиник «Медси» с 3,98 млн до 5,78 млн. Ранее банк приобрел долю в медицинской группе у АФК «Система», а в декабре предложил инвесторам вложиться в нее перед возможным IPO",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d39655056",
+   "title": "Альфа-банк увеличил долю в «Медси» // Альфа-банк увеличил долю в «Медси» до 7,06%",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:kommersant.ru",
+     "https://www.kommersant.ru/doc/9226052"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Альфа-банк увеличил долю в сети клиник «Медси» почти в полто» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d64635521",
+   "title": "CNBC узнал о пересмотре инвестиционных стратегий миллиардеров в 2027 году",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/technology_and_media/29/12/2026/6b331216bf492a1156a2895d"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-29",
+     "title": "Переговоры",
+     "note": "54% опрошенных UBS инвесторов планируют увеличить вложения в акции развитых рынков в ближайший год, а 34% — сократить инвестиции в частный кредит. Неопределенность с монетизацией ИИ заставляет инвесторов пересматривать вложения",
+     "source": [
+      "web:rbc.ru",
+      "https://www.rbc.ru/technology_and_media/29/12/2026/6b331216bf492a1156a2895d"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d72941545",
+   "title": "«Альфа-банк» увеличил долю в сети клиник «Медси» до 7%",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/alfa-bank-uvelichil-dolyu-v-seti-klinik-medsi-do-7-89904.html"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-29",
+     "title": "Переговоры",
+     "note": "Медицинская группа рассматривает возможность выхода на биржу в среднесрочной перспективе",
+     "source": [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/alfa-bank-uvelichil-dolyu-v-seti-klinik-medsi-do-7-89904.html"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Альфа-банк увеличил долю в сети клиник «Медси» почти в полто» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d47808588",
+   "title": "Международные продажи хотят развивать 93% российских брендов одежды",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/prodazhi-876446408.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d71114516",
+   "title": "Бизнес Нидерландов просит посольство помочь выйти на российский рынок",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/biznes-876445800.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d51614016",
+   "title": "Юрист предостерегла от покупки икры с рук",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261229/jurist-2142092598.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d30364900",
+   "title": "Сколько ОФЗ можно купить, если продать весь Сбербанк? Считаем пассивный доход",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1393512.php"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d29242408",
+   "title": "Россияне готовы отказаться от покупки квартиры из-за плохих отзывов о застройщике",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/28/30063427.shtml"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Строительство",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d08426867",
+   "title": "Адвокатское бюро «Иванян и партнеры» сообщает :   Юристы Бюро обеспечили комплексное сопровождение сделки по продаже премиального делового комплекса «Поклонка Плейс» на западе Москвы.   «Иванян и парт",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "tg:LawFirms",
+     "https://t.me/LawFirms/11848"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}
