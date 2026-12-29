@@ -2,19 +2,30 @@
  "made": "2026-12-29",
  "drafts": [
   {
-   "draft_id": "d26002267",
-   "title": "Доля государства в капитале ВТБ после допэмиссии снизилась до 55,8%",
-   "date": "2026-12-29",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/finance/news/2026/12/29/1424876-dolya-v-vtb"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -30,100 +41,13 @@
    ]
   },
   {
-   "draft_id": "d04935455",
-   "title": "В ВТБ раскрыли подробности допэмиссии и сделки с RWB",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/finances/29/12/2026/6b32620b0af2cec7a091b6e2"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d21994915",
-   "title": "Доля государства в капитале ВТБ из-за допэмиссии снизилась до 55,8%",
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28464229"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19708650",
-   "title": "В ВТБ ожидают кратную экономическую выгоду от приобретения доли в финтех-активах RWB",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28464155"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gaffa94b9 (общие слова заголовка: 3) — проверьте, не дубль ли",
-    "та же новость, что «В ВТБ раскрыли подробности допэмиссии и сделки с RWB» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d11475196",
-   "title": "Доля государства в капитале ВТБ в результате допэмиссии снизилась до 55,8%",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/dolja-876463714.html"
+     "https://tass.ru/ekonomika/28463513"
     ]
    ],
    "sum": null,
@@ -173,62 +97,6 @@
    ]
   },
   {
-   "draft_id": "d14000952",
-   "title": "В Крыму пансионат и земельные участки попали под национализацию",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261229/krym-2142216606.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d22323271",
-   "title": "В Крыму национализировали коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/29/30071725.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71624891",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
@@ -257,19 +125,30 @@
    ]
   },
   {
-   "draft_id": "d50466166",
-   "title": "Суд в Краснодаре постановил передать государству активы на 160 млрд рублей",
+   "draft_id": "d68120148",
+   "title": "РБК: «Магнит» может продать недвижимость почти на 65 млрд рублей",
    "date": "2026-12-29",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/krasnodar/2026/12/29/sud-v-krasnodare-postanovil-peredat-gosudarstvu-aktivy-na-160-mlrd-rublej"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/business/news/2026/12/29/1424970-mozhet-prodat"
     ]
    ],
-   "sum": "160 млрд ₽",
+   "sum": "65 млрд ₽",
    "type": "M&A",
-   "status": null,
-   "events": [],
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-29",
+     "title": "Переговоры",
+     "note": "",
+     "source": [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/29/1424970-mozhet-prodat"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -278,59 +157,20 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Ритейл",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d84731711",
-   "title": "В екатеринбургском магазине для богачей начали продавать огурцы по 1400 рублей. А вы бы купили?",
+   "draft_id": "d61694698",
+   "title": "В России протестировали покупку товаров с возрастными ограничениями по биометрии",
    "date": "2026-12-29",
    "src": [
     [
-     "web:e1.ru",
-     "https://www.e1.ru/text/food/2026/12/29/76864321/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "Публикуем обзор цен",
-     "source": [
-      "web:e1.ru",
-      "https://www.e1.ru/text/food/2026/12/29/76864321/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": "?",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "?",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d32010598",
-   "title": "В соцсетях пишут, что в Ижевске до конца новогодних праздников запретили продавать алкоголь. Разбираемся в ситуации",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:59.ru",
-     "https://59.ru/text/business/2026/12/29/76867158/"
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/29/30073363.shtml"
     ]
    ],
    "sum": null,
