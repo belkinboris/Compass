@@ -579,3 +579,9 @@ def test_forward_looking_disclaimer_does_not_name_who_set_the_price():
              'quote': quote, 'source': url, 'event': 'closing', 'attribution_quote': disclaimer}
     _, problems = fc.check_reading({'id': 'd1', 'reader': 'r1', 'price': price}, card, texts)
     assert any('attribution' in p for p in problems), problems
+    # 29 декабря 2026, g44155306: «…в настоящем пресс-релизе, не являются… публичной офертой»
+    offer = 'Сведения, содержащиеся в настоящем пресс-релизе, не являются публичной офертой.'
+    texts = {url: quote + ' ' + offer}
+    _, problems = fc.check_reading({'id': 'd1', 'reader': 'r1', 'price': dict(price, attribution_quote=offer)},
+                                   card, texts)
+    assert any('attribution' in p for p in problems), problems
