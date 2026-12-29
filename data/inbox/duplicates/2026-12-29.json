@@ -84,6 +84,79 @@
     "needs_review": true
    },
    "queued": "2026-12-29"
+  },
+  {
+   "key": "https://t.me/alumnipartnerslawfirm/2950::g44155306",
+   "candidate_id": "g44155306",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d15334761",
+    "title": "ALUMNI Partners сопровождала Т-Технологии в знаковой сделке по приобретению контрольного пакета акций Селектел   💼 ALUMNI Partners консультировала МКПАО «Т-Технологии» (MOEX: Т) в сделке по приобретен",
+    "date": "2026-12-29",
+    "src": [
+     [
+      "tg:alumnipartnerslawfirm",
+      "https://t.me/alumnipartnerslawfirm/2950"
+     ]
+    ],
+    "sum": "46,4 млрд ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-29",
+      "title": "Сделка завершена",
+      "note": "ALUMNI Partners сопровождала Т-Технологии в знаковой сделке по приобретению контрольного пакета акций Селектел 💼 ALUMNI Partners консультировала МКПАО «Т-Технологии» (MOEX: Т) в сделке по приобретению 58% акций АО «Селектел» (бренд Selectel), одного из…",
+      "source": [
+       "tg:alumnipartnerslawfirm",
+       "https://t.me/alumnipartnerslawfirm/2950"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": null,
+    "seller": null,
+    "parsed_parties": {
+     "buyer": null,
+     "asset": null,
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-29"
+  },
+  {
+   "key": "https://t.me/whitesquarenews/1743::g44155306",
+   "candidate_id": "g44155306",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d66426870",
+    "title": "White Square консультировала акционеров Selectel в сделке по продаже контролирующей доли в компании в пользу МКПАО «Т-Технологии » White Square выступила юридическим консультантом акционеров одного из",
+    "date": "2026-12-29",
+    "src": [
+     [
+      "tg:whitesquarenews",
+      "https://t.me/whitesquarenews/1743"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": null,
+    "seller": null,
+    "parsed_parties": {
+     "buyer": null,
+     "asset": null,
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-29"
   }
  ]
 }

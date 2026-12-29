@@ -2,52 +2,13 @@
  "made": "2026-12-29",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d64358197",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "draft_id": "d33605799",
+   "title": "В Крыму национализировали имущество Октябрьского коньячного завода",
    "date": "2026-12-29",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463513"
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/krym-876460618.html"
     ]
    ],
    "sum": null,
@@ -63,6 +24,62 @@
     "seller": null
    },
    "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d41982617",
+   "title": "Эксперт рассказала, когда в январе можно купить дешевые туры в Грузию",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/gruziya-876460939.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Здравоохранение",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d09623955",
+   "title": "В Крыму под национализацию попали пансионат, гостиница, склады и автозаправка",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261229/krym-876460828.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
@@ -97,62 +114,6 @@
    ]
   },
   {
-   "draft_id": "d27174256",
-   "title": "Имущество еще 38 недружественных физлиц и компаний национализировали в Крыму",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1139568"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59211794",
-   "title": "В Крыму национализировали пансионат и имущество отеля и санатория",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463789"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Гостиницы и туризм",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71624891",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
@@ -181,112 +142,27 @@
    ]
   },
   {
-   "draft_id": "d41899182",
-   "title": "В Ялте национализировали элитную недвижимость",
+   "draft_id": "d43690558",
+   "title": "В Нижнем Новгороде елки продают от 1,3 тысячи рублей",
    "date": "2026-12-29",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463849"
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/29/v-nizhnem-novgorode-elki-prodayut-ot-13-tysyachi-rublej"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d54914741",
-   "title": "Сбербанк и НСПК тестируют покупку товаров по биометрии с подтверждением возраста",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/sberbank-876459879.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d51849924",
-   "title": "Срок приобретения самолетов Ил-114-300 сдвинулся с 2026 на 2027 год",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/srok-876458447.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d72227952",
-   "title": "Бывшие активы Akzo Nobel сменили владельца после отмены временного управления | New Retail",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:new-retail.ru",
-     "https://new-retail.ru/novosti/retail/byvshie_aktivy_akzo_nobel_smenili_vladeltsa_posle_otmeny_vremennogo_upravleniya/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "Компания «Глобал Энерджи» приобрела два российских предприятия нидерландского производителя лакокрасочных материалов Akzo Nobel. Смена собственника произошла 25 декабря, следует из данных ЕГРЮЛ.",
+     "title": "Переговоры",
+     "note": "В Нижнем Новгороде продолжается продажа живых новогодних деревьев. Из 29 запланированных елочных базаров к 28 декабря открылись только два. Они будут работать до 31 декабря.",
      "source": [
-      "web:new-retail.ru",
-      "https://new-retail.ru/novosti/retail/byvshie_aktivy_akzo_nobel_smenili_vladeltsa_posle_otmeny_vremennogo_upravleniya/"
+      "web:abnews.ru",
+      "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/29/v-nizhnem-novgorode-elki-prodayut-ot-13-tysyachi-rublej"
      ]
     }
    ],
@@ -298,36 +174,6 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Химия и удобрения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет",
-    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d61753492",
-   "title": "Акции Т-Технологий растут на новости о покупке Селектела",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/company/freedom_finance_global/blog/1393737.php"
-    ]
-   ],
-   "sum": "46,4 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
@@ -335,41 +181,13 @@
    ]
   },
   {
-   "draft_id": "d90883994",
-   "title": "Более 167 млрд руб. активов экс-судей Кубани и Ставрополья обратили в доход государства",
+   "draft_id": "d39068881",
+   "title": "«Очень красивый бизнес». В центре Ростова снова продают галерею с картинами донских художников",
    "date": "2026-12-29",
    "src": [
     [
-     "web:pravo.ru",
-     "https://pravo.ru/news/267423/"
-    ]
-   ],
-   "sum": "167 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d19655997",
-   "title": "Где в Уфе купить живую елку и сколько она стоит",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/volga/news/bashkortostan/2026/12/29/gde-v-ufe-kupit-zhivuyu-elku-i-skolko-ona-stoit"
+     "web:161.ru",
+     "https://161.ru/text/culture/2026/12/29/76866905/"
     ]
    ],
    "sum": null,
@@ -391,13 +209,13 @@
    ]
   },
   {
-   "draft_id": "d92086023",
-   "title": "Цена скользкая: за что россияне переплачивают при покупке зимней обуви",
+   "draft_id": "d99668540",
+   "title": "⚡️ ФАС: 14,15 млн пассажиров в возрасте от 10 до 18 лет воспользовались скидкой при покупке ж/д билета. 🚂 Напомним, служба разработала и утвердила приказ, по которому детям и подросткам от 10 до 18 ле",
    "date": "2026-12-29",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/news/2026/12/29/czena-skolzkaya-za-chto-rossiyane-pereplachivayut-pri-pokupke-zimnej-obuvi"
+     "tg:fasrussia",
+     "https://t.me/fasrussia/5135"
     ]
    ],
    "sum": null,
@@ -415,63 +233,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d18493900",
-   "title": "Репутация продавца становится важным фактором при покупке авто с пробегом",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/rossiya/20261229151545/reputatsiya-prodavtsa-stanovitsya-vazhnym-faktorom-pri-pokupke-avto-s-probegom"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d08229487",
-   "title": "В МИД России рассказали о перспективах нового раунда переговоров по Украине",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:eanews.ru",
-     "https://eanews.ru/mir/20261229144925/v-mid-rossii-rasskazali-o-perspektivah-novogo-raunda-peregovorov-po-ukraine"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
+    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
