@@ -41,142 +41,6 @@
    ]
   },
   {
-   "draft_id": "d43915417",
-   "title": "Альфа-банк увеличил долю в сети клиник «Медси» почти в полтора раза",
-   "date": "2026-12-28",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-28",
-     "title": "Сделка завершена",
-     "note": "Альфа-банк увеличил количество голосов в сети клиник «Медси» с 3,98 млн до 5,78 млн. Ранее банк приобрел долю в медицинской группе у АФК «Система», а в декабре предложил инвесторам вложиться в нее перед возможным IPO",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/business/28/12/2026/6b3288db4e57e52670d5a1fc"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d70313738",
-   "title": "Структуры Coca-Cola в России могут купить оператора вендинга Uvenco",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/coca-cola-hbc-mozhet-kupit-rossijskogo-operatora-vendinga-uvenco-za-5-7-7-mlrd-rublej-89911.html"
-    ]
-   ],
-   "sum": "7,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99792126",
-   "title": "Толоконников передал Эдуарду Краснову долю в концессии воронежского парка «Танаис»",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120696-tolokonnikov-peredal-eduardu-krasnovu-dolyu-v-kontsessii-voronezhskogo-parka-tanais/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75590771",
-   "title": "Структуры «Мултона» могут купить вендингового оператора Uvenco",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abn.agency",
-     "https://abn.agency/2026/12/29/struktury-multona-mogut-kupit-vendingovogo-operatora-uvenco/"
-    ]
-   ],
-   "sum": "7,7 млрд ₽",
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "Одна из крупнейших в России компаний в сфере вендинга и автоматизированной торговли Uvenco может перейти к структурам «Мултона», который контролирует Coca-Cola HBC. Бизнес оценивается в 5–7,7 млрд рублей. Сделка позволила бы международной компании…",
-     "source": [
-      "web:abn.agency",
-      "https://abn.agency/2026/12/29/struktury-multona-mogut-kupit-vendingovogo-operatora-uvenco/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Структуры Coca-Cola в России могут купить оператора вендинга» — второе издание, в группу не шлем"
-   ]
-  },
-  {
    "draft_id": "d34703656",
    "title": "Российский бизнес Coca-Cola может выйти на рынок вендинга через покупку Uvenco | New Retail",
    "date": "2026-12-29",
@@ -200,309 +64,18 @@
    },
    "ind": null,
    "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Структуры Coca-Cola в России могут купить оператора вендинга» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d40807280",
-   "title": "НДС на онлайн-покупки с 2027 года: кто, как и когда будет платить и отчитываться",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/nds-na-onlayn-pokupki-s-2027-goda-kto-kak-i-kogda-budet-platit-i-otchityvatsya-29-dekabrya-2026-286304/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d35026344",
-   "title": "Почему для IPO в России 2026 год оказался потерянным",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/322371"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d30338846",
-   "title": "Где строить, кому сдавать и когда продавать: законодательные тренды недвижимости",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/story/266611/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d49835272",
-   "title": "Договор купли-продажи будущей вещи: почему это рабочий механизм на офисном рынке",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:pravo.ru",
-     "https://pravo.ru/story/266496/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d29259844",
-   "title": "Петербуржцам рассказали, где купить дешевую ель накануне Нового года",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/spb/2026/12/29/peterburzhczam-rasskazali-gde-kupit-deshevuyu-el-nakanune-novogo-goda"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d57786308",
-   "title": "RTP Global Леонида Богуславского вновь инвестировал в британский стартап Yonder RTP Global принял участие в раунде британского финтех-стартапа Yonder на £38,6 млн [$50 млн]. Лид-инвесторами стали Nort",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "tg:rusven",
-     "https://t.me/rusven/7946"
-    ]
-   ],
-   "sum": "$50 млн",
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": "RTP Global Леонида Богуславского вновь",
-   "asset": "британский стартап Yonder RTP Global принял участие в раунде британского финтех-стартапа Yonder на £",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "RTP Global Леонида Богуславского вновь",
-    "asset": "британский стартап Yonder RTP Global принял участие в раунде британского финтех-стартапа Yonder на £",
-    "seller": null
-   },
-   "ind": "Управление активами",
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок"
-   ]
-  },
-  {
-   "draft_id": "d53867299",
-   "title": "В ВТБ опровергли интерес к покупке группы БКС",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/finances/29/12/2026/6b32775411c6bb4b7235d283"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "ВТБ не планирует входить в капитал финансовой группы БКС, прокомментировал информацию в СМИ первый зампред госбанка Дмитрий Пьянов. В 2025 году у «БКС Холдинга» сменился основной акционер",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/finances/29/12/2026/6b32775411c6bb4b7235d283"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d72713258",
-   "title": "Месси стал владельцем третьего клуба за год",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/sport/29/12/2026/6b3352d114fb4123aeec24e9"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "Месси стал владельцем футзального клуба «Нуэва Эльда» из испанской Эльды. Ранее аргентинец приобрел два футбольных клуба",
-     "source": [
-      "web:rbc.ru",
-      "https://www.rbc.ru/sport/29/12/2026/6b3352d114fb4123aeec24e9"
-     ]
-    }
-   ],
-   "buyer_name": "Месси",
-   "asset": "третий клуб за год",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Месси",
-    "asset": "третий клуб за год",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d41458971",
-   "title": "В ВТБ заявили об отсутствии интереса к покупке БКС",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:interfax.ru",
-     "https://www.interfax.ru/business/1139536"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "ВТБ не ведет переговоры и не заинтересован в покупке БКС, заявил первый зампред правления банка Дмитрий Пьянов.",
-     "source": [
-      "web:interfax.ru",
-      "https://www.interfax.ru/business/1139536"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d74659231",
-   "title": "В ВТБ прокомментировали информацию об интересе банка к покупке БКС",
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28463181"
+     "https://tass.ru/ekonomika/28463513"
     ]
    ],
    "sum": null,
@@ -517,38 +90,26 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Банки",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d45871974",
-   "title": "FT: Запад потратил $162 млрд в 2026 году на приобретение прав на лекарства КНР",
+   "draft_id": "d27000463",
+   "title": "В Крыму национализировали имущество экс-министра юстиции Украины Станик",
    "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28463093"
+     "https://tass.ru/ekonomika/28463479"
     ]
    ],
-   "sum": "$162 млрд",
+   "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "Производители рассматривают Китай как \"более быстрый и экономичный источник медицинских инноваций\", пишет газета",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28463093"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -564,155 +125,19 @@
    ]
   },
   {
-   "draft_id": "d72941545",
-   "title": "«Альфа-банк» увеличил долю в сети клиник «Медси» до 7%",
+   "draft_id": "d41809335",
+   "title": "В Крыму национализировали историческое здание Симферопольской гордумы",
    "date": "2026-12-29",
    "src": [
     [
-     "web:sostav.ru",
-     "https://www.sostav.ru/publication/alfa-bank-uvelichil-dolyu-v-seti-klinik-medsi-do-7-89904.html"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "Медицинская группа рассматривает возможность выхода на биржу в среднесрочной перспективе",
-     "source": [
-      "web:sostav.ru",
-      "https://www.sostav.ru/publication/alfa-bank-uvelichil-dolyu-v-seti-klinik-medsi-do-7-89904.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d74898928",
-   "title": "ВТБ не заинтересован в приобретении брокерской компании БКС",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/vtb-876450483.html"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28463471"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Рынок ценных бумаг",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие слова заголовка: 3) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d95564039",
-   "title": "ВТБ снизил первый взнос по ипотеке на приобретение коммерческой недвижимости",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/vtb-876449830.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d44377823",
-   "title": "Poetti: только 6% покупателей приобретают кофе спонтанно",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/poetti-tolko-6-pokupateley-priobretayut-kofe-spontanno-29-dekabrya-2026-286298/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "кофе спонтанно",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "кофе спонтанно",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d41318945",
-   "title": "ВТБ опроверг информацию о намерении купить БКС",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/719288"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "ВТБ не планирует приобретать финансовую группу «БКС» и не вел переговоров о ее покупке. Об этом «БИЗНЕС Online» заявил первый зампред правления банка Дмитрий Пьянов .",
-     "source": [
-      "web:business-gazeta.ru",
-      "https://www.business-gazeta.ru/news/719288"
-     ]
-    }
-   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -724,48 +149,147 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g5a866fd1 (общие редкие слова: бкс, втб) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d34366072",
-   "title": "«Т-Технологии» приобрели контрольный пакет Selectel за 46,4 млрд руб. Группа «Т-Технологии» приобрела 58% акций Selectel, одного из крупнейших российских провайдеров облачных услуг и IT-инфраструктуры",
+   "draft_id": "d37971851",
+   "title": "В Крыму национализировали имущество сооснователя «Квартала-95» Шефира",
    "date": "2026-12-29",
    "src": [
     [
-     "tg:atomic_capital_channel",
-     "https://t.me/atomic_capital_channel/598"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28463475"
     ]
    ],
-   "sum": "46,4 млрд ₽",
+   "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "«Т-Технологии» приобрели контрольный пакет Selectel за 46,4 млрд руб. Группа «Т-Технологии» приобрела 58% акций Selectel, одного из крупнейших российских провайдеров облачных услуг и IT-инфраструктуры. После закрытия сделки компания сохранит собственный…",
-     "source": [
-      "tg:atomic_capital_channel",
-      "https://t.me/atomic_capital_channel/598"
-     ]
-    }
-   ],
-   "buyer_name": "«Т-Технологии»",
-   "asset": "контрольный пакет Selectel",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
    "seller": null,
    "parsed_parties": {
-    "buyer": "«Т-Технологии»",
-    "asset": "контрольный пакет Selectel",
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
-   "ind": "ИТ и интернет",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "похоже на уже описанную сделку pending-1 (общее название в кавычках) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d61093751",
+   "title": "В Крыму приняли второй за месяц пакет имущества украинских деятелей для национализации",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/obschestvo/28463461"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d46830448",
+   "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120709-sud-v-krasnodare-obratil-v-dokhod-gosudarstva-aktivy-byvshikh-predsedateley-sudov-kubani/"
+    ]
+   ],
+   "sum": "167 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d75706104",
+   "title": "В Крыму национализировали активы украинских олигархов",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261229/aktivy-2142135017.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d34414461",
+   "title": "В Крыму национализировали имущество творческого партнера Зеленского",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053157339"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
