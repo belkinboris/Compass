@@ -16,6 +16,20 @@
    "object_id": "gc2d91a68"
   },
   {
+   "id": "sc2d786393",
+   "company_id": "gd2e49353",
+   "date": "2026-12-28",
+   "kind": "for_sale",
+   "summary": "Uvenco — обсуждается продажа компании или доли; возможный покупатель — «Мултон»",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9225903"
+   ],
+   "origin": "card",
+   "deal_id": "ged7624c9",
+   "strength": "strong"
+  },
+  {
    "id": "sb1e96bc58",
    "company_id": "g2ed59e67",
    "date": "2026-12-28",
@@ -27,6 +41,20 @@
    ],
    "origin": "news",
    "strength": "strong"
+  },
+  {
+   "id": "s4b0b3a65e",
+   "company_id": "gadade663",
+   "date": "2026-12-28",
+   "kind": "buy",
+   "summary": "«Мултон» — обсуждается покупка: Uvenco",
+   "source": [
+    "Коммерсантъ",
+    "https://www.kommersant.ru/doc/9225903"
+   ],
+   "origin": "card",
+   "deal_id": "ged7624c9",
+   "strength": "normal"
   },
   {
    "id": "sf7d7f9601",

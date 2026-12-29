@@ -12912,6 +12912,22 @@ def test_card_twin_catches_both_duplicates_of_13_november():
     assert "g4afd35d0" in text and "checked.duplicate_card" in text and "ё" not in text
 
 
+def test_card_twin_catches_a_closing_of_a_purchase_we_already_follow():
+    """29 декабря 2026: новость о закрытии ВТБ / финтех Wildberries завела новую
+    карточку рядом с открытой «ВТБ собирается купить долю в WB Банке»."""
+    import card_twin
+    comps = {"gvtb": {"name": "ВТБ"}, "gwb": {"name": "Wildberries"}, "gx": {"name": "Икс"}}
+    plan = {"id": "o1", "title": "ВТБ собирается купить долю в WB Банке", "status": "Обсуждается", "date": "2026",
+            "buyer": "gvtb", "target": "gwb", "src": [["А", "https://a.ru/1"]], "eco": {}}
+    done = {"id": "n1", "title": "ВТБ купил долю в финтех-активах Wildberries", "status": "Закрыта",
+            "date": "2026-12-29", "buyer": "gvtb", "target": "gwb", "src": [["Б", "https://b.ru/2"]], "eco": {}}
+    base = {"deals": [plan], "companies": comps, "match_keys": {}}
+    assert [t[0] for t in card_twin.twins(done, base)] == ["o1"]
+    # Другой покупатель того же предмета — другая сделка; закрытая прежняя покупка — тоже.
+    assert card_twin.twins(dict(done, buyer="gx"), base) == []
+    assert card_twin.twins(done, {"deals": [dict(plan, status="Закрыта")], "companies": comps, "match_keys": {}}) == []
+
+
 def test_card_twin_does_not_block_lawful_pairs():
     """У одного предмета и одной стороны законно бывает несколько сделок."""
     import card_twin
