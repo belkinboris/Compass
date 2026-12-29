@@ -203,7 +203,7 @@ RULES = R
 NOT_EDITORIAL = {
     'adviser_in_source', 'adviser_not_deal', 'aggregator_cites_primary', 'asset_missing', 'auction_in_text',
     'auction_type', 'buyer_search', 'coverage', 'custody_news_day', 'custody_no_parties', 'custody_parties',
-    'custody_type', 'date_basis_invalid', 'double_period', 'entity_in_source', 'fin_is_business',
+    'custody_type', 'date_basis_invalid', 'disclosure_unchecked', 'double_period', 'entity_in_source', 'fin_is_business',
     'fin_is_reporting', 'fund_status', 'industry_undefined', 'inn_missing', 'internal_id', 'ipo_issuer_as_buyer',
     'jv_participants', 'jv_type', 'late_event_in_terms', 'management_manager', 'management_seller',
     'management_title', 'management_type', 'near_dup', 'one_source', 'open_lot', 'parties_missing',

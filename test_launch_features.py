@@ -2707,6 +2707,37 @@ def test_routine_can_release_its_show_claim_when_the_send_failed(client, monkeyp
     assert client.post("/api/moderation/shown/release", json={"token": "чужой", "cards": []}).status_code == 404
 
 
+def test_server_waits_for_an_approved_card_that_left_the_queue_but_is_not_in_the_base(client, monkeypatch):
+    """29 декабря 2026 (Selectel, g44155306 / gbea9d910): одобренная карточка ушла из очереди, прогон
+    публикации встал на красном тесте, и двойник ушел владельцу на второе одобрение. Пока одобренная
+    не доехала до базы, новых карточек не показываем; доехала — двойника ловит card_twin."""
+    _mod_env(monkeypatch)
+    url = "https://abireg.ru/newsitem/120702/"
+    twin = {"id": "gbea9d910", "title": "«Т-Технологии» купили 58% Selectel", "status": "Закрыта", "date": "2026-12-25",
+            "type": "M&A", "ind": "ИТ и интернет", "sum": "46,4 млрд ₽", "buyer_name": "«Т-Технологии»",
+            "asset": "Selectel", "src": [["Абирег", url]], "reviewed": "2026-12-29", "accepted": "2026-12-29",
+            "second_read": "2026-12-29", "eco": {}, "law": {}, "pending_since": "2026-12-29T07:42:50+00:00"}
+    base = {"deals": [], "companies": {}}
+    monkeypatch.setattr(core, "_read_json", lambda path, default: {"cards": [twin]} if "pending" in path else default)
+    monkeypatch.setattr(main.base_data, "promoted", lambda: base)
+    sent = []
+    monkeypatch.setattr(main.notification_service, "tg_api",
+                        lambda method, **payload: (sent.append((method, payload)) or {"ok": True, "result": {"message_id": len(sent)}}))
+    db = get_session()
+    try:
+        row = ModerationDecision(deal_id="g44155306", verdict="approve", decided_by="111", consumed=True)
+        db.add(row)
+        db.commit()
+        out = main.console_show_ready_cards()
+        assert out["shown"] == 0 and "g44155306" in out["waiting_for"] and not sent, out
+        base["deals"].append(dict(twin, id="g44155306", date="2026-12-29"))
+        assert main.console_show_ready_cards() == {"shown": 0} and not sent, "двойник опубликованной карточки показан"
+    finally:
+        db.delete(row)
+        db.commit()
+        db.close()
+
+
 def test_server_does_not_show_card_twin_of_a_base_deal(client, monkeypatch):
     """13 ноября 2026 («К+» / «Комфорт»): принятая карточка о сделке, которая уже
     есть в базе (та же статья, сумма и дата), сама в консоль не уходит; с причиной

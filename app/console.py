@@ -2332,6 +2332,25 @@ def _console_ready_cards(db, cards: list) -> list:
     return out
 
 
+# Дольше этого одобренную карточку не ждем: прогон публикации встал, а консоль молчать не должна.
+APPROVED_WAIT_HOURS = 3
+
+
+def _approved_on_the_way(db, cards: list, base: dict) -> list:
+    """Одобренные карточки, которых уже нет в очереди и еще нет в базе.
+
+    29 декабря 2026 владелец одобрил «Т-Технологии» / Selectel, прогон публикации встал на
+    красном тесте — карточка ушла из очереди, а в базу не попала. Сверка двойников (card_twin)
+    ее не увидела, и через 27 минут консоль попросила одобрить ту же сделку второй раз."""
+    known = {str(c.get("id")) for c in cards} | {str(d.get("id")) for d in base.get("deals") or []}
+    since = datetime.utcnow() - timedelta(hours=APPROVED_WAIT_HOURS)
+    rows = db.scalars(select(ModerationDecision).where(ModerationDecision.verdict.in_(("approve", "discard")),
+                                                       ModerationDecision.created_at >= since)).all()
+    dropped = {str(r.deal_id) for r in rows if r.verdict == "discard"}   # передумал — в базу не придет
+    return sorted({str(r.deal_id) for r in rows if re.fullmatch(r"[gc][0-9a-f]{8}", str(r.deal_id or ""))}
+                  - dropped - known)
+
+
 _SHOW_LOCK = threading.Lock()
 
 
@@ -2380,6 +2399,10 @@ def _console_show_ready_cards() -> dict:
         ready = _console_ready_cards(db, pending)
         if not ready:
             return {"shown": 0}
+        on_the_way = _approved_on_the_way(db, pending, base_data.promoted() or {})
+        if on_the_way:
+            logger.warning("показ новых карточек ждет: одобренные еще не в базе — %s", ", ".join(on_the_way))
+            return {"shown": 0, "waiting_for": on_the_way}
         chats = core._review_chat_ids(db)
         if not chats:
             logger.error("готовых карточек %d, а консоли нет — показывать некому", len(ready))
@@ -2437,7 +2460,8 @@ def _console_show_ready_cards() -> dict:
 
 
 def _console_after_refresh(changed: list) -> None:
-    if "static/data/pending.json" in changed and not os.environ.get("PYTEST_CURRENT_TEST"):
+    # И по базе: одобренная карточка доехала — показать те, что ее ждали (_approved_on_the_way).
+    if {"static/data/pending.json", "static/data/deals_promoted.json"} & set(changed) and not os.environ.get("PYTEST_CURRENT_TEST"):
         console_show_ready_cards()
 
 
