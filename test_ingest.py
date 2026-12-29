@@ -5283,7 +5283,9 @@ def test_acceptance_findings_point_at_what_the_owner_saw():
              "eco": {}, "law": {},
              # С 14 октября 2026 пустой продавец новой покупки — находка, пока
              # читатель не записал, где искал владельца («Соликамскбумпром»).
-             "accepted_notes": {"no_profile": {"seller": "искали в истории участников ЕГРЮЛ и статьях о CyberOK — не назван"}}}
+             "accepted_notes": {"no_profile": {"seller": "искали в истории участников ЕГРЮЛ и статьях о CyberOK — не назван"},
+                                # Покупатель — ПАО: сообщения о существенных фактах прочитаны (29 декабря 2026).
+                                "checked": {"disclosure": "disclosure.1prime.ru: сообщений о сделке нет"}}}
     base["companies"]["gsb2"] = {"name": "CyberOK", "ind": "ИТ и интернет", "desc": "Разработчик."}
     known = [{"company_id": "gsb"}, {"company_id": "gsb2"}]
     assert not accept_card.findings(clean, base, registry=known), accept_card.findings(clean, base, registry=known)
@@ -5553,6 +5555,7 @@ def test_acceptance_stamps_only_a_card_without_findings_left(tmp_path):
                          "desc": "Холдинговая компания основных акционеров Совкомбанка.", "group": True,
                          "inn": "3906406196", "legal_name": "МКАО «Совко Капитал Партнерс»"}],
            "no_profile": {"seller": "один из акционеров, имя не раскрыто"},
+           "checked": {"disclosure": "disclosure.1prime.ru: сообщений о сделке нет"},
            "asset": "акции Совкомбанка", "status": "Закрыта",
            "src_add": [["Совкомбанк", "https://sovcombank.ru/press"]]}
     reg_path = str(tmp_path / "registry.py")
@@ -11206,6 +11209,27 @@ def test_card_news_known_source_without_new_facts_is_dropped_with_a_reason():
     assert state["auto_drop_reasons"]["d-bee"] == entry["reason"]
 
 
+def test_card_news_changed_stake_is_read_not_dropped_as_a_repeat():
+    """28 декабря 2026: «Альфа-банк увеличил долю в «Медси» почти в полтора раза»
+    снята повтором октябрьской карточки — числа в заголовке нет, а факт новый."""
+    import card_news
+    from datetime import timedelta
+    base = {"companies": {}, "merged": {}, "deals": [
+        {"id": "gmed0001", "date": "2026-10-13", "title": "Альфа-Банк купил долю в «Медси»",
+         "buyer_name": "Альфа-Банк", "asset": "доля в АО «Группа компаний «Медси»»", "status": "Закрыта",
+         "type": "M&A", "src": [["Коммерсантъ", "https://www.kommersant.ru/doc/9025051"]], "eco": {}, "law": {"adv": []}}]}
+    news = {"title": "Альфа-банк увеличил долю в сети клиник «Медси» почти в полтора раза",
+            "url": "https://www.rbc.ru/medsi", "date": "2026-12-28", "draft_id": "d-med"}
+    entry = card_news.sort_news(news, "gmed0001", "похожий заголовок", base, [], "raw")
+    assert entry["outcome"] == "read" and entry["stake_move"]
+    late = datetime_utc("2026-12-30") + timedelta(days=400)
+    assert card_news.escalate(entry, late) and entry["outcome"] == "new_deal"
+    repeat = dict(news, title="Альфа-банк купил долю в сети клиник «Медси»")
+    assert card_news.sort_news(repeat, "gmed0001", "похожий заголовок", base, [], "raw")["outcome"] == "same"
+    base["deals"][0]["events"] = [{"date": "2026-12-28", "title": "Банк увеличил долю", "note": ""}]
+    assert card_news.sort_news(news, "gmed0001", "похожий заголовок", base, [], "raw")["outcome"] == "same"
+
+
 def test_card_news_wrong_card_goes_the_new_deal_way():
     """DDX/Vesper (6 ноября 2026): ворота привязали две новости о покупке
     здания структурой DDX к карточке офиса «Билайна» по общим словам
@@ -14279,3 +14303,66 @@ def test_shown_draft_is_found_after_the_day_file_was_overwritten(tmp_path):
     assert [d["title"] for d in approve.drafts_from_history({"d1"}, root=str(tmp_path))] == ["показан"]
     assert approve.drafts_from_history({"d9"}, root=str(tmp_path)) == []
     assert approve.drafts_from_history(set(), root=str(tmp_path)) == []
+
+
+# ---------------------------------------------------------------------------
+# Раскрытие эмитентов (29 декабря 2026, Selectel: пост вышел без продавцов)
+
+DISCLOSURE_LIST = """<table><tr><td>1</td><td>Начисленные доходы по эмиссионным ценным бумагам эмитента</td>
+<td>29.12.2026</td><td>29.12.2026</td><td><a href="GetMessage.aspx?emId=7810962785&amp;guid={AAA-1}">Загрузить</a></td></tr>
+<tr><td>2</td><td>Прекращение у лица права распоряжаться определенным количеством голосов</td>
+<td>29.12.2026</td><td>29.12.2026</td><td><a href="GetMessage.aspx?emId=7810962785&amp;guid={BBB-2}">Загрузить</a></td></tr>
+<tr><td>3</td><td>Крупная сделка</td><td>01.03.2020</td><td>01.03.2020</td>
+<td><a href="GetMessage.aspx?emId=7810962785&amp;guid={CCC-3}">Загрузить</a></td></tr></table>"""
+
+
+def test_disclosure_reads_the_seller_message_and_not_the_coupons(capsys):
+    """Лента ПРАЙМ: по ИНН — список сообщений за дни вокруг сделки и полный текст
+    тех, что о долях и голосах; купоны не читаются, старое не показывается."""
+    import disclosure
+    asked = []
+
+    def get(url):
+        asked.append(url)
+        if "GetMessage" not in url:
+            return DISCLOSURE_LIST
+        return "<div>1. Общие сведения 2. Содержание сообщения 2.1. Servertech Holding Ltd, было 38,594%, стало 6,504%</div>"
+
+    note = disclosure.report({"7810962785": "Selectel"}, "2026-12-15", "2027-01-05", get=get)
+    text = capsys.readouterr().out
+    assert "Servertech Holding Ltd" in text and "Крупная сделка" not in text
+    assert [u for u in asked if "GetMessage" in u] == [
+        "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=7810962785&guid=%7BBBB-2%7D"]
+    assert "disclosure.1prime.ru" in note and "сообщений" not in note.split("Selectel")[0][:5]
+
+
+def test_disclosure_does_not_call_a_silent_feed_an_empty_one(capsys):
+    """Лента не ответила — заметки для приемки нет: «не раскрыт» писать рано."""
+    import disclosure
+
+    def down(url):
+        raise OSError("лента не ответила")
+
+    assert disclosure.report({"7810962785": "Selectel"}, "2026-12-15", "2027-01-05", get=down) is None
+    assert disclosure.report({"7810962785": "Selectel"}, "2026-12-15", "2027-01-05",
+                             get=lambda u: "<html>вы не робот?</html>") is None
+    assert "НЕ ПРОЧИТАНО" in capsys.readouterr().out
+
+
+def test_acceptance_needs_disclosure_when_a_party_is_a_joint_stock_company():
+    """Selectel (g44155306): «e-disclosure.ru закрыт защитой от роботов» — не ответ,
+    находка держит штамп, пока не прочитана открытая лента."""
+    import accept_card
+    card = {"id": "g44155306", "type": "M&A", "status": "Закрыта", "title": "«Т-Технологии» купили 58% Selectel",
+            "asset": "58% АО «Селектел»", "buyer_name": "«Т-Технологии»", "eco": {}, "law": {}}
+    base = {"companies": {}}
+    codes = lambda c: [x for x, _t in accept_card.findings(c, base)]
+    assert "disclosure_unchecked" in codes(card)
+    for bad in ("e-disclosure.ru закрыт защитой от роботов",
+                "disclosure.1prime.ru: Selectel — 15; о сделке в них: <впишите, что сказано>"):
+        assert "disclosure_unchecked" in codes(dict(card, accepted_notes={"checked": {"disclosure": bad}})), bad
+    good = "disclosure.1prime.ru: Selectel — 15, прочитано 9; продавцы Servertech и «Тир Пять Инвестиций»"
+    assert "disclosure_unchecked" not in codes(dict(card, accepted_notes={"checked": {"disclosure": good}}))
+    assert "disclosure" in accept_card.CHECKED_CODES
+    llc = dict(card, asset="58% ООО «Ромашка»", title="«Лютик» купил 58% «Ромашки»", buyer_name="ООО «Лютик»")
+    assert "disclosure_unchecked" not in codes(llc)

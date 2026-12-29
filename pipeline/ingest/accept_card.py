@@ -54,6 +54,7 @@ for p in (HERE, os.path.join(ROOT, 'pipeline', 'publish'), os.path.join(ROOT, 'p
     if p not in sys.path:
         sys.path.insert(0, p)
 
+import disclosure                  # noqa: E402
 import card_twin                   # noqa: E402
 import casing                      # noqa: E402
 import link_parties                # noqa: E402
@@ -1035,6 +1036,24 @@ def sum_estimate_sentence(card, records=None):
     return None
 
 
+JOINT_STOCK = re.compile(r'(?<![А-Яа-яЁё])(?:МК)?[ПНЗО]?АО(?![А-Яа-яЁё])')
+
+
+def disclosure_parties(card, comps):
+    """Стороны покупки — акционерные общества: по имени в карточке или по юрлицу профиля."""
+    if card.get('type') not in ('M&A', 'Инвестиция'):
+        return []
+    out = []
+    for role, id_field, name_field in (('предмет', 'target', 'asset'), ('покупатель', 'buyer', 'buyer_name'),
+                                       ('продавец', 'seller_id', 'seller')):
+        prof = comps.get(card.get(id_field) or (card.get('asset_id') if role == 'предмет' else None)) or {}
+        text = ' '.join(str(x or '') for x in (card.get(name_field), prof.get('name'), prof.get('legal_short'),
+                                                prof.get('legal_name')))
+        if JOINT_STOCK.search(text):
+            out.append(role)
+    return out
+
+
 def party_is_target(card, comps):
     """Покупатель или продавец назван тем же юрлицом, что и предмет («Местное
     руководство (ООО «Ново Пакаджинг ББ»)» при предмете «…теперь «Ново
@@ -1160,7 +1179,7 @@ INN_SEARCH_PLACES = re.compile(r'(?i)datanewton|датаньютон|api-?фнс
                                r'checko|чекко|list-org|т-банк|tbank|контур|zachestny|rbc\.ru|companies\.rbc')
 REGISTRY_PLACE = re.compile(r'(?i)datanewton|датаньютон|egrul\.nalog|егрюл|api-?фнс|api-?fns|fns_owners')
 
-CHECKED_CODES = ('registry_owners', 'date_not_in_source', 'custody_news_day', 'sum_is_estimate', 'party_is_target',
+CHECKED_CODES = ('registry_owners', 'disclosure', 'date_not_in_source', 'custody_news_day', 'sum_is_estimate', 'party_is_target',
                  'adviser_in_source', 'seller_adviser_no_seller', 'seller_known', 'status_title_done',
                  'auction_type', 'fund_status', 'aggregator_cites_primary',
                  # марафон вычитки, 13 ноября 2026: менеджеры названы где-то еще; эксперт пересказал цену сторон
@@ -1556,6 +1575,7 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
     waived_sources = set(waived_sources or notes.get('no_source') or {})
     waived_names = waived_names or notes.get('name_ok') or {}
     waived_stale = set(waived_stale or notes.get('stale_ok') or {})
+    checked_notes = waived_checked if isinstance(waived_checked, dict) else (notes.get('checked') or {})
     checked = set(waived_checked if waived_checked is not None else (notes.get('checked') or {}))
     records = _resolve_records(source_records)
     out = []
@@ -1900,6 +1920,18 @@ def findings(card, base, waived=None, waived_inn=None, waived_sources=None, regi
                     'даже если продавец назван в статье — python3 pipeline/fns_owners.py <ИНН|ОГРН> '
                     '(наш API-ФНС); что показал реестр (кто владел, дата записи, '
                     'продажа доли или вход через капитал) — в checked.registry_owners'))
+    # РАСКРЫТИЕ — У КАЖДОЙ НОВОЙ КАРТОЧКИ С АКЦИОНЕРНЫМ ОБЩЕСТВОМ (владелец, 29 декабря
+    # 2026, Selectel: «нельзя чтобы собирались бедные сделки»): у ООО владельцев показывает
+    # реестр, у АО — только сообщения о существенных фактах. «e-disclosure закрыт» — не ответ:
+    # те же сообщения открыто отдает лента ПРАЙМ (disclosure.py).
+    issuers = disclosure_parties(card, comps)
+    note = str((checked_notes or {}).get('disclosure') or '')
+    if issuers and not (disclosure.NOTE_SOURCE.search(note) and '<впишите' not in note):
+        out.append(('disclosure_unchecked',
+                    'сторона сделки — акционерное общество (%s), а сообщения о существенных фактах не прочитаны: '
+                    'python3 pipeline/ingest/disclosure.py --card %s — продавец, доля, цена и день сделки часто '
+                    'только там; что нашли — в карточку с этим источником, итог — в checked.disclosure '
+                    '(строку печатает скрипт)' % (', '.join(issuers), card.get('id'))))
     if card.get('type') == 'M&A' and not (card.get('seller') or card.get('seller_id')) \
             and 'seller' not in waived:
         out.append(('seller_search', 'продавец не назван: найдите, кто владел предметом до сделки '
@@ -2713,6 +2745,7 @@ def _self_check():
                         'desc': 'Холдинговая компания основных акционеров Совкомбанка.', 'group': True,
                         'inn': '3906406196', 'legal_name': 'МКАО «Совко Капитал Партнерс»'}],
           'no_profile': {'seller': 'один из акционеров, имя не раскрыто'},
+          'checked': {'disclosure': 'disclosure.1prime.ru: сообщений о сделке нет'},
           'title': '«Совко Капитал Партнерс» купил акции Совкомбанка',
           'asset': 'акции Совкомбанка', 'status': 'Закрыта',
           'src_add': [['Совкомбанк', 'https://sovcombank.ru/press']]}

@@ -106,6 +106,11 @@ AGENT_AUTO_FIELDS = AUTO_FIELDS + ('buyer_name', 'seller')
 SAME_DEAL_DAYS = 120
 ADV_ROLE = re.compile(r'^(?:Юридический|Финансовый) консультант')
 PLACEHOLDER = re.compile(r'раскры|сообща', re.I)
+# Доля стороны изменилась ПОСЛЕ сделки карточки («увеличил долю почти в полтора
+# раза»): числа, которое нашла бы механика, в новости может не быть, а факт
+# новый — повтором такая новость не снимается (28 декабря 2026, Альфа-Банк/«Медси»).
+STAKE_MOVED = re.compile(r'\b(?:увелич|нараст|нараща|повыс|повыш|довел|сократ|сокращ|сниз|сниж|уменьш)[а-яё]*'
+                         r'\s+(?:[^.!?]{0,40}\s)?(?:дол[яюеи]|пакет[а-яё]*)(?![а-яё])', re.I)
 
 
 # --- общие мелочи ------------------------------------------------------------
@@ -619,6 +624,20 @@ def sure_same_deal(card, news, why, companies):
     return None
 
 
+def stake_move(card, news):
+    """Новость об изменении доли, о котором в карточке еще нет ни слова:
+    сама карточка не об этом и нет такого этапа не дальше 14 дней от новости."""
+    if not STAKE_MOVED.search(news_text(news)) or STAKE_MOVED.search(str((card or {}).get('title') or '')):
+        return False
+    day = _day(news.get('date'))
+    for ev in (card or {}).get('events') or []:
+        at = _day(ev.get('date'))
+        if STAKE_MOVED.search('%s. %s' % (ev.get('title') or '', ev.get('note') or '')) \
+                and day and at and abs((day - at).days) <= 14:
+            return False
+    return True
+
+
 def doubt_of(card, news, why, companies, cmp):
     """Почему новое из новости нельзя внести самим (None — можно): ровно то,
     что владелец увидит строкой «Почему спрашиваем»."""
@@ -674,6 +693,9 @@ def sort_news(news, deal_id, why, base, pending_cards=(), origin='enrich', card=
         entry.update(outcome='read', reason='источники расходятся: %s' % '; '.join(cmp['clashes']))
     elif cmp['url_known']:
         entry.update(outcome='same', reason='источник уже в карточке %s, нового в новости нет' % deal_id)
+    elif stake_move(card, news):
+        entry.update(outcome='read', stake_move=True,
+                     reason='в новости изменилась доля, в карточке %s этого нет — прочитать статью' % deal_id)
     elif strong:
         entry.update(outcome='same', reason='та же сделка, что %s (%s); кроме источника, нового нет'
                      % (deal_id, why or 'совпадение ворот'))
@@ -730,11 +752,15 @@ def escalate(entry, now=None):
     news = entry.get('news') or {}
     text = news_text(news)
     quoted = [q for q in matcher.quoted(entry.get('card_title') or '') if len(flat(q)) >= 3]
-    if quoted and names_in_text(quoted, text):
+    if quoted and names_in_text(quoted, text) and not entry.get('stake_move'):
         # Название из карточки в новости есть, нового факта нет — та же сделка.
         entry['outcome'] = 'same'
         entry['reason'] = ('в новости то же название, что в карточке %s (%s), нового для нее нет — '
                            'снята как повтор' % (entry.get('deal_id'), ', '.join('«%s»' % q for q in quoted[:2])))
+    elif entry.get('stake_move'):
+        entry['outcome'] = 'new_deal'
+        entry['reason'] = ('в новости изменилась доля, а в карточке %s этого нет: новый этап или новая сделка'
+                           % entry.get('deal_id'))
     else:
         entry['outcome'] = 'new_deal'
         entry['reason'] = ('совпадение с карточкой %s слабое: ее названия в новости нет, нового факта для '
