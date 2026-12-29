@@ -94,6 +94,31 @@ def hedge_lost(quotes, text):
     return found[:4]
 
 
+def thousands_as_units(quote):
+    """Суммы раскрытия эмитента записаны в тысячах: «64 700 000 тысяч рублей».
+
+    Возвращает хвост для цитаты с той же суммой в нашем формате («64,7 млрд
+    руб.»), чтобы `sum_is_supported` подтвердил «64,7 млрд ₽» механически:
+    пересчет точный (деление на 1000 без округления), иначе хвоста нет
+    (29 декабря 2026, «Магнит» / «Инвест-ресурс», g6fe67201)."""
+    tail = []
+    for m in re.finditer(r'(?<![\d,.])(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)\s*(?:тысяч|тыс\.)\s*руб', str(quote or '')):
+        rub = int(re.sub(r'\D', '', m.group(1))) * 1000
+        for unit, size in (('млрд', 10 ** 9), ('млн', 10 ** 6)):
+            if rub >= size:
+                whole, rest = divmod(rub, size)
+                frac = ('%09d' % rest if size == 10 ** 9 else '%06d' % rest).rstrip('0')
+                if len(frac) <= 3:
+                    tail.append('%d%s %s руб.' % (whole, ',' + frac if frac else '', unit))
+                break
+    return (' [= ' + '; '.join(tail) + ']') if tail else ''
+
+
+def with_units(quote):
+    """Цитата плюс ее суммы «в тысячах», пересчитанные в млн/млрд."""
+    return str(quote or '') + thousands_as_units(quote)
+
+
 def prose_problems(new, quote, field='extra'):
     """Причины не принимать текст поля, написанный по цитате (см. выше)."""
     import proofread
@@ -104,7 +129,7 @@ def prose_problems(new, quote, field='extra'):
     # (владелец, 14 октября 2026: чужую речь не правят).
     for f in verbatim_check.check_text(field, new, [quote], quotes_in_texts=True):
         bad.append(verbatim_check.describe(f) + (' — см. WRITING_BRIEF.md' if f.kind == 'verbatim_run' else ''))
-    q_nums = _numbers(quote)
+    q_nums = _numbers(str(quote or '') + thousands_as_units(quote))
     extra = sorted(n for n in _numbers(new) if n not in q_nums)
     if extra:
         bad.append('в тексте числа, которых нет в цитатах: %s' % ', '.join(extra))

@@ -117,3 +117,23 @@ def test_risk_queue_puts_cards_with_a_channel_post_first():
         'telegram_posts': {'gb': 77}, 'companies': {}}
     queue = prose_risk_scan.scan(base)
     assert [q['id'] for q in queue] == ['gb', 'ga']          # пост впереди; перечитанная с 1 ноября выпала
+
+
+def test_disclosure_sum_in_thousands_confirms_our_format():
+    """Раскрытие эмитента пишет сумму в тысячах рублей («64 700 000 тысяч рублей»);
+    запись «64,7 млрд ₽» подтверждается точным пересчетом, чужое число — нет
+    (29 декабря 2026, «Магнит» / «Инвест-ресурс», g6fe67201)."""
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.insert(0, str(_Path(__file__).resolve().parent / 'pipeline' / 'ingest'))
+    import prose_gate
+    import review
+    quote = 'уплатить установленную договорами цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС'
+    assert review.sum_is_supported('64,7 млрд ₽', quote) is None
+    assert review.sum_is_supported('64,8 млрд ₽', quote)
+    assert review.sum_is_supported('6,47 млрд ₽', quote)
+    assert prose_gate.prose_problems('Цена по договорам не превышает 64,7 млрд ₽ без НДС.', quote) == []
+    assert prose_gate.thousands_as_units('276 000 000 тысяч рублей') == ' [= 276 млрд руб.]'
+    assert prose_gate.thousands_as_units('1 234 567 тыс. руб.') == ''      # неточный пересчет — без подсказки
+    assert prose_gate.thousands_as_units('выручка 5 млрд руб.') == ''
+    assert 'совершил' in review.STATUS_WORDS['Подписана']
