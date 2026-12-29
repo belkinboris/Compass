@@ -402135,7 +402135,9 @@
   "g8e229a7f": null,
   "gfb1e90dc": null,
   "g15971164": null,
-  "g44155306": 335
+  "g44155306": 335,
+  "gb0c53f48": 336,
+  "ged7624c9": null
  },
  "telegram_milestones": {
   "g85e07f6d-closed": {
@@ -408129,6 +408131,25 @@
      "kind": "closed"
     }
    ]
+  },
+  "gb0c53f48": {
+   "buyer": "ga2cfae5b",
+   "target": "gae376dd7",
+   "asset": "2,2% акций «Медси»",
+   "status": "Закрыта",
+   "title": "Альфа-Банк купил акции «Медси» и довел долю до 7,06%",
+   "law": {
+    "adv": []
+   },
+   "eco": {
+    "target_fin": "«Медси» — сеть из 146 медицинских учреждений (67 в Москве, 79 в регионах) с выручкой 61,4 млрд ₽ и чистой прибылью 5,2 млрд ₽ по МСФО за 2025 год. Выручка за год выросла на 22%, чистая прибыль — более чем вдвое.",
+    "finadv": "—"
+   },
+   "events": [
+    {
+     "kind": "closed"
+    }
+   ]
   }
  },
  "consumed_urls": [
@@ -408559,5 +408580,5 @@
   "https://mergers.ru/news/VEON-nameren-vykupit-okolo-4231-akcij-egipetskoj-GTH-za-600-mln-69519",
   "https://ura.news/news/1053141355"
  ],
- "telegram_last_post_at": "2026-12-29T08:18:04+00:00"
+ "telegram_last_post_at": "2026-12-29T10:57:40+00:00"
 }
