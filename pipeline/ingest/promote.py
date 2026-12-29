@@ -1323,6 +1323,29 @@ def _content_shared(shared, names):
     return {w for w in shared if w not in _DEAL_WORDS and not any(w in n for n in names)}
 
 
+_ACRONYM_NOT_NAMES = {'РФ', 'СМИ', 'АО', 'ПАО', 'ООО', 'ЗАО', 'ОАО', 'МКПАО', 'ГК', 'УК', 'ЗПИФ', 'ФАС', 'ФНС', 'ЕГРЮЛ',
+                      'IPO', 'SPO', 'ТЦ', 'ТРЦ', 'БЦ', 'ЦБ', 'США', 'ЕС', 'СП', 'МВД', 'СК', 'АЭС', 'ГМК', 'НПЗ', 'РБК', 'ТАСС'}
+
+
+def _title_names(title):
+    """Имена заголовка: в кавычках и сокращения прописными («ПИК», «ЛСР»)."""
+    caps = {w.lower() for w in re.findall(r'\b[А-ЯЁA-Z]{3,}\b', str(title or '')) if w not in _ACRONYM_NOT_NAMES}
+    return raw_quoted(title) | caps
+
+
+def _different_names(title, other):
+    """В обоих заголовках названы компании, и ни одно имя одного не встречается в другом: новости разные.
+
+    29 декабря 2026: «Совет директоров „Евраза“ определил цену выкупа акций» ушел в
+    дубли такой же новости о ПИК — общими были только слова о самой процедуре."""
+    a, b = _title_names(title), _title_names(other)
+    if not a or not b:
+        return False
+    flat = [re.sub(r'[^\wа-яё]+', '', str(t or '').lower()) for t in (title, other)]
+    return not (_quoted_match(a, b) or any(n[:max(3, len(n) - 1)] in flat[1] for n in a)
+                or any(n[:max(3, len(n) - 1)] in flat[0] for n in b))
+
+
 def raw_same_news(title, known_titles, min_shared=3, min_jaccard=0.5):
     """Та же новость другими словами: заголовок сырья против уже известных.
 
@@ -1345,6 +1368,8 @@ def raw_same_news(title, known_titles, min_shared=3, min_jaccard=0.5):
         jac = len(shared) / len(mine | theirs)
         quoted = _quoted_match(myq, raw_quoted(other))
         content = _content_shared(shared, myq | raw_quoted(other))
+        if _different_names(title, other):
+            continue
         # Сомнение — в пользу показа (владелец, 30 октября 2026: «лучше
         # направлять в консоль, чем сделку пропустить важную»).
         if (len(content) >= min_shared and jac >= 0.4) or jac >= min_jaccard or (quoted and len(content) >= 1):

@@ -14396,3 +14396,13 @@ def test_a_stage_post_links_our_post_about_a_related_deal():
         "Деньги на покупку А привлек через", "допэмиссию", "https://t.me/projectcompassru/333"]))
     line = 'Деньги на покупку А привлек через <a href="https://t.me/projectcompassru/333">допэмиссию</a>\n\n'
     assert line in linked and linked.replace(line, "") == plain
+
+
+def test_same_words_about_different_companies_are_not_one_news():
+    """29 декабря 2026: выкуп «Евраза» при делистинге ушел в дубли такой же новости о ПИК."""
+    import promote
+    pik = "Совет директоров ПИК установил цену выкупа акций при делистинге"
+    assert promote.raw_same_news("Совет директоров «Евраза» определил цену выкупа акций", [pik]) is None
+    assert promote.raw_same_news("Совет директоров «Евраза» определил цену выкупа акций при делистинге",
+                                 ["«Евраз»: совет директоров назвал цену выкупа акций"])
+    assert promote.raw_same_news("Совет директоров группы «ПИК» назвал цену выкупа акций при делистинге", [pik]) == pik
