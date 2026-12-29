@@ -1849,6 +1849,13 @@ def render_milestone(deal, event):
     # тот же день, о посте с тремя изданиями через запятую: «в дальнейшем
     # давай оставим один источник и подпись, что еще х источников в
     # карточке сделки»).
+    # Ссылка на наш пост о связанной сделке (владелец, 29 декабря 2026, ВТБ / WB Банк:
+    # «ссылку на доп эмиссию втб еще сделай»): [текст до ссылки, текст ссылки, адрес поста].
+    rel = event.get('related_post')
+    if rel:
+        before, anchor, url = rel
+        lines.append('')
+        lines.append('%s <a href="%s">%s</a>' % (esc(before), esc(url), esc(anchor)))
     srcs = milestone_sources(event)
     if srcs:
         label, url = srcs[0]

@@ -14382,3 +14382,17 @@ def test_acceptance_needs_disclosure_when_a_party_is_a_joint_stock_company():
     assert "disclosure" in accept_card.CHECKED_CODES
     llc = dict(card, asset="58% ООО «Ромашка»", title="«Лютик» купил 58% «Ромашки»", buyer_name="ООО «Лютик»")
     assert "disclosure_unchecked" not in codes(llc)
+
+
+def test_a_stage_post_links_our_post_about_a_related_deal():
+    """Владелец, 29 декабря 2026 (ВТБ / WB Банк): в посте о закрытии — ссылка на наш пост о допэмиссии."""
+    import format_post
+    event = {"kind": "closed", "date": "2026-12-24", "headline": "А купил долю в Б",
+             "snapshot": {"type": "M&A", "status": "Закрыта", "buyer": "А", "seller": "В", "asset": "доля в Б"},
+             "source": ["Интерфакс", "https://www.interfax.ru/1"]}
+    deal = {"id": "g1", "type": "M&A"}
+    plain = format_post.render_milestone(deal, event)
+    linked = format_post.render_milestone(deal, dict(event, related_post=[
+        "Деньги на покупку А привлек через", "допэмиссию", "https://t.me/projectcompassru/333"]))
+    line = 'Деньги на покупку А привлек через <a href="https://t.me/projectcompassru/333">допэмиссию</a>\n\n'
+    assert line in linked and linked.replace(line, "") == plain
