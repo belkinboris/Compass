@@ -217,7 +217,19 @@ def _download(fetch_url):
         # `decode` превращал его в поток байтов, который проходил проверку длины
         # и оседал в кэше — цитата из документа потом не находилась.
         return '<html><body><p>%s</p></body></html>' % html_lib.escape(pdf_text(raw))
-    return raw.decode('utf-8', 'ignore')
+    return decode_page(raw)
+
+
+def decode_page(raw):
+    """Текст страницы: UTF-8, а если русские буквы в нем теряются — windows-1251.
+
+    29 декабря 2026: лента раскрытия ПРАЙМ отдает windows-1251, и прежнее чтение
+    только как UTF-8 сохранило сообщение «Магнита» без единой русской буквы."""
+    text = raw.decode('utf-8', 'ignore')
+    lost = len(raw) - len(text.encode('utf-8'))
+    if lost > len(re.findall('[а-яё]', text, re.I)):
+        return raw.decode('cp1251', 'replace')
+    return text
 
 
 def is_pdf_bytes(raw):
@@ -310,7 +322,9 @@ def fetch_and_store(targets, write=True):
         # g37b0daa0, 18 декабря 2026, known_issues/card.md).
         real_title = (page_title(body) if not tg
                       else re.split(r'(?<=[.!?…])\s|\n', text.strip(), maxsplit=1)[0][:200].strip() or None)
-        rec = {'url': url, 'title': real_title or title, 'summary': text}
+        # Страница без своего заголовка (лента ПРАЙМ) — пустой заголовок, а не переданная метка: с ней
+        # приемка сравнивала заголовок карточки сам с собой (g6fe67201, 29 декабря 2026).
+        rec = {'url': url, 'title': real_title or '', 'summary': text}
         if not tg and is_aggregator(url):
             cites = cited_links(body, url)
             if cites:

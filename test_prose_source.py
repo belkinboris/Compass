@@ -117,3 +117,58 @@ def test_risk_queue_puts_cards_with_a_channel_post_first():
         'telegram_posts': {'gb': 77}, 'companies': {}}
     queue = prose_risk_scan.scan(base)
     assert [q['id'] for q in queue] == ['gb', 'ga']          # пост впереди; перечитанная с 1 ноября выпала
+
+
+def test_disclosure_sum_in_thousands_confirms_our_format():
+    """Раскрытие эмитента пишет сумму в тысячах рублей («64 700 000 тысяч рублей»);
+    запись «64,7 млрд ₽» подтверждается точным пересчетом, чужое число — нет
+    (29 декабря 2026, «Магнит» / «Инвест-ресурс», g6fe67201)."""
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.insert(0, str(_Path(__file__).resolve().parent / 'pipeline' / 'ingest'))
+    import prose_gate
+    import review
+    quote = 'уплатить установленную договорами цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС'
+    assert review.sum_is_supported('64,7 млрд ₽', quote) is None
+    assert review.sum_is_supported('64,8 млрд ₽', quote)
+    assert review.sum_is_supported('6,47 млрд ₽', quote)
+    assert prose_gate.prose_problems('Цена по договорам не превышает 64,7 млрд ₽ без НДС.', quote) == []
+    assert prose_gate.thousands_as_units('276 000 000 тысяч рублей') == ' [= 276 млрд руб.]'
+    assert prose_gate.thousands_as_units('1 234 567 тыс. руб.') == ''      # неточный пересчет — без подсказки
+    assert prose_gate.thousands_as_units('выручка 5 млрд руб.') == ''
+    assert 'совершил' in review.STATUS_WORDS['Подписана']
+
+
+def test_upper_bound_sum_is_accepted_only_when_the_source_says_so():
+    """«До 64,7 млрд ₽» по «не более 64 700 000 тысяч рублей» («Магнит», 29 декабря 2026)."""
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.insert(0, str(_Path(__file__).resolve().parent / 'pipeline' / 'ingest'))
+    import review
+    quote = 'уплатить цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС'
+    assert review.sum_is_supported('До 64,7 млрд ₽', quote) is None
+    assert review.sum_is_supported('Более 64,7 млрд ₽', quote)
+    assert review.sum_is_supported('До 64,7 млрд ₽', 'цена составила 64 700 000 тысяч рублей')
+    assert review.sum_is_supported('Не менее 21,2 млрд ₽', 'стоимость не менее 21,2 млрд руб.') is None
+
+
+def test_page_in_windows_1251_keeps_russian_letters():
+    """Лента раскрытия ПРАЙМ отдает windows-1251 (29 декабря 2026)."""
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.insert(0, str(_Path(__file__).resolve().parent / 'pipeline' / 'ingest'))
+    from fetch_article_texts import decode_page
+    text = '<p>Совершение организацией существенной сделки</p>'
+    assert decode_page(text.encode('cp1251')) == text
+    assert decode_page(text.encode('utf-8')) == text
+    assert decode_page(text.encode('utf-8') + b'\xff') == text      # один битый байт — не повод менять кодировку
+    assert decode_page(b'<p>plain</p>') == '<p>plain</p>'
+
+
+def test_acceptance_accepts_the_answer_it_advises():
+    """Приемка советовала закрыть вопрос о предмете отметкой в checked и сама ее отвергала."""
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.insert(0, str(_Path(__file__).resolve().parent / 'pipeline' / 'ingest'))
+    import accept_card
+    assert 'subject_field_needed' in accept_card.CHECKED_CODES
