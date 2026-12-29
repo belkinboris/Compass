@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-29",
+ "items": [
+  {
+   "key": "https://tass.ru/ekonomika/28463207::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d50812930",
+    "title": "Группа «Т-технологии» купила 58% провайдера IT-инфраструктуры АО «Селектел»",
+    "date": "2026-12-29",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28463207"
+     ]
+    ],
+    "sum": "46,4 млрд ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-29",
+      "title": "Сделка завершена",
+      "note": "Контрольный пакет в компании был приобретен за 46,4 млрд рублей",
+      "source": [
+       "web:tass.ru",
+       "https://tass.ru/ekonomika/28463207"
+      ]
+     }
+    ],
+    "buyer_name": "«Т-технологии»",
+    "asset": "провайдер IT-инфраструктуры АО «Селектел»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Т-технологии»",
+     "asset": "провайдер IT-инфраструктуры АО «Селектел»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-29"
+  },
+  {
+   "key": "https://abn.agency/2026/12/29/t-tehnologii-priobreli-58-oblachnogo-provajdera-selectel/::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d99157483",
+    "title": "«Т-Технологии» приобрели 58% облачного провайдера Selectel",
+    "date": "2026-12-29",
+    "src": [
+     [
+      "web:abn.agency",
+      "https://abn.agency/2026/12/29/t-tehnologii-priobreli-58-oblachnogo-provajdera-selectel/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-29",
+      "title": "Сделка завершена",
+      "note": "МКПАО «Т-Технологии» стало владельцем 58% АО «Селектел», которое предоставляет облачные сервисы и услуги дата-центров. Сделка должна ускорить рост Selectel благодаря возможной синергии с экосистемой «Т». Провайдер работает на динамичном рынке…",
+      "source": [
+       "web:abn.agency",
+       "https://abn.agency/2026/12/29/t-tehnologii-priobreli-58-oblachnogo-provajdera-selectel/"
+      ]
+     }
+    ],
+    "buyer_name": "«Т-Технологии»",
+    "asset": "облачный провайдер Selectel",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Т-Технологии»",
+     "asset": "облачный провайдер Selectel",
+     "seller": null
+    },
+    "ind": "ИТ и интернет",
+    "needs_review": true
+   },
+   "queued": "2026-12-29"
+  }
+ ]
+}
