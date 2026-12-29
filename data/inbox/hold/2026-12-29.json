@@ -2,13 +2,13 @@
  "made": "2026-12-29",
  "drafts": [
   {
-   "draft_id": "d33605799",
-   "title": "В Крыму национализировали имущество Октябрьского коньячного завода",
+   "draft_id": "d26002267",
+   "title": "Доля государства в капитале ВТБ после допэмиссии снизилась до 55,8%",
    "date": "2026-12-29",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/krym-876460618.html"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/finance/news/2026/12/29/1424876-dolya-v-vtb"
     ]
    ],
    "sum": null,
@@ -30,13 +30,13 @@
    ]
   },
   {
-   "draft_id": "d41982617",
-   "title": "Эксперт рассказала, когда в январе можно купить дешевые туры в Грузию",
+   "draft_id": "d04935455",
+   "title": "В ВТБ раскрыли подробности допэмиссии и сделки с RWB",
    "date": "2026-12-29",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/gruziya-876460939.html"
+     "web:rbc.ru",
+     "https://www.rbc.ru/finances/29/12/2026/6b32620b0af2cec7a091b6e2"
     ]
    ],
    "sum": null,
@@ -51,20 +51,135 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Здравоохранение",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d09623955",
-   "title": "В Крыму под национализацию попали пансионат, гостиница, склады и автозаправка",
+   "draft_id": "d21994915",
+   "title": "Доля государства в капитале ВТБ из-за допэмиссии снизилась до 55,8%",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28464229"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19708650",
+   "title": "В ВТБ ожидают кратную экономическую выгоду от приобретения доли в финтех-активах RWB",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28464155"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gaffa94b9 (общие слова заголовка: 3) — проверьте, не дубль ли",
+    "та же новость, что «В ВТБ раскрыли подробности допэмиссии и сделки с RWB» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d11475196",
+   "title": "Доля государства в капитале ВТБ в результате допэмиссии снизилась до 55,8%",
    "date": "2026-12-29",
    "src": [
     [
      "web:1prime.ru",
-     "https://1prime.ru/20261229/krym-876460828.html"
+     "https://1prime.ru/20261229/dolja-876463714.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d46830448",
+   "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120709-sud-v-krasnodare-obratil-v-dokhod-gosudarstva-aktivy-byvshikh-predsedateley-sudov-kubani/"
+    ]
+   ],
+   "sum": "167 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d14000952",
+   "title": "В Крыму пансионат и земельные участки попали под национализацию",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261229/krym-2142216606.html"
     ]
    ],
    "sum": null,
@@ -86,16 +201,16 @@
    ]
   },
   {
-   "draft_id": "d46830448",
-   "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
+   "draft_id": "d22323271",
+   "title": "В Крыму национализировали коньячный завод",
    "date": "2026-12-29",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120709-sud-v-krasnodare-obratil-v-dokhod-gosudarstva-aktivy-byvshikh-predsedateley-sudov-kubani/"
+     "web:gazeta.ru",
+     "https://www.gazeta.ru/business/news/2026/12/29/30071725.shtml"
     ]
    ],
-   "sum": "167 млрд ₽",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
@@ -142,52 +257,80 @@
    ]
   },
   {
-   "draft_id": "d43690558",
-   "title": "В Нижнем Новгороде елки продают от 1,3 тысячи рублей",
+   "draft_id": "d50466166",
+   "title": "Суд в Краснодаре постановил передать государству активы на 160 млрд рублей",
    "date": "2026-12-29",
    "src": [
     [
      "web:abnews.ru",
-     "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/29/v-nizhnem-novgorode-elki-prodayut-ot-13-tysyachi-rublej"
+     "https://abnews.ru/ug/news/krasnodar/2026/12/29/sud-v-krasnodare-postanovil-peredat-gosudarstvu-aktivy-na-160-mlrd-rublej"
+    ]
+   ],
+   "sum": "160 млрд ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84731711",
+   "title": "В екатеринбургском магазине для богачей начали продавать огурцы по 1400 рублей. А вы бы купили?",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:e1.ru",
+     "https://www.e1.ru/text/food/2026/12/29/76864321/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
+     "kind": "closed",
      "date": "2026-12-29",
-     "title": "Переговоры",
-     "note": "В Нижнем Новгороде продолжается продажа живых новогодних деревьев. Из 29 запланированных елочных базаров к 28 декабря открылись только два. Они будут работать до 31 декабря.",
+     "title": "Сделка завершена",
+     "note": "Публикуем обзор цен",
      "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/volga/news/nizhniy-novgorod/2026/12/29/v-nizhnem-novgorode-elki-prodayut-ot-13-tysyachi-rublej"
+      "web:e1.ru",
+      "https://www.e1.ru/text/food/2026/12/29/76864321/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": null,
+   "asset": "?",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "?",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   },
   {
-   "draft_id": "d39068881",
-   "title": "«Очень красивый бизнес». В центре Ростова снова продают галерею с картинами донских художников",
+   "draft_id": "d32010598",
+   "title": "В соцсетях пишут, что в Ижевске до конца новогодних праздников запретили продавать алкоголь. Разбираемся в ситуации",
    "date": "2026-12-29",
    "src": [
     [
-     "web:161.ru",
-     "https://161.ru/text/culture/2026/12/29/76866905/"
+     "web:59.ru",
+     "https://59.ru/text/business/2026/12/29/76867158/"
     ]
    ],
    "sum": null,
@@ -203,206 +346,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d99668540",
-   "title": "⚡️ ФАС: 14,15 млн пассажиров в возрасте от 10 до 18 лет воспользовались скидкой при покупке ж/д билета. 🚂 Напомним, служба разработала и утвердила приказ, по которому детям и подросткам от 10 до 18 ле",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "tg:fasrussia",
-     "https://t.me/fasrussia/5135"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "заголовок не написан, а обрезан от текста новости на полуслове — карточку так показывать нельзя, нужен нормальный заголовок",
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d59253232",
-   "title": "В допэмиссии для сделки с группой RWB участвовали до 10 инвесторов",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28464159"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d19708650",
-   "title": "В ВТБ ожидают кратную экономическую выгоду от приобретения доли в финтех-активах RWB",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28464155"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "ИТ и интернет",
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «В допэмиссии для сделки с группой RWB участвовали до 10 инве» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d04759978",
-   "title": "Инвестиции в легкую промышленность Кабардино-Балкарии превысили миллиард рублей",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261229/investitsii-876461850.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d38243866",
-   "title": "Крымский коньячный завод перешел в собственность России",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/29/30071473.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d24284890",
-   "title": "В Госдуме высказались о распространении маткапитала на покупку авто в 2027 году",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/29/v-gosdume-vyskazalis-o-rasprostranenii-matkapitala-na-pokupku-avto-v-2027-godu/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d60937257",
-   "title": "В Тюмени продают частную стоматологию",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157399"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Здравоохранение",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
