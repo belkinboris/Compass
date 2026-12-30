@@ -125,62 +125,6 @@
    ]
   },
   {
-   "draft_id": "d97636965",
-   "title": "Силуанов: Минфин не будет предоставлять скидки при продаже госпакета «Аэрофлота»",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/investments/news/2026/12/30/1425128-prodazhe-aeroflota"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Транспорт и логистика",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d97641657",
-   "title": "«МТС Банк» представил сервис платежей в пользу государства через СБП",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:cnews.ru",
-     "https://www.cnews.ru/news/line/2026-12-30_mts_bank_predstavil_servis"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Банки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d68913237",
    "title": "Минфин не намерен предоставлять скидки при продаже госпакета акций «Аэрофлота»",
    "date": "2026-12-30",
@@ -205,92 +149,6 @@
      ]
     }
    ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Силуанов: Минфин не будет предоставлять скидки при продаже г» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d94876201",
-   "title": "Инвестиции в недвижимость России по итогам года снизились почти на треть",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/30/investicii-v-nedvizhimost"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d08012070",
-   "title": "«Носки — это зеркало трендов»: как мы зарабатываем на подарках и что россияне покупают на этот Новый год",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/share/kak-my-zarabatyvaem-na-podarkah-i-chto-pokupayut-rossiyane-na-novyj-god/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": "на этот Новый год",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "на этот Новый год",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d46137859",
-   "title": "$100 тысяч за право узнать первым. Суд в США усомнился в законности продажи доступа к постам Трампа",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/30/76870672/"
-    ]
-   ],
-   "sum": "$100 тыс",
-   "type": "M&A",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -343,23 +201,62 @@
    "dup_in_batch": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Силуанов: Минфин не будет предоставлять скидки при продаже г» — второе издание, в группу не шлем"
+    "та же новость, что «Минфин не намерен предоставлять скидки при продаже госпакета» — второе издание, в группу не шлем"
    ]
   },
   {
-   "draft_id": "d84758454",
-   "title": "Бюджет РФ получит около 800 млрд рублей НДФЛ с доходов по вкладам и инвестициям в 2026 году",
-   "date": "2026-12-30",
+   "draft_id": "d74517047",
+   "title": "Убыточный липецкий производитель яблок получил нового владельца и директора",
+   "date": "2026-12-25",
    "src": [
     [
      "web:abireg.ru",
-     "https://abireg.ru/newsitem/120762-byudzhet-rf-poluchit-okolo-800-mlrd-rubley-ndfl-s-dokhodov-po-vkladam-i-investitsiyam-v-2026-godu/"
+     "https://abireg.ru/newsitem/120627-ubytochnyy-lipetskiy-proizvoditel-yablok-poluchil-novogo-vladeltsa-i-direktora/"
     ]
    ],
-   "sum": "800 млрд ₽",
-   "type": "Инвестиция",
+   "sum": null,
+   "type": "M&A",
    "status": null,
    "events": [],
+   "buyer_name": "Убыточный липецкий производитель яблок",
+   "asset": "новый владелец и директора",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Убыточный липецкий производитель яблок",
+    "asset": "новый владелец и директора",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d23214663",
+   "title": "Инвестор из Липецкой области Ольга Белявцева вышла из капитала «Бипласт»",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:newslipetsk.ru",
+     "https://newslipetsk.ru/fn_2030334.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-29",
+     "title": "Сделка завершена",
+     "note": "100% долей Белявцевой приобрело ООО «ПластКапитал».",
+     "source": [
+      "web:newslipetsk.ru",
+      "https://newslipetsk.ru/fn_2030334.html"
+     ]
+    }
+   ],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -372,46 +269,17 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку pending-1 (общие редкие слова: 2026, рублей) — проверьте, не дубль ли"
+    "похоже на уже описанную сделку pending-1 (общие слова заголовка: 3) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d99652947",
-   "title": "Смена владельца в «Агроном-Саде» и продажа активов Akzo Nobel — главное в Черноземье",
+   "draft_id": "d03235826",
+   "title": "На Новый год и Рождество в Новосибирске запретят продавать алкоголь — участки с ограничениями",
    "date": "2026-12-30",
    "src": [
     [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120761-smena-vladeltsa-v-agronom-sade-i-prodazha-aktivov-akzo-nobel-glavnoe-v-chernozeme/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Химия и удобрения",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d70941376",
-   "title": "ВТБ и Wildberries проанализировали покупки россиян к Новому году",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:retail.ru",
-     "https://www.retail.ru/news/vtb-i-wildberries-proanalizirovali-pokupki-rossiyan-k-novomu-godu-30-dekabrya-2026-286342/"
+     "web:ngs.ru",
+     "https://ngs.ru/text/gorod/2026/12/30/76870351/"
     ]
    ],
    "sum": null,
@@ -430,121 +298,6 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d98847317",
-   "title": "Магнит продаёт 710 объектов и берёт их в аренду: деньги под 19% годовых на 15 лет",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1394043.php"
-    ]
-   ],
-   "sum": "64,7 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g6fe67201 (общие редкие слова: 710, объект) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d86967777",
-   "title": "IPO на Мосбирже за 2023-2025 годы: из 23 акций дороже цены размещения сейчас только шесть",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1394108.php"
-    ]
-   ],
-   "sum": null,
-   "type": "IPO",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d78192371",
-   "title": "Инвестиции не только в портфель",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1394084.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d16473970",
-   "title": "Омским детям-сиротам безвозмездно передали 34 квартиры",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/siberia/news/omsk/2026/12/30/omskim-detyam-sirotam-bezvozmezdno-peredali-34-kvartiry"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
