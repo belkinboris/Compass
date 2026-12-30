@@ -375,3 +375,29 @@ def test_after_push_stays_quiet_when_git_no_longer_keeps_the_files(monkeypatch, 
     monkeypatch.setenv('WORKSTATE_MIRROR_IN_TESTS', '1')
     note = workstate_mirror.after_push('тест', root=root)
     assert 'не хранит' in note and 'не сверена' not in note, note
+
+
+def test_hook_git_variables_do_not_reach_tests(tmp_path):
+    """30 декабря 2026: хук pre-push в git worktree передал тестам GIT_DIR, и
+    пробные коммиты тестов ушли в настоящий main, оставив его без файлов."""
+    import subprocess
+    env = dict(os.environ, GIT_DIR='/nonexistent', GIT_WORK_TREE='/nonexistent', GIT_INDEX_FILE='/x',
+               PYTHONPATH=os.path.dirname(os.path.abspath(__file__)), DATABASE_URL='sqlite://')
+    r = subprocess.run([sys.executable, '-c', 'import conftest, os; print([k for k in os.environ if k in '
+                        '("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE")])'],
+                       cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.stdout.strip() == '[]', r.stdout + r.stderr
+
+
+def test_guard_compares_with_last_version_when_base_is_gone(tmp_path):
+    """Базы в ветке нет — сверка идет с версией до удаления, а не падает и не
+    считает, что менять нечего."""
+    import fact_edit_guard
+    root = str(tmp_path)
+    _git(root, 'init', '-q', '-b', 'main')
+    (tmp_path / 'b.json').write_text('{"deals": [1]}')
+    _git(root, 'add', '-A'); _git(root, 'commit', '-qm', 'base')
+    _git(root, 'rm', '-q', 'b.json'); _git(root, 'commit', '-qm', 'gone')
+    assert fact_edit_guard.base_text('main', 'b.json', root) == '{"deals": [1]}'
+    with pytest.raises(SystemExit):
+        fact_edit_guard.base_text('main', 'never.json', root)

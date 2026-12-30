@@ -76,9 +76,9 @@ def lost_post_marks(old, new):
 def _lost_post_marks_against_main():
     import json
     try:
-        raw = subprocess.run(['git', 'show', 'origin/main:static/data/deals_promoted.json'], cwd=ROOT,
-                             capture_output=True, text=True, timeout=120).stdout
-        old = json.loads(raw)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import fact_edit_guard
+        old = json.loads(fact_edit_guard.base_text('origin/main', root=ROOT))
         new = json.load(open(os.path.join(ROOT, 'static', 'data', 'deals_promoted.json'), encoding='utf-8'))
     except Exception as e:                                   # noqa: BLE001 — не прочитали: тесты ниже скажут свое
         print('Отметки о постах не сверены (%s).' % e)
