@@ -345036,6 +345036,10 @@
     [
      "ПРАЙМ",
      "https://1prime.ru/20261222/tts-876239282.html"
+    ],
+    [
+     "CRE (22.12.2026)",
+     "https://cre.ru/news/106710"
     ]
    ],
    "from_ingest": true,
@@ -357503,7 +357507,8 @@
    },
    "reread": "2026-12-24",
    "reread_hash": "afa962b8c820.a22c92",
-   "reread_note": "статьи: 4"
+   "reread_note": "статьи: 4",
+   "weekly_researched": "2026-12-30"
   },
   {
    "accepted": "2026-12-23",
@@ -357715,7 +357720,8 @@
    },
    "reread": "2026-12-24",
    "reread_hash": "3bcca1bfc940.ed3193",
-   "reread_note": "статьи: 6"
+   "reread_note": "статьи: 6",
+   "weekly_researched": "2026-12-30"
   },
   {
    "accepted": "2026-12-23",
@@ -358116,7 +358122,8 @@
    },
    "reread": "2026-12-24",
    "reread_hash": "c8e4adc2e019.072cd7",
-   "reread_note": "статьи: 3"
+   "reread_note": "статьи: 3",
+   "weekly_researched": "2026-12-30"
   },
   {
    "accepted": "2026-12-24",
@@ -361726,22 +361733,125 @@
    "facts": {
     "stake": {
      "value": 58.0,
-     "basis": "rule",
-     "card_hash": "e1bc15cbb3d3"
+     "basis": "verified",
+     "card_hash": "e1bc15cbb3d3",
+     "object": "АО «Селектел»",
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "quote": "МКПАО «Т-Технологии» приобрело 58% АО «Селектел» — провайдера облачных сервисов и услуг дата-центров.",
+     "source": "https://investors.selectel.ru/mkpao-t-tehnologii-priobrelo-58-provajdera-it-infrastruktury-selectel/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "value": 58.0,
+       "object": "АО «Селектел»",
+       "event": "closing",
+       "quote": "МКПАО «Т-Технологии» приобрело 58% АО «Селектел» — провайдера облачных сервисов и услуг дата-центров.",
+       "source": "https://investors.selectel.ru/mkpao-t-tehnologii-priobrelo-58-provajdera-it-infrastruktury-selectel/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": 58.045,
+       "object": "АО «Селектел»",
+       "event": "closing",
+       "quote": "Эмитент приобрел право прямо распоряжаться 303 250 360 (Тремястами тремя миллионами двумястами пятьюдесятью тысячами тремястами шестьюдесятью) голосов (58,045%).",
+       "source": "https://e-disclosure.azipi.ru/messages/4625216/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "price": {
-     "value_rub": 46400000000.0,
+     "value_rub": 46400000000,
      "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "955cfe996519",
-     "any_rub": 46400000000.0
+     "any_rub": 46400000000.0,
+     "meaning_variants": [
+      "disclosed"
+     ],
+     "attribution": "parties",
+     "attribution_variants": [
+      "parties"
+     ],
+     "event": "closing",
+     "event_variants": [
+      "closing"
+     ],
+     "terms": "fixed",
+     "terms_variants": [
+      "fixed"
+     ],
+     "attribution_quote": "МКПАО \"Т-Технологии\" приобрели контрольный пакет провайдера IT-инфраструктуры Selectel, говорится в сообщении группы.",
+     "scope_basis": "verified",
+     "quote": "\"Т-Технологии\" купили 58% АО \"Селектел\" за 46,4 млрд рублей, приобретение не отвлекает капитал банковских структур группы, отмечается в сообщении.",
+     "source": "https://www.interfax.ru/business/1139544",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "value_rub": 46400000000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "\"Т-Технологии\" купили 58% АО \"Селектел\" за 46,4 млрд рублей, приобретение не отвлекает капитал банковских структур группы, отмечается в сообщении.",
+       "attribution_quote": "МКПАО \"Т-Технологии\" приобрели контрольный пакет провайдера IT-инфраструктуры Selectel, говорится в сообщении группы.",
+       "source": "https://www.interfax.ru/business/1139544",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 46400000000,
+       "meaning": "disclosed",
+       "attribution": "parties",
+       "event": "closing",
+       "scope": "package",
+       "terms": "fixed",
+       "quote": "Об этом говорится в сообщении компании, поступившем в РБК. Компания купила 58% АО «Селектел» за 46,4 млрд руб.",
+       "attribution_quote": "Об этом говорится в сообщении компании, поступившем в РБК.",
+       "source": "https://www.rbc.ru/business/29/12/2026/6b3357578c028159b71a1de7",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-25",
      "meaning": "closing",
-     "basis": "rule",
-     "card_hash": "6cbe6acc172c"
+     "basis": "verified",
+     "card_hash": "6cbe6acc172c",
+     "meaning_variants": [
+      "closing"
+     ],
+     "quote": "2.9. Дата наступления основания, в силу которого лицо приобрело право распоряжаться определенным количеством голосов, приходящихся на голосующие акции (доли), составляющие уставный капитал эмитента: 25 декабря 2026 года.",
+     "source": "https://e-disclosure.azipi.ru/messages/4625214/",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "value": "2026-12-25",
+       "meaning": "closing",
+       "quote": "2.9. Дата наступления основания, в силу которого лицо приобрело право распоряжаться определенным количеством голосов, приходящихся на голосующие акции (доли), составляющие уставный капитал эмитента: 25 декабря 2026 года.",
+       "source": "https://e-disclosure.azipi.ru/messages/4625214/",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-25",
+       "meaning": "closing",
+       "quote": "Дата наступления основания, в силу которого эмитент получил право распоряжаться определенным количеством голосов, приходящихся на голосующие акции (доли), составляющие уставный капитал организации: 25 декабря 2026 года.",
+       "source": "https://e-disclosure.azipi.ru/messages/4625216/",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
      "control_change": true,
@@ -361751,7 +361861,31 @@
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "425530f6d36f"
+     "card_hash": "425530f6d36f",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Продавцами выступили принадлежащая основателям \"Селектела\" компания Servertech Holding Ltd., а также фонд \"Солнечный ветер\", основанный экс-главой \"Мегафона\" Геворком Вермишяном, следует из сообщений Selectel.",
+     "source": "https://www.interfax.ru/business/1139544",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Продавцами выступили принадлежащая основателям \"Селектела\" компания Servertech Holding Ltd., а также фонд \"Солнечный ветер\", основанный экс-главой \"Мегафона\" Геворком Вермишяном, следует из сообщений Selectel.",
+       "source": "https://www.interfax.ru/business/1139544",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": true,
+       "intragroup": false,
+       "quote": "Международная компания публичное акционерное общество «Т-Технологии» (MOEX: Т), технологическая компания, развивающая финансовую и транзакционную экосистему, приобрела контрольный пакет в компании Selectel, одном из крупнейших провайдеров IT-инфраструктуры в России.",
+       "source": "https://cdn.t-static.ru/static/documents/ac058538-38f7-4144-a984-899bb0b88719.pdf",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": "gd4a7c612",
@@ -361760,23 +361894,99 @@
      "bank": false,
      "lot": false,
      "basis": "registry",
-     "perimeter": "unknown",
-     "card_hash": "412d326c7195"
+     "perimeter": "refuted",
+     "card_hash": "412d326c7195",
+     "perimeter_entity": "АО «Селектел»",
+     "perimeter_report": {
+      "inn": "7810962785",
+      "year": 2025,
+      "revenue_rub": 16049975000,
+      "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"СЕЛЕКТЕЛ\""
+     },
+     "perimeter_other_entities": [
+      "ООО «Селектел-Лаб»",
+      "ООО «Б-36»",
+      "ООО «Селектел-Инвест»",
+      "ООО «Позитив-сервис»",
+      "ООО «Позитив-фото»",
+      "ООО «Позитив-энергия»",
+      "ООО «Единая Сеть»",
+      "ООО «ЭМС»",
+      "ООО «Стек Групп»"
+     ],
+     "quote": "В состав Группы помимо самого Эмитента (АО «Селектел») входят следующие дочерние организации Эмитента: ООО «Селектел-Лаб»; ООО «Б-36»; ООО «Селектел- Инвест»; ООО «Позитив-сервис», ООО «Позитив-фото»; ООО «Позитив-энергия»; ООО «Единая Сеть», ООО «ЭМС», ООО «Стек Групп»",
+     "source": "https://investors.selectel.ru/wp-content/uploads/2026/10/Prospekt_obligacij.pdf",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «Селектел-Лаб»",
+        "ООО «Б-36»",
+        "ООО «Селектел-Инвест»",
+        "ООО «Позитив-сервис»",
+        "ООО «Позитив-фото»",
+        "ООО «Позитив-энергия»",
+        "ООО «Единая Сеть»",
+        "ООО «ЭМС»",
+        "ООО «Стек Групп»"
+       ],
+       "entity": "АО «Селектел»",
+       "report": {
+        "inn": "7810962785",
+        "year": 2025,
+        "revenue_rub": 16049975000,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"СЕЛЕКТЕЛ\""
+       },
+       "quote": "В состав Группы помимо самого Эмитента (АО «Селектел») входят следующие дочерние организации Эмитента: ООО «Селектел-Лаб»; ООО «Б-36»; ООО «Селектел- Инвест»; ООО «Позитив-сервис», ООО «Позитив-фото»; ООО «Позитив-энергия»; ООО «Единая Сеть», ООО «ЭМС», ООО «Стек Групп»",
+       "source": "https://investors.selectel.ru/wp-content/uploads/2026/10/Prospekt_obligacij.pdf",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [
+        "ООО «Селектел-Лаб»",
+        "ООО «Б-36»",
+        "ООО «Селектел- Инвест»",
+        "ООО «Позитив-сервис»",
+        "ООО «Позитив-фото»",
+        "ООО «Позитив-энергия»",
+        "ООО «Единая Сеть»",
+        "ООО «ЭМС»",
+        "ООО «Стек Групп»"
+       ],
+       "entity": "АО «Селектел»",
+       "report": {
+        "inn": "7810962785",
+        "year": 2025,
+        "revenue_rub": 16049975000.0,
+        "legal_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"СЕЛЕКТЕЛ\""
+       },
+       "quote": "Общее число организаций, составляющих группу эмитента: 10 (включая Эмитента). В состав Группы помимо самого Эмитента (АО «Селектел») входят следующие дочерние организации Эмитента: ООО «Селектел-Лаб»; ООО «Б-36»; ООО «Селектел- Инвест»; ООО «Позитив-сервис», ООО «Позитив-фото»; ООО «Позитив-энергия»; ООО «Единая Сеть», ООО «ЭМС», ООО «Стек Групп»",
+       "source": "https://investors.selectel.ru/wp-content/uploads/2026/10/Prospekt_obligacij.pdf",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
      "industry": true,
-     "purchase_sums": false,
-     "top_purchases": false,
+     "purchase_sums": true,
+     "top_purchases": true,
      "multiple_text": false,
      "all_sums": true
     },
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "price_not_verified",
+     "purchase_sums": "ok",
+     "top_purchases": "ok",
+     "multiple_text": "perimeter_not_verified",
      "all_sums": "ok"
     }
    },
@@ -362414,6 +362624,10 @@
     [
      "New Retail",
      "https://new-retail.ru/novosti/retail/magnit_rassmatrivaet_prodazhu_700_obektov_nedvizhimosti_pochti_na_65_mlrd_rub/"
+    ],
+    [
+     "Профиль (29.12.2026)",
+     "https://profile.ru/news/economy/magnit-prodaet-nedvizhimost-na-64-7-mlrd-rublej-i-beret-ee-v-arendu-1940671/"
     ]
    ],
    "status": "Подписана",
@@ -362432,28 +362646,127 @@
      "card_hash": "f7b1deb83bee"
     },
     "price": {
-     "value_rub": 64700000000.0,
-     "meaning": "disclosed",
-     "scope": "unknown",
-     "basis": "rule",
+     "value_rub": null,
+     "meaning": "range",
+     "scope": "package",
+     "basis": "verified",
      "card_hash": "3f01056795e7",
-     "any_rub": 64700000000.0
+     "any_rub": 64700000000.0,
+     "meaning_variants": [
+      "estimate",
+      "range"
+     ],
+     "attribution": "filing",
+     "attribution_variants": [
+      "filing"
+     ],
+     "event": "signing",
+     "event_variants": [
+      "signing"
+     ],
+     "terms": "unknown",
+     "terms_variants": [
+      "unknown"
+     ],
+     "attribution_quote": "Сообщение о совершении эмитентом или подконтрольной эмитенту организацией, имеющей для него существенное значение, существенной сделки",
+     "scope_basis": "verified",
+     "quote": "По договорам купли-продажи Продавец обязуется передать в собственность Покупателя Имущество, а Покупатель обязуется принять Имущество и уплатить установленную договорами цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС.",
+     "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "value_rub": 64700000000,
+       "meaning": "range",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "По договорам купли-продажи Продавец обязуется передать в собственность Покупателя Имущество, а Покупатель обязуется принять Имущество и уплатить установленную договорами цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС.",
+       "attribution_quote": "Сообщение о совершении эмитентом или подконтрольной эмитенту организацией, имеющей для него существенное значение, существенной сделки",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value_rub": 64700000000,
+       "meaning": "estimate",
+       "attribution": "filing",
+       "event": "signing",
+       "scope": "package",
+       "terms": "unknown",
+       "quote": "По договорам купли-продажи Продавец обязуется передать в собственность Покупателя Имущество, а Покупатель обязуется принять Имущество и уплатить установленную договорами цену единовременно в размере не более 64 700 000 тысяч рублей, без НДС.",
+       "attribution_quote": "Сообщение о совершении эмитентом или подконтрольной эмитенту организацией, имеющей для него существенное значение, существенной сделки",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "date": {
      "value": "2026-12-29",
      "meaning": "signing",
-     "basis": "rule",
-     "card_hash": "e3a01917cfe1"
+     "basis": "verified",
+     "card_hash": "e3a01917cfe1",
+     "meaning_variants": [
+      "signing"
+     ],
+     "quote": "Даты совершения договоров купли-продажи: 29.12.2026 Даты совершения договоров аренды: 29.12.2026",
+     "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "value": "2026-12-29",
+       "meaning": "signing",
+       "quote": "Даты совершения договоров купли-продажи: 29.12.2026 Даты совершения договоров аренды: 29.12.2026",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "value": "2026-12-29",
+       "meaning": "signing",
+       "quote": "Даты совершения договоров купли-продажи: 29.12.2026 Даты совершения договоров аренды: 29.12.2026",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "nature": {
-     "control_change": true,
+     "control_change": false,
      "cash_in": false,
      "financing": false,
      "auction": false,
      "reorganization": false,
      "own_shares": false,
      "basis": "rule",
-     "card_hash": "5a74000c030e"
+     "card_hash": "5a74000c030e",
+     "intragroup": false,
+     "control_change_basis": "verified",
+     "quote": "Договоры являются взаимосвязанными и направлены на отчуждение Имущества и единовременное получение продажной цены с последующим продолжением использования Имущества Продавцом (Арендатором) в операционной деятельности на условиях долгосрочной аренды.",
+     "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Договоры являются взаимосвязанными и направлены на отчуждение Имущества и единовременное получение продажной цены с последующим продолжением использования Имущества Продавцом (Арендатором) в операционной деятельности на условиях долгосрочной аренды.",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "control_change": false,
+       "intragroup": false,
+       "quote": "Использование механизма sale and leaseback позволяет ретейлеру высвободить капитал, вложенный в недвижимость, сохранив при этом операционный контроль над объектами, отмечает управляющий партнер Nikoliers",
+       "source": "https://www.rbc.ru/business/29/12/2026/6b339a09244f15a96b729361",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "target": {
      "company_id": null,
@@ -362462,8 +362775,37 @@
      "bank": false,
      "lot": false,
      "basis": "unknown",
-     "perimeter": "unknown",
-     "card_hash": "493dbc68fa9b"
+     "perimeter": "refuted",
+     "card_hash": "493dbc68fa9b",
+     "perimeter_entity": "АО «Тандер»",
+     "quote": "Совокупность взаимосвязанных сделок по купле-продаже принадлежащего АО «Тандер» и используемого в его операционной деятельности имущества — порядка 710 объектов недвижимости, включая здания, сооружения и земельные участки",
+     "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+     "verified_by": "model×2",
+     "verified_at": "2026-12-30",
+     "readings": [
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [],
+       "entity": "АО «Тандер»",
+       "report": null,
+       "quote": "Совокупность взаимосвязанных сделок по купле-продаже принадлежащего АО «Тандер» и используемого в его операционной деятельности имущества — порядка 710 объектов недвижимости, включая здания, сооружения и земельные участки",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "A"
+      },
+      {
+       "ok": false,
+       "covers_business": false,
+       "other_entities": [],
+       "entity": "АО «Тандер»",
+       "report": null,
+       "quote": "Совокупность взаимосвязанных сделок по купле-продаже принадлежащего АО «Тандер» и используемого в его операционной деятельности имущества — порядка 710 объектов недвижимости, включая здания, сооружения и земельные участки",
+       "source": "https://disclosure.1prime.ru/Portal/GetMessage.aspx?emId=2309085638&guid=%7B0DE480B5-B680-46C4-AEAF-4E3F72BA5D48%7D",
+       "quote_checked": true,
+       "reader": "B"
+      }
+     ]
     },
     "admitted": {
      "count": true,
@@ -362476,9 +362818,9 @@
     "reasons": {
      "count": "ok",
      "industry": "ok",
-     "purchase_sums": "price_not_read",
-     "top_purchases": "price_not_read",
-     "multiple_text": "no_target",
+     "purchase_sums": "price_not_disclosed",
+     "top_purchases": "price_not_disclosed",
+     "multiple_text": "not_control_change",
      "all_sums": "ok"
     }
    },
