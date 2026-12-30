@@ -41,45 +41,17 @@
    ]
   },
   {
-   "draft_id": "d11009637",
-   "title": "В РОАД ожидают благоприятных условий для покупки автомобиля в начале 2027 года",
+   "draft_id": "d07906313",
+   "title": "Посол РФ: третий раунд переговоров по ЗСТ между ЕАЭС и Индией пройдет в январе",
    "date": "2026-12-30",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28466135"
+     "https://tass.ru/politika/28466409"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Автопром",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75807766",
-   "title": "Пока все продают, рынок готовится к росту: акции могут подорожать на 40%",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261230/tachennikov-876284690.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
+   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -93,8 +65,75 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d01473264",
+   "title": "Венчурный фонд Т-банка купил долю компании-разработчика ИИ-агентов",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28466377"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-30",
+     "title": "Сделка завершена",
+     "note": "Приобретение доли в Target AI стало пятой инвестиционной сделкой фонда \"Венчурные инвестиции 1\"",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28466377"
+     ]
+    }
+   ],
+   "buyer_name": "Венчурный фонд Т-банка",
+   "asset": "компании-разработчик ИИ-агентов",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Венчурный фонд Т-банка",
+    "asset": "компании-разработчик ИИ-агентов",
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
+    "похоже на уже описанную сделку gf29a1c64 (общие слова заголовка: 5) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d27077731",
+   "title": "ФАС призвала нарастить биржевые продажи удобрений в 2027 году",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/120743-fas-prizvala-narastit-birzhevye-prodazhi-udobreniy-v-2027-godu/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Химия и удобрения",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -126,155 +165,13 @@
    ]
   },
   {
-   "draft_id": "d48365563",
-   "title": "В Крыму рассказали о судьбе национализированных активов Умерова",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261230/krym-2142361901.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d62575046",
-   "title": "Что можно купить по цене Lada Largus",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:smart-lab.ru",
-     "https://smart-lab.ru/blog/1394039.php"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d10101650",
-   "title": "Пенсионерам рассказали, на что обратить внимание при покупке страховки жизни",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:gazeta.ru",
-     "https://www.gazeta.ru/business/news/2026/12/28/30064147.shtml"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Страхование",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d84555650",
-   "title": "«Город не останется без присмотра». Системы жизнеобеспечения замерзающей Дудинки передали крупному бизнесу",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/30/long-dudinka/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d67426303",
-   "title": "Пивоваренный завод выставили на продажу в Свердловской области",
+   "draft_id": "d23156800",
+   "title": "Бизнес-класс у дубравы: ГК «А101» открыла продажи в новом доме в «Прокшино»",
    "date": "2026-12-30",
    "src": [
     [
      "web:ura.news",
-     "https://ura.news/news/1053157438"
-    ]
-   ],
-   "sum": "39 млн ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Пищепром и напитки",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d02203723",
-   "title": "Россиян предупредили о риске купить просроченную икру к Новому году",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157577"
+     "https://ura.news/news/1053157003"
     ]
    ],
    "sum": null,

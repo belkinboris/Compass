@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-30",
+ "items": [
+  {
+   "key": "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html::ge5894f78",
+   "candidate_id": "ge5894f78",
+   "reason": "общие слова заголовка: 3",
+   "draft": {
+    "draft_id": "d01063987",
+    "title": "Производитель мяса индейки «Индилайт» купил Егорьевскую колбасную фабрику",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "В сделку также вошла розничная сеть примерно из 10 магазинов",
+      "source": [
+       "web:sostav.ru",
+       "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html"
+      ]
+     }
+    ],
+    "buyer_name": "Производитель мяса индейки «Индилайт»",
+    "asset": "Егорьевская колбасная фабрика",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Производитель мяса индейки «Индилайт»",
+     "asset": "Егорьевская колбасная фабрика",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
+  },
+  {
+   "key": "https://ria.ru/20261230/t-bank-2142373089.html::g28be1f56",
+   "candidate_id": "g28be1f56",
+   "reason": "общие редкие слова: венчур, разраб",
+   "draft": {
+    "draft_id": "d35054555",
+    "title": "Венчурный фонд Т-Банка приобрел 13,1% разработчика ИИ-агентов Target AI",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:ria.ru",
+      "https://ria.ru/20261230/t-bank-2142373089.html"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:ria.ru",
+       "https://ria.ru/20261230/t-bank-2142373089.html"
+      ]
+     }
+    ],
+    "buyer_name": "Венчурный фонд Т-Банка",
+    "asset": "разработчик ИИ-агентов Target AI",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Венчурный фонд Т-Банка",
+     "asset": "разработчик ИИ-агентов Target AI",
+     "seller": null
+    },
+    "ind": "Искусственный интеллект",
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
+  }
+ ]
+}
