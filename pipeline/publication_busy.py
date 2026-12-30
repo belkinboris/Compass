@@ -73,12 +73,15 @@ def holding(rows, base, queued, unproven):
     Решение о карточке держит остальных, только пока карточка жива (в базе или
     в очереди) и результата решения в origin/main еще нет."""
     deals = {d['id'] for d in base.get('deals') or []}
+    approved = {d.get('deal_id') for d in rows if d.get('verdict') == 'approve'}
     out = []
     for d in rows:
         if d.get('verdict') in CARD_VERDICTS and '~' not in str(d.get('deal_id') or ''):
             did = d.get('deal_id')
             if did not in deals and did not in queued:
                 continue        # карточки нет нигде — выкинута, применять нечего
+            if d['verdict'] in ('post_no', 'post_hold') and did not in deals and did not in approved:
+                continue        # карточка сама еще ждет «Публикуем» (30 декабря 2026, g9cf55eed)
             if not unproven([d], base):
                 continue        # результат уже в main
         out.append(d)
