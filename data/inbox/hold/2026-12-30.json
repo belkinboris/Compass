@@ -2,52 +2,13 @@
  "made": "2026-12-30",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d64358197",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "draft_id": "d86427338",
+   "title": "Российский бизнес производителя красок Akzo Nobel обрёл нового владельца",
    "date": "2026-12-29",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463513"
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/29/rossijskij-biznes-proizvoditelja"
     ]
    ],
    "sum": null,
@@ -62,10 +23,11 @@
     "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Химия и удобрения",
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel, россий) — проверьте, не дубль ли"
    ]
   },
   {
@@ -97,109 +59,13 @@
    ]
   },
   {
-   "draft_id": "d71624891",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157344"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d23214663",
-   "title": "Инвестор из Липецкой области Ольга Белявцева вышла из капитала «Бипласт»",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:newslipetsk.ru",
-     "https://newslipetsk.ru/fn_2030334.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-29",
-     "title": "Сделка завершена",
-     "note": "100% долей Белявцевой приобрело ООО «ПластКапитал».",
-     "source": [
-      "web:newslipetsk.ru",
-      "https://newslipetsk.ru/fn_2030334.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75249623",
-   "title": "Продажи седанов и универсалов Lada Iskra в декабре станут рекордными",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261230/prodazhi-876489625.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
-   ]
-  },
-  {
-   "draft_id": "d07825643",
-   "title": "Готовый новогодний стол: где купить салаты, горячее и закуски с доставкой в Москве",
+   "draft_id": "d14682528",
+   "title": "Готовый новогодний стол в Крыму: где купить салаты, горячее и закуски с доставкой",
    "date": "2026-12-30",
    "src": [
     [
      "web:abnews.ru",
-     "https://abnews.ru/center/news/msk/2026/12/30/gotovyj-novogodnij-stol-gde-kupit-salaty-goryachee-i-zakuski-s-dostavkoj-v-moskve"
+     "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/gotovyj-novogodnij-stol-v-krymu-gde-kupit-salaty-goryachee-i-zakuski-s-dostavkoj"
     ]
    ],
    "sum": null,
@@ -215,45 +81,6 @@
     "seller": null
    },
    "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d12871605",
-   "title": "Новогодний режим работы магазинов в Крыму: где и когда купить продукты",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/novogodnij-rezhim-raboty-magazinov-v-krymu-gde-i-kogda-kupit-produkty"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "Жителям Крыма стоит заранее спланировать новогодние закупки, так как единого расписания для всех торговых объектов полуострова нет — каждый магазин определяет режим работы самостоятельно.",
-     "source": [
-      "web:abnews.ru",
-      "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/novogodnij-rezhim-raboty-magazinov-v-krymu-gde-i-kogda-kupit-produkty"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Ритейл",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
