@@ -41,62 +41,6 @@
    ]
   },
   {
-   "draft_id": "d64358197",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463513"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d46830448",
-   "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120709-sud-v-krasnodare-obratil-v-dokhod-gosudarstva-aktivy-byvshikh-predsedateley-sudov-kubani/"
-    ]
-   ],
-   "sum": "167 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71624891",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
@@ -121,31 +65,61 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d48342166",
-   "title": "СКА приобрел защитника Егора Аланова у «Сибири»",
+   "draft_id": "d34206079",
+   "title": "Что можно купить на фондовом рынке в качестве новогоднего подарка?",
    "date": "2026-12-30",
    "src": [
     [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/30/76872289/"
+     "web:rbc.ru",
+     "https://www.rbc.ru/tv/30/12/2026/6b353f3339b1331c367d292d"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d82895977",
+   "title": "Эксперты обсудили, что усложнит новый раунд переговоров в январе",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/tv/30/12/2026/6b3535fd5c29c3dd21e76a13"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": "Обсуждается",
    "events": [
     {
-     "kind": "closed",
+     "kind": "negotiations",
      "date": "2026-12-30",
-     "title": "Сделка завершена",
-     "note": "",
+     "title": "Переговоры",
+     "note": "Перед новым раундом переговоров по Украине, запланированным на январь в Абу-Даби, эксперты оценили, сохранит ли Трамп прежнюю самостоятельность после обновления конгресса США",
      "source": [
-      "web:fontanka.ru",
-      "https://www.fontanka.ru/2026/12/30/76872289/"
+      "web:rbc.ru",
+      "https://www.rbc.ru/tv/30/12/2026/6b3535fd5c29c3dd21e76a13"
      ]
     }
    ],
@@ -160,17 +134,18 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   },
   {
-   "draft_id": "d10027809",
-   "title": "Космическая отрасль привлекла $160 млрд — почти 70% финансирования пришлось на SpaceX Илона Маска",
+   "draft_id": "d90675351",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-30",
    "src": [
     [
-     "web:rb.ru",
-     "https://rb.ru/news/kosmicheskaya-otrasl-privlekla-160-mlrd-pochti-70-finansirovaniya-prishlos-na-spacex-ilona-maska/"
+     "web:tadviser.ru",
+     "https://www.tadviser.ru/a/987739"
     ]
    ],
    "sum": null,
@@ -178,27 +153,56 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "Космическая отрасль",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Космическая отрасль",
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d48933926",
-   "title": "Стало известно о покупке женихом Соболенко дома в Голливуде",
+   "draft_id": "d49632696",
+   "title": "РФ и Грузия подтвердили настрой на проведение второго раунда диалога",
    "date": "2026-12-30",
    "src": [
     [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/30/stalo-izvestno-o-pokupke-zhenihom-sobolenko-doma-v-gollivude/"
+     "web:tass.ru",
+     "https://tass.ru/politika/28468655"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Фармацевтика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03624921",
+   "title": "ЮМГ стала единственным акционером АО «Семейный доктор»",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28468631"
     ]
    ],
    "sum": null,

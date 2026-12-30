@@ -252,6 +252,48 @@
     "needs_review": true
    },
    "queued": "2026-12-30"
+  },
+  {
+   "key": "https://rb.ru/news/proizvoditel-protezov-motorika-kupil-reabilitacionnyj-centr-v-stavropole-summa-sdelki-mogla-prevysit-600-mln/::g1c9d62dd",
+   "candidate_id": "g1c9d62dd",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d39756648",
+    "title": "Производитель протезов «Моторика» купил реабилитационный центр в Ставрополе: сумма сделки могла превысить 600 млн ₽",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:rb.ru",
+      "https://rb.ru/news/proizvoditel-protezov-motorika-kupil-reabilitacionnyj-centr-v-stavropole-summa-sdelki-mogla-prevysit-600-mln/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "Российский производитель бионических протезов «Моторика» приобрёл 100% долей ООО «Региональный реабилитационный центр» (РРЦ) в Ставрополе, рассказали Russian Business в пресс-службе группы. Сумму сделки компания не раскрыла, стоимость актива в 570–680 млн…",
+      "source": [
+       "web:rb.ru",
+       "https://rb.ru/news/proizvoditel-protezov-motorika-kupil-reabilitacionnyj-centr-v-stavropole-summa-sdelki-mogla-prevysit-600-mln/"
+      ]
+     }
+    ],
+    "buyer_name": "Производитель протезов «Моторика»",
+    "asset": "реабилитационный центр в Ставрополе: сумма сделки могла превысить 600 млн ₽",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Производитель протезов «Моторика»",
+     "asset": "реабилитационный центр в Ставрополе: сумма сделки могла превысить 600 млн ₽",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
   }
  ]
 }
