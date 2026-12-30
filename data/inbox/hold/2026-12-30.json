@@ -125,114 +125,6 @@
    ]
   },
   {
-   "draft_id": "d68913237",
-   "title": "Минфин не намерен предоставлять скидки при продаже госпакета акций «Аэрофлота»",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28466731"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "Актив хороший, интерес к нему есть, отметил вице-премьер - министр финансов Антон Силуанов",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28466731"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d26667915",
-   "title": "Минфин не планирует скидок для инвесторов при продаже госпакета «Аэрофлота»",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261230/minfin-876488156.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:1prime.ru",
-      "https://1prime.ru/20261230/minfin-876488156.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "dup_in_batch": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "та же новость, что «Минфин не намерен предоставлять скидки при продаже госпакета» — второе издание, в группу не шлем"
-   ]
-  },
-  {
-   "draft_id": "d74517047",
-   "title": "Убыточный липецкий производитель яблок получил нового владельца и директора",
-   "date": "2026-12-25",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120627-ubytochnyy-lipetskiy-proizvoditel-yablok-poluchil-novogo-vladeltsa-i-direktora/"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": "Убыточный липецкий производитель яблок",
-   "asset": "новый владелец и директора",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Убыточный липецкий производитель яблок",
-    "asset": "новый владелец и директора",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
    "draft_id": "d23214663",
    "title": "Инвестор из Липецкой области Ольга Белявцева вышла из капитала «Бипласт»",
    "date": "2026-12-29",
@@ -268,18 +160,17 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку pending-1 (общие слова заголовка: 3) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d03235826",
-   "title": "На Новый год и Рождество в Новосибирске запретят продавать алкоголь — участки с ограничениями",
+   "draft_id": "d75249623",
+   "title": "Продажи седанов и универсалов Lada Iskra в декабре станут рекордными",
    "date": "2026-12-30",
    "src": [
     [
-     "web:ngs.ru",
-     "https://ngs.ru/text/gorod/2026/12/30/76870351/"
+     "web:1prime.ru",
+     "https://1prime.ru/20261230/prodazhi-876489625.html"
     ]
    ],
    "sum": null,
@@ -295,6 +186,74 @@
     "seller": null
    },
    "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  },
+  {
+   "draft_id": "d07825643",
+   "title": "Готовый новогодний стол: где купить салаты, горячее и закуски с доставкой в Москве",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/msk/2026/12/30/gotovyj-novogodnij-stol-gde-kupit-salaty-goryachee-i-zakuski-s-dostavkoj-v-moskve"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d12871605",
+   "title": "Новогодний режим работы магазинов в Крыму: где и когда купить продукты",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/novogodnij-rezhim-raboty-magazinov-v-krymu-gde-i-kogda-kupit-produkty"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-30",
+     "title": "Переговоры",
+     "note": "Жителям Крыма стоит заранее спланировать новогодние закупки, так как единого расписания для всех торговых объектов полуострова нет — каждый магазин определяет режим работы самостоятельно.",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/novogodnij-rezhim-raboty-magazinov-v-krymu-gde-i-kogda-kupit-produkty"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Ритейл",
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
