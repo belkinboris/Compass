@@ -237,6 +237,74 @@
     "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
+  },
+  {
+   "draft_id": "d24012410",
+   "title": "Три новогодних фильма, которые помогут бизнесу по-новому взглянуть на продажи, управление и успех | New-Retail.ru",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:new-retail.ru",
+     "https://new-retail.ru/business/tri_novogodnikh_filma_kotorye_pomogut_biznesu_po_novomu_vzglyanut_na_prodazhi_upravlenie_i_uspekh/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-30",
+     "title": "Переговоры",
+     "note": "В конце года компании и топ-менеджеры подводят итоги и строят планы на будущее. Но гораздо реже, руководители бизнеса проводят «ревизию» представлений о том, как продавать, управлять командой и добиваться целей. В преддверии Нового года психолог предлагает…",
+     "source": [
+      "web:new-retail.ru",
+      "https://new-retail.ru/business/tri_novogodnikh_filma_kotorye_pomogut_biznesu_po_novomu_vzglyanut_na_prodazhi_upravlenie_i_uspekh/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d31020808",
+   "title": "Уфимцам рассказали, где купить готовые блюда к новогоднему столу",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/volga/news/bashkortostan/2026/12/30/ufimczam-rasskazali-gde-kupit-gotovye-blyuda-k-novogodnemu-stolu"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
   }
  ]
 }

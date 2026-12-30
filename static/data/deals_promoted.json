@@ -362041,6 +362041,10 @@
       [
        "Деловой Петербург",
        "https://www.dp.ru/a/2026/12/29/magnit-mozhet-prodat-700"
+      ],
+      [
+       "New Retail",
+       "https://new-retail.ru/novosti/retail/magnit_rassmatrivaet_prodazhu_700_obektov_nedvizhimosti_pochti_na_65_mlrd_rub/"
       ]
      ]
     }
@@ -362154,6 +362158,10 @@
     [
      "Retail.ru",
      "https://www.retail.ru/news/set-magnit-prodast-nedvizhimost-pochti-na-65-mlrd-rubley-30-dekabrya-2026-286334/"
+    ],
+    [
+     "New Retail",
+     "https://new-retail.ru/novosti/retail/magnit_rassmatrivaet_prodazhu_700_obektov_nedvizhimosti_pochti_na_65_mlrd_rub/"
     ]
    ],
    "status": "Подписана",
@@ -393432,6 +393440,13 @@
    "desc": "Разработчик ИИ-агентов для клиентского сервиса и обучения сотрудников. Основан в 2018 году в Архангельске, раньше работал под брендом Cashee и занимался речевой аналитикой для розницы; юрлицо — ООО «Таргет Плюс».",
    "kpi": [],
    "legal_short": "ООО «Таргет Плюс»"
+  },
+  "gbf36fc8c": {
+   "name": "Хабаровская ремонтно-эксплуатационная база флота (ХРЭБ флота)",
+   "ind": "Машиностроение",
+   "desc": "Судоремонтное предприятие в Хабаровске, работает с 1895 года. Ремонтирует на берегу суда весом более 1500 т и длиной до 130 м; до сентября 2026 года принадлежало Амурскому пароходству. Юрлицо — АО «ХРЭБ флота».",
+   "kpi": [],
+   "legal_short": "АО «ХРЭБ флота»"
   }
  },
  "match_keys": {
@@ -400828,6 +400843,11 @@
    "target ai",
    "targetai",
    "таргет плюс"
+  ],
+  "gbf36fc8c": [
+   "хрэб флота",
+   "хабаровская ремонтно-эксплуатационная база флота",
+   "хабаровская рэб флота"
   ]
  },
  "merged": {
