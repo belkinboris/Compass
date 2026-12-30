@@ -1,0 +1,36 @@
+{
+ "made": "2026-12-07",
+ "items": [
+  {
+   "key": "https://www.fontanka.ru/2026/12/07/76816585/::gb2fc85d3",
+   "candidate_id": "gb2fc85d3",
+   "reason": "по всей базе: та же сторона и редкое слово: новоса",
+   "draft": {
+    "draft_id": "d72326034",
+    "title": "Группа Аквилон вложила 6 млрд рублей в комплексное развитие в Новосаратовке",
+    "date": "2026-12-07",
+    "src": [
+     [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/07/76816585/"
+     ]
+    ],
+    "sum": "6 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Аквилон",
+    "asset": "комплексное развитие в Новосаратовке",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Аквилон",
+     "asset": "комплексное развитие в Новосаратовке",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-07"
+  }
+ ]
+}

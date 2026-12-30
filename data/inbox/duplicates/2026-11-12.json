@@ -1,0 +1,246 @@
+{
+ "made": "2026-11-12",
+ "items": [
+  {
+   "key": "https://ria.ru/20261112/sapfir-2131009864.html::pending-1",
+   "candidate_id": "pending-1",
+   "reason": "общие слова заголовка: 3",
+   "draft": {
+    "draft_id": "d10628934",
+    "title": "Сапфир из коллекции дома Романовых продали почти за пять миллионов долларов",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:ria.ru",
+      "https://ria.ru/20261112/sapfir-2131009864.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-12",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:ria.ru",
+       "https://ria.ru/20261112/sapfir-2131009864.html"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "почти за пять миллионов долларов",
+    "seller": "Сапфир из коллекции дома Романовых",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "почти за пять миллионов долларов",
+     "seller": "Сапфир из коллекции дома Романовых"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  },
+  {
+   "key": "https://www.kommersant.ru/doc/9095261::g75e01577",
+   "candidate_id": "g75e01577",
+   "reason": "общие редкие слова: продал, романо, сапфир",
+   "draft": {
+    "draft_id": "d83461187",
+    "title": "Браслет с сапфиром дома Романовых продали на торгах в Женеве почти за $5 млн",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:kommersant.ru",
+      "https://www.kommersant.ru/doc/9095261"
+     ]
+    ],
+    "sum": "$5 млн",
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-12",
+      "title": "Сделка завершена",
+      "note": "Браслет с уникальным сапфиром из коллекции дома Романовых продали на аукционе Sotheby’s в Женеве за $4,9 млн (около 411 млн руб.). Эта сумма более чем вдвое превысила верхнюю границу первоначальной оценки в $1-2 млн.",
+      "source": [
+       "web:kommersant.ru",
+       "https://www.kommersant.ru/doc/9095261"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "на торгах в Женеве почти",
+    "seller": "Браслет с сапфиром дома Романовых",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "на торгах в Женеве почти",
+     "seller": "Браслет с сапфиром дома Романовых"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  },
+  {
+   "key": "https://www.vedomosti.ru/lifestyle/news/2026/11/12/1244681-sapfirom-romanovih::g75e01577",
+   "candidate_id": "g75e01577",
+   "reason": "общие редкие слова: продал, романо, сапфир",
+   "draft": {
+    "draft_id": "d34765901",
+    "title": "Браслет с сапфиром Романовых продали за 411 млн рублей",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/lifestyle/news/2026/11/12/1244681-sapfirom-romanovih"
+     ]
+    ],
+    "sum": "411 млн ₽",
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-12",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/lifestyle/news/2026/11/12/1244681-sapfirom-romanovih"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "за 411 млн рублей",
+    "seller": "Браслет с сапфиром Романовых",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "за 411 млн рублей",
+     "seller": "Браслет с сапфиром Романовых"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  },
+  {
+   "key": "https://tass.ru/ekonomika/28311225::gmru-arnest-reckitt",
+   "candidate_id": "gmru-arnest-reckitt",
+   "reason": "по всей базе: совпали две стороны (asset, buyer)",
+   "draft": {
+    "draft_id": "d59043640",
+    "title": "Группа «Арнест» купила российский бизнес Reckitt в сегменте бытовой химии",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28311225"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-12",
+      "title": "Сделка завершена",
+      "note": "В периметр сделки вошло предприятие в Клину в Московской области",
+      "source": [
+       "web:tass.ru",
+       "https://tass.ru/ekonomika/28311225"
+      ]
+     }
+    ],
+    "buyer_name": "«Арнест»",
+    "asset": "российский бизнес Reckitt в сегменте бытовой химии",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Арнест»",
+     "asset": "российский бизнес Reckitt в сегменте бытовой химии",
+     "seller": null
+    },
+    "ind": "Потребительские товары",
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  },
+  {
+   "key": "https://www.fontanka.ru/2026/11/12/76762144/::g4afd35d0",
+   "candidate_id": "g4afd35d0",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d51698116",
+    "title": "Wildberries&Russ выкупит 75% акций «Библио-Глобуса»",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/11/12/76762144/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Wildberries&Russ",
+    "asset": "«Библио-Глобуса»",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Wildberries&Russ",
+     "asset": "«Библио-Глобуса»",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  },
+  {
+   "key": "https://www.fontanka.ru/2026/11/12/76762227/::g2b958c12",
+   "candidate_id": "g2b958c12",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d05255385",
+    "title": "Производитель Vanish продал бизнес в России",
+    "date": "2026-11-12",
+    "src": [
+     [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/11/12/76762227/"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-11-12",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:fontanka.ru",
+       "https://www.fontanka.ru/2026/11/12/76762227/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "бизнес в России",
+    "seller": "Производитель Vanish",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "бизнес в России",
+     "seller": "Производитель Vanish"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-12"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "made": "2026-10-15",
+ "items": [
+  {
+   "key": "https://mergers.ru/news/Gosudarstvo-prodalo-67-pererabotchika-cinka-i-svinca-Dalpolimetall-87647::gbe13372d",
+   "candidate_id": "gbe13372d",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d70411500",
+    "title": "Государство продало 67% переработчика цинка и свинца «Дальполиметалл»",
+    "date": "2026-10-15",
+    "src": [
+     [
+      "web:mergers.ru",
+      "https://mergers.ru/news/Gosudarstvo-prodalo-67-pererabotchika-cinka-i-svinca-Dalpolimetall-87647"
+     ]
+    ],
+    "sum": "553,74 млн ₽",
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-10-15",
+      "title": "Сделка завершена",
+      "note": "АО «Русская промышленная компания» (РПК) признано победителем торгов по продаже 67% акций ГМК «Дальполиметалл», производителя цинкового и свинцового концентратов с содержанием серебра в Приморском крае. РПК стала единственным участником торгов, предложив…",
+      "source": [
+       "web:mergers.ru",
+       "https://mergers.ru/news/Gosudarstvo-prodalo-67-pererabotchika-cinka-i-svinca-Dalpolimetall-87647"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "67% переработчика цинка и свинца «Дальполиметалл»",
+    "seller": "Государство",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "67% переработчика цинка и свинца «Дальполиметалл»",
+     "seller": "Государство"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-10-15"
+  },
+  {
+   "key": "https://lenta.ru/news/2026/10/15/ukradennuyu-natsistami-kartinu-kandinskogo-prodali-s-auktsiona-za-tri-milliarda-rubley/::gc2abcc97",
+   "candidate_id": "gc2abcc97",
+   "reason": "общие редкие слова: миллиа, рублей",
+   "draft": {
+    "draft_id": "d55922933",
+    "title": "Украденную нацистами картину Кандинского продали с аукциона за три миллиарда рублей",
+    "date": "2026-10-15",
+    "src": [
+     [
+      "web:lenta.ru",
+      "https://lenta.ru/news/2026/10/15/ukradennuyu-natsistami-kartinu-kandinskogo-prodali-s-auktsiona-za-tri-milliarda-rubley/"
+     ]
+    ],
+    "sum": null,
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-10-15",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:lenta.ru",
+       "https://lenta.ru/news/2026/10/15/ukradennuyu-natsistami-kartinu-kandinskogo-prodali-s-auktsiona-za-tri-milliarda-rubley/"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "с аукциона за три миллиарда рублей",
+    "seller": "Украденную нацистами картину Кандинского",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "с аукциона за три миллиарда рублей",
+     "seller": "Украденную нацистами картину Кандинского"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-10-15"
+  },
+  {
+   "key": "https://1prime.ru/20261015/independent-874307711.html::gd76643b6",
+   "candidate_id": "gd76643b6",
+   "reason": "общие редкие слова: 400, продал",
+   "draft": {
+    "draft_id": "d67412733",
+    "title": "Книгу о Гарри Поттере с ошибками продали на аукционе за 400 тысяч долларов",
+    "date": "2026-10-15",
+    "src": [
+     [
+      "web:1prime.ru",
+      "https://1prime.ru/20261015/independent-874307711.html"
+     ]
+    ],
+    "sum": null,
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-10-15",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:1prime.ru",
+       "https://1prime.ru/20261015/independent-874307711.html"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "на аукционе",
+    "seller": "Книгу о Гарри Поттере с ошибками",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "на аукционе",
+     "seller": "Книгу о Гарри Поттере с ошибками"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-10-15"
+  }
+ ]
+}

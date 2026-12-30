@@ -1,0 +1,109 @@
+{
+ "made": "2026-11-10",
+ "items": [
+  {
+   "key": "https://t.me/kkmpconnect/404::gb9fdfce4",
+   "candidate_id": "gb9fdfce4",
+   "reason": "по всей базе: совпали две стороны (asset, seller)",
+   "draft": {
+    "draft_id": "d95485871",
+    "title": "АФК «Система» покупает 47,7% Melon Fashion Group у Eastnine и East Capital за 15,8 млрд рублей",
+    "date": "2022-10-19",
+    "src": [
+     [
+      "tg:kkmpconnect",
+      "https://t.me/kkmpconnect/404"
+     ]
+    ],
+    "sum": "15,8 млрд ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "АФК «Система»",
+    "asset": "Melon Fashion Group",
+    "seller": "Eastnine и East Capital",
+    "parsed_parties": {
+     "buyer": "АФК «Система»",
+     "asset": "Melon Fashion Group",
+     "seller": "Eastnine и East Capital"
+    },
+    "ind": "Ритейл",
+    "needs_review": true
+   },
+   "queued": "2026-11-10"
+  },
+  {
+   "key": "https://t.me/alumnipartnerslawfirm/128::ge361bfa8",
+   "candidate_id": "ge361bfa8",
+   "reason": "тот же предмет, что у карточки со статусом «Обсуждается» без движения — проверьте, не сорвались ли эти переговоры и не закрылась ли сделка иначе",
+   "draft": {
+    "draft_id": "d31980313",
+    "title": "Jones Lang LaSalle продала российский бизнес местному менеджменту (IBC Real Estate)",
+    "date": "2022-07-04",
+    "src": [
+     [
+      "tg:alumnipartnerslawfirm",
+      "https://t.me/alumnipartnerslawfirm/128"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2022-07-04",
+      "title": "Сделка завершена",
+      "note": "Jones Lang LaSalle продала российский бизнес местному менеджменту (IBC Real Estate). ALUMNI Partners консультирует Jones Lang LaSalle в связи с продажей ее российского бизнеса Команда ALUMNI Partners успешно завершила юридическое сопровождение интересов Jones…",
+      "source": [
+       "tg:alumnipartnerslawfirm",
+       "https://t.me/alumnipartnerslawfirm/128"
+      ]
+     }
+    ],
+    "buyer_name": "(IBC Real Estate)",
+    "asset": "российский бизнес",
+    "seller": "Jones Lang LaSalle",
+    "parsed_parties": {
+     "buyer": "(IBC Real Estate)",
+     "asset": "российский бизнес",
+     "seller": "Jones Lang LaSalle"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-10"
+  },
+  {
+   "key": "https://rb.ru/news/servis-kiksheringa-yurent-vlozhil-706-mln-v-bezopasnost-elektrosamokatov-999-poezdok-proshli-bez-proisshestvij/::gc64703e2",
+   "candidate_id": "gc64703e2",
+   "reason": "по всей базе: та же сторона и редкое слово: кикшер",
+   "draft": {
+    "draft_id": "d44600673",
+    "title": "Сервис кикшеринга Юрент вложил 706 млн ₽ в безопасность электросамокатов — 99,9% поездок прошли без происшествий",
+    "date": "2026-11-10",
+    "src": [
+     [
+      "web:rb.ru",
+      "https://rb.ru/news/servis-kiksheringa-yurent-vlozhil-706-mln-v-bezopasnost-elektrosamokatov-999-poezdok-proshli-bez-proisshestvij/"
+     ]
+    ],
+    "sum": "706 млн ₽",
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": "Сервис кикшеринга Юрент",
+    "asset": "безопасность электросамокатов — 99,9% поездок прошли без происшествий",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Сервис кикшеринга Юрент",
+     "asset": "безопасность электросамокатов — 99,9% поездок прошли без происшествий",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-11-10"
+  }
+ ]
+}

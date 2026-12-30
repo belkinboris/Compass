@@ -1,0 +1,338 @@
+[
+ {
+  "field": "seller",
+  "fact": "Продавец — Citibank, N.A., действует как депозитарий прекращенных программ расписок российских эмитентов; заключил окончательное соглашение о продаже акций, лежащих под расписками",
+  "quote": "Citibank, N.A. (the \"Depositary\"), as depositary for certain terminated Depositary Receipt (\"DR\") programs of Russian-incorporated issuers, has entered into definitive agreement to sell the shares underlying these terminated DR programs",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "buyer",
+  "fact": "Покупатель в уведомлении не назван; сказано только, что он не под санкциями",
+  "quote": "to sell the shares underlying these terminated DR programs to a non- sanctioned purchaser",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "date",
+  "fact": "Уведомление Citibank датировано 21 декабря 2026",
+  "quote": "Citibank Depositary Receipts December 21, 2026 SPECIAL NOTICE - RUSSIA",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "status",
+  "fact": "В уведомлении две формулировки: «заключил окончательное соглашение о продаже» и «продажа проведена» — о закрытии сделки и дате расчетов прямо не сказано",
+  "quote": "has entered into definitive agreement to sell the shares underlying these terminated DR programs … This sale has been conducted in accordance with the terms of the relevant Deposit Agreement(s)",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "law.appr",
+  "fact": "Продажа проведена по условиям депозитных соглашений, по разрешению OFAC и с другими разрешениями госорганов (какими именно — не названо; российские разрешения отдельно не упомянуты)",
+  "quote": "This sale has been conducted in accordance with the terms of the relevant Deposit Agreement(s) and pursuant to US Office of Foreign Assets Control (OFAC) authorization, as well as other governmental approvals, and in accordance with applicable laws, rules and regulations.",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "asset",
+  "fact": "В продажу вошли 7 программ четырех эмитентов: ЛУКОЙЛ (обычная и Rule 144A), ММК (Reg S и Rule 144A), «Ростелеком», АФК «Система» (Rule 144A и Reg S); базовые бумаги — обыкновенные акции с ISIN RU0009024277, RU0009084396, RU0008943394, RU000A0DQZE3",
+  "quote": "PJSC Lukoil 69343P105 US69343P1057 RU0009024277 PJSC Lukoil Rule 144A 69343P204 US69343P2048 RU0009024277 PJSC Magnitogorsk Iron and 559189204 US5591892048 RU0009084396 Steel Works Reg S PJSC Magnitogorsk Iron and 559189105 US5591891057 RU0009084396 Steel Works Rule 144A PJSC Rostelecom 778529107 US7785291078 RU0008943394 Sistema PJSFC Rule 144A 48122U105 US48122U1051 RU000A0DQZE3 Sistema PJSFC Reg S 48122U204 US48122U2042 RU000A0DQZE3",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "law.terms",
+  "fact": "Выплата чистой выручки держателям расписок условна: нужны выполнение или снятие обычных условий, оформление документов, соблюдение законов и разрешений, включая санкционные; срок выплаты не назван",
+  "quote": "The distribution of net proceeds of sale to DR holders is contingent upon the satisfaction or waiver of customary conditions, the finalization of all necessary documentation, and compliance with all applicable laws and regulatory approvals, including sanctions.",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "law.terms",
+  "fact": "Обязательное условие выплаты — урегулировать сверку остатков, возникших из-за обязательных и принудительных конвертаций расписок",
+  "quote": "Furthermore, the resolution of pending reconciliation items arising from mandatory or forced conversions is a prerequisite for such distribution.",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "law.terms",
+  "fact": "Депозитарий намерен провести выплату после вычета обычных комиссий, издержек и расходов по депозитному соглашению; сама выплата тоже потребует разрешений, в том числе OFAC",
+  "quote": "distribution, following the application of customary fees, costs and expenses and in accordance with the relevant Deposit Agreement. Any such distribution would, however, remain subject to applicable law and regulatory approvals, including from OFAC",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "law.terms",
+  "fact": "Держатели расписок, уже получившие акции через принудительную или автоматическую конвертацию в России без участия депозитария, денег не получат, их расписки будут аннулированы",
+  "quote": "DR holders who received shares pursuant to forced and automatic conversion schemes made available in Russia that did not involve the Depositary are not eligible for any cash distribution and their DRs will be subject to cancellation.",
+  "source": "Citibank Depositary Receipts (уведомление держателям, первоисточник)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=8236",
+  "on_disk": true
+ },
+ {
+  "field": "status",
+  "fact": "Reuters 21 декабря: Citigroup согласился продать российские акции из прекращенных программ расписок неназванному покупателю; уведомление опубликовано в понедельник (21 декабря)",
+  "quote": "Citigroup has agreed to sell Russian shares underlying terminated depositary receipt programmes, including those of sanctioned oil producer Lukoil, to an unidentified buyer, according to a notice published on Monday.",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "asset",
+  "fact": "Четыре эмитента: ЛУКОЙЛ, ММК, «Ростелеком», «Система»",
+  "quote": "The Russian companies whose shares are included in the sale are Lukoil, Magnitogorsk Iron and Steel Works, Rostelecom and Sistema, according to the notice.",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "law.appr",
+  "fact": "Покупатель не под санкциями; получены необходимые разрешения госорганов, включая OFAC",
+  "quote": "Citi said the buyer was not subject to sanctions and that the sale had received the necessary government approvals, including authorisation from the US Treasury's Office of Foreign Assets Control (OFAC).",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "buyer",
+  "fact": "Возможная связь со сделкой консорциума Тодда Боэли (зарубежные активы ЛУКОЙЛа в обмен на замороженные бумаги ЛУКОЙЛа на $10 млрд, купленные у иностранных инвесторов и американских банков-депозитариев); Citi связь не подтвердил",
+  "quote": "Reuters reported in November that a consortium led by US billionaire Todd Boehly had agreed to acquire Lukoil's international assets in exchange for $10 billion worth of frozen Lukoil securities acquired from foreign investors and US depositary banks. • Citi did not immediately confirm that the planned sale was connected to that transaction.",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "Citi — очередной американский банк с такой продажей: BNY объявил 3 декабря, JPMorgan — ранее в 2026 году",
+  "quote": "Citi is the latest US bank to announce such a sale, following BNY on December 3 and JPMorgan earlier this year.",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "Большинство программ расписок российских компаний у западных банков прекращены после 2022 года и санкций",
+  "quote": "Most Russian depositary receipt programmes operated by Western banks were terminated following Russia's invasion of Ukraine in 2022 and subsequent financial sanctions.",
+  "source": "Reuters (перепечатка AOL)",
+  "url": "https://www.aol.com/articles/citi-confirms-sale-frozen-russian-205919000.html",
+  "on_disk": true
+ },
+ {
+  "field": "sum",
+  "fact": "ТАСС: покупатель и сумма не раскрываются; сделка — с разрешения Минфина и других ведомств США",
+  "quote": "В банке указали, что сделка была проведена с разрешения Минфина и других ведомств США . Покупатель и сумма не раскрываются.",
+  "source": "ТАСС (перепечатка Новости Mail; tass.ru отдает 403)",
+  "url": "https://news.mail.ru/economics/73564456/",
+  "on_disk": true
+ },
+ {
+  "field": "law.terms",
+  "fact": "Выручка за вычетом комиссий и расходов будет распределена между держателями расписок",
+  "quote": "Вырученные от продажи средства за вычетом комиссий и иных расходов планируется распределить между держателями депозитарных расписок.",
+  "source": "ТАСС (перепечатка Новости Mail; tass.ru отдает 403)",
+  "url": "https://news.mail.ru/economics/73564456/",
+  "on_disk": true
+ },
+ {
+  "field": "seller",
+  "fact": "ТАСС цитирует уведомление: Citibank как депозитарий заключил окончательное соглашение о продаже акций покупателю не под санкциями",
+  "quote": "«Citibank, выступающий в качестве депозитария по ряду прекращенных программ депозитарных расписок зарегистрированных в России эмитентов, заключил окончательное соглашение о продаже лежащих в основе этих программ акций покупателю, не находящемуся под санкциями», — отмечается в документе.",
+  "source": "ТАСС (перепечатка Новости Mail; tass.ru отдает 403)",
+  "url": "https://news.mail.ru/economics/73564456/",
+  "on_disk": true
+ },
+ {
+  "field": "seller",
+  "fact": "ТАСС (англ.) приводит ту же фразу уведомления в оригинале",
+  "quote": "Citibank \"as depositary for certain terminated Depositary Receipt (‘DR’) programs of Russian-incorporated issuers, has entered into definitive agreement to sell the shares underlying these terminated DR programs to a non-sanctioned purchaser,\" the bank said.",
+  "source": "TASS (англ.)",
+  "url": "https://tass.com/economy/2239113",
+  "on_disk": true
+ },
+ {
+  "field": "status",
+  "fact": "Коммерсант: Citibank уведомил о продаже акций четырех компаний; цитата уведомления об окончательном соглашении",
+  "quote": "«Citibank заключил окончательное соглашение о продаже акций, лежащих в основе этих прекращенных программ, покупателю, в отношении которого не действуют санкции»,— указано в сообщении.",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9205319",
+  "on_disk": true
+ },
+ {
+  "field": "law.appr",
+  "fact": "Коммерсант: разрешение OFAC получено, покупатель не раскрыт",
+  "quote": "Сделка получила разрешение со стороны Управления по контролю за иностранными активами Минфина США (OFAC). Покупателя акций Citibank не раскрыл.",
+  "source": "Коммерсантъ",
+  "url": "https://www.kommersant.ru/doc/9205319",
+  "on_disk": true
+ },
+ {
+  "field": "asset",
+  "fact": "РБК: кроме ЛУКОЙЛа, продаются акции ММК, «Ростелекома» и АФК «Система»",
+  "quote": "Согласно уведомлению, сделка также предусматривает продажу акций Магнитогорского металлургического комбината (ММК), «Ростелекома» и АФК «Система».",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/22/12/2026/6b29a477cd3695fde019d8f3",
+  "on_disk": true
+ },
+ {
+  "field": "buyer",
+  "fact": "РБК: покупатель не под санкциями, имя не раскрыто; разрешения госорганов, включая OFAC",
+  "quote": "В Citibank сообщили, что покупатель не находится под санкциями, а сделка получила необходимые разрешения государственных органов, в том числе Управления по контролю за иностранными активами Минфина США (OFAC). Имя покупателя не раскрывается.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/22/12/2026/6b29a477cd3695fde019d8f3",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "РБК: BNY сообщил о договорах продажи российских акций из закрытых программ 3 декабря; JPMorgan в июне отчитался о продаже акций Сбербанка",
+  "quote": "Американский банк BNY сообщил о заключении договоров на продажу российских акций из закрытых программ депозитарных расписок 3 декабря. Еще в июне JPMorgan отчитался о продаже акций Сбербанка, на которые ранее выпустил расписки.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/22/12/2026/6b29a477cd3695fde019d8f3",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "Набиуллина 18 декабря: заметного влияния продаж BNY на рынок не ждет; акции, переведенные из-за рубежа, учитываются отдельно, для продажи в России нужно спецразрешение; за три месяца разрешено продаж менее чем на 2 млрд руб. (менее 0,01% оборота)",
+  "quote": "Для продажи таких бумаг в России требуется специальное разрешение. По словам Набиуллиной, за три месяца объем разрешенных продаж составил менее 2 млрд руб., или менее 0,01% оборота торгов акциями.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/22/12/2026/6b29a477cd3695fde019d8f3",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "РБК: консорциум Боэли договорился купить зарубежные активы ЛУКОЙЛа в обмен на замороженные бумаги компании на $10 млрд, купленные у иностранных инвесторов и американских банков-депозитариев",
+  "quote": "В ноябре Reuters сообщал, что консорциум во главе с американским миллиардером Тоддом Боэли договорился приобрести зарубежные активы ЛУКОЙЛа в обмен на замороженные бумаги компании на $10 млрд, приобретенные у иностранных инвесторов и американских банков-депозитариев.",
+  "source": "РБК",
+  "url": "https://www.rbc.ru/business/22/12/2026/6b29a477cd3695fde019d8f3",
+  "on_disk": true
+ },
+ {
+  "field": "seller",
+  "fact": "Frank Media: Citibank договорился о продаже акций четырех российских компаний, лежащих в основе прекративших действие программ расписок",
+  "quote": "Американский Citibank договорился о продаже акций четырех российских компаний, которые лежат в основе прекративших действие программ депозитарных расписок.",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "asset",
+  "fact": "Акции ЛУКОЙЛа, ММК, «Ростелекома» и АФК «Система»",
+  "quote": "Речь идет об акциях ЛУКОЙЛа, Магнитогорского металлургического комбината (ММК), «Ростелекома» и АФК «Система».",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "buyer",
+  "fact": "Покупатель — неназванная сторона",
+  "quote": "Покупателем выступит неназванная сторона, следует из уведомления банка.",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "law.appr",
+  "fact": "Получены необходимые разрешения госорганов, включая OFAC",
+  "quote": "В Citibank сообщили, что сделка получила необходимые разрешения государственных органов, включая Управление по контролю за иностранными активами Минфина США (OFAC).",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "sum",
+  "fact": "Имя покупателя и финансовые условия банк не раскрыл",
+  "quote": "При этом банк не раскрыл ни имя покупателя, ни финансовые условия соглашения.",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "В 2026 году такие же сделки провели JPMorgan (несколько прекращенных программ) и BNY (акции 15 эмитентов, 30 программ)",
+  "quote": "В частности, JPMorgan ранее продал акции, лежавшие в основе нескольких прекращенных программ депозитарных расписок, а BNY объявил о продаже акций 15 российских эмитентов в рамках 30 программ.",
+  "source": "Frank Media (привязанный источник)",
+  "url": "https://frankmedia.ru/322832",
+  "on_disk": true
+ },
+ {
+  "field": "sum",
+  "fact": "Sostav: финансовые условия и имя покупателя не раскрываются",
+  "quote": "Финансовые условия соглашения и имя покупателя не раскрываются.",
+  "source": "Sostav",
+  "url": "https://www.sostav.ru/publication/citibank-dogovorilsya-o-prodazhe-aktsij-chetyrekh-rossijskikh-kompanij-89684.html",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "Sostav: JPMorgan продал бумаги Сбербанка, МТС и НМТП; BNY объявил о продаже акций 15 эмитентов",
+  "quote": "JPMorgan продал бумаги Сбербанка, МТС и НМТП, а BNY объявил о продаже акций 15 российских эмитентов.",
+  "source": "Sostav",
+  "url": "https://www.sostav.ru/publication/citibank-dogovorilsya-o-prodazhe-aktsij-chetyrekh-rossijskikh-kompanij-89684.html",
+  "on_disk": true
+ },
+ {
+  "field": "law.appr",
+  "fact": "БИЗНЕС Online: покупатель не под санкциями, разрешения госорганов включая OFAC, имя не раскрыто",
+  "quote": "Покупатель не находится под санкциями, а сделка получила необходимые разрешения госорганов, включая управление по контролю за иностранными активами минфина США (OFAC). Имя приобретателя Citibank не раскрывает.",
+  "source": "БИЗНЕС Online",
+  "url": "https://www.business-gazeta.ru/news/718709",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "БИЗНЕС Online: 25 ноября ЛУКОЙЛ подписал соглашение о продаже международного бизнеса консорциуму Тодда Боэли; активы ~$16 млрд, обмен на бумаги ЛУКОЙЛа на $10 млрд; нужно одобрение регуляторов США",
+  "quote": "25 ноября «Лукойл» подписал новое соглашение о продаже международного бизнеса с консорциумом во главе с американским миллиардером Тоддом Боэли . Портфель активов оценивается примерно в $16 млрд, а сделка предполагает обмен ценных бумаг «Лукойла» стоимостью $10 миллиардов.",
+  "source": "БИЗНЕС Online",
+  "url": "https://www.business-gazeta.ru/news/718709",
+  "on_disk": true
+ },
+ {
+  "field": "status",
+  "fact": "ПРАЙМ: по уведомлению, сделка «осуществлена» с разрешения OFAC",
+  "quote": "Там отмечается, что сделка осуществлена с разрешения управления по контролю за иностранными активами минфина США.",
+  "source": "ПРАЙМ",
+  "url": "https://1prime.ru/20261222/citibank-876223762.html",
+  "on_disk": true
+ },
+ {
+  "field": "status",
+  "fact": "Взгляд (по РИА Новости): окончательное соглашение уже заключено, держатели расписок уведомлены",
+  "quote": "Окончательное соглашение о продаже лежащих в основе вышеозначенных программ акций уже заключено. Операция проведена с разрешения управления по контролю за иностранными активами Минфина США. О сделке банк уведомил держателей расписок.",
+  "source": "Взгляд",
+  "url": "https://vz.ru/news/2026/12/22/1492121.html",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ: 5 мая 2022 уведомил Citibank о прекращении с 30 декабря 2022 депозитарных соглашений по АДР «Уровень 1» и «правило 144А»",
+  "quote": "5 мая 2022 года ПАО «ЛУКОЙЛ» уведомило банк-депозитарий Citibank N.A. (далее – Citibank) о намерении прекратить с 30 декабря 2022 года депозитарные соглашения по программам американских депозитарных расписок «Уровень 1» и «правило 144А» (далее - АДР).",
+  "source": "ЛУКОЙЛ (сайт для инвесторов)",
+  "url": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/InformationForDRHolders",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "ЛУКОЙЛ: Citibank закрыл книги конвертации АДР 1 октября 2024 и сейчас расписки в акции не конвертирует",
+  "quote": "В настоящий момент Citibank не осуществляет конвертацию расписок в Акции.",
+  "source": "ЛУКОЙЛ (сайт для инвесторов)",
+  "url": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/InformationForDRHolders",
+  "on_disk": true
+ },
+ {
+  "field": "eco.context",
+  "fact": "Уведомление Citibank от 1 августа 2025: часть акций под расписками прекращенных программ (En+, ЛУКОЙЛ, ММК, «Ростелеком», «Система») ушла инвесторам через российскую автоматическую конвертацию без участия депозитария; книги аннулирования закрыты из-за санкций",
+  "quote": "some shares backing outstanding DRs in the terminated Russian DR Programs listed above have been released according to the renewed Automatic Conversion process.",
+  "source": "Citibank Depositary Receipts (уведомление от 1 августа 2025)",
+  "url": "https://depositaryreceipts.citi.com/adr/common/file.aspx?idf=7248",
+  "on_disk": true
+ }
+]

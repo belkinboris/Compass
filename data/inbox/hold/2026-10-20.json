@@ -1,0 +1,131 @@
+{
+ "made": "2026-10-20",
+ "drafts": [
+  {
+   "draft_id": "d90791755",
+   "title": "Воронежский «Сосновый бор» снова продают за 509 млн рублей после четырех лет поиска покупателя",
+   "date": "2026-10-19",
+   "src": [
+    [
+     "web:abireg.ru",
+     "https://abireg.ru/newsitem/118647/"
+    ]
+   ],
+   "sum": "509 млн ₽",
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d20093949",
+   "title": "Тюменский ТЦ «Новый магнат» начали распродавать по частям",
+   "date": "2026-10-19",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053137378"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d72571775",
+   "title": "В Тюмени половину цокольного этажа ТЦ «Новый магнат» продают за 30 млн рублей",
+   "date": "2026-10-19",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/ural/news/tyumen/2026/10/19/v-tyumeni-polovinu-czokolnogo-etazha-tcz-novyj-magnat-prodayut-za-30-mln-rublej"
+    ]
+   ],
+   "sum": "30 млн ₽",
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-10-19",
+     "title": "Переговоры",
+     "note": "В Тюмени выставили на продажу часть торгового центра «Новый магнат», расположенного в городе с 2004 года. Собственник намерен продать половину цокольного этажа площадью 1242 кв. м за 30,05 млн рублей. Объявление появилось на сайтах бесплатных объявлений.",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/ural/news/tyumen/2026/10/19/v-tyumeni-polovinu-czokolnogo-etazha-tcz-novyj-magnat-prodayut-za-30-mln-rublej"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Тюменский ТЦ «Новый магнат» начали распродавать по частям» — второе издание, в группу не шлём"
+   ]
+  },
+  {
+   "draft_id": "d11731104",
+   "title": "Apple поставила лимит на покупку айфона в одни руки",
+   "date": "2026-10-20",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053137700"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+   ]
+  }
+ ]
+}

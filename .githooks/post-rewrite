@@ -1,0 +1,8 @@
+#!/bin/bash
+# То же, что post-merge, для `git pull --rebase` со своими коммитами (git зовет
+# post-rewrite, а не post-merge). `commit --amend` пропускается.
+[ "$1" = "rebase" ] || exit 0
+root="$(git rev-parse --show-toplevel 2>/dev/null)" || exit 0
+[ -f "$root/pipeline/workstate_mirror.py" ] || exit 0
+timeout 300 python3 "$root/pipeline/workstate_mirror.py" --hook --root "$root" --source "git pull --rebase" </dev/null 2>&1 | tail -3
+exit 0

@@ -1,0 +1,167 @@
+{
+ "made": "2026-11-01",
+ "drafts": [
+  {
+   "draft_id": "d50940113",
+   "title": "Rostic’s выкупает бизнес калужского франчайзи/Владельцы Rostic’s выкупили бизнес калужского франчайзи",
+   "date": "2026-11-01",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/center/news/kaluga/2026/11/1/rostics-vykupaet-biznes-kaluzhskogo-franchajzivladelczy-rostics-vykupili-biznes-kaluzhskogo-franchajzi"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-11-01",
+     "title": "Сделка завершена",
+     "note": "Совладельцы Rostic’s совместно с крупнейшим партнером International Restaurant Brands решили забрать под свой контроль бизнес калужского франчайзи сети через компанию ООО «Рестораны быстрого питания». Об этом стало известно изданию «Коммерсант».",
+     "source": [
+      "web:abnews.ru",
+      "https://abnews.ru/center/news/kaluga/2026/11/1/rostics-vykupaet-biznes-kaluzhskogo-franchajzivladelczy-rostics-vykupili-biznes-kaluzhskogo-franchajzi"
+     ]
+    }
+   ],
+   "buyer_name": "Rostic’s",
+   "asset": "бизнес калужского франчайзи/Владельцы Rostic’s выкупили бизнес калужского франчайзи",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Rostic’s",
+    "asset": "бизнес калужского франчайзи/Владельцы Rostic’s выкупили бизнес калужского франчайзи",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "закрытая сделка названа настоящим временем — заголовок нужно привести к завершенному действию",
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»",
+    "похоже на уже описанную сделку gb42bc45e (общие слова заголовка: 3) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d40228167",
+   "title": "«Почта России» выставила на торги здание Главпочтамта в Москве",
+   "date": "2026-11-01",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28276537"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gc6fa5d80 (общие редкие слова: выстав, главпо, торги) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d55798808",
+   "title": "«Почта России» решила продать историческое здание в центре Москвы за миллиарды",
+   "date": "2026-11-01",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053140763"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что ««Почта России» выставила на торги здание Главпочтамта в Моск» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d63204062",
+   "title": "«Почта России» выставила на торги здание Главпочтамта в Москве",
+   "date": "2026-11-01",
+   "src": [
+    [
+     "web:iz.ru",
+     "https://iz.ru/2194599/2026-11-01/pochta-rossii-vystavila-na-torgi-zdanie-glavpochtamta-v-moskve"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gc6fa5d80 (общие редкие слова: выстав, главпо, торги) — проверьте, не дубль ли",
+    "та же новость, что ««Почта России» выставила на торги здание Главпочтамта в Моск» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d61943902",
+   "title": "«Почта России» выставила на торги здание Главпочтамта в Москве",
+   "date": "2026-11-01",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261101/glavpochtamt-2128502165.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gc6fa5d80 (общие редкие слова: выстав, главпо, торги) — проверьте, не дубль ли",
+    "та же новость, что ««Почта России» выставила на торги здание Главпочтамта в Моск» — второе издание, в группу не шлем"
+   ]
+  }
+ ]
+}

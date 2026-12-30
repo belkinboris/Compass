@@ -1,0 +1,33 @@
+{
+ "made": "2026-10-16",
+ "drafts": [
+  {
+   "draft_id": "d30910304",
+   "title": "Обвиненный в покупке тел в морге российский бизнесмен ушел на СВО",
+   "date": "2026-10-16",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/10/16/obvinennyy-v-pokupke-tel-v-morge-rossiyskiy-biznesmen-ushel-na-svo/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  }
+ ]
+}

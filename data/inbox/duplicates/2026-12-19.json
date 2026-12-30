@@ -1,0 +1,78 @@
+{
+ "made": "2026-12-19",
+ "items": [
+  {
+   "key": "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel::gddbebff2",
+   "candidate_id": "gddbebff2",
+   "reason": "общие редкие слова: akzo, nobel",
+   "draft": {
+    "draft_id": "d22294942",
+    "title": "Нидерландский производитель красок Akzo Nobel объявил об уходе из России",
+    "date": "2026-12-18",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/business/news/2026/12/18/1422205-niderlandskii-proizvoditel"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": null,
+    "events": [],
+    "buyer_name": null,
+    "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+    "seller": "Нидерландский производитель красок Akzo Nobel",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "российский бизнес Нидерландский производитель красок Akzo Nobel",
+     "seller": "Нидерландский производитель красок Akzo Nobel"
+    },
+    "ind": "Химия и удобрения",
+    "needs_review": true
+   },
+   "queued": "2026-12-19"
+  },
+  {
+   "key": "https://www.rbc.ru/rbcfreenews/6b25c4b817caa1cf0c110d1a::ge938abde",
+   "candidate_id": "ge938abde",
+   "reason": "общие редкие слова: особня, штигли",
+   "draft": {
+    "draft_id": "d57828155",
+    "title": "Особняк Штиглица в Петербурге продали за ₽966,6 млн",
+    "date": "2026-12-19",
+    "src": [
+     [
+      "web:rbc.ru",
+      "https://www.rbc.ru/rbcfreenews/6b25c4b817caa1cf0c110d1a"
+     ]
+    ],
+    "sum": null,
+    "type": "Продажа с торгов",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-19",
+      "title": "Сделка завершена",
+      "note": "Особняк Александра Штиглица на Английской набережной в Петербурге продали на аукционе по начальной цене 966,6 млн руб.",
+      "source": [
+       "web:rbc.ru",
+       "https://www.rbc.ru/rbcfreenews/6b25c4b817caa1cf0c110d1a"
+      ]
+     }
+    ],
+    "buyer_name": null,
+    "asset": "за ₽966,6 млн",
+    "seller": "Особняк Штиглица в Петербурге",
+    "parsed_parties": {
+     "buyer": null,
+     "asset": "за ₽966,6 млн",
+     "seller": "Особняк Штиглица в Петербурге"
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-19"
+  }
+ ]
+}
