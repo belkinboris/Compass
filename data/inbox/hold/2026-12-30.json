@@ -2,27 +2,27 @@
  "made": "2026-12-30",
  "drafts": [
   {
-   "draft_id": "d73528967",
-   "title": "Путин и Трамп договорились о новом раунде переговоров по Украине в январе",
-   "date": "2026-12-30",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9227388"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
    "events": [
     {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "Президенты России и США Владимир Путин и Дональд Трамп договорились о проведении нового раунда трехсторонних переговоров по украинскому конфликту. Об этом сообщил помощник президента РФ Юрий Ушаков.",
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
      "source": [
-      "web:kommersant.ru",
-      "https://www.kommersant.ru/doc/9227388"
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
      ]
     }
    ],
@@ -41,103 +41,17 @@
    ]
   },
   {
-   "draft_id": "d87729611",
-   "title": "Ушаков назвал сроки нового раунда трехсторонних переговоров",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/politics/30/12/2026/6b351f8097e94a84aab7fb63"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d95066469",
-   "title": "Новый раунд переговоров по Украине пройдет в Абу-Даби в январе",
-   "date": "2026-12-30",
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/politika/28468331"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d39101133",
-   "title": "Финские автодилеры вернули топливные акции из 1990-х, чтобы спасти продажи",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/30/finskie-avtodileri-vernuli"
+     "https://tass.ru/ekonomika/28463513"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Автопром",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
-   ]
-  },
-  {
-   "draft_id": "d97448298",
-   "title": "Удар США по Кубе и новый раунд переговоров по Украине: Кремль — о разговоре Путина и Трампа",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:fontanka.ru",
-     "https://www.fontanka.ru/2026/12/30/76872089/"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
@@ -183,130 +97,69 @@
    ]
   },
   {
-   "draft_id": "d39841734",
-   "title": "Путин и Трамп договорились о новом раунде переговоров в январе в ОАЭ",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261230/ushakov-2142585633.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261230/ushakov-2142585633.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d72213092",
-   "title": "Путин и Трамп договорились о новом раунде трехсторонних переговоров в ОАЭ",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261230/ushakov-2142585496.html"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:ria.ru",
-      "https://ria.ru/20261230/ushakov-2142585496.html"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d90212518",
-   "title": "Путин и Трамп договорились о новом раунде переговоров по Украине",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:lenta.ru",
-     "https://lenta.ru/news/2026/12/30/putin-i-tramp-dogovorilis-o-novom-raunde-peregovorov-po-ukraine/"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "",
-     "source": [
-      "web:lenta.ru",
-      "https://lenta.ru/news/2026/12/30/putin-i-tramp-dogovorilis-o-novom-raunde-peregovorov-po-ukraine/"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d18492616",
-   "title": "Путин и Трамп договорились о новом раунде переговоров по Украине в январе",
-   "date": "2026-12-30",
+   "draft_id": "d71624891",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
      "web:ura.news",
-     "https://ura.news/news/1053157821"
+     "https://ura.news/news/1053157344"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d48499362",
+   "title": "Путин и Трамп обсудили новый раунд переговоров по Украине в январе",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/30/1425311-novii-raund-peregovorov"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84064817",
+   "title": "Трамп и Путин договорились о новом раунде переговоров по Украине",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
     ]
    ],
    "sum": null,
@@ -317,13 +170,153 @@
      "kind": "negotiations",
      "date": "2026-12-30",
      "title": "Переговоры",
-     "note": "Президенты России и США Владимир Путин и Дональд Трамп договорились о проведении нового раунда переговоров по урегулированию украинского конфликта в январе 2027 года.",
+     "note": "В январе в Абу-Даби состоится новый раунд переговоров России, Украины и США. Об этом журналистам на брифинге по итогам телефонного разговора Владимира Путина и Дональда Трампа рассказал помощник российского президента Юрий Ушаков. Прошлый раунд переговоров…",
      "source": [
-      "web:ura.news",
-      "https://ura.news/news/1053157821"
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
      ]
     }
    ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d86192322",
+   "title": "В Карачаево-Черкесии приняли закон о запрете продажи вейпов",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b3525693434474924d24a85"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d78209962",
+   "title": "Ушаков заявил о возможности нового раунда переговоров по Украине в Абу-Даби в январе",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1139857"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d28148633",
+   "title": "Кабмин установил ставки сборов при продаже на маркетплейсах за пределы ЕАЭС",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261230/rossija-876503492.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d75565560",
+   "title": "Кабмин установил сборы при продаже товаров с маркетплейсов за пределы ЕАЭС",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261230/rossija-2142592713.html"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d15680773",
+   "title": "Ушаков: новый раунд переговоров по Украине пройдет в Абу-Даби в январе",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/719454"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
