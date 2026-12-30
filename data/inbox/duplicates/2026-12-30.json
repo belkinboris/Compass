@@ -126,6 +126,90 @@
     "needs_review": true
    },
    "queued": "2026-12-30"
+  },
+  {
+   "key": "https://www.sostav.ru/publication/medsi-priobrela-kontrol-v-trekh-kompaniyakh-upravlyayushchikh-klinikami-v-moskve-i-oblasti-89967.html::gb0c53f48",
+   "candidate_id": "gb0c53f48",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d98192533",
+    "title": "«Медси» приобрела контрольные доли в трех компаниях франчайзи",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/medsi-priobrela-kontrol-v-trekh-kompaniyakh-upravlyayushchikh-klinikami-v-moskve-i-oblasti-89967.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "Группа получила по 51% в трех юрлицах партнера «Профессиональная медицинская лига»",
+      "source": [
+       "web:sostav.ru",
+       "https://www.sostav.ru/publication/medsi-priobrela-kontrol-v-trekh-kompaniyakh-upravlyayushchikh-klinikami-v-moskve-i-oblasti-89967.html"
+      ]
+     }
+    ],
+    "buyer_name": "«Медси»",
+    "asset": "контрольные доли в трех компаниях франчайзи",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "«Медси»",
+     "asset": "контрольные доли в трех компаниях франчайзи",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
+  },
+  {
+   "key": "https://www.vedomosti.ru/investments/news/2026/12/30/1425242-medsi-priobrela::gb0c53f48",
+   "candidate_id": "gb0c53f48",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d12105211",
+    "title": "ГК «Медси» приобрела по 51% в сети клиник московского региона",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:vedomosti.ru",
+      "https://www.vedomosti.ru/investments/news/2026/12/30/1425242-medsi-priobrela"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:vedomosti.ru",
+       "https://www.vedomosti.ru/investments/news/2026/12/30/1425242-medsi-priobrela"
+      ]
+     }
+    ],
+    "buyer_name": "ГК «Медси»",
+    "asset": "по 51% в сети клиник московского региона",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ГК «Медси»",
+     "asset": "по 51% в сети клиник московского региона",
+     "seller": null
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
   }
  ]
 }
