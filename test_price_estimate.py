@@ -479,3 +479,49 @@ def test_source_value_is_close_only_within_a_quarter():
                                                          'divergent': False}, 'range_kind': 'estimate'})
     assert line(1.1, 'higher').endswith('близко к расчету Компаса')
     assert line(1.7, 'higher') == '5,4–5,5 млрд ₽, в 1,7 раза выше расчета Компаса'
+
+
+# --- Проверка методики, 30 декабря 2026 ---------------------------------------
+
+ENEVA = {'id': 'gen', 'title': 'SkyNet собирается купить у «Обита» сеть и абонентов «Еневы»', 'date': '2026-11-23',
+         'type': 'M&A', 'ind': 'Телеком', 'sum': 'Не раскрыта', 'facts': {'price': {'meaning': 'undisclosed'}},
+         'eco': {'share': 'Инфраструктура сети и клиентская база домашнего провайдера «Енева».',
+                 'val': 'Цену стороны не раскрыли. Михаил Бурмистров оценивает сделку в 400–450 млн рублей.'}}
+
+
+def test_an_estimate_written_with_the_word_roubles_is_read():
+    v = pe.source_value(ENEVA)
+    assert (v['lo'], v['hi']) == (400e6, 450e6)
+
+
+def test_purchase_of_assets_is_not_valued_by_the_company_report():
+    """Сеть и абоненты «Еневы» оценивались по отчетности почти пустого ООО."""
+    report = {'year': 2025, 'revenue_rub': 1.15e6, 'equity_rub': 5e5, 'lines': {}}
+    s = pe.build(ENEVA, report, _table([1.0, 1.6, 3.0], 'Телеком'), {}, 'Телеком')
+    assert all(m['unreliable'] == 'assets' for m in s['methods']) and s['floor'] is None
+    assert s['range_text'] == '≈ 400–450 млн ₽ по оценке источников'
+    assert 'покупается имущество, а не компания' in ' '.join(pe.template_text(s)).lower()
+    # без оценки источников показывать нечего — кнопки нет
+    bare = dict(ENEVA, eco=dict(ENEVA['eco'], val='—'))
+    assert not pe.can_estimate(pe.build(bare, report, _table([1.0, 1.6, 3.0], 'Телеком'), {}, 'Телеком'))
+
+
+def test_a_stake_in_a_company_is_not_a_purchase_of_assets():
+    assert pe.buys_assets(ENEVA)
+    for share in ('50% доли в ООО «Лебедяньмолоко»', '100% холдинга Sokolov — все юридические лица и товарные знаки.'):
+        assert not pe.buys_assets(dict(ENEVA, eco={'share': share}))
+
+
+def test_a_transfer_without_a_sale_gets_no_estimate():
+    assert not pe.needs_estimate(dict(DEAL, title='Александр Кремнев передал сыну 50% «Лебедяньмолока»'))
+    assert not pe.needs_estimate(dict(DEAL, facts={'price': {'meaning': 'undisclosed'}, 'nature': {'intragroup': True}}))
+
+
+def test_net_debt_taken_out_of_ev_is_shown():
+    methods = pe.external_methods('X', {'year': 2024, 'revenue_rub': 1e9, 'lines': {}}, 3e8, None, {
+        'sources': {'a': {'kind': 'deals', 'short': 'А'}},
+        'industries': {'X': [{'metric': 'ev_sales', 'value': 1.5, 'source': 'a', 'year': 2025, 'label': 'х'}]}})[0]
+    assert methods[0]['full_rub'] == 1.2e9
+    assert pe.net_debt_text(methods[0]) == ', минус чистый долг 300 млн ₽'
+    assert pe.net_debt_text({'net_debt_rub': -5e6}) == ', плюс деньги за вычетом долга 5 млн ₽'
+    assert pe.net_debt_text({'net_debt_rub': None}) == ''

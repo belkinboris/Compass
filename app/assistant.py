@@ -3276,7 +3276,7 @@ def deal_price_estimate(deal_id: str, request: Request, db=Depends(get_db)):
         "by": by,
         "methods": [{"label": m["label"], "base": f'{m["base_name"]}'
                      + (f' за {m["report_year"]} год' if m["report_year"] else "")
-                     + f' — {price_estimate.money(m["base_rub"])}',
+                     + f' — {price_estimate.money(m["base_rub"])}' + price_estimate.net_debt_text(m),
                      "multiple": str(m["median"]).replace(".", ",") + "×",
                      "where": (f'{m["external"]["source"]}: {"сделки" if m["external"]["kind"] == "deals" else "биржа"}, '
                                f'«{m["external"]["label"]}», {m["external"]["year"]}')
@@ -3293,7 +3293,7 @@ def deal_price_estimate(deal_id: str, request: Request, db=Depends(get_db)):
         # приложенный к отчетности, как верхняя граница; список голых
         # мультипликаторов рядом с диапазоном владелец убрал (29 октября 2026).
         "global_methods": [{"label": m["label"], "base": f'{m["base_name"]} за {m["report_year"]} год — '
-                            f'{price_estimate.money(m["base_rub"])}',
+                            f'{price_estimate.money(m["base_rub"])}{price_estimate.net_debt_text(m)}',
                             "multiple": str(m["median"]).replace(".", ",") + "×",
                             "where": f'{m["external"]["source"]}, «{m["external"]["label"]}», {m["external"]["year"]}',
                             "url": m["external"].get("url"),

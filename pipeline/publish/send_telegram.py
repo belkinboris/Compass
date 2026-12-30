@@ -801,8 +801,8 @@ def digest_due(data, today):
     year, month = monthly_digest.previous_month(today)
     key = monthly_digest.month_key(year, month)
     state = (data.get('telegram_digests') or {}).get(key) or {}
-    if state.get('message_id'):
-        return None
+    if state.get('message_id') or state.get('skip'):
+        return None        # вышла или владелец решил не выпускать (декабрь 2026 — в итогах года)
     if not monthly_digest.enough(monthly_digest.stats(data, year, month)):
         return None
     return year, month
