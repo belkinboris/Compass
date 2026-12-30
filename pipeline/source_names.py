@@ -241,7 +241,8 @@ def is_aggregator(url):
 # 4 ноября 2026 владелец: «и надо убедиться, что иноагентов нет» — в список добавлены издания,
 # признанные иноагентами (проверка по реестрам и новостям о признании; RTVI, Kyiv Independent
 # и ряд других подтвердить не удалось — они в список не входят, вопрос владельцу).
-UNDESIRABLE_HOSTS = ('theins.ru', 'meduza.io', 'svoboda.org', 'istories.media',
+UNDESIRABLE_HOSTS = ('kavkaz-uzel.ru',  # иноагент ООО «МЕМО», плашка в статье (30 декабря 2026)
+                     'theins.ru', 'meduza.io', 'svoboda.org', 'istories.media',
                      'themoscowtimes.com', 'moscowtimes.ru', 'thebell.io', 'verstka.media', 'zona.media',
                      'novayagazeta.eu', 'novayagazeta.ru', 'golosameriki.com',
                      # 7 ноября 2026, владелец: «иноагентов убираем» — и спорные, о которых
