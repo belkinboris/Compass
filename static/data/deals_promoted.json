@@ -90114,6 +90114,10 @@
     [
      "smart-lab.ru",
      "https://smart-lab.ru/blog/news/1305007.php"
+    ],
+    [
+     "Абирег",
+     "https://abireg.ru/newsitem/120781-osnovnoy-aktsioner-gruppy-astra-frolov-prodal-18-7-aktsiy-strategicheskomu-investoru/"
     ]
    ],
    "extra": "Представитель «Группы Астра» говорил, что компании финансирование не требуется, но интерес потенциальных инвесторов она фиксирует и регулярно ведет с ними переговоры.",
@@ -90332,8 +90336,28 @@
        "-1004389405776",
        5498
       ]
+     ],
+     "sources": [
+      [
+       "Frank Media",
+       "https://frankmedia.ru/324968"
+      ],
+      [
+       "Mergers.ru",
+       "https://mergers.ru/news/Mazhoritarnyj-akcioner-Gruppy-Astra-Denis-Frolov-prodal-187-akcij-kompanii-profilnomu-strategu-87949"
+      ],
+      [
+       "Абирег",
+       "https://abireg.ru/newsitem/120781-osnovnoy-aktsioner-gruppy-astra-frolov-prodal-18-7-aktsiy-strategicheskomu-investoru/"
+      ]
      ]
     }
+   ],
+   "discovery_src": [
+    [
+     "Mergers.ru",
+     "https://mergers.ru/news/Mazhoritarnyj-akcioner-Gruppy-Astra-Denis-Frolov-prodal-187-akcij-kompanii-profilnomu-strategu-87949"
+    ]
    ]
   },
   {
@@ -362759,7 +362783,17 @@
       "Интерфакс",
       "https://www.interfax.ru/business/1139783"
      ],
-     "title": "Сделка завершена"
+     "title": "Сделка завершена",
+     "sources": [
+      [
+       "Интерфакс",
+       "https://www.interfax.ru/business/1139783"
+      ],
+      [
+       "Sostav.ru",
+       "https://www.sostav.ru/publication/medsi-priobrela-kontrol-v-trekh-kompaniyakh-upravlyayushchikh-klinikami-v-moskve-i-oblasti-89967.html"
+      ]
+     ]
     }
    ],
    "extra": "",
@@ -394163,6 +394197,13 @@
    "desc": "Московское общество, через которое работает клиника по франшизе «Медси» в Чертаново. Входит в сеть «Профессиональная медицинская лига». Юрлицо — ООО «ПМЛ СМП».",
    "kpi": [],
    "legal_short": "ООО «ПМЛ СМП»"
+  },
+  "g8b32c8be": {
+   "name": "Региональный реабилитационный центр (Ставрополь)",
+   "ind": "Здравоохранение",
+   "desc": "Ставропольский центр протезирования и медицинской реабилитации. Работает с 2022 года: стационар на 180 коек, отделение реабилитации и производство протезов под брендом ЦИТО «Ростеха». Юрлицо — ООО «РРЦ».",
+   "kpi": [],
+   "legal_short": "ООО «РРЦ»"
   }
  },
  "match_keys": {
@@ -401571,6 +401612,9 @@
   ],
   "g683338ac": [
    "пмл смп"
+  ],
+  "g8b32c8be": [
+   "региональный реабилитационный центр ставрополь"
   ]
  },
  "merged": {
