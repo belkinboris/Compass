@@ -2,6 +2,73 @@
  "made": "2026-12-30",
  "drafts": [
   {
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28463513"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
    "draft_id": "d46830448",
    "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
    "date": "2026-12-29",
@@ -30,13 +97,13 @@
    ]
   },
   {
-   "draft_id": "d87122492",
-   "title": "Неназванный инвестор нарастил долю в «Группе Астра» до 23,9%",
-   "date": "2026-12-30",
+   "draft_id": "d71624891",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
-     "web:frankmedia.ru",
-     "https://frankmedia.ru/324968"
+     "web:ura.news",
+     "https://ura.news/news/1053157344"
     ]
    ],
    "sum": null,
@@ -58,30 +125,19 @@
    ]
   },
   {
-   "draft_id": "d83454567",
-   "title": "500 штук в одни руки. За день до подорожания проезда в метро новосибирцы скупали жетоны — сколько всего продали",
+   "draft_id": "d43606736",
+   "title": "В Челябинске массово выставили на продажу недостроенные коттеджи. Фото",
    "date": "2026-12-30",
    "src": [
     [
-     "web:ngs.ru",
-     "https://ngs.ru/text/transport/2026/12/30/76870386/"
+     "web:ura.news",
+     "https://ura.news/news/1053157732"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-30",
-     "title": "Сделка завершена",
-     "note": "Метрополитен рассказал, как менялись продажи в течение года и в самом его конце",
-     "source": [
-      "web:ngs.ru",
-      "https://ngs.ru/text/transport/2026/12/30/76870386/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -93,8 +149,7 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
