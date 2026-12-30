@@ -125,13 +125,80 @@
    ]
   },
   {
-   "draft_id": "d72846036",
-   "title": "Минобороны ФРГ забрало у Саксонии-Анхальт секретный план на случай войны",
+   "draft_id": "d48499362",
+   "title": "Путин и Трамп обсудили новый раунд переговоров по Украине в январе",
    "date": "2026-12-30",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261230/germaniya-2142560177.html"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/30/1425311-novii-raund-peregovorov"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d84064817",
+   "title": "Трамп и Путин договорились о новом раунде переговоров по Украине",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:vedomosti.ru/articles",
+     "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-30",
+     "title": "Переговоры",
+     "note": "В январе в Абу-Даби состоится новый раунд переговоров России, Украины и США. Об этом журналистам на брифинге по итогам телефонного разговора Владимира Путина и Дональда Трампа рассказал помощник российского президента Юрий Ушаков. Прошлый раунд переговоров…",
+     "source": [
+      "web:vedomosti.ru/articles",
+      "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d86192322",
+   "title": "В Карачаево-Черкесии приняли закон о запрете продажи вейпов",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b3525693434474924d24a85"
     ]
    ],
    "sum": null,
@@ -153,30 +220,103 @@
    ]
   },
   {
-   "draft_id": "d21131604",
-   "title": "⚖️ Может ли новый участник взыскать убытки по сделке, одобренной до покупки доли?   Старший юрист BIRCH Юрий Горовой и юрист Леонид Ходасевич разобрали определение ВС РФ от 02.12.2026 № 304-ЭС26-7586.",
+   "draft_id": "d78209962",
+   "title": "Ушаков заявил о возможности нового раунда переговоров по Украине в Абу-Даби в январе",
    "date": "2026-12-30",
    "src": [
     [
-     "tg:BIRCHLEGAL",
-     "https://t.me/BIRCHLEGAL/2423"
+     "web:interfax.ru",
+     "https://www.interfax.ru/russia/1139857"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d28148633",
+   "title": "Кабмин установил ставки сборов при продаже на маркетплейсах за пределы ЕАЭС",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:1prime.ru",
+     "https://1prime.ru/20261230/rossija-876503492.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-30",
-     "title": "Сделка завершена",
-     "note": "⚖️ Может ли новый участник взыскать убытки по сделке, одобренной до покупки доли? Старший юрист BIRCH Юрий Горовой и юрист Леонид Ходасевич разобрали определение ВС РФ от 02.12.2026 № 304-ЭС26-7586. В 2021 году общество заключило договор мены, одобренный…",
-     "source": [
-      "tg:BIRCHLEGAL",
-      "https://t.me/BIRCHLEGAL/2423"
-     ]
-    }
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d75565560",
+   "title": "Кабмин установил сборы при продаже товаров с маркетплейсов за пределы ЕАЭС",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261230/rossija-2142592713.html"
+    ]
    ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d15680773",
+   "title": "Ушаков: новый раунд переговоров по Украине пройдет в Абу-Даби в январе",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:business-gazeta.ru",
+     "https://www.business-gazeta.ru/news/719454"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,

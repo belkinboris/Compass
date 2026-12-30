@@ -76,6 +76,8 @@ def holding(rows, base, queued, unproven):
     approved = {d.get('deal_id') for d in rows if d.get('verdict') == 'approve'}
     out = []
     for d in rows:
+        if str(d.get('deal_id') or '').startswith('digest~post-'):
+            continue            # авторский пост ждет своего часа, базу он не меняет (owner_posts.py)
         if d.get('verdict') in CARD_VERDICTS and '~' not in str(d.get('deal_id') or ''):
             did = d.get('deal_id')
             if did not in deals and did not in queued:

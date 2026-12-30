@@ -104,6 +104,7 @@ def external_methods(ind: str | None, report: dict | None, net_debt: float | Non
             'base_name': base_name, 'base_rub': base, 'report_year': report['year'],
             'median': float(rec['value']), 'q1': None, 'q3': None, 'count': None,
             'scope': 'внешний', 'industry': ind, 'external': ext,
+            'net_debt_rub': net_debt if is_ev else None,
             'full_rub': full, 'stake_rub': full * stake / 100 if stake else None,
         })
     return methods, benchmarks, global_methods
@@ -170,6 +171,37 @@ SCALE_MISMATCH = 10.0
 HOLDING_OKVED = ('64.20',)
 
 
+# «400–450 млн рублей» — та же рублевая оценка, что «400–450 млн ₽»: разбор сумм
+# (deal_multiples) знает только знак, и у восьми карточек оценка эксперта в расчет
+# не попадала («Енева», gba506a58, проверка методики 30 декабря 2026).
+_RUB_WORD = re.compile(r'(тыс|млн|млрд|трлн)\.?\s*руб(?:\.|л\w+)?', re.I)
+
+# ПОКУПАЕТСЯ ИМУЩЕСТВО, А НЕ КОМПАНИЯ (проверка методики, 30 декабря 2026): сеть и
+# абоненты «Еневы» оценивались по отчетности почти пустого ООО — 0,5–2,2 млн ₽
+# при оценке эксперта 400–450 млн ₽. Предмет описан как имущество или права, и
+# ни доли, ни акций, ни общества в нем нет.
+_ASSETS = re.compile(
+    r'инфраструктур|(?:клиентск|абонентск)\w*\s+баз|имущественн\w+\s+комплекс|имуществ|оборудовани'
+    r'|товарн\w+\s+знак|права на|\bактивы\b|абонент', re.I)
+_COMPANY = re.compile(
+    r'\bдол[яиюе]|\bпакет|акци|\bООО\b|\bАО\b|\bПАО\b|100\s*%|\bбизнес|холдинг|компани|юр(?:идическ\w+ )?лиц', re.I)
+# Передача доли («передал сыну 50%») — не продажа: рыночной цены у нее нет.
+_TRANSFER = re.compile(r'\bпередал[аи]?\b', re.I)
+
+
+def buys_assets(deal: dict) -> bool:
+    share = str((deal.get('eco') or {}).get('share') or '')
+    return bool(_ASSETS.search(share) and not _COMPANY.search(share + ' ' + str(deal.get('title') or '')))
+
+
+def not_a_market_deal(deal: dict) -> bool:
+    """Передача без продажи, внутри группы или реорганизация: оценивать ее
+    мультипликаторами рыночных сделок нельзя."""
+    nature = (deal.get('facts') or {}).get('nature') or {}
+    return bool(nature.get('intragroup') or nature.get('reorganization')
+                or _TRANSFER.search(str(deal.get('title') or '')))
+
+
 def source_value(deal: dict) -> dict | None:
     """Оценка из открытых источников числом: {'lo', 'hi', 'text', 'origin'}
     или None. За долю она или за всю компанию — из текста не видно, поэтому
@@ -180,7 +212,7 @@ def source_value(deal: dict) -> dict | None:
         if rng:
             return {'lo': rng[0], 'hi': rng[1], 'text': _join_range(rng) if rng[0] != rng[1] else money(rng[0]),
                     'origin': 'sum'}
-    val = str((deal.get('eco') or {}).get('val') or '')
+    val = _RUB_WORD.sub(r'\1 ₽', str((deal.get('eco') or {}).get('val') or ''))
     for sent in _SENTENCE.split(val):
         if not _SRC_VERB.search(sent) or _SRC_NOT_PRICE.search(sent):
             continue
@@ -248,6 +280,8 @@ def needs_estimate(deal: dict) -> bool:
     есть стартовая цена, и смысл у нее другой."""
     price = (deal.get('facts') or {}).get('price') or {}
     if price.get('meaning') in KNOWN_MEANINGS or price.get('meaning') == 'auction_start':
+        return False
+    if not_a_market_deal(deal):
         return False
     return 'торг' not in str(deal.get('type') or '').lower()
 
@@ -348,6 +382,7 @@ def build(deal: dict, report: dict | None, table: dict, deals: dict[str, dict],
                 'metric': metric, 'label': label, 'base_name': base_name, 'base_rub': base,
                 'report_year': report['year'], 'median': med, 'q1': q1, 'q3': q3,
                 'count': cell.get('count'), 'scope': scope, 'industry': ind if scope == 'отрасль' else None,
+                'net_debt_rub': net_debt if metric == 'ev_op' else None,
                 'full_rub': full, 'stake_rub': full * stake / 100 if stake else None,
             })
 
@@ -364,9 +399,12 @@ def build(deal: dict, report: dict | None, table: dict, deals: dict[str, dict],
     card_revenue = revenue_from_card(deal)
     src = source_value(deal)
     mismatch = report_mismatch(report, card_revenue, src, table, ind)
+    if report and report.get('year') and buys_assets(deal):
+        mismatch = {'signals': ['assets'], 'text': 'Покупается имущество, а не компания, поэтому '
+                    'отчетность ФНС не показывает, сколько оно стоит'}
     if mismatch:
         for m in methods:
-            m['unreliable'] = 'report_scale'
+            m['unreliable'] = 'assets' if 'assets' in mismatch['signals'] else 'report_scale'
         global_methods = []
 
     # Отчетности нет (или она не той компании), но карточка называет выручку:
@@ -465,7 +503,7 @@ def build(deal: dict, report: dict | None, table: dict, deals: dict[str, dict],
     # банков это осмысленный ориентир, для ИТ — слабый (так и пишем).
     floor = None
     equity = _pick(report, 'equity_rub', '1300') if report and report.get('year') else None
-    if equity and equity > 0:
+    if equity and equity > 0 and not (mismatch and 'assets' in mismatch['signals']):
         floor = {'equity_rub': equity, 'report_year': report['year'],
                  'stake_rub': equity * stake / 100 if stake else None}
 
@@ -537,6 +575,7 @@ def build(deal: dict, report: dict | None, table: dict, deals: dict[str, dict],
 
 # Почему метод не вошел в итог — одной фразой для сводки, шаблона и карточки.
 UNRELIABLE_TEXT = {
+    'assets': 'в итог не входит: покупается имущество, а не компания',
     'report_scale': 'в итог не входит: отчетность ФНС — только одной компании, а не всего бизнеса',
     'below_floor': 'в итог не входит: дает меньше балансового капитала — выручка или прибыль по отчетности '
                    'не отражают масштаб бизнеса',
@@ -568,6 +607,8 @@ def can_estimate(s: dict) -> bool:
     оценка из источников. Иначе кнопки «Посчитать» на карточке нет вовсе
     (владелец, 29 октября 2026: «где мы знаем, что оценку дать нельзя —
     вообще не будем даже кнопку добавлять»)."""
+    if 'assets' in ((s.get('report_mismatch') or {}).get('signals') or ()):
+        return bool(s.get('range_text') or s.get('comparables') or s.get('experts'))
     return bool(s.get('methods') or s.get('global_methods') or s.get('floor')
                 or s.get('comparables') or s.get('experts'))
 
@@ -587,6 +628,15 @@ def range_text(rng, stake, range_kind='estimate', floor=None, src=None) -> str |
     if range_kind == 'upper':
         return f'до {money(rng[1])} {what}, верхняя граница'
     return f'≈ {core} {what}'
+
+
+def net_debt_text(m: dict) -> str:
+    """Мультипликатор EV дает цену бизнеса вместе с долгом; что вычли, чтобы
+    получить цену доли, показывается рядом (проверка методики, 30 декабря 2026)."""
+    nd = m.get('net_debt_rub')
+    if not nd:
+        return ''
+    return f', минус чистый долг {money(nd)}' if nd > 0 else f', плюс деньги за вычетом долга {money(-nd)}'
 
 
 def _join_range(rng) -> str:
@@ -670,13 +720,13 @@ def facts_text(s: dict) -> str:
             what = 'цены сделок' if e['kind'] == 'deals' else 'биржа'
             lines.append(
                 f'Метод {m["label"]} по данным {e["source"]} ({what}, сектор «{e["label"]}», {e["year"]} год): '
-                f'{m["base_name"]} {money(m["base_rub"])} × {str(m["median"]).replace(".", ",")}× = {money(m["full_rub"])} за 100%'
+                f'{m["base_name"]} {money(m["base_rub"])} × {str(m["median"]).replace(".", ",")}×{net_debt_text(m)} = {money(m["full_rub"])} за 100%'
                 + (f', за долю {_pct(s["stake"])} — {money(m["stake_rub"])}' if m['stake_rub'] else '') + _method_tail(m))
             continue
         where = f'отрасль «{m["industry"]}»' if m['industry'] else 'все отрасли (в отрасли мало сделок)'
         lines.append(
             f'Метод {m["label"]} по базе Компаса: {m["base_name"]} {money(m["base_rub"])} × медиана {str(m["median"]).replace(".", ",")}× '
-            f'({where}, {deals_word(m["count"])}) = {money(m["full_rub"])} за 100%'
+            f'({where}, {deals_word(m["count"])}){net_debt_text(m)} = {money(m["full_rub"])} за 100%'
             + (f', за долю {_pct(s["stake"])} — {money(m["stake_rub"])}' if m['stake_rub'] else '') + _method_tail(m))
     if any(m.get('external') and m['metric'] == 'ev_ebitda' and not m.get('unreliable') for m in s['methods']):
         lines.append('Оговорка: EBITDA в отчетности ФНС нет, мультипликатор EV/EBITDA применен к операционной прибыли '
@@ -685,7 +735,7 @@ def facts_text(s: dict) -> str:
         e = m['external']
         lines.append(
             f'Мировой ориентир, {e["source"]}, сектор «{e["label"]}», {e["year"]} год: {m["label"]} '
-            f'{m["base_name"]} {money(m["base_rub"])} × {str(m["median"]).replace(".", ",")}× = {money(m["full_rub"])} за 100%'
+            f'{m["base_name"]} {money(m["base_rub"])} × {str(m["median"]).replace(".", ",")}×{net_debt_text(m)} = {money(m["full_rub"])} за 100%'
             + (f', за долю {_pct(s["stake"])} — {money(m["stake_rub"])}' if m['stake_rub'] else '')
             + ('; уровни там в 2–3 раза выше российских, поэтому это верхняя граница, а не оценка'
                if not m.get('unreliable') else _method_tail(m)))
