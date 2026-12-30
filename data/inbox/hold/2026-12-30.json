@@ -2,13 +2,52 @@
  "made": "2026-12-30",
  "drafts": [
   {
-   "draft_id": "d86427338",
-   "title": "Российский бизнес производителя красок Akzo Nobel обрёл нового владельца",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
+   "src": [
+    [
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+    ]
+   ],
+   "sum": null,
+   "type": "Продажа с торгов",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-03",
+     "title": "Сделка завершена",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
+     "source": [
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
    "src": [
     [
-     "web:dp.ru",
-     "https://www.dp.ru/a/2026/12/29/rossijskij-biznes-proizvoditelja"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28463513"
     ]
    ],
    "sum": null,
@@ -23,11 +62,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Химия и удобрения",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку gddbebff2 (общие редкие слова: akzo, nobel, россий) — проверьте, не дубль ли"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
@@ -59,13 +97,13 @@
    ]
   },
   {
-   "draft_id": "d14682528",
-   "title": "Готовый новогодний стол в Крыму: где купить салаты, горячее и закуски с доставкой",
-   "date": "2026-12-30",
+   "draft_id": "d71624891",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
-     "web:abnews.ru",
-     "https://abnews.ru/ug/news/respublika-krym-i-sevastopol/2026/12/30/gotovyj-novogodnij-stol-v-krymu-gde-kupit-salaty-goryachee-i-zakuski-s-dostavkoj"
+     "web:ura.news",
+     "https://ura.news/news/1053157344"
     ]
    ],
    "sum": null,
@@ -84,6 +122,255 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d06561408",
+   "title": "Стратегический инвестор увеличил долю в «Группе Астра» до 23,9%",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/investments/news/2026/12/30/1425189-investor-astra"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d91597167",
+   "title": "Неназванный инвестор купил долю в 18,7% разработчика Astra Linux",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28467397"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Закрыта",
+   "events": [
+    {
+     "kind": "closed",
+     "date": "2026-12-30",
+     "title": "Сделка завершена",
+     "note": "Он купил более 39,2 млн обыкновенных акций компании, рассказали там",
+     "source": [
+      "web:tass.ru",
+      "https://tass.ru/ekonomika/28467397"
+     ]
+    }
+   ],
+   "buyer_name": "Неназванный инвестор",
+   "asset": "18,7% разработчика Astra Linux",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": "Неназванный инвестор",
+    "asset": "18,7% разработчика Astra Linux",
+    "seller": null
+   },
+   "ind": "ИТ и интернет",
+   "needs_review": true,
+   "hold_reasons": [
+    "стороны названы латиницей — если компании российские, это наша сделка: нажмите «это сделка — в работу»; если иностранная — «не сделка»"
+   ]
+  },
+  {
+   "draft_id": "d68394072",
+   "title": "Дешевый ИИ может поставить под угрозу инвестиции в инфраструктуру",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:sostav.ru",
+     "https://www.sostav.ru/publication/deshevyj-ii-mozhet-postavit-pod-ugrozu-investitsii-v-infrastrukturu-89963.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Искусственный интеллект",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d87122492",
+   "title": "Неназванный инвестор нарастил долю в «Группе Астра» до 23,9%",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:frankmedia.ru",
+     "https://frankmedia.ru/324968"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "dup_in_batch": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "та же новость, что «Стратегический инвестор увеличил долю в «Группе Астра» до 23» — второе издание, в группу не шлем"
+   ]
+  },
+  {
+   "draft_id": "d93679185",
+   "title": "В России открыли продажи презервативов «Дырочка» с девятью дырками",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/30/v-rossii-otkryli-prodazhi-prezervativov-dyrochka-s-devyatyu-dyrkami/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d89336835",
+   "title": "«ЕвроТранс» ушел с Мосбиржи. После IPO акции рухнули на 99%",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:rbc.ru",
+     "https://www.rbc.ru/quote/30/12/2026/6b34cb80fc0f2f05bd3397f5"
+    ]
+   ],
+   "sum": null,
+   "type": "IPO",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d66539853",
+   "title": "«По дешевке» не продадут. Силуанов рассказал о судьбе акций «Аэрофлота»",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:fontanka.ru",
+     "https://www.fontanka.ru/2026/12/30/76871057/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": "Обсуждается",
+   "events": [
+    {
+     "kind": "negotiations",
+     "date": "2026-12-30",
+     "title": "Переговоры",
+     "note": "Минфин намерен выбрать наиболее выгодный момент для продажи части госпакета",
+     "source": [
+      "web:fontanka.ru",
+      "https://www.fontanka.ru/2026/12/30/76871057/"
+     ]
+    }
+   ],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Транспорт и логистика",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d54635076",
+   "title": "ТМК привлекла синдицированный кредит на 335 млрд руб. для рефинансирования долга",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/30/tmk-privlekla-sindiczirovannyj-kredit-na-335-mlrd-rub-dlya-refinansirovaniya-dolga/"
+    ]
+   ],
+   "sum": "335 млрд ₽",
+   "type": "Финансирование · структурная сделка",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": "ТМК",
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": "ТМК",
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не названа ни одна сторона — ни покупатель, ни продавец"
    ]
   }
  ]
