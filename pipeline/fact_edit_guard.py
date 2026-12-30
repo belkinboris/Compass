@@ -243,11 +243,27 @@ def _self_check():
     assert all(c[0] != 'b' for c in fact_changes(old, new_card))
 
 
+def base_text(base, path='static/data/deals_promoted.json', root=ROOT):
+    """Файл из ветки `base`, а если его там удалили — последняя версия перед
+    удалением. 30 декабря 2026 main на GitHub остался без базы (пробные
+    коммиты тестов), и восстановить ее через проверку было нельзя: сравнивать
+    стало не с чем. Не нашли и в истории — ошибка, а не «изменений нет»."""
+    def git(*a):
+        return subprocess.run(['git', *a], capture_output=True, text=True, cwd=root)
+    r = git('show', '%s:%s' % (base, path))
+    if r.returncode:
+        gone = git('log', '-1', '--format=%H', '--diff-filter=D', base, '--', path).stdout.strip()
+        r = git('show', '%s^:%s' % (gone, path)) if gone else r
+        if r.returncode:
+            raise SystemExit('ОТКАЗ: %s не читается ни из %s, ни из его истории.' % (path, base))
+        print('В %s файла %s нет — сравниваю с версией до удаления (%s).' % (base, path, gone[:9]))
+    return r.stdout
+
+
 def main(argv):
     _self_check()
     base = argv[argv.index('--base') + 1] if '--base' in argv else 'HEAD'
-    old = json.loads(subprocess.run(['git', 'show', '%s:static/data/deals_promoted.json' % base],
-                                    capture_output=True, text=True, cwd=ROOT, check=True).stdout)
+    old = json.loads(base_text(base))
     new = json.load(open(DATA, encoding='utf-8'))
     ch = fact_changes(old, new)
     print('Изменено полей-фактов против %s: %d' % (base, len(ch)))

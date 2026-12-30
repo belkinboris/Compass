@@ -104,8 +104,9 @@ def main(argv):
     _self_check()
     base = argv[argv.index('--base') + 1] if '--base' in argv else 'HEAD'
     key = argv[argv.index('--mass-ok') + 1] if '--mass-ok' in argv else None
-    old = json.loads(subprocess.run(['git', 'show', '%s:static/data/deals_promoted.json' % base],
-                                    capture_output=True, text=True, cwd=ROOT, check=True).stdout)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fact_edit_guard
+    old = json.loads(fact_edit_guard.base_text(base))
     new = json.load(open(DATA, encoding='utf-8'))
     ids = changed_cards(old, new)
     print('Изменен текст опубликованных карточек против %s: %d' % (base, len(ids)))
