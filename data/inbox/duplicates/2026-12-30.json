@@ -1,0 +1,47 @@
+{
+ "made": "2026-12-30",
+ "items": [
+  {
+   "key": "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html::ge5894f78",
+   "candidate_id": "ge5894f78",
+   "reason": "общие слова заголовка: 3",
+   "draft": {
+    "draft_id": "d01063987",
+    "title": "Производитель мяса индейки «Индилайт» купил Егорьевскую колбасную фабрику",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:sostav.ru",
+      "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "В сделку также вошла розничная сеть примерно из 10 магазинов",
+      "source": [
+       "web:sostav.ru",
+       "https://www.sostav.ru/publication/proizvoditel-myasa-indejki-indilajt-kupil-egorevskuyu-kolbasnuyu-fabriku-89950.html"
+      ]
+     }
+    ],
+    "buyer_name": "Производитель мяса индейки «Индилайт»",
+    "asset": "Егорьевская колбасная фабрика",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Производитель мяса индейки «Индилайт»",
+     "asset": "Егорьевская колбасная фабрика",
+     "seller": null
+    },
+    "ind": null,
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
+  }
+ ]
+}
