@@ -729,6 +729,13 @@ REGISTRY += [
      "date": '2026-12-30'},
 ]
 
+# Приемка карточки g9cf55eed — 2026-12-30 (профиль и ИНН восстановлены: прогон 09:20 UTC базу не запушил).
+REGISTRY += [
+    {"company_id": 'gb70c6707', "decision": "confirmed", "inn": '4811012438',
+     "reason": 'Приемка карточки g9cf55eed (2026-12-30): юрлицо ООО «Агроном-Сад» и его ИНН названы читателем в accepted_notes карточки (история участников ЕГРЮЛ, API-ФНС), не автопоиск.',
+     "date": '2026-12-30'},
+]
+
 def by_company_id() -> dict[str, dict]:
     return {row["company_id"]: row for row in REGISTRY}
 

@@ -84,6 +84,48 @@
     "needs_review": true
    },
    "queued": "2026-12-30"
+  },
+  {
+   "key": "https://www.interfax.ru/business/1139783::gb0c53f48",
+   "candidate_id": "gb0c53f48",
+   "reason": "общее название в кавычках",
+   "draft": {
+    "draft_id": "d31836084",
+    "title": "ГК «Медси» купила контроль в сети клиник московского региона",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:interfax.ru",
+      "https://www.interfax.ru/business/1139783"
+     ]
+    ],
+    "sum": null,
+    "type": "M&A",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "Группа компаний \"Медси\" приобрела у сети \"Профессиональная медицинская лига\" по 51% в трех юрлицах, через которые она развивала сеть клиник в Московском регионе по франшизе ГК, сообщила группа.",
+      "source": [
+       "web:interfax.ru",
+       "https://www.interfax.ru/business/1139783"
+      ]
+     }
+    ],
+    "buyer_name": "ГК «Медси»",
+    "asset": "сети клиник московского региона",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "ГК «Медси»",
+     "asset": "сети клиник московского региона",
+     "seller": null
+    },
+    "ind": "Недвижимость",
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
   }
  ]
 }

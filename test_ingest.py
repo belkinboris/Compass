@@ -10103,6 +10103,11 @@ def test_other_routines_wait_with_push_only_for_fresh_human_decisions():
     held = pb.holding(rows, base, {'queued'}, approve.unproven)
     assert [(r['deal_id'], r['verdict']) for r in held] == [
         ('wants_post', 'post_yes'), ('queued', 'post_yes'), ('raw1', 'take')]
+    # 30 декабря 2026: «Без поста» нажато, а карточка еще ждет «Публикуем» — применять нечего.
+    alone = [{'deal_id': 'queued', 'verdict': 'post_no'}]
+    assert pb.holding(alone, base, {'queued'}, approve.unproven) == []
+    both = alone + [{'deal_id': 'queued', 'verdict': 'approve'}]
+    assert pb.holding(both, base, {'queued'}, approve.unproven) == both
 
 
 def test_drop_pending_removes_card_and_remembers_its_sources():
