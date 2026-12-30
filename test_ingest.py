@@ -820,6 +820,17 @@ def test_post_names_several_investors_in_plural():
     assert format_post.post_roles(dict(deal, buyer_name="ООО «Консоль»"))[0] == "Инвестор"
 
 
+def test_minority_stake_with_a_seller_has_a_buyer_not_an_investor():
+    """Владелец, 30 декабря 2026 («Группа Астра», Денис Фролов продал 18,7%): «почему не
+    продавец, покупатель». Продавец назван — деньги идут ему; «Инвестор» — только у раунда."""
+    deal = {"id": "t", "type": "Инвестиция", "title": "x", "seller": "Денис Фролов",
+            "asset": "18,7% акций ПАО «Группа Астра»"}
+    assert format_post.post_roles(deal)[:2] == ("Покупатель", "Продавец")
+    assert format_post.post_roles(dict(deal, seller=None))[0] == "Инвестор"
+    html = (Path(__file__).parent / "static" / "index.html").read_text(encoding="utf-8")
+    assert 'const buyerRole = d => isRound(d) && !d.seller && !d.seller_id ? "Инвестор"' in html
+
+
 def test_post_party_block_is_the_same_across_the_base(base):
     """Тот же вопрос на живой базе: у покупок три строки сторон стоят всегда
     и в одном порядке; у раунда нет продавца, если его не назвали, — деньги
