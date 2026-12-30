@@ -2,58 +2,30 @@
  "made": "2026-12-30",
  "drafts": [
   {
-   "draft_id": "d15946627",
-   "title": "Владельцы Русской медной компании купили Хабаровскую базу флота",
-   "date": "2026-12-30",
+   "draft_id": "d23494756",
+   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
+   "date": "2026-12-03",
    "src": [
     [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/business/articles/2026/12/30/1425028-vladeltsi-russkoi-mednoi-kompanii-kupili"
+     "web:mergers.ru",
+     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
     ]
    ],
    "sum": null,
-   "type": "M&A",
+   "type": "Продажа с торгов",
    "status": "Закрыта",
    "events": [
     {
      "kind": "closed",
-     "date": "2026-12-30",
+     "date": "2026-12-03",
      "title": "Сделка завершена",
-     "note": "Крупные собственники Русской медной компании (РМК) приобрели Хабаровскую ремонтно-эксплуатационную базу флота (ХРЭБ). Об этом сообщил губернатор региона Дмитрий Демешин в интервью телеканалу «Губерния», вышедшем в эфир 29 декабря. «В декабре решения…",
+     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
      "source": [
-      "web:vedomosti.ru/articles",
-      "https://www.vedomosti.ru/business/articles/2026/12/30/1425028-vladeltsi-russkoi-mednoi-kompanii-kupili"
+      "web:mergers.ru",
+      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
      ]
     }
    ],
-   "buyer_name": null,
-   "asset": "Хабаровская база флота",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": "Хабаровская база флота",
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
-   ]
-  },
-  {
-   "draft_id": "d07906313",
-   "title": "Посол РФ: третий раунд переговоров по ЗСТ между ЕАЭС и Индией пройдет в январе",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/politika/28466409"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -69,53 +41,13 @@
    ]
   },
   {
-   "draft_id": "d01473264",
-   "title": "Венчурный фонд Т-банка купил долю компании-разработчика ИИ-агентов",
-   "date": "2026-12-30",
+   "draft_id": "d64358197",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
      "web:tass.ru",
-     "https://tass.ru/ekonomika/28466377"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-30",
-     "title": "Сделка завершена",
-     "note": "Приобретение доли в Target AI стало пятой инвестиционной сделкой фонда \"Венчурные инвестиции 1\"",
-     "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28466377"
-     ]
-    }
-   ],
-   "buyer_name": "Венчурный фонд Т-банка",
-   "asset": "компании-разработчик ИИ-агентов",
-   "seller": null,
-   "parsed_parties": {
-    "buyer": "Венчурный фонд Т-банка",
-    "asset": "компании-разработчик ИИ-агентов",
-    "seller": null
-   },
-   "ind": "Искусственный интеллект",
-   "needs_review": true,
-   "hold_reasons": [
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени",
-    "похоже на уже описанную сделку gf29a1c64 (общие слова заголовка: 5) — проверьте, не дубль ли"
-   ]
-  },
-  {
-   "draft_id": "d27077731",
-   "title": "ФАС призвала нарастить биржевые продажи удобрений в 2027 году",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120743-fas-prizvala-narastit-birzhevye-prodazhi-udobreniy-v-2027-godu/"
+     "https://tass.ru/ekonomika/28463513"
     ]
    ],
    "sum": null,
@@ -130,7 +62,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Химия и удобрения",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
@@ -165,13 +97,13 @@
    ]
   },
   {
-   "draft_id": "d23156800",
-   "title": "Бизнес-класс у дубравы: ГК «А101» открыла продажи в новом доме в «Прокшино»",
-   "date": "2026-12-30",
+   "draft_id": "d71624891",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
+   "date": "2026-12-29",
    "src": [
     [
      "web:ura.news",
-     "https://ura.news/news/1053157003"
+     "https://ura.news/news/1053157344"
     ]
    ],
    "sum": null,
@@ -190,6 +122,120 @@
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d94914110",
+   "title": "Альфа-банк нарастил долю в «Медси» до 7,06%",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abn.agency",
+     "https://abn.agency/2026/12/30/alfa-bank-narastil-dolyu-v-medsi-do-706/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Банки",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку gb0c53f48 (общее название в кавычках) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d50504762",
+   "title": "Продажа квартиры помогла россиянину закрыть колоссальное число кредитов",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:lenta.ru",
+     "https://lenta.ru/news/2026/12/30/prodazha-kvartiry-pomogla-sobstvenniku-zakryt-kolossalnoe-chislo-kreditov/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d19411635",
+   "title": "В Кургане продают нефтебазу за 29 миллионов рублей",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:ura.news",
+     "https://ura.news/news/1053157538"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d03991304",
+   "title": "Новосибирцам рассказали, где купить готовые салаты и горячее к новогоднему столу",
+   "date": "2026-12-30",
+   "src": [
+    [
+     "web:abnews.ru",
+     "https://abnews.ru/siberia/news/novosibirsk/2026/12/30/novosibirczam-rasskazali-gde-kupit-gotovye-salaty-i-goryachee-k-novogodnemu-stolu"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
