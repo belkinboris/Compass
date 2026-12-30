@@ -7420,7 +7420,7 @@ function snapshotHtml(snap,shownFacts){
   const shown=new Set((shownFacts||[]).map(x=>norm(x[1])));
   const row=(label,val)=>(hasFact(val)&&!shown.has(norm(val)))
     ?`<div class="spec-row"><span class="label">${label}</span><span class="spec-v">${esc(String(val))}</span></div>`:"";
-  const partyLabel=isRound(snap)?"Инвестор":"Покупатель";
+  const partyLabel=isRound(snap)&&!snap.seller?"Инвестор":"Покупатель";
   const rows=[row("Тип сделки",snap.type),row("Статус на тот момент",snap.status),
     row("Сумма",snap.sum),row(partyLabel,snap.buyer),row("Продавец",snap.seller),
     row("Предмет",snap.asset)].filter(Boolean);
@@ -7686,7 +7686,8 @@ const managerLabel = name => {
   const org = /[«»"„]|(^|[^А-Яа-яЁё])(ООО|ОАО|ЗАО|ПАО|АО|НАО|УК|ГК|ИП|АНО)([^А-Яа-яЁё]|$)|компани|групп|фонд|холдинг|управлени|банк|group|holding|llc|ltd|capital|management/i;
   return (n && !org.test(n) && /^[А-ЯЁ][а-яё-]+(\s+[А-ЯЁ][а-яё-]+){1,2}$/.test(n)) ? "Управляющий" : MANAGEMENT_ROLES.a;
 };
-const buyerRole = d => isRound(d) ? "Инвестор" : isReorg(d) ? reorgRoles(d).a : isCustody(d) ? CUSTODY_ROLES.a : isManagement(d) ? managerLabel(buyerOf(d)) : "Покупатель";
+/* Продавец назван — деньги идут ему, а не в компанию: сторона «Покупатель» (30 декабря 2026). */
+const buyerRole = d => isRound(d) && !d.seller && !d.seller_id ? "Инвестор" : isReorg(d) ? reorgRoles(d).a : isCustody(d) ? CUSTODY_ROLES.a : isManagement(d) ? managerLabel(buyerOf(d)) : "Покупатель";
 const targetRole = d => isReorg(d) ? reorgRoles(d).b : isCustody(d) ? CUSTODY_ROLES.b : isManagement(d) ? MANAGEMENT_ROLES.b : "Предмет сделки";
 
 function knownRowsHtml(d, withSum){

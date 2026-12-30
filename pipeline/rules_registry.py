@@ -182,6 +182,9 @@ rule('party_legal_form', 'карточка', 'У российской сторо
      doc='docs/card_parties.md')
 rule('straight_quotes', 'карточка', 'Прямые кавычки в именах и заголовке запрещены', [('finding', 'straight_quotes')],
      ['test_no_straight_quotes_in_structural_fields'], doc='docs/card_parties.md')
+rule('buyer_when_seller_named', 'карточка', 'Доля куплена у названного продавца — «Покупатель» и «Продавец»; «Инвестор» только у раунда',
+     [('code', 'format_post.post_roles')], ['test_minority_stake_with_a_seller_has_a_buyer_not_an_investor'],
+     owner='30 декабря 2026, «Группа Астра»: «почему не продавец покупатель»', doc='docs/card_deal_kinds.md')
 
 # ---------------- язык ----------------
 rule('no_yo', 'язык', 'Без буквы «ё» во всех текстах для людей', [('finding', 'yo_letter')],
