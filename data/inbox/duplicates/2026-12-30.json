@@ -42,6 +42,48 @@
     "needs_review": true
    },
    "queued": "2026-12-30"
+  },
+  {
+   "key": "https://ria.ru/20261230/t-bank-2142373089.html::g28be1f56",
+   "candidate_id": "g28be1f56",
+   "reason": "общие редкие слова: венчур, разраб",
+   "draft": {
+    "draft_id": "d35054555",
+    "title": "Венчурный фонд Т-Банка приобрел 13,1% разработчика ИИ-агентов Target AI",
+    "date": "2026-12-30",
+    "src": [
+     [
+      "web:ria.ru",
+      "https://ria.ru/20261230/t-bank-2142373089.html"
+     ]
+    ],
+    "sum": null,
+    "type": "Инвестиция",
+    "status": "Закрыта",
+    "events": [
+     {
+      "kind": "closed",
+      "date": "2026-12-30",
+      "title": "Сделка завершена",
+      "note": "",
+      "source": [
+       "web:ria.ru",
+       "https://ria.ru/20261230/t-bank-2142373089.html"
+      ]
+     }
+    ],
+    "buyer_name": "Венчурный фонд Т-Банка",
+    "asset": "разработчик ИИ-агентов Target AI",
+    "seller": null,
+    "parsed_parties": {
+     "buyer": "Венчурный фонд Т-Банка",
+     "asset": "разработчик ИИ-агентов Target AI",
+     "seller": null
+    },
+    "ind": "Искусственный интеллект",
+    "needs_review": true
+   },
+   "queued": "2026-12-30"
   }
  ]
 }
