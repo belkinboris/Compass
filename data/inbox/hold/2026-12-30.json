@@ -41,62 +41,6 @@
    ]
   },
   {
-   "draft_id": "d64358197",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28463513"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d46830448",
-   "title": "Суд в Краснодаре обратил в доход государства активы бывших председателей судов Кубани и Ставрополья на 167 млрд рублей",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:abireg.ru",
-     "https://abireg.ru/newsitem/120709-sud-v-krasnodare-obratil-v-dokhod-gosudarstva-aktivy-byvshikh-predsedateley-sudov-kubani/"
-    ]
-   ],
-   "sum": "167 млрд ₽",
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
    "draft_id": "d71624891",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-29",
@@ -121,84 +65,18 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d48499362",
-   "title": "Путин и Трамп обсудили новый раунд переговоров по Украине в январе",
+   "draft_id": "d90675351",
+   "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-30",
    "src": [
     [
-     "web:vedomosti.ru",
-     "https://www.vedomosti.ru/politics/news/2026/12/30/1425311-novii-raund-peregovorov"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d84064817",
-   "title": "Трамп и Путин договорились о новом раунде переговоров по Украине",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:vedomosti.ru/articles",
-     "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-30",
-     "title": "Переговоры",
-     "note": "В январе в Абу-Даби состоится новый раунд переговоров России, Украины и США. Об этом журналистам на брифинге по итогам телефонного разговора Владимира Путина и Дональда Трампа рассказал помощник российского президента Юрий Ушаков. Прошлый раунд переговоров…",
-     "source": [
-      "web:vedomosti.ru/articles",
-      "https://www.vedomosti.ru/politics/articles/2026/12/30/1425316-o-novom-raunde"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d86192322",
-   "title": "В Карачаево-Черкесии приняли закон о запрете продажи вейпов",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b3525693434474924d24a85"
+     "web:tadviser.ru",
+     "https://www.tadviser.ru/a/987739"
     ]
    ],
    "sum": null,
@@ -216,105 +94,22 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
    ]
   },
   {
-   "draft_id": "d78209962",
-   "title": "Ушаков заявил о возможности нового раунда переговоров по Украине в Абу-Даби в январе",
+   "draft_id": "d03624921",
+   "title": "ЮМГ стала единственным акционером АО «Семейный доктор»",
    "date": "2026-12-30",
    "src": [
     [
-     "web:interfax.ru",
-     "https://www.interfax.ru/russia/1139857"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d28148633",
-   "title": "Кабмин установил ставки сборов при продаже на маркетплейсах за пределы ЕАЭС",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:1prime.ru",
-     "https://1prime.ru/20261230/rossija-876503492.html"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28468631"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d75565560",
-   "title": "Кабмин установил сборы при продаже товаров с маркетплейсов за пределы ЕАЭС",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:ria.ru",
-     "https://ria.ru/20261230/rossija-2142592713.html"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d15680773",
-   "title": "Ушаков: новый раунд переговоров по Украине пройдет в Абу-Даби в январе",
-   "date": "2026-12-30",
-   "src": [
-    [
-     "web:business-gazeta.ru",
-     "https://www.business-gazeta.ru/news/719454"
-    ]
-   ],
-   "sum": null,
-   "type": "Инвестиция",
    "status": null,
    "events": [],
    "buyer_name": null,
