@@ -99,13 +99,13 @@
    ]
   },
   {
-   "draft_id": "d51744153",
-   "title": "ЕМС стал единственным владельцем сети клиник «Семейный доктор»",
+   "draft_id": "d74778316",
+   "title": "Россиянам в декабре пытались продать просроченные продукты",
    "date": "2026-12-31",
    "src": [
     [
-     "web:ria.ru",
-     "https://ria.ru/20261231/kliniki-2142642377.html"
+     "web:1prime.ru",
+     "https://1prime.ru/20261231/rossijane-876515649.html"
     ]
    ],
    "sum": null,
@@ -120,35 +120,7 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Здравоохранение",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d65329581",
-   "title": "В Тюменском аэропорту заподозрили три компании в ценовом сговоре при продаже воды",
-   "date": "2026-12-31",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/ural/news/tyumen/2026/12/31/v-tyumenskom-aeroportu-zapodozrili-tri-kompanii-v-czenovom-sgovore-pri-prodazhe-vody"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Порты и инфраструктура",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
