@@ -5438,7 +5438,7 @@ def test_deal_without_a_price_offers_the_compass_estimate(page, base_url):
     base = _json.loads((ROOT / "static" / "data" / "deals_promoted.json").read_text(encoding="utf-8"))
     candidates = [d for d in base["deals"] if str(d.get("sum") or "").startswith("Не раскрыт")
                   and ((d.get("facts") or {}).get("price") or {}).get("meaning") not in ("disclosed", "foreign_currency", "auction_start")
-                  and d.get("type") == "M&A"]
+                  and d.get("type") == "M&A" and d.get("ind") != "Недвижимость"]
     # Кнопка есть только там, где есть чем считать (29 октября 2026): берем
     # первую сделку, по которой сайт отвечает «есть чем».
     no_price = next(d for d in candidates[:40]
@@ -5474,6 +5474,15 @@ def test_deal_without_a_price_offers_the_compass_estimate(page, base_url):
     assert page.locator("#pe-btn").count() == 0
 
 
+def test_realty_deals_have_no_price_estimate(page, base_url):
+    """Партнер 31 декабря 2026 о 710 объектах «Магнита»: у сделок с недвижимостью
+    «считалки» нет — мультипликаторы компаний к зданиям не подходят."""
+    page.goto(base_url + "/#/deal/g6fe67201", wait_until="domcontentloaded")
+    page.wait_for_selector(".stat-hero", timeout=15000)
+    page.wait_for_timeout(1500)
+    assert page.locator("#pe-btn").count() == 0
+
+
 def test_price_estimate_panel_shows_the_source_estimate_under_the_range(page, base_url):
     """«Медскан» (владелец, 6 ноября 2026): оценка источников — сразу под итогом,
     метод по отчетности не той компании — серым и с причиной; подписи-плашки
@@ -5483,7 +5492,7 @@ def test_price_estimate_panel_shows_the_source_estimate_under_the_range(page, ba
     base = _json.loads((ROOT / "static" / "data" / "deals_promoted.json").read_text(encoding="utf-8"))
     deal = next(d for d in base["deals"] if str(d.get("sum") or "").startswith("Не раскрыт")
                 and ((d.get("facts") or {}).get("price") or {}).get("meaning") not in ("disclosed", "foreign_currency", "auction_start")
-                and d.get("type") == "M&A")
+                and d.get("type") == "M&A" and d.get("ind") != "Недвижимость")
     answer = {"available": True, "range_text": "≈ 16–88 млрд ₽ за 100%", "range_kind": "estimate", "by": "template",
               "paragraphs": ["По расчету Компаса сделка могла стоить около 16–88 млрд ₽ за 100%."],
               "methods": [{"label": "P/S", "base": "выручка за 2024 год — 341 млн ₽", "multiple": "1,75×",
