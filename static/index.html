@@ -11749,7 +11749,10 @@ async function mountSectorMultiples(){
    из источников остаются в сумме в скобках — это отдельный расчет рядом.
    Ответ живет в памяти страницы: смена вкладки не запрашивает его заново. */
 const PRICE_KNOWN = ["disclosed","foreign_currency","auction_start"];
+// Недвижимость не считаем: мультипликаторы компаний к зданиям и участкам не подходят
+// (партнер, 31 декабря 2026, сделка «Магнита» на 710 объектов: «давай убирать считалку там»).
 const priceEstNeeded = d => !!d && !isListing(d) && d.type!=="Продажа с торгов"
+  && d.ind!=="Недвижимость" && d.type!=="Продажа недвижимости"
   && !PRICE_KNOWN.includes((((d.facts||{}).price)||{}).meaning);
 const _priceEst = {};
 const SPARK_SVG = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0l1.6 5.2L15 7l-5.4 1.8L8 14l-1.6-5.2L1 7l5.4-1.8z"/></svg>';

@@ -46,3 +46,23 @@ def test_a_skipped_month_gets_no_digest():
     assert send_telegram.digest_due(base, date(2027, 1, 4)) is None
     base['telegram_digests'].pop('2026-12')
     assert send_telegram.digest_due(base, date(2027, 1, 4)) == (2026, 12)
+
+
+def test_link_buttons_go_under_the_post(monkeypatch):
+    """Сводка за декабрь 2026 вышла авторским постом: кнопка «Сделки в Компасе» — как у обычной."""
+    sent = []
+    monkeypatch.setattr(op, 'call', lambda c, t, m, data, photo=None: sent.append((m, data)) or 1)
+    board = {'inline_keyboard': [[{'text': 'Сделки', 'url': 'https://projectcompass.ru/'}]]}
+    op.send(None, 't', 'c', {'text': 'текст', 'buttons': board})
+    op.send(None, 't', 'c', {'text': 'текст'})
+    assert sent[0][1]['reply_markup'] == board and 'reply_markup' not in sent[1][1]
+
+
+def test_owner_word_in_chat_replaces_the_button_but_not_a_refusal():
+    from datetime import datetime, timezone
+    post = {'key': 'x', 'at': '2026-12-31T16:00:00+03:00', 'approved': 'владелец в чате'}
+    now = datetime(2026, 12, 31, 13, 1, tzinfo=timezone.utc)
+    assert op.due([post], [], now) == [post]
+    assert op.due([dict(post, approved=None)], [], now) == []
+    assert op.due([post], [], datetime(2026, 12, 31, 12, 0, tzinfo=timezone.utc)) == []
+    assert op.due([post], [{'deal_id': 'digest~post-x', 'verdict': 'post_no'}], now) == []

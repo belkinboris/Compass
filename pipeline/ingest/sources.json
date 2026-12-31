@@ -131,9 +131,8 @@
    "tier": 2,
    "deals_seen": 91,
    "enabled": true,
-   "last_check": "2026-11-27",
-   "last_error": null,
-   "broken_note": "лента отвечает, но застыла: новейшая запись от 23 октября 2026; другого адреса не нашлось"
+   "last_check": "2026-12-30",
+   "last_error": null
   },
   {
    "id": "web:cnews.ru",
@@ -295,13 +294,12 @@
    "kind": "rss",
    "url": "https://iz.ru/",
    "feed": "https://iz.ru/xml/rss/all.xml",
-   "feed_checked": false,
+   "feed_checked": true,
    "tier": 2,
    "deals_seen": 20,
    "enabled": true,
-   "last_check": "2026-11-27",
-   "last_error": "HTTP 403",
-   "broken_note": "вместо ленты приходит страница проверки «вы не робот» (403 на трех попытках подряд), с 27 ноября 2026"
+   "last_check": "2026-12-30",
+   "last_error": null
   },
   {
    "id": "web:1prime.ru",
