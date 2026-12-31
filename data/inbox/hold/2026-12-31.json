@@ -99,13 +99,13 @@
    ]
   },
   {
-   "draft_id": "d74778316",
-   "title": "Россиянам в декабре пытались продать просроченные продукты",
-   "date": "2026-12-31",
+   "draft_id": "d29043330",
+   "title": "Вы действительно этого хотите? Как рекомендательные алгоритмы формируют наши вкусы, привычки и покупки",
+   "date": "2026-12-30",
    "src": [
     [
-     "web:1prime.ru",
-     "https://1prime.ru/20261231/rossijane-876515649.html"
+     "web:incrussia.ru",
+     "https://incrussia.ru/share/vi-deistvitelno-etogo-khotite-kak-rekomendatelnie-algoritmi-formiruyut-nashi-vkusi-privichki-i-pokupki/"
     ]
    ],
    "sum": null,
@@ -123,7 +123,65 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+   ]
+  },
+  {
+   "draft_id": "d07374161",
+   "title": "В МИД назвали темы следующего раунда переговоров России с Грузией",
+   "date": "2026-12-31",
+   "src": [
+    [
+     "web:ria.ru",
+     "https://ria.ru/20261231/rossija-2142678641.html"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
     "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d11104810",
+   "title": "Итоги года - инвестиции в убыток, как я потерял/потратил деньги в 2026 году!",
+   "date": "2026-12-31",
+   "src": [
+    [
+     "web:smart-lab.ru",
+     "https://smart-lab.ru/blog/1394651.php"
+    ]
+   ],
+   "sum": null,
+   "type": "Инвестиция",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
