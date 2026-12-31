@@ -99,13 +99,42 @@
    ]
   },
   {
-   "draft_id": "d19517518",
-   "title": "Путин продлил на год ограничения на покупку долей в иностранных компаниях",
+   "draft_id": "d12075215",
+   "title": "Путин продлил запрет на покупку долей в иностранных компаниях без разрешения ЦБ",
    "date": "2026-12-31",
    "src": [
     [
-     "web:rbc.ru",
-     "https://www.rbc.ru/rbcfreenews/6b36644069b7d81c4b3c19df"
+     "web:vedomosti.ru",
+     "https://www.vedomosti.ru/politics/news/2026/12/31/1425454-putin-prodlil-zapret"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
+    "seller": null
+   },
+   "ind": null,
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "похоже на уже описанную сделку g2d90c4d5 (общие редкие слова: покупк, разреш) — проверьте, не дубль ли"
+   ]
+  },
+  {
+   "draft_id": "d13526229",
+   "title": "Путин продлил ограничения на покупку долей в иностранных компаниях",
+   "date": "2026-12-31",
+   "src": [
+    [
+     "web:dp.ru",
+     "https://www.dp.ru/a/2026/12/31/putin-prodlil-ogranichenija"
     ]
    ],
    "sum": null,
