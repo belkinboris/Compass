@@ -46,3 +46,13 @@ def test_a_skipped_month_gets_no_digest():
     assert send_telegram.digest_due(base, date(2027, 1, 4)) is None
     base['telegram_digests'].pop('2026-12')
     assert send_telegram.digest_due(base, date(2027, 1, 4)) == (2026, 12)
+
+
+def test_link_buttons_go_under_the_post(monkeypatch):
+    """Сводка за декабрь 2026 вышла авторским постом: кнопка «Сделки в Компасе» — как у обычной."""
+    sent = []
+    monkeypatch.setattr(op, 'call', lambda c, t, m, data, photo=None: sent.append((m, data)) or 1)
+    board = {'inline_keyboard': [[{'text': 'Сделки', 'url': 'https://projectcompass.ru/'}]]}
+    op.send(None, 't', 'c', {'text': 'текст', 'buttons': board})
+    op.send(None, 't', 'c', {'text': 'текст'})
+    assert sent[0][1]['reply_markup'] == board and 'reply_markup' not in sent[1][1]

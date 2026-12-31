@@ -3,7 +3,7 @@
 Компаса, опрос). Владелец 30 декабря 2026 прислал список постов на праздники.
 
 Тексты — `pipeline/publish/owner_posts/posts.json` (`text` с разметкой Telegram,
-`photo` — картинка рядом с файлом, `poll` — опрос, `at` — не раньше этого
+`photo` — картинка рядом с файлом, `poll` — опрос, `buttons` — ссылки под постом, `at` — не раньше этого
 времени). Черновик уходит в консоль с кнопками `digest~post-<ключ>`; без
 «Пост в канал» ничего не публикуется. `preliminary: true` — цифры еще
 обновятся: такой пост не выходит даже по кнопке, пока пометку не сняли.
@@ -82,6 +82,8 @@ def send(client, token, chat, post, thread=None):
     base = {'chat_id': chat}
     if thread is not None:
         base['message_thread_id'] = thread
+    if post.get('buttons') and not post.get('poll'):
+        base['reply_markup'] = post['buttons']      # ссылки под постом, как у сводки месяца
     if post.get('photo'):
         mid = call(client, token, 'sendPhoto', dict(base, caption=post['text'], parse_mode='HTML'), post['photo'])
     elif post.get('text'):
