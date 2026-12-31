@@ -99,55 +99,16 @@
    ]
   },
   {
-   "draft_id": "d15888285",
-   "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+   "draft_id": "d19517518",
+   "title": "Путин продлил на год ограничения на покупку долей в иностранных компаниях",
    "date": "2026-12-31",
    "src": [
     [
-     "web:vc.ru",
-     "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+     "web:rbc.ru",
+     "https://www.rbc.ru/rbcfreenews/6b36644069b7d81c4b3c19df"
     ]
    ],
    "sum": null,
-   "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-31",
-     "title": "Переговоры",
-     "note": "В начале 2026 года соцсети захлестнула волна ностальгии по 2016-му. Напоследок и мы прошлись по собственным заголовкам новостей — что писали и обсуждали в ИТ-отрасли в мире и России.",
-     "source": [
-      "web:vc.ru",
-      "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d65333905",
-   "title": "Калининградец лишился свыше 2,7 млн рублей при покупке Toyota через интернет",
-   "date": "2026-12-31",
-   "src": [
-    [
-     "web:abnews.ru",
-     "https://abnews.ru/szfo/news/kaliningrad/2026/12/31/kaliningradecz-lishilsya-svyshe-27-mln-rublej-pri-pokupke-toyota-cherez-internet"
-    ]
-   ],
-   "sum": "2,7 млн ₽",
    "type": "M&A",
    "status": null,
    "events": [],
@@ -162,7 +123,8 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
