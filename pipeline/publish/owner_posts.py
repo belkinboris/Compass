@@ -4,7 +4,7 @@
 
 Тексты — `pipeline/publish/owner_posts/posts.json` (`text` с разметкой Telegram,
 `photo` — картинка рядом с файлом, `poll` — опрос, `buttons` — ссылки под постом, `at` — не раньше этого
-времени). Черновик уходит в консоль с кнопками `digest~post-<ключ>`; без
+времени, `approved` — слова владельца в чате «публикуй», заменяют кнопку). Черновик уходит в консоль с кнопками `digest~post-<ключ>`; без
 «Пост в канал» ничего не публикуется. `preliminary: true` — цифры еще
 обновятся: такой пост не выходит даже по кнопке, пока пометку не сняли.
 
@@ -61,7 +61,7 @@ def due(posts, decisions, now):
     """Одобренные, не вышедшие, окончательные, чье время настало."""
     said = verdicts(decisions)
     return [p for p in posts if not p.get('message_id') and not p.get('preliminary')
-            and said.get(p['key']) == 'post_yes' and datetime.fromisoformat(p['at']) <= now]
+            and said.get(p['key'], 'post_yes' if p.get('approved') else None) == 'post_yes' and datetime.fromisoformat(p['at']) <= now]
 
 
 def call(client, token, method, data, photo=None):
