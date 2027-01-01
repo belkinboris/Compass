@@ -2,74 +2,6 @@
  "made": "2027-01-01",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
-   "src": [
-    [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71624891",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157344"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
-   ]
-  },
-  {
    "draft_id": "d90675351",
    "title": "В Крыму национализировали Октябрьский коньячный завод",
    "date": "2026-12-30",
@@ -99,41 +31,13 @@
    ]
   },
   {
-   "draft_id": "d72656883",
-   "title": "В Эстонии ввели запрет на покупку недвижимости гражданами РФ и Белоруссии",
+   "draft_id": "d54677350",
+   "title": "Нескромные цены: элитные квартиры в Челябинске продаются с личными крышами и саунами. Фото",
    "date": "2027-01-01",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/nedvizhimost/28470785"
-    ]
-   ],
-   "sum": null,
-   "type": "M&A",
-   "status": null,
-   "events": [],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": "Недвижимость",
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d96958319",
-   "title": "Ушли, но не забыты: Coca-Cola, Pringles и Kit Kat дорожают, а продажи растут",
-   "date": "2027-01-01",
-   "src": [
-    [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/ushli-no-ne-zabyty-coca-cola-pringles-i-kit-kat-dorozhayut-a-prodazhi-rastut/"
+     "web:ura.news",
+     "https://ura.news/news/1053154129"
     ]
    ],
    "sum": null,
@@ -151,35 +55,23 @@
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   },
   {
-   "draft_id": "d39324928",
-   "title": "Первый беспилотный поезд московского метро перешел ко второму этапу испытаний",
-   "date": "2026-12-31",
+   "draft_id": "d21521494",
+   "title": "Где выкупаться зимой и не замерзнуть? 10 термальных источников Краснодарского края",
+   "date": "2027-01-01",
    "src": [
     [
-     "web:incrussia.ru",
-     "https://incrussia.ru/news/pervyj-bespilotnyj-poezd-moskovskogo-metro-pereshel-ko-vtoromu-etapu-ispytanij/"
+     "web:93.ru",
+     "https://93.ru/text/winter/2027/01/01/76837797/"
     ]
    ],
    "sum": null,
    "type": "M&A",
-   "status": "Обсуждается",
-   "events": [
-    {
-     "kind": "negotiations",
-     "date": "2026-12-31",
-     "title": "Переговоры",
-     "note": "Беспилотный поезд московского метро прошел 11 тыс. км испытаний. Пассажирские поездки планируют запустить в 2027 году.",
-     "source": [
-      "web:incrussia.ru",
-      "https://incrussia.ru/news/pervyj-bespilotnyj-poezd-moskovskogo-metro-pereshel-ko-vtoromu-etapu-ispytanij/"
-     ]
-    }
-   ],
+   "status": null,
+   "events": [],
    "buyer_name": null,
    "asset": null,
    "seller": null,
@@ -188,11 +80,10 @@
     "asset": null,
     "seller": null
    },
-   "ind": "Недвижимость",
+   "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
+    "не установлен предмет сделки — из заголовка не видно, что продают"
    ]
   }
  ]
