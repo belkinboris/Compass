@@ -99,42 +99,70 @@
    ]
   },
   {
-   "draft_id": "d99332934",
-   "title": "Forbes: богатые инвесторы вложили в долголетие свыше $12,1 млрд",
+   "draft_id": "d72656883",
+   "title": "В Эстонии ввели запрет на покупку недвижимости гражданами РФ и Белоруссии",
    "date": "2027-01-01",
    "src": [
     [
-     "web:kommersant.ru",
-     "https://www.kommersant.ru/doc/9227695"
+     "web:tass.ru",
+     "https://tass.ru/nedvizhimost/28470785"
     ]
    ],
-   "sum": "$18,4 млрд",
+   "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": "долголетие свыше $12,1 млрд",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "долголетие свыше $12,1 млрд",
+    "asset": null,
+    "seller": null
+   },
+   "ind": "Недвижимость",
+   "needs_review": true,
+   "hold_reasons": [
+    "не установлен предмет сделки — из заголовка не видно, что продают"
+   ]
+  },
+  {
+   "draft_id": "d96958319",
+   "title": "Ушли, но не забыты: Coca-Cola, Pringles и Kit Kat дорожают, а продажи растут",
+   "date": "2027-01-01",
+   "src": [
+    [
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/ushli-no-ne-zabyty-coca-cola-pringles-i-kit-kat-dorozhayut-a-prodazhi-rastut/"
+    ]
+   ],
+   "sum": null,
+   "type": "M&A",
+   "status": null,
+   "events": [],
+   "buyer_name": null,
+   "asset": null,
+   "seller": null,
+   "parsed_parties": {
+    "buyer": null,
+    "asset": null,
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не установлен предмет сделки — из заголовка не видно, что продают",
     "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d76903981",
-   "title": "Запрягаев: ЕТОР позволит привлекать инвесторов к созданию инфраструктуры для СМП",
-   "date": "2027-01-01",
+   "draft_id": "d39324928",
+   "title": "Первый беспилотный поезд московского метро перешел ко второму этапу испытаний",
+   "date": "2026-12-31",
    "src": [
     [
-     "web:tass.ru",
-     "https://tass.ru/ekonomika/28470737"
+     "web:incrussia.ru",
+     "https://incrussia.ru/news/pervyj-bespilotnyj-poezd-moskovskogo-metro-pereshel-ko-vtoromu-etapu-ispytanij/"
     ]
    ],
    "sum": null,
@@ -143,27 +171,28 @@
    "events": [
     {
      "kind": "negotiations",
-     "date": "2027-01-01",
+     "date": "2026-12-31",
      "title": "Переговоры",
-     "note": "Для бизнеса это может упростить выбор площадок и планирование проектов",
+     "note": "Беспилотный поезд московского метро прошел 11 тыс. км испытаний. Пассажирские поездки планируют запустить в 2027 году.",
      "source": [
-      "web:tass.ru",
-      "https://tass.ru/ekonomika/28470737"
+      "web:incrussia.ru",
+      "https://incrussia.ru/news/pervyj-bespilotnyj-poezd-moskovskogo-metro-pereshel-ko-vtoromu-etapu-ispytanij/"
      ]
     }
    ],
    "buyer_name": null,
-   "asset": "Запрягаев: ЕТОР позволит",
+   "asset": null,
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": "Запрягаев: ЕТОР позволит",
+    "asset": null,
     "seller": null
    },
-   "ind": null,
+   "ind": "Недвижимость",
    "needs_review": true,
    "hold_reasons": [
-    "не названа ни одна сторона — ни покупатель, ни продавец"
+    "не установлен предмет сделки — из заголовка не видно, что продают",
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
