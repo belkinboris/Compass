@@ -2,52 +2,13 @@
  "made": "2027-01-01",
  "drafts": [
   {
-   "draft_id": "d23494756",
-   "title": "РЖД сообщила о продаже 25% «Первой нерудной компании» ее акционеру",
-   "date": "2026-12-03",
+   "draft_id": "d58257322",
+   "title": "Forbes: инвесторы вложили около $12,1 млрд в исследование долголетия",
+   "date": "2027-01-01",
    "src": [
     [
-     "web:mergers.ru",
-     "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-    ]
-   ],
-   "sum": null,
-   "type": "Продажа с торгов",
-   "status": "Закрыта",
-   "events": [
-    {
-     "kind": "closed",
-     "date": "2026-12-03",
-     "title": "Сделка завершена",
-     "note": "РЖД 26 ноября продала 25% «Первой нерудной компании» (ПНК) компании «ПНК-Урал», которой уже принадлежали 75% ее акций. Покупатель использовал преимущественное право выкупа. Сумма сделки не раскрывается. Пакет в 25% плюс одну акцию РЖД собиралась выставить на…",
-     "source": [
-      "web:mergers.ru",
-      "https://mergers.ru/news/RZhD-soobschila-o-prodazhe-25-Pervoj-nerudnoj-kompanii-ee-akcioneru-87865"
-     ]
-    }
-   ],
-   "buyer_name": null,
-   "asset": null,
-   "seller": null,
-   "parsed_parties": {
-    "buyer": null,
-    "asset": null,
-    "seller": null
-   },
-   "ind": null,
-   "needs_review": true,
-   "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают"
-   ]
-  },
-  {
-   "draft_id": "d71624891",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-29",
-   "src": [
-    [
-     "web:ura.news",
-     "https://ura.news/news/1053157344"
+     "web:tass.ru",
+     "https://tass.ru/ekonomika/28471093"
     ]
    ],
    "sum": null,
@@ -55,47 +16,46 @@
    "status": null,
    "events": [],
    "buyer_name": null,
-   "asset": null,
+   "asset": "исследование долголетия",
    "seller": null,
    "parsed_parties": {
     "buyer": null,
-    "asset": null,
+    "asset": "исследование долголетия",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
+    "не названа ни одна сторона — ни покупатель, ни продавец",
+    "не видно связи с российским рынком — стороны и предмет названы латиницей, российских признаков нет"
    ]
   },
   {
-   "draft_id": "d90675351",
-   "title": "В Крыму национализировали Октябрьский коньячный завод",
-   "date": "2026-12-30",
+   "draft_id": "d72955253",
+   "title": "Богатые инвесторы вложили более $12 миллиардов в борьбу со старением",
+   "date": "2027-01-01",
    "src": [
     [
-     "web:tadviser.ru",
-     "https://www.tadviser.ru/a/987739"
+     "web:1prime.ru",
+     "https://1prime.ru/20270101/investory-876529572.html"
     ]
    ],
    "sum": null,
    "type": "M&A",
    "status": null,
    "events": [],
-   "buyer_name": null,
-   "asset": null,
+   "buyer_name": "Богатые инвесторы",
+   "asset": "борьба со старением",
    "seller": null,
    "parsed_parties": {
-    "buyer": null,
-    "asset": null,
+    "buyer": "Богатые инвесторы",
+    "asset": "борьба со старением",
     "seller": null
    },
    "ind": null,
    "needs_review": true,
    "hold_reasons": [
-    "не установлен предмет сделки — из заголовка не видно, что продают",
-    "похоже на уже описанную сделку g61f1892a (общие редкие слова: коньяч, октябр) — проверьте, не дубль ли"
+    "не видно связи с российским рынком — в тексте нет ни ООО/АО, ни рублей, ни узнаваемого российского имени"
    ]
   }
  ]
