@@ -632,15 +632,18 @@ def fin_summary(bo_rows, today=None):
     year_now = (today or _dt.date.today()).year
     rows = [r for r in (bo_rows or [])
             if r.get('revenue_rub') is not None or r.get('net_profit_rub') is not None]
-    rows = [r for r in rows if int(r.get('year') or 0) >= year_now - MAX_REPORT_AGE_YEARS]
+    # Порог возраста — для года, который показываем. Год сравнения («г/г»)
+    # берется из всех строк: иначе с 1 января предыдущий год выпадает за
+    # порог и динамика пропадает из каждого поста (1 января 2027).
+    all_rows = sorted(rows, key=lambda r: int(r.get('year') or 0))
+    rows = [r for r in all_rows if int(r.get('year') or 0) >= year_now - MAX_REPORT_AGE_YEARS]
     if not rows:
         return None
-    rows = sorted(rows, key=lambda r: r['year'])
     latest = rows[-1]
     rev, prof = latest.get('revenue_rub'), latest.get('net_profit_rub')
     if rev is not None and prof is not None and prof > rev:
         return None
-    prior = next((r for r in rows[:-1] if r['year'] == latest['year'] - 1), None)
+    prior = next((r for r in all_rows if r['year'] == latest['year'] - 1), None)
     parts = []
     if latest.get('revenue_rub') is not None:
         parts.append('Выручка %s%s' % (_fmt_rub(latest['revenue_rub']),
