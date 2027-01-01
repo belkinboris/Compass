@@ -115,6 +115,23 @@ def _seed_fns_company(company_id: str = "launch-fns-company") -> int:
         db.close()
 
 
+@pytest.fixture
+def fns_clock_2026(monkeypatch):
+    """Годы в этих тестах записаны числами (отчеты 2024 и 2025), а порог
+    свежести отчета считается от текущего года — 1 января 2027 четыре теста
+    упали без единой правки кода. Часы модуля ФНС здесь стоят на 2026 годе."""
+    real = datetime
+
+    class _Clock(real):
+        @classmethod
+        def now(cls, tz=None):
+            n = real.now(tz)
+            return n.replace(year=2026, day=min(n.day, 28))
+
+    monkeypatch.setattr(fns, "datetime", _Clock)
+
+
+@pytest.mark.usefixtures("fns_clock_2026")
 def test_fns_company_dossier_free_and_paid_access(client, monkeypatch):
     """Проверяет РЕАЛЬНУЮ границу платности — с выключенным FNS_ALL_FREE,
     как она устроена в коде на случай, когда владелец включит ее обратно
@@ -152,6 +169,7 @@ def test_fns_company_dossier_free_and_paid_access(client, monkeypatch):
     assert len(paid["entities"][0]["events"]) >= 4
 
 
+@pytest.mark.usefixtures("fns_clock_2026")
 def test_fns_all_free_shows_full_history_to_anonymous_visitors(client):
     """Текущее временное состояние (FNS_ALL_FREE=True, по просьбе владельца
     22 августа 2026: «давай сначала все сделаем бесплатно, чтобы я видел как
@@ -372,6 +390,7 @@ def test_analytics_multiples_endpoint_computes_operating_profit_multiple_too(cli
     assert op["median"] == 10.0
 
 
+@pytest.mark.usefixtures("fns_clock_2026")
 def test_finance_screening_endpoint_returns_latest_non_stale_revenue_per_company(client):
     """Этап 16, П2: /api/finance/screening — массовый company_id -> выручка
     для финансового фильтра ленты. Проверяет три вещи разом: берется ПОСЛЕДНИЙ
@@ -569,6 +588,7 @@ def test_fns_category_is_none_for_ordinary_company_with_a_matched_entity(client)
     assert body.get("category") is None
 
 
+@pytest.mark.usefixtures("fns_clock_2026")
 def test_fns_report_exposes_full_lines_from_raw_lines_json(client):
     """Этап 8, П3-8: `raw_lines_json` УЖЕ хранит полный набор строк с самого
     начала (sync_fns.py сохраняет его как есть) — на экран шла только

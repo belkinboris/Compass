@@ -1518,6 +1518,19 @@ def test_fin_summary_matches_the_owner_sample_post():
     assert format_post.fin_summary([{"year": 2025, "revenue_rub": None, "net_profit_rub": None}]) is None
 
 
+def test_fin_summary_keeps_yoy_after_new_year():
+    """1 января 2027: год сравнения (2024) выпал за порог возраста отчета,
+    и динамика г/г пропала бы из всех постов. Порог — только для года показа."""
+    import datetime
+    rows = [
+        {"year": 2024, "revenue_rub": 371_441_000, "net_profit_rub": 2_104_000},
+        {"year": 2025, "revenue_rub": 440_564_000, "net_profit_rub": 2_127_000},
+    ]
+    year, text = format_post.fin_summary(rows, today=datetime.date(2027, 1, 1))
+    assert year == 2025 and "(+18,6% г/г)" in text
+    assert format_post.fin_summary(rows[:1], today=datetime.date(2027, 1, 1)) is None
+
+
 def test_fin_summary_omits_yoy_without_a_prior_year():
     only_year = [{"year": 2025, "revenue_rub": 1_000_000, "net_profit_rub": None}]
     year, text = format_post.fin_summary(only_year)

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "signals": [
   {
    "id": "s3859e1732",
@@ -2703,118 +2703,6 @@
    "origin": "card",
    "deal_id": "gb3211ae8",
    "strength": "strong"
-  },
-  {
-   "id": "sc99f67e76",
-   "company_id": "g7802e51e",
-   "date": "2024",
-   "kind": "buy",
-   "summary": "Ростех — обсуждается покупка: ЧЭМК",
-   "source": [
-    "РБК",
-    "https://www.rbc.ru/business/04/03/2024/65e183ad9a79471c8f01f372"
-   ],
-   "origin": "card",
-   "deal_id": "c1d2ba2c0",
-   "strength": "normal"
-  },
-  {
-   "id": "s8072bda08",
-   "company_id": "gfa15ec7b",
-   "date": "2024",
-   "kind": "for_sale",
-   "summary": "Порт Вера — обсуждается продажа компании или доли",
-   "source": [
-    "Коммерсантъ",
-    "https://www.kommersant.ru/doc/6525044"
-   ],
-   "origin": "card",
-   "deal_id": "c460a1f82",
-   "strength": "strong"
-  },
-  {
-   "id": "s78fe849d7",
-   "company_id": "ge12527f2",
-   "date": "2024",
-   "kind": "for_sale",
-   "summary": "АО «Камтэкс-Химпром» — обсуждается продажа компании или доли; возможный покупатель — Росхим",
-   "source": [
-    "Коммерсантъ",
-    "https://www.kommersant.ru/doc/7180850"
-   ],
-   "origin": "card",
-   "deal_id": "g50571ec8",
-   "strength": "strong"
-  },
-  {
-   "id": "s67dbf1ad9",
-   "company_id": "g5dda29a3",
-   "date": "2024",
-   "kind": "for_sale",
-   "summary": "БРИНЭКС (Колеса даром) — обсуждается продажа компании или доли; возможный покупатель — АО «Прайм рост»",
-   "source": [
-    "Челны-биз",
-    "https://chelny-biz.ru/business/631419"
-   ],
-   "origin": "card",
-   "deal_id": "gd3f012e4",
-   "strength": "strong"
-  },
-  {
-   "id": "s6253b24ba",
-   "company_id": "g83994348",
-   "date": "2024",
-   "kind": "for_sale",
-   "summary": "ЗАО «Мультимедиа Холдинг» — обсуждается продажа компании или доли",
-   "source": [
-    "Коммерсантъ",
-    "https://www.kommersant.ru/doc/6760695"
-   ],
-   "origin": "card",
-   "deal_id": "gef02a680",
-   "strength": "strong"
-  },
-  {
-   "id": "s5cfc40f44",
-   "company_id": "g5929d033",
-   "date": "2024",
-   "kind": "buy",
-   "summary": "АО «Прайм рост» — обсуждается покупка: БРИНЭКС (Колеса даром)",
-   "source": [
-    "Челны-биз",
-    "https://chelny-biz.ru/business/631419"
-   ],
-   "origin": "card",
-   "deal_id": "gd3f012e4",
-   "strength": "normal"
-  },
-  {
-   "id": "s5ad505cfa",
-   "company_id": "g7bddf214",
-   "date": "2024",
-   "kind": "for_sale",
-   "summary": "ЧЭМК — обсуждается продажа компании или доли; возможный покупатель — Ростех",
-   "source": [
-    "РБК",
-    "https://www.rbc.ru/business/04/03/2024/65e183ad9a79471c8f01f372"
-   ],
-   "origin": "card",
-   "deal_id": "c1d2ba2c0",
-   "strength": "strong"
-  },
-  {
-   "id": "s0cf684077",
-   "company_id": "g936f9597",
-   "date": "2024",
-   "kind": "buy",
-   "summary": "Росхим — обсуждается покупка: АО «Камтэкс-Химпром»",
-   "source": [
-    "Коммерсантъ",
-    "https://www.kommersant.ru/doc/7180850"
-   ],
-   "origin": "card",
-   "deal_id": "g50571ec8",
-   "strength": "normal"
   }
  ]
 }
